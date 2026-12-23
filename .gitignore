@@ -1,0 +1,20 @@
+# Berkas sementara dan sistem
+.tmp_*
+*.tmp
+*.log
+.DS_Store
+Thumbs.db
+
+# Kredensial dan konfigurasi rahasia (tidak boleh masuk repositori)
+.env
+.env.*
+*.pem
+*.key
+*token*
+*secret*
+credentials*.json
+
+# Keluaran build yang dapat dibuat ulang
+node_modules/
+dist/
+build/

@@ -1,0 +1,33 @@
+Bangun aplikasi dashboard dan ruang kerja tim konsultan berbahasa Indonesia bernama "Strategi Pemasaran Pariwisata Indonesia" dari nol menggunakan data di base Tourism - Facts and Figures (TFF). Struktur aplikasi wajib mengikuti alur Pedoman Strategi Pemasaran Pariwisata Kemenpar (Bab II dan Bab III, 115 elemen B2-1 s.d. B3-83).
+
+ATURAN KERAS:
+1. JANGAN mengubah skema, menghapus, atau menulis ulang tabel data terverifikasi yang sudah ada.
+2. Tabel yang boleh diedit/disimpan dari aplikasi HANYA tabel kerja & analisis tim: analisis_tim_peneliti_v1, klasifikasi_pasar_minat_v1, klasifikasi_kesiapan_destinasi_v1, klasifikasi_popularitas_dtw_v1, pencocokan_provinsi_destinasi_v1, kanal_promosi_distribusi_v1, keputusan_funnel_pasar_v1, usulan_strategi_negara_v1, usulan_strategi_nusantara_v1, catatan_keputusan_strategi_v1, interpretasi_halaman_v1, status_elemen_pedoman_v1, dokumen_strategis_evaluasi_v1.
+3. Tabel analisis_tim_peneliti_v1 berisi 45 baris kerangka yang sengaja masih kosong (status "Belum diisi") — jangan mengarang isi analisis; sediakan formulir edit yang rapi agar tim peneliti dapat mengisi, menyimpan, dan menelusurinya per Bab (Bab II / Bab III), Subbab, Modul, dan kode elemen.
+4. Negara sasaran wisman hanya 15 negara fokus (Malaysia, Singapura, Australia, Tiongkok, India, Jepang, Korea Selatan, Inggris, Jerman, Belanda, Prancis, Amerika Serikat, Arab Saudi, Uni Emirat Arab, Rusia — selalu pakai ejaan "Prancis"). Destinasi mencakup 18 destinasi yang dipisahkan jelas menjadi 13 Destinasi Prioritas (10 DPP + 3 Destinasi Pariwisata Regeneratif) dan 5 Destinasi Tambahan.
+5. Setiap angka/tabel rujukan wajib menampilkan nama sumber resmi dan tautan sumber yang bisa diklik jika tersedia (terutama dari sumber_publik_kemenpar_v1, publik_indikator_pasar_v1, kalender_event_ken_v1, dokumen_strategis_evaluasi_v1, analisis_tim_peneliti_v1). Bagian yang belum tersedia diberi lencana jelas "Menunggu data Kemenpar" atau "Belum ada data".
+6. Untuk lama tinggal dan belanja per malam negara ASEAN, tampilkan catatan metode: "Belanja per malam = belanja per kunjungan (PES 2025, Tabel L14) / rata-rata lama tinggal (SKW 2025, Tabel L12); hitungan tim, bukan angka terbitan BPS."
+
+STRUKTUR NAVIGASI SIDEBAR (16 MENU RAPI DIKELOMPOKKAN):
+- Beranda:
+  1. Beranda & Peta Pedoman: ringkasan status 115 elemen dari status_elemen_pedoman_v1 (kartu KPI status, filter Bab/Subbab/Status, tabel elemen lengkap dengan sumber & tautan).
+- Bab II — Analisis Situasi, Pasar & Produk:
+  2. 2.0 Analisis Situasi: rangkuman situasi, SWOT, posisi & pembeda dari analisis_tim_peneliti_v1 (filter Bab II, subbab 2.0) dengan editor langsung.
+  3. 2.1 Dokumen Strategis: daftar & ringkasan RPJMN 2025-2029, Renstra Kemenpar, Renstra Deputi Pemasaran, dan sumber publik Kemenpar dari dokumen_strategis_evaluasi_v1 & sumber_publik_kemenpar_v1 (dengan tautan Drive & sumber resmi) plus stat_kementerian_pemasaran dan ref_kpi_v1.
+  4. 2.2 Evaluasi Kinerja Pemasaran: capaian kinerja & BAI 2024-2026 dari stat_kementerian_pemasaran, kem_bai_2025_negara, sumber_publik_kemenpar_v1 (kode B1-B5), plus slot analisis tim B2-12.
+  5. 2.3 Pasar Wisatawan (Segmentasi): grafik & tabel kunjungan, demografi, minat, dan platform informasi dari stat_wisman, stat_wisnus_wisnas, seg_demografi_wisman_v1, seg_minat_pes_v1, kementerian_minat_per_negara_v1, profil_wisatawan_negara_v1, preferensi_segmentasi_14_pasar_v1, platform_info_wisatawan_v1, plus editor B2-17.
+  6. 2.4 Produk — Destinasi & Event KEN: 18 destinasi (13 prioritas + 5 tambahan) dari ref_destinasi, destinasi_indikator_4a, skor_kesiapan_4a_v1, stat_tsa, plus tab Kalender Event KEN 2025-2026 (235 event, filter tahun/provinsi/Top 10) dari kalender_event_ken_v1, serta editor B2-28.
+  7. 2.4 Produk — Daya Tarik Wisata (DTW): eksplorasi 1.363 DTW dari ref_dtw_v1, destinasi_tempat_rating, dtw_sentimen_ringkasan_v1, google_trends_apac_dtw_v1, semrush_volume_entitas_v1, stat_odtw, analisis_sta_pasar_dtw, plus editor B2-31.
+- Bab III — Penetapan Fokus & Formulasi Strategi:
+  8. 3.0 Kerangka Penetapan Pasar: analisis tim Modul 3 (B3-2 s.d. B3-7) dari analisis_tim_peneliti_v1 dan rujukan dokumen_strategis_evaluasi_v1.
+  9. 3.1.A Fokus Pasar Wisman (15 Negara): indikator outbound (stat_internasional_un_tourism_wttc + publik_indikator_pasar_v1 B3-8), penduduk 15 negara (publik_indikator_pasar_v1 B3-9), minat negara, dan tabel klasifikasi Utama/Potensial/Fokus yang bisa diedit di klasifikasi_pasar_minat_v1 + editor Modul 4.
+  10. 3.1.B Fokus Pasar Wisnus (38 Provinsi): penduduk 38 provinsi 2025-2026 dan PDRB/pengeluaran per kapita 2025 dari publik_indikator_pasar_v1 (B3-29, B3-30), arus wisnus dari f15_arus_wisnus_asal_tujuan, klasifikasi pasar/minat wisnus di klasifikasi_pasar_minat_v1 + editor Modul 5.
+  11. 3.2 Fokus Produk (Kesiapan Destinasi & Popularitas DTW): editor 3 tingkat kesiapan 18 destinasi (Siap Jual / Berkembang / Bertumbuh) di klasifikasi_kesiapan_destinasi_v1 merujuk skor_kesiapan_4a_v1 & ref_daya_tarik_minat_destinasi_v1, serta editor 3 kelas popularitas DTW terpisah wisman & wisnus di klasifikasi_popularitas_dtw_v1 + editor Modul 6 & 7.
+  12. 3.3 Langkah 1 — Pencocokan Pasar & Produk: matriks minat negara × destinasi (kementerian_minat_per_negara_v1, minat_terpilih_negara_v1, ref_daya_tarik_minat_destinasi_v1, f09_preferensi_destinasi, kem_kerangka_strategi_v1) plus editor pencocokan provinsi wisnus × destinasi di pencocokan_provinsi_destinasi_v1.
+  13. 3.3 Langkah 2 — Tahapan Pemasaran (Funnel): ringkasan & editor keputusan funnel 15 negara dari keputusan_funnel_pasar_v1, m09_tahap_funnel, p03_padanan_tahap_funnel, f22_funnel_negara, plus editor B3-74.
+  14. 3.3 Langkah 3 — Kanal Promosi: f19_kanal_negara, strategi_taktik_pemasaran_v1, dan editor pengelompokan ATL/BTL/TTL serta fokus kanal per funnel di kanal_promosi_distribusi_v1.
+  15. 3.3 Langkah 4 — Kanal Distribusi: semrush_ota_brand_demand_v1, platform_info_wisatawan_v1, sumber_publik_kemenpar_v1 (D1-D3), dan editor struktur distribusi langsung/tidak langsung di kanal_promosi_distribusi_v1.
+- Ruang Kerja Tim Peneliti:
+  16. Panel Sunting Tim Peneliti: pusat penelusuran & penyuntingan seluruh 45 baris analisis_tim_peneliti_v1 (filter Bab II/Bab III, Subbab, Modul 1-10, Status Belum diisi/Draf/Menunggu tinjauan/Final, pencarian teks, tombol edit & simpan langsung ke Teable) plus akses cepat ke usulan_strategi_negara_v1, usulan_strategi_nusantara_v1, dan catatan_keputusan_strategi_v1.
+
+Desain antarmuka: bersih, modern, profesional ala dashboard eksekutif konsultansi pariwisata, responsif, menggunakan Bahasa Indonesia baku, dengan bilah samping yang bisa dilipat, grafik yang jelas (Recharts/visual interaktif), filter mudah, dan setiap sumber/tautan selalu tampil rapi.

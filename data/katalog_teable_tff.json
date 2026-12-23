@@ -1,0 +1,1712 @@
+{
+  "judul": "Katalog base Teable Tourism - Facts and Figures (TFF)",
+  "diambil_pada": "23 Desember 2026, sekitar pukul 20.50 WIB (UTC+7)",
+  "metode": "Hanya membaca: get-tables-meta, GET /base/{baseId}/node/list, GET /base/{baseId}/node/{nodeId}, dan SQL SELECT COUNT(*) per tabel. Tidak ada data yang diubah.",
+  "space": {
+    "id": "spcGsOZwBTEjFB2BSYo"
+  },
+  "base": {
+    "nama": "Tourism - Facts and Figures",
+    "id": "bsemLeX4HiUacV4SzTO",
+    "jumlah_tabel": 173,
+    "jumlah_folder": 10,
+    "tabel_di_luar_folder": 0
+  },
+  "base_cadangan": {
+    "id": "bselnkmeUKyrFBKjHgT",
+    "catatan": "Jangan disentuh."
+  },
+  "aplikasi": [
+    {
+      "nama": "Strategi Pemasaran Pariwisata Indonesia",
+      "appId": "appFSxPsMjKvP2BDoAW",
+      "status": "Published v2 (aplikasi baru)",
+      "url_publik": "https://appfsxpsmjkvp2bdoaw.teable.app",
+      "url_editor": "https://app.teable.ai/base/bsemLeX4HiUacV4SzTO/app/appFSxPsMjKvP2BDoAW"
+    },
+    {
+      "nama": "Kinerja Pariwisata Indonesia",
+      "appId": "appECdo6MclNeP9HZfy",
+      "status": "Published v29 (aplikasi lama, dibiarkan utuh)",
+      "url_publik": "https://appecdo6mclnep9hzfy.teable.app"
+    },
+    {
+      "nama": "Aplikasi lama lain (dibiarkan utuh)",
+      "appId": "app4TgkXT0CUzcjtebq",
+      "status": "Published v6"
+    }
+  ],
+  "catatan_aplikasi": "Daftar node base hanya menampilkan aplikasi Kinerja Pariwisata Indonesia di tingkat akar; metadata aplikasi lain dicatat dari laporan pembangunan 23 Des 2026. Aplikasi lama 'Teable App' sudah berada di Trash sejak 23 Des 2026 pukul 12.39 WIB dan tidak dipulihkan.",
+  "tabel_baru_11": [
+    "publik_indikator_pasar_v1",
+    "kalender_event_ken_v1",
+    "klasifikasi_pasar_minat_v1",
+    "pencocokan_provinsi_destinasi_v1",
+    "klasifikasi_kesiapan_destinasi_v1",
+    "klasifikasi_popularitas_dtw_v1",
+    "kanal_promosi_distribusi_v1",
+    "status_elemen_pedoman_v1",
+    "analisis_tim_peneliti_v1",
+    "sumber_publik_kemenpar_v1",
+    "dokumen_strategis_evaluasi_v1"
+  ],
+  "tabel_kerja_tim": [
+    "analisis_tim_peneliti_v1",
+    "interpretasi_halaman_v1",
+    "catatan_keputusan_strategi_v1",
+    "usulan_strategi_negara_v1",
+    "usulan_strategi_nusantara_v1",
+    "keputusan_funnel_pasar_v1",
+    "log_perubahan_data_v1"
+  ],
+  "folder": [
+    {
+      "nama": "01. Referensi & Konfigurasi",
+      "nodeId": "bnoebKCG9Q1XDRH0Aim",
+      "folderId": "bnfu0CZlgMUZNpp5A5F",
+      "jumlah_tabel": 11,
+      "tabel": [
+        {
+          "nama": "konfig_bobot_matriks_v1",
+          "tableId": "tbl89bymn0gJV7MkEFQ",
+          "nodeId": "bnoOnudMHmYotsc4qeA",
+          "jumlah_baris": 9,
+          "dbTableName": "bsemLeX4HiUacV4SzTO.tbl89bymn0gJV7MkEFQ",
+          "tabel_baru_23_des_2026": false,
+          "tabel_kerja_tim": false
+        },
+        {
+          "nama": "konfig_rumus_dashboard_v1",
+          "tableId": "tblYQQCnywOS18uDtGS",
+          "nodeId": "bnoonIJdcyC3RBGbGVY",
+          "jumlah_baris": 14,
+          "dbTableName": "bsemLeX4HiUacV4SzTO.tblYQQCnywOS18uDtGS",
+          "tabel_baru_23_des_2026": false,
+          "tabel_kerja_tim": false
+        },
+        {
+          "nama": "peta_kata_kunci_kawasan",
+          "tableId": "tbl9Rbo6v2qjaw2P2Fh",
+          "nodeId": "bnogEB0AW9zKlhdxJHs",
+          "jumlah_baris": 49,
+          "dbTableName": "bsemLeX4HiUacV4SzTO.peta_kata_kunci_kawasan",
+          "tabel_baru_23_des_2026": false,
+          "tabel_kerja_tim": false
+        },
+        {
+          "nama": "peta_nama_negara",
+          "tableId": "tblMPAWjLc4mkWhZniP",
+          "nodeId": "bnolXYp5Bv3T3TkaUmu",
+          "jumlah_baris": 338,
+          "dbTableName": "bsemLeX4HiUacV4SzTO.peta_nama_negara",
+          "tabel_baru_23_des_2026": false,
+          "tabel_kerja_tim": false
+        },
+        {
+          "nama": "ref_bahasa_proksi_asal",
+          "tableId": "tbljfdJDGHJqAENZUtF",
+          "nodeId": "bnoEARUc3rASBHkxt86",
+          "jumlah_baris": 36,
+          "dbTableName": "bsemLeX4HiUacV4SzTO.tbljfdJDGHJqAENZUtF",
+          "tabel_baru_23_des_2026": false,
+          "tabel_kerja_tim": false
+        },
+        {
+          "nama": "ref_destinasi",
+          "tableId": "tblwzH5bdLwY9gj0O1w",
+          "nodeId": "bnotogn7Wm1DFOBvuAP",
+          "jumlah_baris": 50,
+          "dbTableName": "bsemLeX4HiUacV4SzTO.ref_destinasi",
+          "tabel_baru_23_des_2026": false,
+          "tabel_kerja_tim": false
+        },
+        {
+          "nama": "ref_dtw_v1",
+          "tableId": "tblvZ2sCKYTxXiWLzU7",
+          "nodeId": "bnomeYoELdmbftukyhW",
+          "jumlah_baris": 1363,
+          "dbTableName": "bsemLeX4HiUacV4SzTO.tblvZ2sCKYTxXiWLzU7",
+          "tabel_baru_23_des_2026": false,
+          "tabel_kerja_tim": false
+        },
+        {
+          "nama": "ref_minat_tema_v1",
+          "tableId": "tblWTm8nCLMayWwYs1w",
+          "nodeId": "bno1f76QS1VGUaAgLZS",
+          "jumlah_baris": 47,
+          "dbTableName": "bsemLeX4HiUacV4SzTO.tblWTm8nCLMayWwYs1w",
+          "tabel_baru_23_des_2026": false,
+          "tabel_kerja_tim": false
+        },
+        {
+          "nama": "ref_negara_v1",
+          "tableId": "tblhRYzAIrYz78ZxIg4",
+          "nodeId": "bno5uU5ikI5Odzt4gJ7",
+          "jumlah_baris": 52,
+          "dbTableName": "bsemLeX4HiUacV4SzTO.tblhRYzAIrYz78ZxIg4",
+          "tabel_baru_23_des_2026": false,
+          "tabel_kerja_tim": false
+        },
+        {
+          "nama": "ref_padanan_kawasan_v1",
+          "tableId": "tblR160QTbM805tJaDQ",
+          "nodeId": "bnofv2Ik8lAfUtoNZ8N",
+          "jumlah_baris": 206,
+          "dbTableName": "bsemLeX4HiUacV4SzTO.tblR160QTbM805tJaDQ",
+          "tabel_baru_23_des_2026": false,
+          "tabel_kerja_tim": false
+        },
+        {
+          "nama": "ref_provinsi_v1",
+          "tableId": "tbldMl633bjoGBK9Djo",
+          "nodeId": "bno4vAlNL50vTTysiq4",
+          "jumlah_baris": 39,
+          "dbTableName": "bsemLeX4HiUacV4SzTO.ref_provinsi_v1",
+          "tabel_baru_23_des_2026": false,
+          "tabel_kerja_tim": false
+        }
+      ]
+    },
+    {
+      "nama": "02. Pasar, Arus Wisatawan & Nilai Ekonomi",
+      "nodeId": "bno5SR4T0lxYkmufc6Q",
+      "folderId": "bnf2l9m1RVeE2pLq67u",
+      "jumlah_tabel": 11,
+      "tabel": [
+        {
+          "nama": "kalender_event_ken_v1",
+          "tableId": "tbl14He6lIYA0IzZMmL",
+          "nodeId": "bnovA3FAED7O5tcNJtU",
+          "jumlah_baris": 235,
+          "dbTableName": "bsemLeX4HiUacV4SzTO.tbl14He6lIYA0IzZMmL",
+          "tabel_baru_23_des_2026": true,
+          "peran": "Kalender Karisma Event Nusantara 2025 (110 event) dan 2026 (125 event), total 235 event.",
+          "tabel_kerja_tim": false
+        },
+        {
+          "nama": "kem_bai_2025_negara",
+          "tableId": "tblJX7pcGMhbrHi3ely",
+          "nodeId": "bnofeEL1ct6Gl6Th68O",
+          "jumlah_baris": 14,
+          "dbTableName": "bsemLeX4HiUacV4SzTO.kem_bai_2025_negara",
+          "tabel_baru_23_des_2026": false,
+          "tabel_kerja_tim": false
+        },
+        {
+          "nama": "pasar_portofolio_v1",
+          "tableId": "tbldAHJCeIqF7p94YXP",
+          "nodeId": "bnoNkuOgZvd7Si080F9",
+          "jumlah_baris": 43,
+          "dbTableName": "bsemLeX4HiUacV4SzTO.pasar_portofolio_v1",
+          "tabel_baru_23_des_2026": false,
+          "tabel_kerja_tim": false
+        },
+        {
+          "nama": "publik_indikator_pasar_v1",
+          "tableId": "tblJqvk9jie8tjgocvW",
+          "nodeId": "bnohcWFik7Dt4UetI81",
+          "jumlah_baris": 245,
+          "dbTableName": "bsemLeX4HiUacV4SzTO.tblJqvk9jie8tjgocvW",
+          "tabel_baru_23_des_2026": true,
+          "peran": "Indikator publik resmi Tahap 3: outbound dan penduduk 15 negara fokus, penduduk dan PDRB/pengeluaran per kapita 38 provinsi (UN Tourism, World Bank/UN, BPS).",
+          "tabel_kerja_tim": false
+        },
+        {
+          "nama": "stat_hotel_akomodasi_tpk",
+          "tableId": "tbletYEoZPHKcD8O458",
+          "nodeId": "bnomRZGqryrK1NIIKDd",
+          "jumlah_baris": 158024,
+          "dbTableName": "bsemLeX4HiUacV4SzTO.stat_hotel_akomodasi_tpk",
+          "tabel_baru_23_des_2026": false,
+          "tabel_kerja_tim": false
+        },
+        {
+          "nama": "stat_kementerian_pemasaran",
+          "tableId": "tblKVZiKK604NGhZ4ZA",
+          "nodeId": "bnoOqJXmXPK8MnEJYTz",
+          "jumlah_baris": 15781,
+          "dbTableName": "bsemLeX4HiUacV4SzTO.stat_kementerian_pemasaran",
+          "tabel_baru_23_des_2026": false,
+          "tabel_kerja_tim": false
+        },
+        {
+          "nama": "stat_pengeluaran_wisman",
+          "tableId": "tbljQNxDztC6JaXOnzi",
+          "nodeId": "bno6xeLriDHLK4LlwK3",
+          "jumlah_baris": 28415,
+          "dbTableName": "bsemLeX4HiUacV4SzTO.stat_pengeluaran_wisman",
+          "tabel_baru_23_des_2026": false,
+          "tabel_kerja_tim": false
+        },
+        {
+          "nama": "stat_tsa",
+          "tableId": "tbl8jPMe2aQHVTJ6m4t",
+          "nodeId": "bno6w97wYPavbeCWm7I",
+          "jumlah_baris": 8763,
+          "dbTableName": "bsemLeX4HiUacV4SzTO.stat_tsa",
+          "tabel_baru_23_des_2026": false,
+          "tabel_kerja_tim": false
+        },
+        {
+          "nama": "stat_wisman",
+          "tableId": "tblWlD3kwnWSXAe0uFD",
+          "nodeId": "bnoVKbQ9bbgVFbfPIb2",
+          "jumlah_baris": 74419,
+          "dbTableName": "bsemLeX4HiUacV4SzTO.stat_wisman",
+          "tabel_baru_23_des_2026": false,
+          "tabel_kerja_tim": false
+        },
+        {
+          "nama": "stat_wisnus_wisnas",
+          "tableId": "tblGeEqMi0F93FKJ4iX",
+          "nodeId": "bnooUTHSyiNRqJNSg73",
+          "jumlah_baris": 76387,
+          "dbTableName": "bsemLeX4HiUacV4SzTO.stat_wisnus_wisnas",
+          "tabel_baru_23_des_2026": false,
+          "tabel_kerja_tim": false
+        },
+        {
+          "nama": "udara_pintu_masuk_bandara",
+          "tableId": "tbllJEfvoYvoMLyEQvB",
+          "nodeId": "bno9p2aRXmgul4Rdk7P",
+          "jumlah_baris": 112,
+          "dbTableName": "bsemLeX4HiUacV4SzTO.udara_pintu_masuk_bandara",
+          "tabel_baru_23_des_2026": false,
+          "tabel_kerja_tim": false
+        }
+      ]
+    },
+    {
+      "nama": "03. Segmen, Preferensi, Minat & Profil Wisatawan",
+      "nodeId": "bnonzcwZa6dtyqQUXCX",
+      "folderId": "bnfLtoxzVVAuSGRyesC",
+      "jumlah_tabel": 16,
+      "tabel": [
+        {
+          "nama": "gerbang_kebijakan_visa",
+          "tableId": "tblEWZpIcCRwxjLOpgn",
+          "nodeId": "bnoMnnufCUln9aaVo1b",
+          "jumlah_baris": 15,
+          "dbTableName": "bsemLeX4HiUacV4SzTO.gerbang_kebijakan_visa",
+          "tabel_baru_23_des_2026": false,
+          "tabel_kerja_tim": false
+        },
+        {
+          "nama": "kementerian_minat_per_negara_v1",
+          "tableId": "tblLLczfyPcXyp5Z4pc",
+          "nodeId": "bnokOpcaUGSvvcDAbHl",
+          "jumlah_baris": 71,
+          "dbTableName": "bsemLeX4HiUacV4SzTO.kementerian_minat_per_negara_v1",
+          "tabel_baru_23_des_2026": false,
+          "tabel_kerja_tim": false
+        },
+        {
+          "nama": "kementerian_olahan_profil_pasar",
+          "tableId": "tbldpt4xeOspSrfe0X4",
+          "nodeId": "bnoGvJBd6fHvgVN44pI",
+          "jumlah_baris": 766,
+          "dbTableName": "bsemLeX4HiUacV4SzTO.kementerian_olahan_profil_pasar",
+          "tabel_baru_23_des_2026": false,
+          "tabel_kerja_tim": false
+        },
+        {
+          "nama": "klasifikasi_pasar_minat_v1",
+          "tableId": "tblAnh44Lp6scJvimp0",
+          "nodeId": "bnoow0SvNbJ4Tpwj87f",
+          "jumlah_baris": 15,
+          "dbTableName": "bsemLeX4HiUacV4SzTO.klasifikasi_pasar_minat_v1",
+          "tabel_baru_23_des_2026": true,
+          "peran": "Kerangka klasifikasi Utama/Potensial/Fokus untuk 15 negara fokus (status awal 'Belum ditetapkan'); disunting tim.",
+          "tabel_kerja_tim": false
+        },
+        {
+          "nama": "minat_terpilih_negara_v1",
+          "tableId": "tblNf0l6k5QBsk9nWet",
+          "nodeId": "bno8OlDEpjHePnQ5v6z",
+          "jumlah_baris": 95,
+          "dbTableName": "bsemLeX4HiUacV4SzTO.minat_terpilih_negara_v1",
+          "tabel_baru_23_des_2026": false,
+          "tabel_kerja_tim": false
+        },
+        {
+          "nama": "pencocokan_provinsi_destinasi_v1",
+          "tableId": "tblJqdKWxJdibw8MJYy",
+          "nodeId": "bnoPvehqXw6EwtXFW7t",
+          "jumlah_baris": 0,
+          "dbTableName": "bsemLeX4HiUacV4SzTO.pencocokan_provinsi_destinasi_v1",
+          "tabel_baru_23_des_2026": true,
+          "peran": "Pencocokan minat provinsi asal wisnus dengan destinasi; masih kosong, diisi tim.",
+          "tabel_kerja_tim": false
+        },
+        {
+          "nama": "platform_info_wisatawan_v1",
+          "tableId": "tblJkJLjLcZofAkT58L",
+          "nodeId": "bnoCJYIbw86sTWBt1nk",
+          "jumlah_baris": 99,
+          "dbTableName": "bsemLeX4HiUacV4SzTO.platform_info_wisatawan_v1",
+          "tabel_baru_23_des_2026": false,
+          "tabel_kerja_tim": false
+        },
+        {
+          "nama": "preferensi_14_pasar_catatan_v1",
+          "tableId": "tblkAe4u5md2T0c6whS",
+          "nodeId": "bnoifHGAsskrWvuwRBn",
+          "jumlah_baris": 13,
+          "dbTableName": "bsemLeX4HiUacV4SzTO.preferensi_14_pasar_catatan_v1",
+          "tabel_baru_23_des_2026": false,
+          "tabel_kerja_tim": false
+        },
+        {
+          "nama": "preferensi_14_pasar_rujukan_v1",
+          "tableId": "tblnxEhMsik8YmIBi0b",
+          "nodeId": "bno6V66ZXdWyh5hTIy5",
+          "jumlah_baris": 48,
+          "dbTableName": "bsemLeX4HiUacV4SzTO.preferensi_14_pasar_rujukan_v1",
+          "tabel_baru_23_des_2026": false,
+          "tabel_kerja_tim": false
+        },
+        {
+          "nama": "preferensi_14_pasar_v1",
+          "tableId": "tbl83byWqFH4rkFtD8Z",
+          "nodeId": "bnotW9x21tyePevKPKY",
+          "jumlah_baris": 14,
+          "dbTableName": "bsemLeX4HiUacV4SzTO.preferensi_14_pasar_v1",
+          "tabel_baru_23_des_2026": false,
+          "tabel_kerja_tim": false
+        },
+        {
+          "nama": "preferensi_segmentasi_14_pasar_v1",
+          "tableId": "tblaouCFRQoGOxe2T8T",
+          "nodeId": "bnoCqVVi7WlX9rHZ30o",
+          "jumlah_baris": 14,
+          "dbTableName": "bsemLeX4HiUacV4SzTO.preferensi_segmentasi_14_pasar_v1",
+          "tabel_baru_23_des_2026": false,
+          "tabel_kerja_tim": false
+        },
+        {
+          "nama": "profil_wisatawan_negara_v1",
+          "tableId": "tblMt6HLqtav8suB5wb",
+          "nodeId": "bno3eY5jshEAHgRYAfp",
+          "jumlah_baris": 91,
+          "dbTableName": "bsemLeX4HiUacV4SzTO.profil_wisatawan_negara_v1",
+          "tabel_baru_23_des_2026": false,
+          "tabel_kerja_tim": false
+        },
+        {
+          "nama": "seg_demografi_wisman_v1",
+          "tableId": "tbl2GhLIdFjnO9iTJ1n",
+          "nodeId": "bnoqlZJw4WIZr8I8Isu",
+          "jumlah_baris": 4107,
+          "dbTableName": "bsemLeX4HiUacV4SzTO.seg_demografi_wisman_v1",
+          "tabel_baru_23_des_2026": false,
+          "tabel_kerja_tim": false
+        },
+        {
+          "nama": "seg_minat_pes_v1",
+          "tableId": "tbljhHGSdoLCkgqPFnw",
+          "nodeId": "bno39bWDWRE75BCgMMD",
+          "jumlah_baris": 1514,
+          "dbTableName": "bsemLeX4HiUacV4SzTO.seg_minat_pes_v1",
+          "tabel_baru_23_des_2026": false,
+          "tabel_kerja_tim": false
+        },
+        {
+          "nama": "seg_profil_naratif_v1",
+          "tableId": "tblZFJIH3fdp99sSvII",
+          "nodeId": "bnoW6ghw042lHqpc52C",
+          "jumlah_baris": 0,
+          "dbTableName": "bsemLeX4HiUacV4SzTO.tblZFJIH3fdp99sSvII",
+          "tabel_baru_23_des_2026": false,
+          "tabel_kerja_tim": false
+        },
+        {
+          "nama": "struktur_anggaran_wisatawan_v1",
+          "tableId": "tbl0teDHnTbcJkIxAXy",
+          "nodeId": "bnoDYVDcL0H3xrv9c7w",
+          "jumlah_baris": 192,
+          "dbTableName": "bsemLeX4HiUacV4SzTO.struktur_anggaran_wisatawan_v1",
+          "tabel_baru_23_des_2026": false,
+          "tabel_kerja_tim": false
+        }
+      ]
+    },
+    {
+      "nama": "04. Tren Digital, Pencarian, Sentimen & Visibilitas AI",
+      "nodeId": "bno1bfP215PrYXdTkqk",
+      "folderId": "bnftwOWNbHPHG0ZQr2x",
+      "jumlah_tabel": 31,
+      "tabel": [
+        {
+          "nama": "ai_perjalanan_data_proyek_v1",
+          "tableId": "tblLd5W8LIIPTVkQPM4",
+          "nodeId": "bnooB2iqKHvwciKJt7H",
+          "jumlah_baris": 7,
+          "dbTableName": "bsemLeX4HiUacV4SzTO.ai_perjalanan_data_proyek_v1",
+          "tabel_baru_23_des_2026": false,
+          "tabel_kerja_tim": false
+        },
+        {
+          "nama": "ai_perjalanan_per_asisten_v1",
+          "tableId": "tblOLmWUWrp9b27yqXj",
+          "nodeId": "bnofU86odkqJhGzAQoG",
+          "jumlah_baris": 7,
+          "dbTableName": "bsemLeX4HiUacV4SzTO.ai_perjalanan_per_asisten_v1",
+          "tabel_baru_23_des_2026": false,
+          "tabel_kerja_tim": false
+        },
+        {
+          "nama": "ai_perjalanan_sumber_v1",
+          "tableId": "tbllg9ckaX78kL5OGdL",
+          "nodeId": "bnoDuFU380oewSKT8sE",
+          "jumlah_baris": 18,
+          "dbTableName": "bsemLeX4HiUacV4SzTO.ai_perjalanan_sumber_v1",
+          "tabel_baru_23_des_2026": false,
+          "tabel_kerja_tim": false
+        },
+        {
+          "nama": "ai_perjalanan_umum_negara_v1",
+          "tableId": "tbld57NaFMd8H5gooum",
+          "nodeId": "bnohSD7Phy01CmVI4pY",
+          "jumlah_baris": 16,
+          "dbTableName": "bsemLeX4HiUacV4SzTO.ai_perjalanan_umum_negara_v1",
+          "tabel_baru_23_des_2026": false,
+          "tabel_kerja_tim": false
+        },
+        {
+          "nama": "ai_visibility_observasi_v1",
+          "tableId": "tblSLGmbAokSqgL7cOD",
+          "nodeId": "bnoO0XUcnAALxTTNyHg",
+          "jumlah_baris": 150,
+          "dbTableName": "bsemLeX4HiUacV4SzTO.tblSLGmbAokSqgL7cOD",
+          "tabel_baru_23_des_2026": false,
+          "tabel_kerja_tim": false
+        },
+        {
+          "nama": "ai_visibility_ringkasan_platform_v1",
+          "tableId": "tbllbenCsUvG367EuFo",
+          "nodeId": "bno5PJkBYClkPIm9dPZ",
+          "jumlah_baris": 5,
+          "dbTableName": "bsemLeX4HiUacV4SzTO.tbllbenCsUvG367EuFo",
+          "tabel_baru_23_des_2026": false,
+          "tabel_kerja_tim": false
+        },
+        {
+          "nama": "ai_visibility_sumber_v1",
+          "tableId": "tblIdyvnp5dL3dEWrHl",
+          "nodeId": "bnoNQWCHSYixTL0ZBmz",
+          "jumlah_baris": 2488,
+          "dbTableName": "bsemLeX4HiUacV4SzTO.ai_visibility_sumber_v1",
+          "tabel_baru_23_des_2026": false,
+          "tabel_kerja_tim": false
+        },
+        {
+          "nama": "ai_visibility_top_domain_v1",
+          "tableId": "tblP6Tlwks5gkeWJSZX",
+          "nodeId": "bnoKihaBS6999c5l33o",
+          "jumlah_baris": 390,
+          "dbTableName": "bsemLeX4HiUacV4SzTO.tblP6Tlwks5gkeWJSZX",
+          "tabel_baru_23_des_2026": false,
+          "tabel_kerja_tim": false
+        },
+        {
+          "nama": "gastronomi_elemen_mention_v1",
+          "tableId": "tblAOn1nqsRJ162OwTS",
+          "nodeId": "bnoQdyuVbWCq1vaDUGp",
+          "jumlah_baris": 152,
+          "dbTableName": "bsemLeX4HiUacV4SzTO.gastronomi_elemen_mention_v1",
+          "tabel_baru_23_des_2026": false,
+          "tabel_kerja_tim": false
+        },
+        {
+          "nama": "gastronomi_ringkasan_segmen_v1",
+          "tableId": "tbl02sYddg2thWen8oh",
+          "nodeId": "bnoBThnYMBrrd44mw83",
+          "jumlah_baris": 27,
+          "dbTableName": "bsemLeX4HiUacV4SzTO.tbl02sYddg2thWen8oh",
+          "tabel_baru_23_des_2026": false,
+          "tabel_kerja_tim": false
+        },
+        {
+          "nama": "gastronomi_sentimen_aspek_v1",
+          "tableId": "tblh3LeOpk7Rmsfhkef",
+          "nodeId": "bnoGt7kdJi1Lsjt11lS",
+          "jumlah_baris": 162,
+          "dbTableName": "bsemLeX4HiUacV4SzTO.gastronomi_sentimen_aspek_v1",
+          "tabel_baru_23_des_2026": false,
+          "tabel_kerja_tim": false
+        },
+        {
+          "nama": "gastronomi_sentimen_restoran_v1",
+          "tableId": "tblVnryIigqE4QZKlyM",
+          "nodeId": "bnoyjYKSjcSTXBQQWH8",
+          "jumlah_baris": 175,
+          "dbTableName": "bsemLeX4HiUacV4SzTO.gastronomi_sentimen_restoran_v1",
+          "tabel_baru_23_des_2026": false,
+          "tabel_kerja_tim": false
+        },
+        {
+          "nama": "gastronomi_ulasan_anonim_v1",
+          "tableId": "tblCSufDYEtL6WscapM",
+          "nodeId": "bnoUIOsAZ9g9pknNhKD",
+          "jumlah_baris": 5218,
+          "dbTableName": "bsemLeX4HiUacV4SzTO.tblCSufDYEtL6WscapM",
+          "tabel_baru_23_des_2026": false,
+          "tabel_kerja_tim": false
+        },
+        {
+          "nama": "google_trends_apac_destinasi_v1",
+          "tableId": "tbl91Ln7MTeo9QMZRjN",
+          "nodeId": "bnotH1wMcArTDkxFbmf",
+          "jumlah_baris": 98,
+          "dbTableName": "bsemLeX4HiUacV4SzTO.google_trends_apac_destinasi_v1",
+          "tabel_baru_23_des_2026": false,
+          "tabel_kerja_tim": false
+        },
+        {
+          "nama": "google_trends_apac_dtw_v1",
+          "tableId": "tblTdccMGAQgi8myvpC",
+          "nodeId": "bnotS84cuXpZzIoc9FY",
+          "jumlah_baris": 182,
+          "dbTableName": "bsemLeX4HiUacV4SzTO.google_trends_apac_dtw_v1",
+          "tabel_baru_23_des_2026": false,
+          "tabel_kerja_tim": false
+        },
+        {
+          "nama": "semrush_minat_liburan_organik_v1",
+          "tableId": "tbllMK3n37bzUjYl1sX",
+          "nodeId": "bnowBnX17XHQ88xGzDc",
+          "jumlah_baris": 127,
+          "dbTableName": "bsemLeX4HiUacV4SzTO.semrush_minat_liburan_organik_v1",
+          "tabel_baru_23_des_2026": false,
+          "tabel_kerja_tim": false
+        },
+        {
+          "nama": "semrush_minat_liburan_volume_v1",
+          "tableId": "tbliBZJqhNSoivACaSP",
+          "nodeId": "bno6P29EcxYIqNAmIlS",
+          "jumlah_baris": 137,
+          "dbTableName": "bsemLeX4HiUacV4SzTO.semrush_minat_liburan_volume_v1",
+          "tabel_baru_23_des_2026": false,
+          "tabel_kerja_tim": false
+        },
+        {
+          "nama": "semrush_niat_transaksi_v1",
+          "tableId": "tblMZkaYLHB0zFIZuld",
+          "nodeId": "bnoGGoJYLZrvgWCMoE1",
+          "jumlah_baris": 554,
+          "dbTableName": "bsemLeX4HiUacV4SzTO.semrush_niat_transaksi_v1",
+          "tabel_baru_23_des_2026": false,
+          "tabel_kerja_tim": false
+        },
+        {
+          "nama": "semrush_ota_brand_demand_v1",
+          "tableId": "tblCnGSRoxCMRbCv4hm",
+          "nodeId": "bnoJzxIIyUrsTRlsSWI",
+          "jumlah_baris": 159,
+          "dbTableName": "bsemLeX4HiUacV4SzTO.semrush_ota_brand_demand_v1",
+          "tabel_baru_23_des_2026": false,
+          "tabel_kerja_tim": false
+        },
+        {
+          "nama": "semrush_ota_serp_v1",
+          "tableId": "tblWSzzO6vOWgFIWbjn",
+          "nodeId": "bnovkQOdaWgbzoRvySC",
+          "jumlah_baris": 310,
+          "dbTableName": "bsemLeX4HiUacV4SzTO.semrush_ota_serp_v1",
+          "tabel_baru_23_des_2026": false,
+          "tabel_kerja_tim": false
+        },
+        {
+          "nama": "semrush_penemuan_organik_v1",
+          "tableId": "tblsvfw6Ps2llVnTILP",
+          "nodeId": "bnocVvHD5MxD0fZdXGk",
+          "jumlah_baris": 274,
+          "dbTableName": "bsemLeX4HiUacV4SzTO.semrush_penemuan_organik_v1",
+          "tabel_baru_23_des_2026": false,
+          "tabel_kerja_tim": false
+        },
+        {
+          "nama": "semrush_pertanyaan_wisatawan_v1",
+          "tableId": "tblZ7cqUwLCGZ1j3DY0",
+          "nodeId": "bnoOuU8gHnfQ1SKuQaL",
+          "jumlah_baris": 104,
+          "dbTableName": "bsemLeX4HiUacV4SzTO.semrush_pertanyaan_wisatawan_v1",
+          "tabel_baru_23_des_2026": false,
+          "tabel_kerja_tim": false
+        },
+        {
+          "nama": "semrush_tema_kemenpar_organik_v1",
+          "tableId": "tbloDNKwQgB1hzSQPFe",
+          "nodeId": "bnoq3sII7M0REApPqq6",
+          "jumlah_baris": 290,
+          "dbTableName": "bsemLeX4HiUacV4SzTO.semrush_tema_kemenpar_organik_v1",
+          "tabel_baru_23_des_2026": false,
+          "tabel_kerja_tim": false
+        },
+        {
+          "nama": "semrush_tema_kemenpar_volume_v1",
+          "tableId": "tbly1tRthERzaU1dEYb",
+          "nodeId": "bnosQJxVUdgw1TRefqj",
+          "jumlah_baris": 355,
+          "dbTableName": "bsemLeX4HiUacV4SzTO.semrush_tema_kemenpar_volume_v1",
+          "tabel_baru_23_des_2026": false,
+          "tabel_kerja_tim": false
+        },
+        {
+          "nama": "semrush_volume_entitas_v1",
+          "tableId": "tbllwdnCkdAicBapEdn",
+          "nodeId": "bnoNGXsUd14f05uEPOc",
+          "jumlah_baris": 648,
+          "dbTableName": "bsemLeX4HiUacV4SzTO.semrush_volume_entitas_v1",
+          "tabel_baru_23_des_2026": false,
+          "tabel_kerja_tim": false
+        },
+        {
+          "nama": "ta_ulasan_negara_destinasi_lengkap_v1",
+          "tableId": "tblp28Z0ZZnfzCAXptk",
+          "nodeId": "bnoOsbW2JOEdiHGHspz",
+          "jumlah_baris": 403,
+          "dbTableName": "bsemLeX4HiUacV4SzTO.ta_ulasan_negara_destinasi_lengkap_v1",
+          "tabel_baru_23_des_2026": false,
+          "tabel_kerja_tim": false
+        },
+        {
+          "nama": "ta_ulasan_negara_destinasi_v1",
+          "tableId": "tblBW66GonuCZFJ2IrG",
+          "nodeId": "bnonFkuFTFxvN8Qu43m",
+          "jumlah_baris": 195,
+          "dbTableName": "bsemLeX4HiUacV4SzTO.tblBW66GonuCZFJ2IrG",
+          "tabel_baru_23_des_2026": false,
+          "tabel_kerja_tim": false
+        },
+        {
+          "nama": "ulx_agregat_elemen",
+          "tableId": "tbl3mMllXgiJq7NGDTh",
+          "nodeId": "bnoHEgkX8O96884v8nt",
+          "jumlah_baris": 4072,
+          "dbTableName": "bsemLeX4HiUacV4SzTO.ulx_agregat_elemen",
+          "tabel_baru_23_des_2026": false,
+          "tabel_kerja_tim": false
+        },
+        {
+          "nama": "ulx_agregat_tema_sentimen",
+          "tableId": "tblOKDl9aYVKl5UtyTb",
+          "nodeId": "bno0nwkIjmaK9Y1NjIo",
+          "jumlah_baris": 2757,
+          "dbTableName": "bsemLeX4HiUacV4SzTO.ulx_agregat_tema_sentimen",
+          "tabel_baru_23_des_2026": false,
+          "tabel_kerja_tim": false
+        },
+        {
+          "nama": "x_intent_rekomendasi_v1",
+          "tableId": "tblLaMQPq9oDi5pZHJM",
+          "nodeId": "bno3Rh94rjqIDV76eNp",
+          "jumlah_baris": 179,
+          "dbTableName": "bsemLeX4HiUacV4SzTO.x_intent_rekomendasi_v1",
+          "tabel_baru_23_des_2026": false,
+          "tabel_kerja_tim": false
+        },
+        {
+          "nama": "x_viral_keluhan_v1",
+          "tableId": "tblgeowER5EeV09tRJc",
+          "nodeId": "bnoHikI8alw6NhQeniS",
+          "jumlah_baris": 352,
+          "dbTableName": "bsemLeX4HiUacV4SzTO.x_viral_keluhan_v1",
+          "tabel_baru_23_des_2026": false,
+          "tabel_kerja_tim": false
+        }
+      ]
+    },
+    {
+      "nama": "05. Destinasi, DTW, Kesiapan 4A & Akses",
+      "nodeId": "bnolv6O7NiNm6sUHKWm",
+      "folderId": "bnfPUdqmzMrShzHuveB",
+      "jumlah_tabel": 28,
+      "tabel": [
+        {
+          "nama": "analisis_sta_pasar_dtw",
+          "tableId": "tblFhirCtMkxM8YKlOf",
+          "nodeId": "bnoPq9OeULXfxH53Hnk",
+          "jumlah_baris": 335,
+          "dbTableName": "bsemLeX4HiUacV4SzTO.analisis_sta_pasar_dtw",
+          "tabel_baru_23_des_2026": false,
+          "tabel_kerja_tim": false
+        },
+        {
+          "nama": "anc_raw_jdih",
+          "tableId": "tblueex7lRfEkqv4RQC",
+          "nodeId": "bnon1VXWEBvVJf3lEnq",
+          "jumlah_baris": 177,
+          "dbTableName": "bsemLeX4HiUacV4SzTO.anc_raw_jdih",
+          "tabel_baru_23_des_2026": false,
+          "tabel_kerja_tim": false
+        },
+        {
+          "nama": "anc_tatakelola_v5",
+          "tableId": "tblWsJgRAcTa0gfurDa",
+          "nodeId": "bnohtSta46qQmhojrii",
+          "jumlah_baris": 93,
+          "dbTableName": "bsemLeX4HiUacV4SzTO.anc_tatakelola_v5",
+          "tabel_baru_23_des_2026": false,
+          "tabel_kerja_tim": false
+        },
+        {
+          "nama": "ancillary_komitmen_pemda",
+          "tableId": "tblTrDApRBpbKzJIjfu",
+          "nodeId": "bno1QEl28oYGRvryhFN",
+          "jumlah_baris": 2697,
+          "dbTableName": "bsemLeX4HiUacV4SzTO.ancillary_komitmen_pemda",
+          "tabel_baru_23_des_2026": false,
+          "tabel_kerja_tim": false
+        },
+        {
+          "nama": "ancillary_nilai",
+          "tableId": "tblpl3zNAEKUxoldtZv",
+          "nodeId": "bnols1MnJDCidDKhWH6",
+          "jumlah_baris": 2321,
+          "dbTableName": "bsemLeX4HiUacV4SzTO.ancillary_nilai",
+          "tabel_baru_23_des_2026": false,
+          "tabel_kerja_tim": false
+        },
+        {
+          "nama": "destinasi_indikator_4a",
+          "tableId": "tblP8KN7lipF4Yl92jy",
+          "nodeId": "bnorLDs5r4JO46Fusey",
+          "jumlah_baris": 9301,
+          "dbTableName": "bsemLeX4HiUacV4SzTO.destinasi_indikator_4a",
+          "tabel_baru_23_des_2026": false,
+          "tabel_kerja_tim": false
+        },
+        {
+          "nama": "destinasi_profil_target",
+          "tableId": "tbli8McjZ3dDGTln3eb",
+          "nodeId": "bnogFl8CJwAO5a4KWrh",
+          "jumlah_baris": 520,
+          "dbTableName": "bsemLeX4HiUacV4SzTO.destinasi_profil_target",
+          "tabel_baru_23_des_2026": false,
+          "tabel_kerja_tim": false
+        },
+        {
+          "nama": "destinasi_tempat_rating",
+          "tableId": "tbloVrgaDp9d4l04dzf",
+          "nodeId": "bno0xGLBG83Fe8mARMp",
+          "jumlah_baris": 5295,
+          "dbTableName": "bsemLeX4HiUacV4SzTO.destinasi_tempat_rating",
+          "tabel_baru_23_des_2026": false,
+          "tabel_kerja_tim": false
+        },
+        {
+          "nama": "dtw_akses_gerbang_v1",
+          "tableId": "tblvuCP8CeLZ2pcQH11",
+          "nodeId": "bnoqMuAjpmxUUH3vlhd",
+          "jumlah_baris": 1363,
+          "dbTableName": "bsemLeX4HiUacV4SzTO.tblvuCP8CeLZ2pcQH11",
+          "tabel_baru_23_des_2026": false,
+          "tabel_kerja_tim": false
+        },
+        {
+          "nama": "dtw_minat_v1",
+          "tableId": "tblsotcxooIuZmdG0T4",
+          "nodeId": "bnobOS54vmsD4d1bvBw",
+          "jumlah_baris": 2329,
+          "dbTableName": "bsemLeX4HiUacV4SzTO.tblsotcxooIuZmdG0T4",
+          "tabel_baru_23_des_2026": false,
+          "tabel_kerja_tim": false
+        },
+        {
+          "nama": "dtw_sentimen_ringkasan_v1",
+          "tableId": "tblzHhPq90K5nz0z1CW",
+          "nodeId": "bnosVBu55OU7tDsovra",
+          "jumlah_baris": 630,
+          "dbTableName": "bsemLeX4HiUacV4SzTO.tblzHhPq90K5nz0z1CW",
+          "tabel_baru_23_des_2026": false,
+          "tabel_kerja_tim": false
+        },
+        {
+          "nama": "dtw_ulasan_aspek_v1",
+          "tableId": "tblIp4rFognUUsS9FCL",
+          "nodeId": "bno1yD4YBNOvOAqGjmZ",
+          "jumlah_baris": 7541,
+          "dbTableName": "bsemLeX4HiUacV4SzTO.tblIp4rFognUUsS9FCL",
+          "tabel_baru_23_des_2026": false,
+          "tabel_kerja_tim": false
+        },
+        {
+          "nama": "gastronomi_restoran_v1",
+          "tableId": "tblI3YTnm7eL9PyRapT",
+          "nodeId": "bno1w4BZyesJPHZw4YN",
+          "jumlah_baris": 180,
+          "dbTableName": "bsemLeX4HiUacV4SzTO.tblI3YTnm7eL9PyRapT",
+          "tabel_baru_23_des_2026": false,
+          "tabel_kerja_tim": false
+        },
+        {
+          "nama": "gerbang_jadwal_rute_terdaftar",
+          "tableId": "tbl8OO2sz9YipQCSPZy",
+          "nodeId": "bnobwVvYAEGhnw9e9E1",
+          "jumlah_baris": 1285,
+          "dbTableName": "bsemLeX4HiUacV4SzTO.gerbang_jadwal_rute_terdaftar",
+          "tabel_baru_23_des_2026": false,
+          "tabel_kerja_tim": false
+        },
+        {
+          "nama": "gerbang_kapasitas_realisasi",
+          "tableId": "tbly2w9uZdXjuHWNvoy",
+          "nodeId": "bnoiN1LCZpLgMmVoQLI",
+          "jumlah_baris": 2827,
+          "dbTableName": "bsemLeX4HiUacV4SzTO.gerbang_kapasitas_realisasi",
+          "tabel_baru_23_des_2026": false,
+          "tabel_kerja_tim": false
+        },
+        {
+          "nama": "gerbang_master_spesifikasi",
+          "tableId": "tbl5ja1NcMITKT2Y8vF",
+          "nodeId": "bnoKVdaYJwACPCdjKwX",
+          "jumlah_baris": 746,
+          "dbTableName": "bsemLeX4HiUacV4SzTO.gerbang_master_spesifikasi",
+          "tabel_baru_23_des_2026": false,
+          "tabel_kerja_tim": false
+        },
+        {
+          "nama": "gerbang_waktu_tempuh_dtw",
+          "tableId": "tblPtZtf8uhZSZoutcw",
+          "nodeId": "bnoouLIkov4KaNBkuDM",
+          "jumlah_baris": 126,
+          "dbTableName": "bsemLeX4HiUacV4SzTO.gerbang_waktu_tempuh_dtw",
+          "tabel_baru_23_des_2026": false,
+          "tabel_kerja_tim": false
+        },
+        {
+          "nama": "klasifikasi_kesiapan_destinasi_v1",
+          "tableId": "tblRn5rOl3RTXYs9jBz",
+          "nodeId": "bnoVAWzUfGdtwN2gfWo",
+          "jumlah_baris": 18,
+          "dbTableName": "bsemLeX4HiUacV4SzTO.klasifikasi_kesiapan_destinasi_v1",
+          "tabel_baru_23_des_2026": true,
+          "peran": "Kerangka 3 tingkat kesiapan (Siap Jual/Berkembang/Bertumbuh) untuk 18 destinasi; disunting tim.",
+          "tabel_kerja_tim": false
+        },
+        {
+          "nama": "klasifikasi_popularitas_dtw_v1",
+          "tableId": "tblmaVAXWOHERguu0AZ",
+          "nodeId": "bnovQb2068Q085Hzh8Z",
+          "jumlah_baris": 0,
+          "dbTableName": "bsemLeX4HiUacV4SzTO.klasifikasi_popularitas_dtw_v1",
+          "tabel_baru_23_des_2026": true,
+          "peran": "Kelas popularitas DTW (Populer/Dikenal/Tumbuh), terpisah wisman dan wisnus; masih kosong, diisi tim.",
+          "tabel_kerja_tim": false
+        },
+        {
+          "nama": "penilaian_4a_kawasan",
+          "tableId": "tblg693ui91k6glbzXU",
+          "nodeId": "bnoL6HwWUxdaOpGDF7M",
+          "jumlah_baris": 13,
+          "dbTableName": "bsemLeX4HiUacV4SzTO.penilaian_4a_kawasan",
+          "tabel_baru_23_des_2026": false,
+          "tabel_kerja_tim": false
+        },
+        {
+          "nama": "ref_daya_tarik_minat_destinasi_v1",
+          "tableId": "tblF6VFs5bMEQupBTaT",
+          "nodeId": "bnoxqwWhbsZtcYVWr7o",
+          "jumlah_baris": 210,
+          "dbTableName": "bsemLeX4HiUacV4SzTO.ref_daya_tarik_minat_destinasi_v1",
+          "tabel_baru_23_des_2026": false,
+          "tabel_kerja_tim": false
+        },
+        {
+          "nama": "ref_rpjmd_tautan",
+          "tableId": "tblvdllHeW2UPsiu8FE",
+          "nodeId": "bnozl8iT4LRcObXmphK",
+          "jumlah_baris": 81,
+          "dbTableName": "bsemLeX4HiUacV4SzTO.ref_rpjmd_tautan",
+          "tabel_baru_23_des_2026": false,
+          "tabel_kerja_tim": false
+        },
+        {
+          "nama": "skor_kesiapan_4a_v1",
+          "tableId": "tbl8dTfAnyC9SqZpt3x",
+          "nodeId": "bnoGW1sXK0Qi7hBg4Ul",
+          "jumlah_baris": 624,
+          "dbTableName": "bsemLeX4HiUacV4SzTO.skor_kesiapan_4a_v1",
+          "tabel_baru_23_des_2026": false,
+          "tabel_kerja_tim": false
+        },
+        {
+          "nama": "stat_odtw",
+          "tableId": "tblmbNPH4NOfAVxDhmd",
+          "nodeId": "bnoIi6sIqbiDnIAUAYE",
+          "jumlah_baris": 36630,
+          "dbTableName": "bsemLeX4HiUacV4SzTO.stat_odtw",
+          "tabel_baru_23_des_2026": false,
+          "tabel_kerja_tim": false
+        },
+        {
+          "nama": "udara_jadwal_langsung_intl",
+          "tableId": "tblJdt569sK6bCbWk2m",
+          "nodeId": "bno6rUFCXF05htQ5KR8",
+          "jumlah_baris": 261,
+          "dbTableName": "bsemLeX4HiUacV4SzTO.udara_jadwal_langsung_intl",
+          "tabel_baru_23_des_2026": false,
+          "tabel_kerja_tim": false
+        },
+        {
+          "nama": "udara_kursi_negara",
+          "tableId": "tblpnLYLp3lRoSkvs5k",
+          "nodeId": "bnoxLfDHuMPpJ0plCuu",
+          "jumlah_baris": 167,
+          "dbTableName": "bsemLeX4HiUacV4SzTO.udara_kursi_negara",
+          "tabel_baru_23_des_2026": false,
+          "tabel_kerja_tim": false
+        },
+        {
+          "nama": "udara_peringkat_negara_sta",
+          "tableId": "tblncPmhwV7YTg5NlCw",
+          "nodeId": "bnoH0nRg1Eu17ulKlMh",
+          "jumlah_baris": 30,
+          "dbTableName": "bsemLeX4HiUacV4SzTO.udara_peringkat_negara_sta",
+          "tabel_baru_23_des_2026": false,
+          "tabel_kerja_tim": false
+        },
+        {
+          "nama": "udara_rute_ln_terpetakan_pasar",
+          "tableId": "tblc3ks5CbfzAXH3n9g",
+          "nodeId": "bno7uFTC9YPhn2g4VqF",
+          "jumlah_baris": 394,
+          "dbTableName": "bsemLeX4HiUacV4SzTO.udara_rute_ln_terpetakan_pasar",
+          "tabel_baru_23_des_2026": false,
+          "tabel_kerja_tim": false
+        }
+      ]
+    },
+    {
+      "nama": "06. Strategi, Funnel, Kampanye, Taktik & KPI",
+      "nodeId": "bnoGD3aEJndxd56xpMQ",
+      "folderId": "bnfvAjW3zZNMB6gSucq",
+      "jumlah_tabel": 15,
+      "tabel": [
+        {
+          "nama": "analisis_tim_peneliti_v1",
+          "tableId": "tblWcynPfwViEoHvdxV",
+          "nodeId": "bnoVHyyO4yIJLBQypJb",
+          "jumlah_baris": 45,
+          "dbTableName": "bsemLeX4HiUacV4SzTO.tblWcynPfwViEoHvdxV",
+          "tabel_baru_23_des_2026": true,
+          "peran": "45 butir kerangka analisis tim peneliti (8 Bab II + 37 Bab III), seluruhnya berstatus 'Belum diisi'.",
+          "tabel_kerja_tim": true
+        },
+        {
+          "nama": "catatan_keputusan_strategi_v1",
+          "tableId": "tblnAUUM2gQn9rK5dhU",
+          "nodeId": "bnoMqPSZ0jgS3cZoU9d",
+          "jumlah_baris": 0,
+          "dbTableName": "bsemLeX4HiUacV4SzTO.tblnAUUM2gQn9rK5dhU",
+          "tabel_baru_23_des_2026": false,
+          "tabel_kerja_tim": true
+        },
+        {
+          "nama": "interpretasi_halaman_v1",
+          "tableId": "tblKSS9ecT4cRvikiRQ",
+          "nodeId": "bnouuMbOpG8MI6sXFF1",
+          "jumlah_baris": 0,
+          "dbTableName": "bsemLeX4HiUacV4SzTO.interpretasi_halaman_v1",
+          "tabel_baru_23_des_2026": false,
+          "tabel_kerja_tim": true
+        },
+        {
+          "nama": "kanal_promosi_distribusi_v1",
+          "tableId": "tbl6zTxmR1KECETb8FH",
+          "nodeId": "bnoAexiCJAMZFGrzDma",
+          "jumlah_baris": 0,
+          "dbTableName": "bsemLeX4HiUacV4SzTO.kanal_promosi_distribusi_v1",
+          "tabel_baru_23_des_2026": true,
+          "peran": "Pengelompokan kanal promosi ATL/BTL/TTL, fokus kanal per funnel, struktur distribusi langsung/tidak langsung; masih kosong, diisi tim.",
+          "tabel_kerja_tim": false
+        },
+        {
+          "nama": "kem_arsitektur_kampanye_v1",
+          "tableId": "tblFLMYyqBnWfAU6cw1",
+          "nodeId": "bno2SMjaoPkUfPuwr7f",
+          "jumlah_baris": 26,
+          "dbTableName": "bsemLeX4HiUacV4SzTO.kem_arsitektur_kampanye_v1",
+          "tabel_baru_23_des_2026": false,
+          "tabel_kerja_tim": false
+        },
+        {
+          "nama": "kem_fokus_pasar_evolusi_v1",
+          "tableId": "tblnm60tTOYez67TQOQ",
+          "nodeId": "bnob3hycOgC2VYiQFt9",
+          "jumlah_baris": 69,
+          "dbTableName": "bsemLeX4HiUacV4SzTO.kem_fokus_pasar_evolusi_v1",
+          "tabel_baru_23_des_2026": false,
+          "tabel_kerja_tim": false
+        },
+        {
+          "nama": "kem_kerangka_strategi_v1",
+          "tableId": "tblB7CHsVTjL0puLoIn",
+          "nodeId": "bno8rK0UaWG8NkFoADf",
+          "jumlah_baris": 101,
+          "dbTableName": "bsemLeX4HiUacV4SzTO.kem_kerangka_strategi_v1",
+          "tabel_baru_23_des_2026": false,
+          "tabel_kerja_tim": false
+        },
+        {
+          "nama": "kem_matriks_strategi_asdep_v1",
+          "tableId": "tblLhKU1GtOSl84qbhl",
+          "nodeId": "bnoCVlMS9pcYIn9tbLv",
+          "jumlah_baris": 34,
+          "dbTableName": "bsemLeX4HiUacV4SzTO.kem_matriks_strategi_asdep_v1",
+          "tabel_baru_23_des_2026": false,
+          "tabel_kerja_tim": false
+        },
+        {
+          "nama": "kem_rekomendasi_ajudikasi_v1",
+          "tableId": "tblmIBKpNobbDk61Lzv",
+          "nodeId": "bnoqnj0zUrfqN3LdofX",
+          "jumlah_baris": 26,
+          "dbTableName": "bsemLeX4HiUacV4SzTO.kem_rekomendasi_ajudikasi_v1",
+          "tabel_baru_23_des_2026": false,
+          "tabel_kerja_tim": false
+        },
+        {
+          "nama": "keputusan_funnel_pasar_v1",
+          "tableId": "tblznBVa4akxUi6aPCq",
+          "nodeId": "bnonoCzAN91l7dwrry2",
+          "jumlah_baris": 15,
+          "dbTableName": "bsemLeX4HiUacV4SzTO.keputusan_funnel_pasar_v1",
+          "tabel_baru_23_des_2026": false,
+          "tabel_kerja_tim": true
+        },
+        {
+          "nama": "ref_kpi_v1",
+          "tableId": "tblPD3X5WnvESqYXMZU",
+          "nodeId": "bnoN4zGcDTnbnujeUK2",
+          "jumlah_baris": 13,
+          "dbTableName": "bsemLeX4HiUacV4SzTO.ref_kpi_v1",
+          "tabel_baru_23_des_2026": false,
+          "tabel_kerja_tim": false
+        },
+        {
+          "nama": "status_elemen_pedoman_v1",
+          "tableId": "tblhgzuab5CvLGZw0DM",
+          "nodeId": "bnovNUvOg9PJZ8S1oZz",
+          "jumlah_baris": 115,
+          "dbTableName": "bsemLeX4HiUacV4SzTO.status_elemen_pedoman_v1",
+          "tabel_baru_23_des_2026": true,
+          "peran": "Status 115 elemen Pedoman (B2-1 s.d. B3-83) untuk Beranda & Peta Pedoman.",
+          "tabel_kerja_tim": false
+        },
+        {
+          "nama": "strategi_taktik_pemasaran_v1",
+          "tableId": "tblCdAAX3ogEGrjQq9z",
+          "nodeId": "bno89DW6Xpcp3Lvy0iK",
+          "jumlah_baris": 0,
+          "dbTableName": "bsemLeX4HiUacV4SzTO.strategi_taktik_pemasaran_v1",
+          "tabel_baru_23_des_2026": false,
+          "tabel_kerja_tim": false
+        },
+        {
+          "nama": "usulan_strategi_negara_v1",
+          "tableId": "tbljSQ2PoGCBr17EqyA",
+          "nodeId": "bnoaEmwRzgeqLXl3FEO",
+          "jumlah_baris": 15,
+          "dbTableName": "bsemLeX4HiUacV4SzTO.tbljSQ2PoGCBr17EqyA",
+          "tabel_baru_23_des_2026": false,
+          "tabel_kerja_tim": true
+        },
+        {
+          "nama": "usulan_strategi_nusantara_v1",
+          "tableId": "tbljP6r7jCXwtQdlgXr",
+          "nodeId": "bnoQ8gbULqldbWiz5x3",
+          "jumlah_baris": 1,
+          "dbTableName": "bsemLeX4HiUacV4SzTO.tbljP6r7jCXwtQdlgXr",
+          "tabel_baru_23_des_2026": false,
+          "tabel_kerja_tim": true
+        }
+      ]
+    },
+    {
+      "nama": "07. Kerangka Platform Analitik (Master, Fakta & Relasi)",
+      "nodeId": "bnorkZcZtIg3HbnRkXk",
+      "folderId": "bnfqcgqhJakbrZ2rzJQ",
+      "jumlah_tabel": 47,
+      "tabel": [
+        {
+          "nama": "F01 strategi_negara",
+          "tableId": "tbloQ1Sfr1KI8gtu52E",
+          "nodeId": "bnozauOez0Qc4lsBEFJ",
+          "jumlah_baris": 0,
+          "dbTableName": "bsemLeX4HiUacV4SzTO.f01_strategi_negara",
+          "tabel_baru_23_des_2026": false,
+          "tabel_kerja_tim": false
+        },
+        {
+          "nama": "F02 kinerja_pasar",
+          "tableId": "tblVM4ftMQcuRbjHCTD",
+          "nodeId": "bnoagJR0UjxkHU1pf0W",
+          "jumlah_baris": 0,
+          "dbTableName": "bsemLeX4HiUacV4SzTO.f02_kinerja_pasar",
+          "tabel_baru_23_des_2026": false,
+          "tabel_kerja_tim": false
+        },
+        {
+          "nama": "F03 kunjungan_bulanan",
+          "tableId": "tblQojRuHDFiplpwZTu",
+          "nodeId": "bnoEdZ4N4Sop3HgE21V",
+          "jumlah_baris": 0,
+          "dbTableName": "bsemLeX4HiUacV4SzTO.f03_kunjungan_bulanan",
+          "tabel_baru_23_des_2026": false,
+          "tabel_kerja_tim": false
+        },
+        {
+          "nama": "F04 profil_pasar",
+          "tableId": "tblT3G1Jrt9Zy4VFBRt",
+          "nodeId": "bnoSHnLk7mryHkwAC3B",
+          "jumlah_baris": 0,
+          "dbTableName": "bsemLeX4HiUacV4SzTO.f04_profil_pasar",
+          "tabel_baru_23_des_2026": false,
+          "tabel_kerja_tim": false
+        },
+        {
+          "nama": "F05 demografi_wisman",
+          "tableId": "tbl4fZB42OFGPGPgH8q",
+          "nodeId": "bnoaq5l37sIVMGtxQok",
+          "jumlah_baris": 0,
+          "dbTableName": "bsemLeX4HiUacV4SzTO.f05_demografi_wisman",
+          "tabel_baru_23_des_2026": false,
+          "tabel_kerja_tim": false
+        },
+        {
+          "nama": "F06 minat_aktivitas",
+          "tableId": "tbl06RFNAfwki1VnsRh",
+          "nodeId": "bno66Kj0gd3YnufvfuQ",
+          "jumlah_baris": 0,
+          "dbTableName": "bsemLeX4HiUacV4SzTO.f06_minat_aktivitas",
+          "tabel_baru_23_des_2026": false,
+          "tabel_kerja_tim": false
+        },
+        {
+          "nama": "F07 pola_waktu",
+          "tableId": "tbl9SY6dF2bb3EBNob8",
+          "nodeId": "bno5f6kyKNCjV7QLoCo",
+          "jumlah_baris": 0,
+          "dbTableName": "bsemLeX4HiUacV4SzTO.f07_pola_waktu",
+          "tabel_baru_23_des_2026": false,
+          "tabel_kerja_tim": false
+        },
+        {
+          "nama": "F08 musiman_wisnus_wisman",
+          "tableId": "tblMxsmN5ifjgrJlbS4",
+          "nodeId": "bnoMhOig0PLRUegnRTg",
+          "jumlah_baris": 0,
+          "dbTableName": "bsemLeX4HiUacV4SzTO.f08_musiman_wisnus_wisman",
+          "tabel_baru_23_des_2026": false,
+          "tabel_kerja_tim": false
+        },
+        {
+          "nama": "F09 preferensi_destinasi",
+          "tableId": "tblLMO3rhRAZqNx3Brl",
+          "nodeId": "bno6LU6cKP7FEDF51Cg",
+          "jumlah_baris": 0,
+          "dbTableName": "bsemLeX4HiUacV4SzTO.f09_preferensi_destinasi",
+          "tabel_baru_23_des_2026": false,
+          "tabel_kerja_tim": false
+        },
+        {
+          "nama": "F10 pencarian",
+          "tableId": "tbl7gXVJUO5kRWWpviT",
+          "nodeId": "bnoGfv8jNuqh2KU4OU5",
+          "jumlah_baris": 0,
+          "dbTableName": "bsemLeX4HiUacV4SzTO.f10_pencarian",
+          "tabel_baru_23_des_2026": false,
+          "tabel_kerja_tim": false
+        },
+        {
+          "nama": "F11 benchmark_kompetitor",
+          "tableId": "tbl13Bsfkwn29p3X5OY",
+          "nodeId": "bnosIl7VWKkDuMzNOYA",
+          "jumlah_baris": 0,
+          "dbTableName": "bsemLeX4HiUacV4SzTO.f11_benchmark_kompetitor",
+          "tabel_baru_23_des_2026": false,
+          "tabel_kerja_tim": false
+        },
+        {
+          "nama": "F12 ulasan_negara_destinasi",
+          "tableId": "tblTra5TbLhwd0vpMsP",
+          "nodeId": "bnoYdmU35h3fPSW4Y5k",
+          "jumlah_baris": 0,
+          "dbTableName": "bsemLeX4HiUacV4SzTO.f12_ulasan_negara_destinasi",
+          "tabel_baru_23_des_2026": false,
+          "tabel_kerja_tim": false
+        },
+        {
+          "nama": "F13 persepsi_destinasi",
+          "tableId": "tblybB4af9nO02SjZ6g",
+          "nodeId": "bno4mnVZu1DSoQsNUEM",
+          "jumlah_baris": 0,
+          "dbTableName": "bsemLeX4HiUacV4SzTO.f13_persepsi_destinasi",
+          "tabel_baru_23_des_2026": false,
+          "tabel_kerja_tim": false
+        },
+        {
+          "nama": "F14 arus_pintu_masuk",
+          "tableId": "tbl7LZXy8saaBGelwAy",
+          "nodeId": "bnooUlQ4Zab8em6PI0c",
+          "jumlah_baris": 0,
+          "dbTableName": "bsemLeX4HiUacV4SzTO.f14_arus_pintu_masuk",
+          "tabel_baru_23_des_2026": false,
+          "tabel_kerja_tim": false
+        },
+        {
+          "nama": "F15 arus_wisnus_asal_tujuan",
+          "tableId": "tblRZ8yO96ubC3JYar8",
+          "nodeId": "bnoyj8TRv4zOKPYAfdP",
+          "jumlah_baris": 0,
+          "dbTableName": "bsemLeX4HiUacV4SzTO.f15_arus_wisnus_asal_tujuan",
+          "tabel_baru_23_des_2026": false,
+          "tabel_kerja_tim": false
+        },
+        {
+          "nama": "F16 intensitas_wilayah",
+          "tableId": "tblPVVpOmfURl5iUsX0",
+          "nodeId": "bnoQgMC5CEQJe1zaEA6",
+          "jumlah_baris": 0,
+          "dbTableName": "bsemLeX4HiUacV4SzTO.f16_intensitas_wilayah",
+          "tabel_baru_23_des_2026": false,
+          "tabel_kerja_tim": false
+        },
+        {
+          "nama": "F17 titik_peta",
+          "tableId": "tblzcK4AXqOBlNsQsSv",
+          "nodeId": "bnoC2ksnpufkoZqHDsf",
+          "jumlah_baris": 0,
+          "dbTableName": "bsemLeX4HiUacV4SzTO.f17_titik_peta",
+          "tabel_baru_23_des_2026": false,
+          "tabel_kerja_tim": false
+        },
+        {
+          "nama": "F18 dampak_kunjungan",
+          "tableId": "tblGzirLO4ZPqyAScWw",
+          "nodeId": "bnoKJcamnVr1qBRXoNl",
+          "jumlah_baris": 0,
+          "dbTableName": "bsemLeX4HiUacV4SzTO.f18_dampak_kunjungan",
+          "tabel_baru_23_des_2026": false,
+          "tabel_kerja_tim": false
+        },
+        {
+          "nama": "F19 kanal_negara",
+          "tableId": "tblJ8DSeB9bpuk5j6Qc",
+          "nodeId": "bnobcrmu6Va1WhY4Ylv",
+          "jumlah_baris": 0,
+          "dbTableName": "bsemLeX4HiUacV4SzTO.f19_kanal_negara",
+          "tabel_baru_23_des_2026": false,
+          "tabel_kerja_tim": false
+        },
+        {
+          "nama": "F20 bahan_pesan_negara",
+          "tableId": "tbl04AiNpO0Yc2vs9pY",
+          "nodeId": "bnoXoaeu0xLOXk1Rmpq",
+          "jumlah_baris": 0,
+          "dbTableName": "bsemLeX4HiUacV4SzTO.f20_bahan_pesan_negara",
+          "tabel_baru_23_des_2026": false,
+          "tabel_kerja_tim": false
+        },
+        {
+          "nama": "F21 pesan_kunci_negara",
+          "tableId": "tblRJ5VHdvOJZ918snO",
+          "nodeId": "bno1smFyv0vH1zUzib6",
+          "jumlah_baris": 0,
+          "dbTableName": "bsemLeX4HiUacV4SzTO.f21_pesan_kunci_negara",
+          "tabel_baru_23_des_2026": false,
+          "tabel_kerja_tim": false
+        },
+        {
+          "nama": "F22 funnel_negara",
+          "tableId": "tblKcm3hIadsglyeT9N",
+          "nodeId": "bnoefvtRWaWPfpphAay",
+          "jumlah_baris": 0,
+          "dbTableName": "bsemLeX4HiUacV4SzTO.f22_funnel_negara",
+          "tabel_baru_23_des_2026": false,
+          "tabel_kerja_tim": false
+        },
+        {
+          "nama": "F23 nilai_kpi",
+          "tableId": "tblDcEjExcLkNfOBYvF",
+          "nodeId": "bnovr0GdByKfnx50WSX",
+          "jumlah_baris": 0,
+          "dbTableName": "bsemLeX4HiUacV4SzTO.f23_nilai_kpi",
+          "tabel_baru_23_des_2026": false,
+          "tabel_kerja_tim": false
+        },
+        {
+          "nama": "F24 visibilitas_ai",
+          "tableId": "tblVlaAF6uJ4u0MvuRQ",
+          "nodeId": "bnomfoN6wCEeHmFZX7p",
+          "jumlah_baris": 0,
+          "dbTableName": "bsemLeX4HiUacV4SzTO.f24_visibilitas_ai",
+          "tabel_baru_23_des_2026": false,
+          "tabel_kerja_tim": false
+        },
+        {
+          "nama": "F25 konektivitas_negara",
+          "tableId": "tbl4T5mBqSuk7bQaIjc",
+          "nodeId": "bnoaLgmYvUVvgDUErAg",
+          "jumlah_baris": 0,
+          "dbTableName": "bsemLeX4HiUacV4SzTO.f25_konektivitas_negara",
+          "tabel_baru_23_des_2026": false,
+          "tabel_kerja_tim": false
+        },
+        {
+          "nama": "M01 sumber_dokumen",
+          "tableId": "tbl4vWxiS7tfI9PFT09",
+          "nodeId": "bnocWf1doDsvITWvn5Q",
+          "jumlah_baris": 104,
+          "dbTableName": "bsemLeX4HiUacV4SzTO.m01_sumber_dokumen",
+          "tabel_baru_23_des_2026": false,
+          "tabel_kerja_tim": false
+        },
+        {
+          "nama": "M02 rujukan_tabel_tff",
+          "tableId": "tblI5zyesWfFEwo7w3u",
+          "nodeId": "bnovIXPemmkpnyt542Y",
+          "jumlah_baris": 73,
+          "dbTableName": "bsemLeX4HiUacV4SzTO.m02_rujukan_tabel_tff",
+          "tabel_baru_23_des_2026": false,
+          "tabel_kerja_tim": false
+        },
+        {
+          "nama": "M03 negara",
+          "tableId": "tblG9sReb0DPAxo8lCr",
+          "nodeId": "bnoX4EK5uApFlR2cLOC",
+          "jumlah_baris": 15,
+          "dbTableName": "bsemLeX4HiUacV4SzTO.m03_negara",
+          "tabel_baru_23_des_2026": false,
+          "tabel_kerja_tim": false
+        },
+        {
+          "nama": "M04 destinasi",
+          "tableId": "tblHEwNZmG0kV28Gp4n",
+          "nodeId": "bnoFxfy5KKkKBaFpOHg",
+          "jumlah_baris": 8,
+          "dbTableName": "bsemLeX4HiUacV4SzTO.m04_destinasi",
+          "tabel_baru_23_des_2026": false,
+          "tabel_kerja_tim": false
+        },
+        {
+          "nama": "M05 kelompok_label",
+          "tableId": "tblfZjW5XDlqAp9XgJR",
+          "nodeId": "bnotRKN0NqvwWRHjFX7",
+          "jumlah_baris": 1,
+          "dbTableName": "bsemLeX4HiUacV4SzTO.m05_kelompok_label",
+          "tabel_baru_23_des_2026": false,
+          "tabel_kerja_tim": false
+        },
+        {
+          "nama": "M06 program",
+          "tableId": "tbl5XuNPSQXVmFPPmxv",
+          "nodeId": "bnoEXLBYRkjxa8HL2Uk",
+          "jumlah_baris": 0,
+          "dbTableName": "bsemLeX4HiUacV4SzTO.m06_program",
+          "tabel_baru_23_des_2026": false,
+          "tabel_kerja_tim": false
+        },
+        {
+          "nama": "M07 kampanye",
+          "tableId": "tbldPkFnNPyvLlf1lh9",
+          "nodeId": "bnokSkwd2AlzyZaGEk4",
+          "jumlah_baris": 0,
+          "dbTableName": "bsemLeX4HiUacV4SzTO.m07_kampanye",
+          "tabel_baru_23_des_2026": false,
+          "tabel_kerja_tim": false
+        },
+        {
+          "nama": "M08 tema_komunikasi",
+          "tableId": "tblqcLs9aZf7dmhkZuf",
+          "nodeId": "bnov8kCknsEysX78B6u",
+          "jumlah_baris": 0,
+          "dbTableName": "bsemLeX4HiUacV4SzTO.m08_tema_komunikasi",
+          "tabel_baru_23_des_2026": false,
+          "tabel_kerja_tim": false
+        },
+        {
+          "nama": "M09 tahap_funnel",
+          "tableId": "tblEgLLcpAz5hzfYOap",
+          "nodeId": "bnoLnpILrDwgq5AmM7h",
+          "jumlah_baris": 0,
+          "dbTableName": "bsemLeX4HiUacV4SzTO.m09_tahap_funnel",
+          "tabel_baru_23_des_2026": false,
+          "tabel_kerja_tim": false
+        },
+        {
+          "nama": "M10 mitra",
+          "tableId": "tblV8mySbpZU10Mme4v",
+          "nodeId": "bnoJTpBRvIv5m1hz88k",
+          "jumlah_baris": 0,
+          "dbTableName": "bsemLeX4HiUacV4SzTO.m10_mitra",
+          "tabel_baru_23_des_2026": false,
+          "tabel_kerja_tim": false
+        },
+        {
+          "nama": "M11 kanal",
+          "tableId": "tblw9sLe2BNpShjHH2g",
+          "nodeId": "bnoYYPlF6nMnC8Yriwz",
+          "jumlah_baris": 0,
+          "dbTableName": "bsemLeX4HiUacV4SzTO.m11_kanal",
+          "tabel_baru_23_des_2026": false,
+          "tabel_kerja_tim": false
+        },
+        {
+          "nama": "M12 definisi_kpi",
+          "tableId": "tblmn8iNN6agpjozPNe",
+          "nodeId": "bnoSxoimqX38UZe20YN",
+          "jumlah_baris": 0,
+          "dbTableName": "bsemLeX4HiUacV4SzTO.m12_definisi_kpi",
+          "tabel_baru_23_des_2026": false,
+          "tabel_kerja_tim": false
+        },
+        {
+          "nama": "P01 padanan_nama_negara",
+          "tableId": "tblScCq4nwIhgR5Et5J",
+          "nodeId": "bnoRcmN4mk0HOIPdIlI",
+          "jumlah_baris": 0,
+          "dbTableName": "bsemLeX4HiUacV4SzTO.p01_padanan_nama_negara",
+          "tabel_baru_23_des_2026": false,
+          "tabel_kerja_tim": false
+        },
+        {
+          "nama": "P02 padanan_nama_destinasi",
+          "tableId": "tbljZmUH7Ls7g9ve1ga",
+          "nodeId": "bnosUX6yDRmevTPKpts",
+          "jumlah_baris": 0,
+          "dbTableName": "bsemLeX4HiUacV4SzTO.p02_padanan_nama_destinasi",
+          "tabel_baru_23_des_2026": false,
+          "tabel_kerja_tim": false
+        },
+        {
+          "nama": "P03 padanan_tahap_funnel",
+          "tableId": "tblrvptVC0aaSUd8J71",
+          "nodeId": "bnoU79kPngD3Nf2E2e9",
+          "jumlah_baris": 0,
+          "dbTableName": "bsemLeX4HiUacV4SzTO.p03_padanan_tahap_funnel",
+          "tabel_baru_23_des_2026": false,
+          "tabel_kerja_tim": false
+        },
+        {
+          "nama": "R01 kampanye_negara",
+          "tableId": "tblQ1KO8TMZOpOFlIT5",
+          "nodeId": "bnomYRrxBThplrVIFyr",
+          "jumlah_baris": 0,
+          "dbTableName": "bsemLeX4HiUacV4SzTO.r01_kampanye_negara",
+          "tabel_baru_23_des_2026": false,
+          "tabel_kerja_tim": false
+        },
+        {
+          "nama": "R02 kampanye_destinasi",
+          "tableId": "tbljBNgsEd99sLALovw",
+          "nodeId": "bnosz0tJShD9VIbZSWh",
+          "jumlah_baris": 0,
+          "dbTableName": "bsemLeX4HiUacV4SzTO.r02_kampanye_destinasi",
+          "tabel_baru_23_des_2026": false,
+          "tabel_kerja_tim": false
+        },
+        {
+          "nama": "R03 kampanye_kanal",
+          "tableId": "tbls1gydWlqYUamIb4o",
+          "nodeId": "bnoYSEV1wDULYvD5JUF",
+          "jumlah_baris": 0,
+          "dbTableName": "bsemLeX4HiUacV4SzTO.r03_kampanye_kanal",
+          "tabel_baru_23_des_2026": false,
+          "tabel_kerja_tim": false
+        },
+        {
+          "nama": "R04 kampanye_mitra",
+          "tableId": "tblUBGB8YPJEgXrJgB0",
+          "nodeId": "bnoWM3puomhwHva1zVu",
+          "jumlah_baris": 0,
+          "dbTableName": "bsemLeX4HiUacV4SzTO.r04_kampanye_mitra",
+          "tabel_baru_23_des_2026": false,
+          "tabel_kerja_tim": false
+        },
+        {
+          "nama": "R05 kampanye_tema",
+          "tableId": "tbldR9eMupY4qvivK7g",
+          "nodeId": "bnolFJ0sDFoU2TPj60w",
+          "jumlah_baris": 0,
+          "dbTableName": "bsemLeX4HiUacV4SzTO.r05_kampanye_tema",
+          "tabel_baru_23_des_2026": false,
+          "tabel_kerja_tim": false
+        },
+        {
+          "nama": "R06 program_negara",
+          "tableId": "tblLR7d5YCOqV9zSqiT",
+          "nodeId": "bnowTi9ciipfMabZA21",
+          "jumlah_baris": 0,
+          "dbTableName": "bsemLeX4HiUacV4SzTO.r06_program_negara",
+          "tabel_baru_23_des_2026": false,
+          "tabel_kerja_tim": false
+        },
+        {
+          "nama": "R07 mitra_negara",
+          "tableId": "tblHGfJqLJx66MTk7Se",
+          "nodeId": "bnoxWCyasnedlpiqRDX",
+          "jumlah_baris": 0,
+          "dbTableName": "bsemLeX4HiUacV4SzTO.r07_mitra_negara",
+          "tabel_baru_23_des_2026": false,
+          "tabel_kerja_tim": false
+        }
+      ]
+    },
+    {
+      "nama": "08. Pesaing & Pembanding Internasional",
+      "nodeId": "bnoET9cc6Cq01QAFoXy",
+      "folderId": "bnfpcB8lQ7TvcPrdTcj",
+      "jumlah_tabel": 5,
+      "tabel": [
+        {
+          "nama": "semrush_benchmark_nto_v1",
+          "tableId": "tblyV51Jn2LC46gZTgh",
+          "nodeId": "bnoIg9rO8DTUeiMiO7d",
+          "jumlah_baris": 50,
+          "dbTableName": "bsemLeX4HiUacV4SzTO.semrush_benchmark_nto_v1",
+          "tabel_baru_23_des_2026": false,
+          "tabel_kerja_tim": false
+        },
+        {
+          "nama": "stat_internasional_un_tourism_wttc",
+          "tableId": "tblFXzzY5M5hQPsWdhw",
+          "nodeId": "bnoKcPBXoahOGphoArP",
+          "jumlah_baris": 2345,
+          "dbTableName": "bsemLeX4HiUacV4SzTO.stat_internasional_un_tourism_wttc",
+          "tabel_baru_23_des_2026": false,
+          "tabel_kerja_tim": false
+        },
+        {
+          "nama": "stat_wisman_kompetitor_asean",
+          "tableId": "tbl0OaU1OkZHiG1nFp4",
+          "nodeId": "bno7We1rfbf0XP9vdjm",
+          "jumlah_baris": 7257,
+          "dbTableName": "bsemLeX4HiUacV4SzTO.stat_wisman_kompetitor_asean",
+          "tabel_baru_23_des_2026": false,
+          "tabel_kerja_tim": false
+        },
+        {
+          "nama": "x_benchmark_nto_profil_v1",
+          "tableId": "tbl4KeKH9CkzlMmWKfv",
+          "nodeId": "bnoDeNJH22BZ0Wml1Vq",
+          "jumlah_baris": 7,
+          "dbTableName": "bsemLeX4HiUacV4SzTO.x_benchmark_nto_profil_v1",
+          "tabel_baru_23_des_2026": false,
+          "tabel_kerja_tim": false
+        },
+        {
+          "nama": "x_benchmark_nto_unggahan_v1",
+          "tableId": "tbljulGE3ibimg7lxNW",
+          "nodeId": "bno6SeLNahQxZVIPNQ0",
+          "jumlah_baris": 148,
+          "dbTableName": "bsemLeX4HiUacV4SzTO.x_benchmark_nto_unggahan_v1",
+          "tabel_baru_23_des_2026": false,
+          "tabel_kerja_tim": false
+        }
+      ]
+    },
+    {
+      "nama": "09. Sumber Data, Katalog & Metodologi",
+      "nodeId": "bno4kdxe2e8yIndsRsd",
+      "folderId": "bnf3TfHIaazIfyWHDPN",
+      "jumlah_tabel": 5,
+      "tabel": [
+        {
+          "nama": "dokumen_strategis_evaluasi_v1",
+          "tableId": "tblfvhxfctbQV7QLuXF",
+          "nodeId": "bno5eiaSTTGkNflkbE1",
+          "jumlah_baris": 32,
+          "dbTableName": "bsemLeX4HiUacV4SzTO.dokumen_strategis_evaluasi_v1",
+          "tabel_baru_23_des_2026": true,
+          "peran": "32 baris rujukan dokumen strategis dan evaluasi beserta status ketersediaannya.",
+          "tabel_kerja_tim": false
+        },
+        {
+          "nama": "katalog_dataset",
+          "tableId": "tblgyHCMS3DPJnvxj1k",
+          "nodeId": "bnobEoyCdt8a3qEjYyk",
+          "jumlah_baris": 2047,
+          "dbTableName": "bsemLeX4HiUacV4SzTO.katalog_dataset",
+          "tabel_baru_23_des_2026": false,
+          "tabel_kerja_tim": false
+        },
+        {
+          "nama": "katalog_dokumen",
+          "tableId": "tblnQJMvKv4wKKnUeCn",
+          "nodeId": "bno8vG8CXqO91aKakYn",
+          "jumlah_baris": 111,
+          "dbTableName": "bsemLeX4HiUacV4SzTO.katalog_dokumen",
+          "tabel_baru_23_des_2026": false,
+          "tabel_kerja_tim": false
+        },
+        {
+          "nama": "ref_sumber_data_tim",
+          "tableId": "tbld7Eh74rv0pdfZICD",
+          "nodeId": "bnoz9O5DGCdtQE5AzKz",
+          "jumlah_baris": 29,
+          "dbTableName": "bsemLeX4HiUacV4SzTO.ref_sumber_data_tim",
+          "tabel_baru_23_des_2026": false,
+          "tabel_kerja_tim": false
+        },
+        {
+          "nama": "sumber_publik_kemenpar_v1",
+          "tableId": "tblt2ZzMYb0snv5Or45",
+          "nodeId": "bno4EUImP8BXjTWXOiy",
+          "jumlah_baris": 57,
+          "dbTableName": "bsemLeX4HiUacV4SzTO.sumber_publik_kemenpar_v1",
+          "tabel_baru_23_des_2026": true,
+          "peran": "Katalog 57 baris hasil penelusuran sumber publik Kemenpar untuk butir permintaan data.",
+          "tabel_kerja_tim": false
+        }
+      ]
+    },
+    {
+      "nama": "10. Administrasi, Log & Arsip (termasuk Kandidat Hapus)",
+      "nodeId": "bnotMyCmHdcfoHGtsD8",
+      "folderId": "bnfJ2DXlGTqHpezwBTy",
+      "jumlah_tabel": 4,
+      "tabel": [
+        {
+          "nama": "crawl_log_run",
+          "tableId": "tblql7pTNHCA5vDovxb",
+          "nodeId": "bnoZfM2AeuYjuQb0GfA",
+          "jumlah_baris": 129,
+          "dbTableName": "bsemLeX4HiUacV4SzTO.crawl_log_run",
+          "tabel_baru_23_des_2026": false,
+          "tabel_kerja_tim": false
+        },
+        {
+          "nama": "log_perubahan_data_v1",
+          "tableId": "tblXTVwhny9vhFnnZp0",
+          "nodeId": "bnoTyGXALt9yufitH4j",
+          "jumlah_baris": 35,
+          "dbTableName": "bsemLeX4HiUacV4SzTO.tblXTVwhny9vhFnnZp0",
+          "tabel_baru_23_des_2026": false,
+          "tabel_kerja_tim": true
+        },
+        {
+          "nama": "Users",
+          "tableId": "tblZvZxL8okDQgWgIdG",
+          "nodeId": "bno3UzDpTW7gG9xYdqn",
+          "jumlah_baris": 6,
+          "dbTableName": "bsemLeX4HiUacV4SzTO.tblZvZxL8okDQgWgIdG",
+          "tabel_baru_23_des_2026": false,
+          "tabel_kerja_tim": false
+        },
+        {
+          "nama": "Users_Editor_Analisis",
+          "tableId": "tblhAeCOxcLsumQQ0MU",
+          "nodeId": "bnommB0jy79VZgXCTcd",
+          "jumlah_baris": 2,
+          "dbTableName": "bsemLeX4HiUacV4SzTO.tblhAeCOxcLsumQQ0MU",
+          "tabel_baru_23_des_2026": false,
+          "tabel_kerja_tim": false
+        }
+      ]
+    }
+  ]
+}
