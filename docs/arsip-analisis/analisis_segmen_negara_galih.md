@@ -1,0 +1,32 @@
+# Catatan Analisis Segmen Pasar per Negara — Masukan Galih (Tim Peneliti)
+
+Tanggal mulai: 24 Desember 2026 (WIB)
+Terkait: `AN-B2-06` (Segmentasi Psikografis 15 Negara Fokus) & analisis segmen pasar Bab II / rekomendasi Bab III.
+
+## 1. Malaysia (Bagian 1 — 24 Des 2026 17.48 WIB)
+- **Pesaing alami utama adalah Thailand:** 31% perjalanan keluar Malaysia menuju Thailand vs 22% ke Indonesia (kita masih kalah bersaing). Thailand merupakan pesaing natural karena kemiripan karakter destinasi dan daya tarik wisata; Indonesia perlu strategi khusus untuk merebut pangsa wisatawan Malaysia yang selama ini memilih Thailand (catatan rekomendasi Bab III).
+- **Pola libur akhir pekan & batas nyaman akses ≤2–3 jam:** Dominasi akhir pekan panjang dan akhir pekan biasa wajar karena kedekatan jarak (asumsi perjalanan <2 jam agar nyaman). Untuk menarik lebih banyak wisman Malaysia, perlu mempermudah akses dari Malaysia ke Indonesia dengan waktu tempuh <2 jam (atau minimal 2 jam, maksimal 3 jam) (catatan rekomendasi Bab III).
+- **Tafsiran minat Seni & Kuliner (60,75% / Gastronomi 67,74%) melekat dengan Religi & jaminan halal (sesuai ralat Galih):** Tingginya angka kuliner bukan semata berarti kuliner sebagai tujuan utama perjalanan, melainkan mencerminkan perhatian tinggi (*concern*) wisatawan Malaysia terhadap makanan yang erat kaitannya dengan dimensi religi (mayoritas penduduk Muslim) dan kebutuhan makanan halal. Salah satu alasan kuat mereka memilih Indonesia adalah keyakinan bahwa kuliner di destinasi Indonesia relatif aman dari sisi kehalalan.
+- **Tafsiran tingginya minat Perkotaan (54,26% / 58,48%):** Dipicu oleh kunjungan tinggi ke kota-kota besar untuk wisata urban (Jakarta, Batam, Bandung, Medan), yang sekali lagi didorong faktor kedekatan akses: Medan ~1 jam, Jakarta ~2 jam, Bandung ekstensi dekat dari Jakarta, serta Batam (bisa menggunakan transportasi laut/air melalui Singapura).
+
+## 1. Malaysia (Bagian 2 — 24 Des 2026 18.13 WIB)
+- **Fokus geografis kedekatan wilayah:** Bisa berfokus menjual **Sumatra** ke pasar Malaysia (Semenanjung) karena kedekatannya, serta **Kalimantan** untuk pasar Malaysia di Borneo; sekaligus memperkuat jaringan akses udara dan laut dari Malaysia ke Indonesia, termasuk ke **Bangka dan Belitung** (catatan rekomendasi Bab III).
+- **Defisit kunjungan dua arah (PR besar):** Wisatawan asal Indonesia ke Malaysia (4,15 juta di 2024) hampir **dua kali lipat** dibandingkan wisatawan Malaysia ke Indonesia (2,27 juta di 2024) — menjadi pekerjaan rumah besar untuk menyeimbangkan arus kunjungan.
+- **Ruang tumbuh konversi kursi penerbangan masih sangat besar:** Malaysia menempati peringkat 1 kursi internasional dengan 28 rute langsung (2024) dan kapasitas ~5,9 juta kursi satu arah/tahun, namun wisman Malaysia lewat pintu udara baru 1,03 juta (21,9% dari penumpang satu arah) — masih sangat besar ruang untuk ditingkatkan.
+- **Profil rombongan & pesan inti (keluarga, teman, pasangan):** Didominasi perjalanan bersama **keluarga** (32,5%), **teman**, dan **pasangan** (sangat sedikit solo), selaras dengan kebiasaan *short holiday* Jumat–Minggu atau *long weekend* ke luar negeri terdekat (Indonesia). Pesan komunikasi perlu menonjolkan **wisata keluarga**, **makanan ramah Muslim/halal**, **wisata bersama teman**, serta **pasangan/*honeymoon*** (catatan rekomendasi Bab III).
+- **Dominasi akomodasi hotel (62,98% di 2024):** Membuka peluang besar untuk **kerja sama promosi langsung dengan hotel** dalam membidik wisatawan Malaysia (catatan rekomendasi Bab III).
+- **Struktur generasi:** Mayoritas **Milenial (27,39%)** dan **Gen X (25,28%)**, dengan **Gen Z mulai meningkat (17,66%)** — selaras dengan pesan wisata keluarga dan berteman untuk Milenial & Gen X sambil mulai menangkap pertumbuhan Gen Z.
+- **Kesesuaian pendorong keputusan (daya tarik destinasi, anggaran, diskon):**
+  - *Kesesuaian anggaran:* dekat dan harga relatif lebih murah dibanding Malaysia (*budget friendly*).
+  - *Daya tarik destinasi yang unik:* meski ada kemiripan, alam Indonesia lebih beragam (bahari, danau, kawah/*crater*) dan budayanya lebih menarik (terutama Bali).
+  - *Diskon:* terkait erat dengan **wisata perkotaan** dan **wisata belanja** yang terjangkau — ketiganya (diskon, perkotaan, belanja) identik dengan karakter turisme wisatawan Malaysia.
+
+## 1. Malaysia (Bagian 3 — Selesai, 24 Des 2026 18.20 WIB)
+- **Sumber informasi & saluran pemasaran:** Referensi personal/sosial (60,2%) dominan karena kedekatan geografis dan kultural Malaysia–Indonesia sehingga informasi tentang Indonesia sudah akrab lewat pertemanan dan keluarga. Peringkat dua adalah **OTA (27,9%)** dan situs hotel/maskapai (8,6%) → perlu kerja sama dengan OTA yang populer di Malaysia serta hotel dan maskapai (baik asal Indonesia maupun Malaysia).
+- **Tren media sosial (62% memesan karena tren medsos):** Destinasi yang sesuai karakter minat Malaysia perlu membuat konten khusus bagi wisatawan Malaysia, misalnya menggunakan **bahasa Melayu** (catatan rekomendasi Bab III).
+- **Konsistensi kuat *urban tourism* lintas data (Semrush, Google Trends, Pintu Masuk):**
+  - Pada Semrush, destinasi perkotaan (`batam` 40.500, `jakarta` 22.200, `bandung` 12.100) menyumbang ~74,8 ribu pencarian teratas—sejalan dengan Google Trends (Bali, Jakarta, Bandung, Yogyakarta) dan fakta bahwa pintu masuk utama selain Ngurah Rai didominasi kota-kota besar (Soekarno-Hatta, Batam, Kualanamu/Medan, Juanda/Surabaya). Jadi tingginya minat perkotaan juga ditopang langsung oleh akses utama penerbangan ke kota-kota besar.
+  - Pencarian `indonesian food` kembali dibaca sebagai kebutuhan rasa aman dan nyaman atas **jaminan kehalalan (*halalness*)** selama berwisata di Indonesia, bukan semata mencari makanan.
+- **Niat adopsi AI tinggi (53%–59%):** Membutuhkan strategi **AI SEO (GEO/AEO)** yang secara khusus menargetkan segmen wisatawan Malaysia (catatan rekomendasi Bab III).
+- **UGC & Afinitas Wilayah:** Sentimen UGC Tripadvisor sangat positif (74,2% positif, rating 4,01). Ulasan Tripadvisor menunjukkan peran *flagship* (Danau Toba, Borobudur, Prambanan) sekaligus afinitas kuat Malaysia ke wilayah terdekat di **Pulau Sumatra** (Danau Toba, Bangka Belitung, Kepulauan Riau) dan Jakarta; sementara di Amadeus, Bali dan Jakarta tetap teratas sebagaimana karakter destinasi utama.
+- **Konektivitas & informasi akses Jakarta–Bandung:** Perlu peningkatan keterhubungan serta kejelasan informasi transportasi **Jakarta–Bandung** agar wisatawan Malaysia mudah menemukan informasi saat ingin melanjutkan perjalanan ke Bandung (catatan rekomendasi Bab III).

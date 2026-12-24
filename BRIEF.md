@@ -3,6 +3,7 @@
 Dokumen ini adalah brief lengkap dan portabel untuk proyek aplikasi **Strategi Pemasaran Pariwisata Indonesia**. Brief ini disusun agar proyek dapat dilanjutkan oleh asisten AI atau pengembang mana pun, termasuk saat Galih berpindah platform AI.
 
 - **Disusun:** 23 Desember 2026 (WIB, UTC+7)
+- **Pembaruan posisi:** 25 Desember 2026 (WIB); lihat bagian 6.5, [`docs/log_progres_2026-12-25.md`](docs/log_progres_2026-12-25.md), dan [`docs/progres_dashboard.md`](docs/progres_dashboard.md).
 - **Pemilik proyek/pengambil keputusan:** Galih (Ahmad Hudaiby Galihkusumah)
 - **Klien:** Kementerian Pariwisata Republik Indonesia (Kemenpar), khususnya Bidang Pemasaran
 - **Acuan utama:** *Pedoman Strategi Pemasaran Pariwisata* (Kementerian Pariwisata, Desember 2025), Bab II dan Bab III, yang dipecah menjadi 115 elemen berkode `B2-1` sampai `B3-83`.
@@ -226,7 +227,7 @@ Selain itu, prompt pembangunan aplikasi juga mengizinkan penyuntingan tabel klas
 |---|---|---|---|
 | **Strategi Pemasaran Pariwisata Indonesia** (baru) | `appFSxPsMjKvP2BDoAW` | Published v2 | Publik: https://appfsxpsmjkvp2bdoaw.teable.app · Editor: https://app.teable.ai/base/bsemLeX4HiUacV4SzTO/app/appFSxPsMjKvP2BDoAW |
 | Kinerja Pariwisata Indonesia (lama) | `appECdo6MclNeP9HZfy` | Published v29, dibiarkan utuh | Publik: https://appecdo6mclnep9hzfy.teable.app |
-| Aplikasi lama lain | `app4TgkXT0CUzcjtebq` | Published v6, dibiarkan utuh | — |
+| Editor Analisis Pariwisata (lama) | `app4TgkXT0CUzcjtebq` | Published v6, dibiarkan utuh | — |
 
 Aplikasi lama `Teable App` sudah berada di Trash sejak 23 Desember 2026 pukul 12.39 WIB; Trash dibiarkan apa adanya.
 
@@ -375,6 +376,16 @@ Data sekunder yang tidak tersedia (demografi PES yang tidak ditanyakan, komunita
 - Mengubah, memulihkan, atau menghapus aplikasi lama maupun isi Trash Teable.
 - Membuat repositori remote atau mengunggah repositori ini ke layanan Git tanpa persetujuan Galih.
 
+### 6.5 Pembaruan posisi per 25 Desember 2026
+
+Bagian 6.1 dan 6.2 menggambarkan posisi saat brief disusun (23 Desember 2026). Sejak itu:
+
+- **`analisis_tim_peneliti_v1`:** `AN-B2-01` s.d. `AN-B2-05` terisi dari masukan Galih dan berstatus **Draf** (tanggal diperbarui 24 Desember 2026). `AN-B2-06` s.d. `AN-B2-08` dan seluruh 37 butir Bab III masih **Belum diisi**. Salinan terbaru ada di `data/analisis_tim_peneliti_v1.csv` dan `docs/arsip-analisis/analisis_tim_peneliti_v1_status_2026-12-25.md`.
+- **Rekomendasi operasional** dari masukan Galih dipisahkan dari Bab II dan diparkir untuk Bab III: 16 butir di `docs/arsip-analisis/catatan_rekomendasi_bab3_galih.md`.
+- **Segmentasi per negara (2.3):** analisis Malaysia oleh Galih selesai (3 bagian); profil 11 butir Singapura siap dan menunggu analisis Galih. Arsip: `docs/arsip-analisis/analisis_segmen_negara_galih.md` dan `docs/arsip-analisis/profil_singapura_11_butir.md`.
+- **Aturan tahap analisis:** basis data 2024 diperkuat 2025–2026; konsensus lama tinggal ASEAN T-019 (Opsi A); pemisahan *benchmark* pencarian penerbangan Amadeus dan *Intention Index* (*Search Volume*); templat baku 11 butir *Pertanyaan Inti Segmen Pasar*.
+- **Dashboard:** status seluruh aplikasi dan keputusan desain tercatat di `docs/progres_dashboard.md`.
+
 ---
 
 ## 7. Panduan Prompt Awal untuk Platform AI Baru
@@ -389,7 +400,7 @@ Baca lebih dahulu berkas BRIEF.md di repositori terlampir, lalu docs/cetak_biru_
 Konteks:
 - Aplikasi "Strategi Pemasaran Pariwisata Indonesia" (Teable App Builder, appFSxPsMjKvP2BDoAW, Published v2, https://appfsxpsmjkvp2bdoaw.teable.app) mengikuti alur Pedoman Strategi Pemasaran Pariwisata Bab II dan Bab III (115 elemen B2-1 s.d. B3-83) dengan 16 menu.
 - Data berada di base Teable "Tourism - Facts and Figures" (bsemLeX4HiUacV4SzTO): 173 tabel dalam 10 folder bernomor. Base cadangan bselnkmeUKyrFBKjHgT jangan disentuh.
-- Posisi kerja saat ini: aplikasi sudah terbit dan base sudah rapi. Langkah berikutnya adalah pengisian 45 butir analisis tim peneliti di tabel analisis_tim_peneliti_v1 (8 Bab II + 37 Bab III, semua "Belum diisi"). Galih akan menyampaikan analisisnya; tugas Anda merapikan dan menyimpannya tanpa mengubah makna, lengkap dengan sumber.
+- Posisi kerja saat ini (25 Desember 2026): aplikasi sudah terbit dan base sudah rapi. Dari 45 butir analisis tim peneliti di tabel analisis_tim_peneliti_v1, AN-B2-01 s.d. AN-B2-05 berstatus Draf dan 40 butir lain masih "Belum diisi". Analisis segmen per negara (terkait AN-B2-06): Malaysia selesai, Singapura profil 11 butir siap dianalisis. Lihat docs/log_progres_2026-12-25.md. Galih akan menyampaikan analisisnya; tugas Anda merapikan dan menyimpannya tanpa mengubah makna, lengkap dengan sumber.
 
 Aturan wajib:
 1. Hanya gunakan data proyek. Angka 2024 memakai BPS revisi 2024.
@@ -417,7 +428,10 @@ Konfirmasikan bahwa Anda sudah membaca BRIEF.md, ringkas posisi kerja dalam 3–
 | `docs/ringkasan_rpjmn_2025_2029.md` | Ringkasan bagian pariwisata RPJMN 2025–2029 |
 | `docs/hasil_cari_publik_kemenpar.md` | Hasil penelusuran sumber publik Kemenpar |
 | `data/katalog_teable_tff.json` | Katalog 173 tabel dan 10 folder base TFF beserta jumlah baris |
-| `data/analisis_tim_peneliti_v1.csv` | Kerangka 45 butir analisis tim peneliti |
+| `data/analisis_tim_peneliti_v1.csv` | 45 butir analisis tim peneliti, salinan kondisi Teable per 25 Desember 2026 |
+| `docs/log_progres_2026-12-25.md` | Log progres pekerjaan per 25 Desember 2026 |
+| `docs/progres_dashboard.md` | Progres pembuatan dashboard: status aplikasi dan keputusan desain |
+| `docs/arsip-analisis/` | Arsip analisis peneliti: analisis segmen Malaysia, profil 11 butir Singapura, 16 butir rekomendasi Bab III, status dan isi `analisis_tim_peneliti_v1` |
 | `data/publik_indikator_pasar_v1.csv` | Indikator publik resmi (outbound, penduduk, PDRB/pengeluaran per kapita) |
 | `data/kalender_event_ken_v1.csv` | Kalender KEN 2025–2026 |
 | `data/ekstraksi_publik_kemenpar.csv` | Ekstraksi sumber publik Kemenpar per butir permintaan data |
