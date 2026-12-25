@@ -73,7 +73,7 @@ Panel Sunting Tim Peneliti menjadi tempat tim menelusuri dan menyunting 45 butir
 ## 3. Keterkaitan dashboard dengan pengisian analisis
 
 - Kelima butir `AN-B2-01` s.d. `AN-B2-05` sudah berstatus Draf di `analisis_tim_peneliti_v1` dan menjadi isi menu 2.0 Analisis Situasi, 2.2 Evaluasi Kinerja, serta Panel Sunting Tim Peneliti.
-- Analisis segmen per negara (Malaysia selesai; Singapura siap dianalisis) terkait `AN-B2-06` pada menu 2.3, yang di Teable masih berstatus Belum diisi. Rinciannya ada di [`log_progres_2026-12-25.md`](log_progres_2026-12-25.md).
+- Analisis segmen per negara terkait `AN-B2-06` pada menu 2.3, yang di Teable masih berstatus Belum diisi. Per 25 Desember 2026 pukul 09.16 WIB, **5/15 negara selesai** (Malaysia, Singapura, Australia, Tiongkok, India) dan pekerjaan dijeda sebelum #6 Jepang; analisisnya tersimpan di arsip, belum di Teable. Rinciannya ada di [`log_progres_2026-12-25.md`](log_progres_2026-12-25.md).
 
 ## 4. Dokumen dan catatan dashboard yang diperiksa
 

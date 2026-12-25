@@ -1,6 +1,6 @@
 # Log Progres Proyek — Posisi per 25 Desember 2026
 
-- **Diperbarui:** 25 Desember 2026 (WIB, UTC+7)
+- **Diperbarui:** 25 Desember 2026, pukul 09.16 WIB (UTC+7); pembaruan terakhir mencakup penyelesaian analisis Singapura, Australia, Tiongkok, dan India serta penyiapan serah terima ke platform AI penerus (bagian 8). Posisi pada bagian 1–7 menggambarkan keadaan pagi hari sebelum pembaruan tersebut.
 - **Commit acuan sebelumnya:** `51f50e6` (23 Desember 2026, brief serah terima dan paket portabel)
 - **Cakupan:** pekerjaan sejak 23 Desember 2026 malam sampai 25 Desember 2026 pagi, yaitu pengisian analisis tim peneliti untuk Bab II dan dimulainya analisis segmen pasar per negara pada Bab II Subbab 2.3.
 - **Catatan dashboard:** progres pembuatan dashboard/aplikasi dicatat tersendiri di [`progres_dashboard.md`](progres_dashboard.md).
@@ -17,7 +17,7 @@ Dokumen ini hanya mencatat posisi kerja. Tidak ada data di Teable maupun Google 
 | Analisis situasi Bab II (2.0) | `AN-B2-01` s.d. `AN-B2-04` terisi dari masukan Galih, status Draf. |
 | Evaluasi kinerja pemasaran (2.2) | `AN-B2-05` terisi dari masukan Galih, status Draf. |
 | Rekomendasi taktis Bab III yang diparkir | 16 butir, dicatat terpisah dari Bab II (lihat bagian 4). |
-| Segmentasi pasar per negara (2.3, `AN-B2-06`) | **1/15 selesai:** Malaysia (analisis Galih dalam 3 bagian). **2/15:** Singapura, profil data 11 butir sudah siap dan menunggu analisis Galih. 13 negara lain belum dimulai. Baris `AN-B2-06` di Teable masih **Belum diisi**. |
+| Segmentasi pasar per negara (2.3, `AN-B2-06`) | Posisi pagi: **1/15 selesai:** Malaysia (analisis Galih dalam 3 bagian). **2/15:** Singapura, profil data 11 butir sudah siap dan menunggu analisis Galih. 13 negara lain belum dimulai. Baris `AN-B2-06` di Teable masih **Belum diisi**. **Posisi 09.16 WIB: 5/15 selesai** (lihat bagian 8). |
 | Aplikasi Teable App Builder | Tidak ada perubahan yang tercatat sejak Published v2 (lihat `progres_dashboard.md`). |
 
 ## 2. Status tabel `analisis_tim_peneliti_v1`
@@ -119,3 +119,62 @@ Profil memuat bagian 0 dan 11 butir, dengan pemisahan tegas antara *benchmark* A
 | `docs/arsip-analisis/profil_singapura_11_butir.md` | Profil 11 butir Singapura yang siap dianalisis |
 | `docs/arsip-analisis/analisis_tim_peneliti_v1_status_2026-12-25.md` | Status 45 butir dan isi lengkap `AN-B2-01` s.d. `AN-B2-05` |
 | `data/analisis_tim_peneliti_v1.csv` | Salinan tabular 45 butir, diperbarui sesuai Teable per 25 Desember 2026 |
+
+---
+
+## 8. Pembaruan posisi per 25 Desember 2026, pukul 09.16 WIB
+
+Bagian ini memperbarui posisi pada bagian 1–7. Sejak catatan pagi, analisis segmen dilanjutkan untuk Singapura, Australia, Tiongkok, dan India. Setelah menyimpan analisis India, Galih meminta pekerjaan dijeda ("Simpan dan pause pekerjaan"), lalu meminta seluruh catatan diperbarui untuk perpindahan ke platform AI lain dan meminta fungsi Chief Bot dicatat agar dapat diduplikasi platform penerus. Teable dan Google Drive tidak dibaca ulang dan tidak diubah saat pembaruan ini.
+
+### 8.1 Ringkasan
+
+| Bagian | Posisi 09.16 WIB |
+|---|---|
+| `analisis_tim_peneliti_v1` | `AN-B2-01` s.d. `AN-B2-05` **Draf**; `AN-B2-06` dan butir lain **Belum diisi** (menurut catatan terakhir). |
+| Segmentasi per negara (2.3, `AN-B2-06`) | **5/15 selesai:** Malaysia, Singapura, Australia, Tiongkok, India. **Dijeda sebelum #6 Jepang.** |
+| Sisa negara | 10: Jepang, Korea Selatan, Inggris, Jerman, Belanda, Prancis, Amerika Serikat, Arab Saudi, Uni Emirat Arab, Rusia. |
+| Rekomendasi Bab III | 16 butir diparkir, ditambah arahan Bab III dari analisis 5 negara (belum diberi nomor lanjutan). |
+| Dashboard | Tidak ada perubahan tercatat sejak 23 Desember 2026. |
+| Serah terima | [`../BRIEF_PENERUS_CHIEF.md`](../BRIEF_PENERUS_CHIEF.md) dan [`skills-dan-kapabilitas-chief.md`](skills-dan-kapabilitas-chief.md) disusun; *skill* proyek disalin ke `skills/`. |
+| GitHub | Repositori lokal belum memiliki remote; pembaruan di-*commit* lokal, unggahan menunggu Galih menentukan tujuan. |
+
+### 8.2 Progres per negara
+
+| No. | Negara | Profil 11 butir | Analisis Galih | Penekanan khusus Galih | Arsip profil |
+|---:|---|---|---|---|---|
+| 1 | Malaysia | Disampaikan | Selesai (3 bagian, 24 Desember 2026) | Ralat tafsiran minat kuliner (melekat pada religi dan jaminan halal) | — |
+| 2 | Singapura | Disampaikan | Selesai dan disetujui | Perkuat promo *last-minute deals* | [`arsip-analisis/profil_singapura_11_butir.md`](arsip-analisis/profil_singapura_11_butir.md) |
+| 3 | Australia | Disampaikan | Selesai, disetujui dan diperkaya | Selancar dan *diving*; prioritas kemitraan maskapai; catatan realistis platform vila/Airbnb; segmen matang/senior dan keluarga matang; wisata budaya | [`arsip-analisis/profil_australia_11_butir.md`](arsip-analisis/profil_australia_11_butir.md) |
+| 4 | Tiongkok | Disampaikan | Selesai, disetujui dan diperkaya | Fokus promosi *dual destination* dengan *hub destination* seperti Malaysia (Kuala Lumpur) dan Singapura | [`arsip-analisis/profil_tiongkok_11_butir.md`](arsip-analisis/profil_tiongkok_11_butir.md) |
+| 5 | India | Disampaikan | Selesai, disimpan dan diperkaya | Fokus *bleisure* dengan *extended promotion* dari destinasi bisnis ke destinasi liburan, misalnya Jakarta + Yogyakarta atau Surabaya + Bali | [`arsip-analisis/profil_india_11_butir.md`](arsip-analisis/profil_india_11_butir.md) |
+| 6 | **Jepang** | Belum disusun | Belum | — | — |
+| 7–15 | Korea Selatan, Inggris, Jerman, Belanda, Prancis, Amerika Serikat, Arab Saudi, Uni Emirat Arab, Rusia | Belum | Belum | — | — |
+
+Seluruh analisis Galih untuk 5 negara ada di [`arsip-analisis/analisis_segmen_negara_galih.md`](arsip-analisis/analisis_segmen_negara_galih.md).
+
+### 8.3 Pokok arahan Bab III per negara (diparkir)
+
+- **Singapura (6 arahan):** geser kunjungan sehari ke menginap 2–3 malam; pisahkan taktik koridor laut (Kepri) dan udara; pesan untuk segmen ≥45 tahun dan keluarga mapan; **perkuat promo *last-minute deals*** (penekanan Galih); media sosial dan AI SEO; dua puncak musiman Juni dan Desember.
+- **Australia (6 arahan):** **selancar** sebagai segmen unggulan bersama *diving*; *Bali Plus* ke Lombok, Labuan Bajo, dan Raja Ampat; **prioritaskan kemitraan maskapai** (kemitraan platform vila/Airbnb dinilai lebih rumit); segmen matang hingga senior dan keluarga matang dengan wisata budaya; situs maskapai, advokasi, dan laman resmi; kunci *booking* awal tahun.
+- **Tiongkok (5 arahan):** **fokus promosi *dual destination* dengan hub Malaysia (Kuala Lumpur) dan Singapura** (arahan utama Galih); perbesar kapasitas penerbangan langsung; kuasai ekosistem digital dan AI lokal Tiongkok; produk untuk Milenial/Gen Z dan hotel bintang 4+ dengan pesan keamanan; jendela pemesanan singkat sebelum Imlek, libur musim panas, dan Golden Week.
+- **India (5 arahan):** **fokus *bleisure* dengan *extended promotion* destinasi bisnis ke destinasi liburan** (Jakarta + Yogyakarta, Surabaya + Bali; arahan utama Galih); buka sumbatan penerbangan langsung dan optimalkan hub transit; *wedding/honeymoon*, keluarga, dan jaminan kuliner vegetarian/halal; YouTube, OTA India, dan AI SEO; dua puncak Mei–Juni dan Desember serta kemudahan visa.
+- **Malaysia:** arahan Bab III berada di dalam catatan analisis Malaysia (lihat bagian 4).
+
+### 8.4 Langkah berikutnya
+
+1. Setelah Galih meminta pekerjaan dilanjutkan, susun profil 11 butir **Jepang** (#6) dengan format yang sama, lalu ikuti alur analisis pada [`../BRIEF_PENERUS_CHIEF.md`](../BRIEF_PENERUS_CHIEF.md) bagian 5.
+2. Lanjutkan 9 negara sisanya.
+3. Menentukan kapan analisis segmen dimasukkan ke `AN-B2-06` di Teable, dan apakah arahan Bab III per negara diberi nomor lanjutan setelah 16 butir.
+4. Mengunggah ke GitHub setelah Galih menentukan repositori tujuan.
+
+### 8.5 Berkas yang ditambahkan atau diperbarui pada pukul 09.16 WIB
+
+| Berkas | Perubahan |
+|---|---|
+| `BRIEF_PENERUS_CHIEF.md` | Baru: panduan platform AI penerus untuk menduplikasi fungsi Chief Bot |
+| `docs/skills-dan-kapabilitas-chief.md` | Baru: katalog *skill* dan kapabilitas Chief Bot |
+| `skills/` | Baru: salinan `analisis-konten-dokumen`, `laporan-resmi-indonesia`, `nilai-ekonomi-pasar-wisatawan` |
+| `docs/arsip-analisis/analisis_segmen_negara_galih.md` | Diperbarui: analisis 5 negara |
+| `docs/arsip-analisis/profil_australia_11_butir.md`, `profil_tiongkok_11_butir.md`, `profil_india_11_butir.md` | Baru |
+| `docs/arsip-analisis/profil_singapura_11_butir.md` | Diperiksa, sudah identik dengan versi terbaru |
+| `README.md`, `BRIEF.md`, `docs/log_progres_2026-12-25.md`, `docs/progres_dashboard.md` | Diperbarui ke posisi 5/15 |

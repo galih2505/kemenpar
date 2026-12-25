@@ -3,7 +3,8 @@
 Dokumen ini adalah brief lengkap dan portabel untuk proyek aplikasi **Strategi Pemasaran Pariwisata Indonesia**. Brief ini disusun agar proyek dapat dilanjutkan oleh asisten AI atau pengembang mana pun, termasuk saat Galih berpindah platform AI.
 
 - **Disusun:** 23 Desember 2026 (WIB, UTC+7)
-- **Pembaruan posisi:** 25 Desember 2026 (WIB); lihat bagian 6.5, [`docs/log_progres_2026-12-25.md`](docs/log_progres_2026-12-25.md), dan [`docs/progres_dashboard.md`](docs/progres_dashboard.md).
+- **Pembaruan posisi:** 25 Desember 2026, pukul 09.16 WIB (UTC+7); lihat bagian 6.5 dan 6.6, [`docs/log_progres_2026-12-25.md`](docs/log_progres_2026-12-25.md), dan [`docs/progres_dashboard.md`](docs/progres_dashboard.md).
+- **Panduan platform AI penerus:** [`BRIEF_PENERUS_CHIEF.md`](BRIEF_PENERUS_CHIEF.md) (Langkah 0 duplikasi fungsi Chief Bot, peran, kapabilitas, aturan, dan titik lanjut) serta [`docs/skills-dan-kapabilitas-chief.md`](docs/skills-dan-kapabilitas-chief.md).
 - **Pemilik proyek/pengambil keputusan:** Galih (Ahmad Hudaiby Galihkusumah)
 - **Klien:** Kementerian Pariwisata Republik Indonesia (Kemenpar), khususnya Bidang Pemasaran
 - **Acuan utama:** *Pedoman Strategi Pemasaran Pariwisata* (Kementerian Pariwisata, Desember 2025), Bab II dan Bab III, yang dipecah menjadi 115 elemen berkode `B2-1` sampai `B3-83`.
@@ -382,13 +383,25 @@ Bagian 6.1 dan 6.2 menggambarkan posisi saat brief disusun (23 Desember 2026). S
 
 - **`analisis_tim_peneliti_v1`:** `AN-B2-01` s.d. `AN-B2-05` terisi dari masukan Galih dan berstatus **Draf** (tanggal diperbarui 24 Desember 2026). `AN-B2-06` s.d. `AN-B2-08` dan seluruh 37 butir Bab III masih **Belum diisi**. Salinan terbaru ada di `data/analisis_tim_peneliti_v1.csv` dan `docs/arsip-analisis/analisis_tim_peneliti_v1_status_2026-12-25.md`.
 - **Rekomendasi operasional** dari masukan Galih dipisahkan dari Bab II dan diparkir untuk Bab III: 16 butir di `docs/arsip-analisis/catatan_rekomendasi_bab3_galih.md`.
-- **Segmentasi per negara (2.3):** analisis Malaysia oleh Galih selesai (3 bagian); profil 11 butir Singapura siap dan menunggu analisis Galih. Arsip: `docs/arsip-analisis/analisis_segmen_negara_galih.md` dan `docs/arsip-analisis/profil_singapura_11_butir.md`.
+- **Segmentasi per negara (2.3):** posisi pagi 25 Desember 2026: analisis Malaysia oleh Galih selesai (3 bagian); profil 11 butir Singapura siap dan menunggu analisis Galih. Posisi terbaru ada di bagian 6.6.
 - **Aturan tahap analisis:** basis data 2024 diperkuat 2025–2026; konsensus lama tinggal ASEAN T-019 (Opsi A); pemisahan *benchmark* pencarian penerbangan Amadeus dan *Intention Index* (*Search Volume*); templat baku 11 butir *Pertanyaan Inti Segmen Pasar*.
 - **Dashboard:** status seluruh aplikasi dan keputusan desain tercatat di `docs/progres_dashboard.md`.
+
+### 6.6 Pembaruan posisi per 25 Desember 2026, pukul 09.16 WIB
+
+- **Segmentasi per negara (2.3, terkait `AN-B2-06`):** **5/15 negara fokus selesai**: 1. Malaysia, 2. Singapura, 3. Australia, 4. Tiongkok, 5. India. Analisis keempat negara setelah Malaysia disetujui atau disimpan Galih pada 25 Desember 2026, masing-masing dengan penekanan khusus: Singapura (promo *last-minute deals*), Australia (selancar dan *diving*, prioritas kemitraan maskapai, segmen matang/senior dan keluarga matang, wisata budaya), Tiongkok (*dual destination* dengan *hub destination* Malaysia/Kuala Lumpur dan Singapura), dan India (*bleisure* dengan *extended promotion* dari destinasi bisnis ke destinasi liburan, misalnya Jakarta + Yogyakarta atau Surabaya + Bali).
+- **Jeda:** setelah menyimpan analisis India, Galih meminta pekerjaan dijeda ("Simpan dan pause pekerjaan"). Pekerjaan dilanjutkan dari negara fokus **#6 Jepang**. Sisa 10 negara: Jepang, Korea Selatan, Inggris, Jerman, Belanda, Prancis, Amerika Serikat, Arab Saudi, Uni Emirat Arab, dan Rusia.
+- **Status Teable:** `AN-B2-01` s.d. `AN-B2-05` tetap **Draf**; `AN-B2-06` dan butir lainnya tetap **Belum diisi** menurut catatan terakhir. Teable dan Google Drive tidak diubah saat pembaruan ini.
+- **Rekomendasi Bab III:** 16 butir tetap diparkir; arahan Bab III dari 5 negara tersimpan di `docs/arsip-analisis/analisis_segmen_negara_galih.md` dan belum diberi nomor lanjutan.
+- **Arsip:** analisis 5 negara ada di `docs/arsip-analisis/analisis_segmen_negara_galih.md`; profil 11 butir ada di `docs/arsip-analisis/profil_singapura_11_butir.md`, `profil_australia_11_butir.md`, `profil_tiongkok_11_butir.md`, dan `profil_india_11_butir.md`.
+- **Serah terima ke platform lain:** Galih akan berpindah platform AI dan meminta fungsi Chief Bot diduplikasi lebih dahulu oleh platform penerus. Panduannya ada di `BRIEF_PENERUS_CHIEF.md`, dan *skill* proyek disalin ke `skills/`.
+- **GitHub:** repositori lokal belum memiliki remote; pembaruan di-*commit* secara lokal dan pengunggahan menunggu Galih menentukan repositori tujuan.
 
 ---
 
 ## 7. Panduan Prompt Awal untuk Platform AI Baru
+
+Untuk platform penerus Chief Bot, gunakan prompt siap tempel pada bagian 7 [`BRIEF_PENERUS_CHIEF.md`](BRIEF_PENERUS_CHIEF.md). Prompt di bawah adalah versi sebelumnya.
 
 Salin blok berikut sebagai pesan pertama kepada asisten AI di platform baru, lalu lampirkan atau unggah repositori ini.
 
@@ -400,7 +413,7 @@ Baca lebih dahulu berkas BRIEF.md di repositori terlampir, lalu docs/cetak_biru_
 Konteks:
 - Aplikasi "Strategi Pemasaran Pariwisata Indonesia" (Teable App Builder, appFSxPsMjKvP2BDoAW, Published v2, https://appfsxpsmjkvp2bdoaw.teable.app) mengikuti alur Pedoman Strategi Pemasaran Pariwisata Bab II dan Bab III (115 elemen B2-1 s.d. B3-83) dengan 16 menu.
 - Data berada di base Teable "Tourism - Facts and Figures" (bsemLeX4HiUacV4SzTO): 173 tabel dalam 10 folder bernomor. Base cadangan bselnkmeUKyrFBKjHgT jangan disentuh.
-- Posisi kerja saat ini (25 Desember 2026): aplikasi sudah terbit dan base sudah rapi. Dari 45 butir analisis tim peneliti di tabel analisis_tim_peneliti_v1, AN-B2-01 s.d. AN-B2-05 berstatus Draf dan 40 butir lain masih "Belum diisi". Analisis segmen per negara (terkait AN-B2-06): Malaysia selesai, Singapura profil 11 butir siap dianalisis. Lihat docs/log_progres_2026-12-25.md. Galih akan menyampaikan analisisnya; tugas Anda merapikan dan menyimpannya tanpa mengubah makna, lengkap dengan sumber.
+- Posisi kerja saat ini (25 Desember 2026, 09.16 WIB): aplikasi sudah terbit dan base sudah rapi. Dari 45 butir analisis tim peneliti di tabel analisis_tim_peneliti_v1, AN-B2-01 s.d. AN-B2-05 berstatus Draf dan 40 butir lain masih "Belum diisi". Analisis segmen per negara (terkait AN-B2-06): 5/15 selesai (Malaysia, Singapura, Australia, Tiongkok, India); pekerjaan dijeda sebelum #6 Jepang. Lihat docs/log_progres_2026-12-25.md dan BRIEF_PENERUS_CHIEF.md. Galih akan menyampaikan analisisnya; tugas Anda merapikan dan menyimpannya tanpa mengubah makna, lengkap dengan sumber.
 
 Aturan wajib:
 1. Hanya gunakan data proyek. Angka 2024 memakai BPS revisi 2024.
@@ -423,6 +436,9 @@ Konfirmasikan bahwa Anda sudah membaca BRIEF.md, ringkas posisi kerja dalam 3–
 |---|---|
 | `README.md` | Panduan cepat serah terima, cara memulihkan repositori, dan aturan keselamatan utama |
 | `BRIEF.md` | Dokumen ini |
+| `BRIEF_PENERUS_CHIEF.md` | Panduan platform AI penerus untuk menduplikasi fungsi Chief Bot sebelum melanjutkan pekerjaan |
+| `docs/skills-dan-kapabilitas-chief.md` | Katalog *skill* proyek dan kapabilitas fungsional Chief Bot |
+| `skills/` | Salinan *skill* kustom proyek: `analisis-konten-dokumen`, `laporan-resmi-indonesia`, `nilai-ekonomi-pasar-wisatawan` |
 | `docs/cetak_biru_aplikasi_baru.md` | Cetak biru aplikasi baru, susunan 16 menu, dan daftar final permintaan data ke Kemenpar |
 | `docs/prompt_app_baru_teable.txt` | Prompt pembangunan aplikasi baru di Teable App Builder |
 | `docs/ringkasan_rpjmn_2025_2029.md` | Ringkasan bagian pariwisata RPJMN 2025–2029 |
@@ -431,7 +447,7 @@ Konfirmasikan bahwa Anda sudah membaca BRIEF.md, ringkas posisi kerja dalam 3–
 | `data/analisis_tim_peneliti_v1.csv` | 45 butir analisis tim peneliti, salinan kondisi Teable per 25 Desember 2026 |
 | `docs/log_progres_2026-12-25.md` | Log progres pekerjaan per 25 Desember 2026 |
 | `docs/progres_dashboard.md` | Progres pembuatan dashboard: status aplikasi dan keputusan desain |
-| `docs/arsip-analisis/` | Arsip analisis peneliti: analisis segmen Malaysia, profil 11 butir Singapura, 16 butir rekomendasi Bab III, status dan isi `analisis_tim_peneliti_v1` |
+| `docs/arsip-analisis/` | Arsip analisis peneliti: analisis segmen 5 negara oleh Galih, profil 11 butir Singapura, Australia, Tiongkok, dan India, 16 butir rekomendasi Bab III, status dan isi `analisis_tim_peneliti_v1` |
 | `data/publik_indikator_pasar_v1.csv` | Indikator publik resmi (outbound, penduduk, PDRB/pengeluaran per kapita) |
 | `data/kalender_event_ken_v1.csv` | Kalender KEN 2025–2026 |
 | `data/ekstraksi_publik_kemenpar.csv` | Ekstraksi sumber publik Kemenpar per butir permintaan data |

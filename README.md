@@ -2,14 +2,17 @@
 
 Repositori ini berisi brief proyek, dokumen rancangan, salinan data awal, katalog base Teable, GeoJSON peta provinsi, serta catatan progres pekerjaan dan progres pembuatan dashboard untuk aplikasi **Strategi Pemasaran Pariwisata Indonesia** (klien: Kementerian Pariwisata).
 
-**Posisi terakhir:** 25 Desember 2026 (WIB). Ringkasan posisi ada di bagian "Posisi proyek per 25 Desember 2026" di bawah. Repositori ini disiapkan agar proyek mudah dilanjutkan ketika Galih berpindah platform AI.
+**Posisi terakhir:** 25 Desember 2026, pukul 09.16 WIB (UTC+7). Ringkasan posisi ada di bagian "Posisi proyek per 25 Desember 2026" di bawah. Repositori ini disiapkan agar proyek mudah dilanjutkan ketika Galih berpindah platform AI.
+
+> **Untuk platform AI penerus:** mulai dari [`BRIEF_PENERUS_CHIEF.md`](BRIEF_PENERUS_CHIEF.md). Dokumen itu memuat Langkah 0 untuk menduplikasi fungsi **Chief Bot** sebelum mulai bekerja, peran dan kapabilitas Chief, aturan kerja yang mengikat, serta titik lanjut persis. Katalog *skill* proyek ada di [`docs/skills-dan-kapabilitas-chief.md`](docs/skills-dan-kapabilitas-chief.md), dan salinan *skill* ada di [`skills/`](skills/).
 
 ## Cara membaca
 
-1. Mulailah dari [`BRIEF.md`](BRIEF.md). Brief memuat tujuan proyek, aturan kerja, keputusan final, arsitektur Teable dan aplikasi, tautan sumber, status pekerjaan, serta prompt awal untuk platform AI baru.
-2. Lanjutkan ke [`docs/cetak_biru_aplikasi_baru.md`](docs/cetak_biru_aplikasi_baru.md) untuk susunan 16 menu dan daftar permintaan data ke Kemenpar, lalu [`docs/prompt_app_baru_teable.txt`](docs/prompt_app_baru_teable.txt) untuk prompt pembangunan aplikasi.
-3. Baca [`docs/log_progres_2026-12-25.md`](docs/log_progres_2026-12-25.md) untuk posisi pekerjaan analisis per 25 Desember 2026, dan [`docs/progres_dashboard.md`](docs/progres_dashboard.md) untuk status seluruh aplikasi dashboard serta keputusan desain yang sudah disetujui.
-4. Gunakan [`data/katalog_teable_tff.json`](data/katalog_teable_tff.json) untuk mencari nama, ID, folder, dan jumlah baris setiap tabel di base *Tourism - Facts and Figures*.
+1. Untuk menduplikasi fungsi Chief Bot, mulailah dari [`BRIEF_PENERUS_CHIEF.md`](BRIEF_PENERUS_CHIEF.md) dan kerjakan Langkah 0 di dalamnya.
+2. Baca [`BRIEF.md`](BRIEF.md). Brief memuat tujuan proyek, aturan kerja, keputusan final, arsitektur Teable dan aplikasi, tautan sumber, status pekerjaan, serta prompt awal untuk platform AI baru.
+3. Lanjutkan ke [`docs/cetak_biru_aplikasi_baru.md`](docs/cetak_biru_aplikasi_baru.md) untuk susunan 16 menu dan daftar permintaan data ke Kemenpar, lalu [`docs/prompt_app_baru_teable.txt`](docs/prompt_app_baru_teable.txt) untuk prompt pembangunan aplikasi.
+4. Baca [`docs/log_progres_2026-12-25.md`](docs/log_progres_2026-12-25.md) untuk posisi pekerjaan analisis per 25 Desember 2026, dan [`docs/progres_dashboard.md`](docs/progres_dashboard.md) untuk status seluruh aplikasi dashboard serta keputusan desain yang sudah disetujui.
+5. Gunakan [`data/katalog_teable_tff.json`](data/katalog_teable_tff.json) untuk mencari nama, ID, folder, dan jumlah baris setiap tabel di base *Tourism - Facts and Figures*.
 
 ## Struktur
 
@@ -17,8 +20,12 @@ Repositori ini berisi brief proyek, dokumen rancangan, salinan data awal, katalo
 .
 ├── README.md
 ├── BRIEF.md
+├── BRIEF_PENERUS_CHIEF.md   panduan platform AI penerus untuk menduplikasi fungsi Chief Bot
 ├── docs/    cetak biru, prompt aplikasi, ringkasan RPJMN, hasil penelusuran sumber publik,
-│            log progres 25 Desember 2026, progres dashboard, dan arsip analisis peneliti
+│            log progres 25 Desember 2026, progres dashboard, katalog skill dan kapabilitas
+│            Chief, serta arsip analisis peneliti
+├── skills/  salinan skill kustom proyek (analisis-konten-dokumen, laporan-resmi-indonesia,
+│            nilai-ekonomi-pasar-wisatawan)
 ├── data/    CSV data awal dan katalog tabel Teable
 ├── geo/     GeoJSON 38 provinsi BIG Edisi 2026 Semester 1 dan keterangan sumbernya
 └── .gitignore
@@ -28,10 +35,11 @@ Repositori ini berisi brief proyek, dokumen rancangan, salinan data awal, katalo
 
 - **Tabel `analisis_tim_peneliti_v1`** (45 butir): `AN-B2-01` s.d. `AN-B2-05` berstatus **Draf** (diisi dari masukan Galih pada 24 Desember 2026); 40 butir lainnya, termasuk `AN-B2-06`, masih **Belum diisi**.
 - **Rekomendasi taktis Bab III yang diparkir:** 16 butir, dipisahkan dari analisis Bab II.
-- **Analisis segmen pasar per negara (Bab II Subbab 2.3):** 1/15 **Malaysia selesai** (analisis Galih dalam 3 bagian); 2/15 **Singapura**, profil data 11 butir sudah siap dan menunggu analisis Galih.
+- **Analisis segmen pasar per negara (Bab II Subbab 2.3, terkait `AN-B2-06`):** **5/15 negara fokus selesai**: 1. Malaysia, 2. Singapura, 3. Australia, 4. Tiongkok, 5. India. Pekerjaan **dijeda** atas permintaan Galih sebelum negara fokus **#6 Jepang**. Sisa 10 negara: Jepang, Korea Selatan, Inggris, Jerman, Belanda, Prancis, Amerika Serikat, Arab Saudi, Uni Emirat Arab, dan Rusia.
+- **Arahan Bab III dari analisis per negara** (misalnya *last-minute deals* untuk Singapura, selancar dan kemitraan maskapai untuk Australia, *dual destination* dengan hub Kuala Lumpur dan Singapura untuk Tiongkok, serta *bleisure* dengan *extended promotion* untuk India) tersimpan bersama analisis tiap negara dan belum diberi nomor lanjutan pada daftar 16 butir.
 - **Aturan tahap analisis:** basis data 2024 (BPS revisi) diperkuat data 2025–2026; konsensus lama tinggal ASEAN T-019 (Opsi A) beserta label metode; data pencarian penerbangan Amadeus dan *Intention Index* (*Search Volume*) selalu disajikan terpisah karena berbeda sumber dan satuan; setiap negara memakai templat baku 11 butir *Pertanyaan Inti Segmen Pasar*.
 - **Dashboard:** aplikasi baru *Strategi Pemasaran Pariwisata Indonesia* (`appFSxPsMjKvP2BDoAW`, Published v2, termasuk Panel Sunting Tim Peneliti di `/ruang-kerja`); aplikasi lama *Kinerja Pariwisata Indonesia* (`appECdo6MclNeP9HZfy`, Published v29) dan *Editor Analisis Pariwisata* (`app4TgkXT0CUzcjtebq`, Published v6) dibiarkan utuh; *Teable App* lama berada di Trash. Rincian di [`docs/progres_dashboard.md`](docs/progres_dashboard.md).
-- **GitHub:** repositori lokal ini belum memiliki remote. Pengunggahan menunggu Galih menentukan repositori tujuan.
+- **GitHub:** pada 25 Desember 2026 Galih meminta catatan diperbarui dan diunggah ke GitHub. Repositori lokal ini **belum memiliki remote**, sehingga pembaruan baru di-*commit* secara lokal; pengunggahan menunggu Galih menentukan repositori tujuan.
 
 ## Cara memulihkan repositori
 
