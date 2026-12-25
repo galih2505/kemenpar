@@ -267,6 +267,8 @@ Tanpa izin atau perintah **eksplisit** dari Galih, jangan:
   - Sebelum mencatat data pelengkap baru, cek dulu apakah data itu sudah ada di tabel Teable lain; catat hanya yang belum ada, dan jangan menyalin ulang data yang sudah tersimpan.
 
 
+- **Daftar 6 negara kompetitor utama (keputusan Galih, 25 Desember 2026):** **Thailand, Malaysia, Singapura, Vietnam** (ASEAN) serta **Jepang dan Korea Selatan** (Asia Timur). **Filipina diabaikan** dari fokus perbandingan kompetitor.
+
 ### 4.8 Templat baku 11 butir *Pertanyaan Inti Segmen Pasar*
 
 Setiap negara disajikan dengan bagian **0. Karakteristik [Negara] sebagai Negara Asal Wisatawan** (penduduk, PDB/pendapatan per kapita dan kurs, belanja perjalanan luar negeri, total perjalanan *outbound*, posisi Indonesia di kawasan ASEAN, visa ke Indonesia, kategori pasar dan pola libur), lalu 11 butir:
