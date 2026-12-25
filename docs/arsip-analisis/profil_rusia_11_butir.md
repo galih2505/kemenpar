@@ -1,5 +1,5 @@
 # Profil Segmen Pasar RUSIA (Russia / Russian Federation) — Pertanyaan Inti Segmen Pasar (0–11)
-Basis 2024 (revisi BPS) + penguat 2025–2026. Sumber: Teable "Tourism - Facts and Figures" dan dokumen proyek di /workspace (termasuk /workspace/dok-t508/_padanan/all_cells.txt dan /workspace/dok-t508/catatan_folder.md untuk Amadeus dan *Intention Index* SV, serta Tourism Snapshot Kemenpar di /workspace/destinasi-manca3/semua-sumber/raw/), ditambah sumber publik yang diverifikasi (World Bank, ATOR/Пограничная служба ФСБ, FUN&SUN via ATOR, Ostrovok via Buying Business Travel, Dzen & Aviasales, Yandex Travel, Kaspersky, AK&M/Aeroflot, Directflights, situs penyedia paket Rusia, Российская газета). Disusun 25 Des 2026 (WIB). Negara fokus ke-15 dari 15 (pasar terakhir). **Draf untuk direviu Galih — belum disimpan ke `analisis_tim_peneliti_v1`.**
+Basis 2024 (revisi BPS) + penguat 2025–2026. Sumber: Teable "Tourism - Facts and Figures" dan dokumen proyek di /workspace (termasuk /workspace/dok-t508/_padanan/all_cells.txt dan /workspace/dok-t508/catatan_folder.md untuk Amadeus dan *Intention Index* SV, serta Tourism Snapshot Kemenpar di /workspace/destinasi-manca3/semua-sumber/raw/), ditambah sumber publik yang diverifikasi (World Bank, ATOR/Пограничная служба ФСБ, FUN&SUN via ATOR, Ostrovok via Buying Business Travel, Dzen & Aviasales, Yandex Travel, Kaspersky, AK&M/Aeroflot, Directflights, situs penyedia paket Rusia, Российская газета). Disusun 25 Des 2026 (WIB). Negara fokus ke-15 dari 15 (pasar terakhir). **Status final: disetujui Galih, 25 Des 2026 — tahap *funnel* awal: Pertimbangan dan Konversi; tersimpan di `analisis_tim_peneliti_v1` sebagai `AN-B2-06-RUS` (`recIcPaTCpeaep05HL3`).**
 
 **Catatan label nama di tabel:** tabel proyek memakai label "Rusia", "Russia", "Russian Federation", atau "Federasi Rusia". Kode negara RU / RUS. Semrush memakai basis data "ru". Dalam dokumen ini dipakai **Rusia**.
 
@@ -7,7 +7,7 @@ Basis 2024 (revisi BPS) + penguat 2025–2026. Sumber: Teable "Tourism - Facts a
 
 **Daftar pesaing yang dipakai:** sesuai keputusan Galih (25 Des 2026), **6 negara kompetitor utama** = Thailand, Malaysia, Singapura, Vietnam, Jepang, dan Korea Selatan. Filipina diabaikan.
 
-**Aturan tetap draf Bab III (Galih, 25 Des 2026):** (1) tahap *funnel* dipisahkan karena tiap tahap dapat membidik segmen berbeda dan tidak harus berurutan — untuk Rusia status di `keputusan_funnel_pasar_v1` masih **Belum ditetapkan**, sehingga di bawah diberikan **usulan** untuk diputuskan Galih; (2) ide pesan promosi ditulis dalam **bahasa Inggris dan bahasa Rusia**; (3) perbaikan fisik/mutu destinasi di luar kewenangan langsung Kemenpar dicatat sebagai konteks risiko lintas lembaga yang ditangguhkan (*pending*); (4) cek perilaku pemesanan (agen perjalanan/tour operator/OTA) dan, bila signifikan, daftar penyedia paket Rusia yang terverifikasi.
+**Aturan tetap draf Bab III (Galih, 25 Des 2026):** (1) tahap *funnel* dipisahkan karena tiap tahap dapat membidik segmen berbeda dan tidak harus berurutan — untuk Rusia tahap *funnel* awal **ditetapkan Galih (25 Des 2026): Pertimbangan dan Konversi** (sebelumnya *Belum ditetapkan* di `keputusan_funnel_pasar_v1`, kini diperbarui pada `KFP-15`); (2) ide pesan promosi ditulis dalam **bahasa Inggris dan bahasa Rusia**; (3) perbaikan fisik/mutu destinasi di luar kewenangan langsung Kemenpar dicatat sebagai konteks risiko lintas lembaga yang ditangguhkan (*pending*); (4) cek perilaku pemesanan (agen perjalanan/tour operator/OTA) dan, bila signifikan, daftar penyedia paket Rusia yang terverifikasi.
 
 ## 0. Karakteristik Rusia sebagai Negara Asal Wisatawan
 - **Penduduk:** 143.669.648 jiwa (2024) dan 143.513.328 jiwa (2025; World Bank WDI SP.POP.TOTL, tersimpan di Teable publik_indikator_pasar_v1) [1].
@@ -111,56 +111,110 @@ Basis 2024 (revisi BPS) + penguat 2025–2026. Sumber: Teable "Tourism - Facts a
 ## 11. Informasi Lainnya yang Relevan
 - **Kunjungan:** 2019 158.943; 2023 161.323; **2024 revisi 180.125** (publikasi 2024 mencetak 180.215); **2025 219.162 (+21,67%; pangsa 1,42%; peringkat kunjungan 15)**; **Jan–Okt 2026 200.645 (+12,42% vs Jan–Okt 2025 178.474)**. Pemulihan 2025 terhadap 2019: 137,89%. Target 2025 tidak tercatat [11][21][46]. ATOR (24 Des 2026) memperkirakan 2026 melampaui rekor 2025; tersisa 18.518 kunjungan untuk November–Desember [32] ("DT-RUS-07").
 - **Pola bulanan:** 2024 — puncak Desember 24.520 dan Januari 19.166; terendah Juni 10.250. 2025 — puncak Januari 26.039 dan Desember 23.607; terendah September 13.197. 2026 — Januari 26.226, Februari 21.860, Maret 18.634, April 17.638, Mei 15.390, Juni 16.888, Juli 20.249, Agustus 20.487, September 20.859, Oktober 22.414. Puncak musim dingin Rusia (Desember–Februari) [12].
-- **BAI 2025:** **Rusia tidak disurvei** dalam BAI 2025 (daftar 14 pasar tanpa Rusia). Status tahap *funnel* di `keputusan_funnel_pasar_v1` (KFP-15): **Belum ditetapkan** [33][36].
+- **BAI 2025:** **Rusia tidak disurvei** dalam BAI 2025 (daftar 14 pasar tanpa Rusia). Status tahap *funnel* di `keputusan_funnel_pasar_v1` (KFP-15): sebelumnya **Belum ditetapkan**; **ditetapkan Galih (25 Des 2026): Pertimbangan dan Konversi** [33][36].
 - **(a) Amadeus 2024 — *benchmark* pencarian penerbangan:** **tidak tersedia untuk Rusia**. Lembar Analisis Situasi Strategis memuat 15 pasar termasuk Filipina dan Thailand, tanpa Rusia dan UEA [47][48]. Konteks terpisah (bukan *benchmark* 2024): Tourism Snapshot Kemenpar Vol. 1 No. 3 2025 menampilkan estimasi traffic Amadeus Oktober 2025 dari Rusia sebesar 10.557,23 dan menyebut Rusia di antara pasar dengan pola "pencarian tinggi–traffic kecil" [49].
 - **(b) *Intention Index* (Search Volume / SV) — metrik terpisah dari Amadeus:** **tidak tersedia untuk Rusia**. Daftar Intention Index 15 pasar tidak memuat Rusia dan UEA; total 12.605.480 [47][48]. Tidak ada angka pengganti yang dipakai.
 - **Konteks ketertiban/regulasi:** Kantor Imigrasi Bali mencatat **73 WN Rusia dideportasi dari Bali** pada 1 Januari–31 Oktober 2026, terutama karena melebihi izin tinggal, melanggar peraturan setempat, atau menyalahgunakan izin tinggal (Российская газета/РИА Новости, 27 Nov 2026) [50] ("DT-RUS-08"). Ini terkait penegakan keimigrasian dan ketertiban, di luar kewenangan langsung Kemenpar.
 
-## Draf Awal Diagnosis Bab II dan Arahan Bab III (untuk direviu Galih)
+## 12. Pendalaman Karakter Wisman Rusia: Wisata, Tinggal Lama, dan Dugaan Aktivitas Usaha/Investasi (catatan Galih, 25 Des 2026)
+
+**Catatan Galih (25 Des 2026):** sebagian kunjungan Rusia, termasuk ke Bali (misalnya Canggu), diduga sekaligus mencari kesempatan berbisnis atau berusaha. Pergeseran kuat dari hotel ke vila dinilai wajar, dan sebagian WN Rusia diduga berinvestasi serta memiliki atau mengelola vila/resor yang ditawarkan kepada wisatawan lain. Belanja per malam yang rendah (sekitar USD 75) diduga berkaitan dengan fokus memperoleh manfaat ekonomi selama berada di Indonesia. Karena itu, tingginya kunjungan Rusia perlu dimaknai dengan hati-hati: sebagiannya berpotensi bertujuan berusaha atau berwirausaha, bukan berwisata.
+
+### 12.1 Fakta pendukung yang terverifikasi
+- **PMA asal Rusia termasuk yang terbesar di Bali (DT-RUS-10).**
+  - Jumlah: menurut DPMPTSP Provinsi Bali, sepanjang Januari–September 2025 tercatat 8.803 PMA di Bali; **Rusia terbanyak dengan 505 PMA**, diikuti Australia 418, Prancis 368, dan Amerika Serikat 354. Real estat adalah bidang usaha terbanyak (862) [51].
+  - Nilai: hingga Triwulan III 2025, PMA di Bali Rp18,7 triliun; Australia tertinggi Rp2,3 triliun, **Rusia kedua Rp2,26 triliun** [52]. Hingga Triwulan III 2026, Prancis terbesar Rp2,33 triliun, **Rusia Rp1,95 triliun**, Australia Rp1,94 triliun; PMA terbesar mengalir ke perumahan/kawasan industri/perkantoran (Rp8,49 triliun) lalu hotel dan restoran (Rp5,18 triliun), dan Badung menerima PMA terbesar (Rp11,13 triliun) [53].
+  - Pemaparan BKPM (22 Januari 2026): Singapura Rp9,74 triliun, Australia Rp9,42 triliun, **Rusia Rp9,16 triliun**, Prancis Rp6,68 triliun [54].
+  - Colliers Indonesia (Januari 2026): investor Rusia "cukup dominan" membangun properti, terutama apartemen, di Bali; penyewa apartemen kebanyakan dari Australia, Singapura, dan Rusia [55].
+  - Batas tafsir: negara asal PMA dicatat menurut asal modal, bukan bukti bahwa investornya adalah wisatawan. Data tidak memecah sektor per negara asal, sehingga porsi Rusia pada vila/resor tidak diketahui.
+- **Komunitas tinggal lama dan bisnis WN Rusia di Canggu, Ubud, dan Uluwatu (DT-RUS-11).**
+  - Konsul Kehormatan Rusia di Bali membenarkan adanya "kampung Rusia" di Canggu dan Ubud: WN Rusia senang berkumpul dengan sesama mereka, menyewa vila berdekatan, apartemen, atau rumah, lalu memberi tahu rekan senegaranya [56].
+  - Parq Ubud (Gianyar), yang dikenal luas sebagai "Kampung Rusia", sebelumnya berupa kompleks apartemen dengan restoran, ruang kerja, dan kafe; ditutup berdasarkan Keputusan Bupati Gianyar No. 285/E-09/HK/2025 karena pelanggaran Perda dan dibongkar mulai 1 Juli 2025 [57][58].
+  - BaleBengong (November 2026) menilai kedatangan WN Rusia ke Bali berubah dari tujuan wisata menjadi sebagian menetap dan berbisnis; label "New Moscow" sempat muncul di peta Canggu pada 2024 (disebut keisengan oleh Humas Polda Bali). Media ini mengutip penelitian tentang ekosistem *digital nomad* pascaperang Rusia–Ukraina yang mengidentifikasi sedikitnya 78 bisnis baru oleh WN Rusia di Canggu dan Uluwatu (restoran, kafe, salon, konsultasi) serta 130 pelanggaran visa WN Rusia sepanjang 2021–2024, terbanyak *overstay* dan bekerja ilegal [59]. Angka ini berasal dari penelitian yang dikutip media, bukan statistik resmi.
+  - Duta Besar Rusia untuk Indonesia (Februari 2026): sekitar **35 ribu warga Rusia berada secara bersamaan** di Bali dan pulau sekitarnya [60]. Ini perkiraan jumlah orang yang sedang berada di Bali (termasuk yang tinggal lama), bukan jumlah kunjungan.
+- **Vila, rumah pribadi, dan pembelian properti (DT-RUS-12).**
+  - Gubernur Bali (29 Juni 2025): "ada vila milik pribadi, rumah milik pribadi, yang disewakan kepada kawannya dari luar negeri, seperti Rusia dan Ukraina", yang dinilai merugikan pajak hotel, restoran, dan pemerintah daerah; Pemprov membentuk tim terpadu untuk penertiban [61].
+  - Colliers Indonesia: vila baru dengan harga lebih kompetitif mendorong wisatawan beralih dari hotel [55].
+  - Perkiraan pelaku pasar Rusia (Vedomosti, Januari 2024): pada 2023 warga Rusia membeli hingga 1.050 properti di Bali (2022: 650–700), senilai USD 230–240 juta; perkiraan lain sekitar 1.500 objek [62]. Ini perkiraan konsultan, bukan statistik resmi.
+- **Penindakan izin tinggal, kerja, dan usaha (DT-RUS-13, pelengkap DT-RUS-08).**
+  - WN Rusia tercatat sebagai kebangsaan terbanyak yang dideportasi dari Bali pada dua periode: 46 dari 178 WNA (25,8%) pada 1 Januari–11 Juli 2023 [63], dan 28 dari 153 WNA (18,3%) hingga 13 November 2025 [64]. Pada Januari–Oktober 2026 tercatat 73 WN Rusia dideportasi [50]; porsi terhadap total 2026 tidak dapat dihitung pasti.
+  - Kasus spesifik: enam WNA dari Ukraina, Rusia, dan Australia pemegang KITAS investor kedapatan bekerja di salon kecantikan di Canggu (Agustus 2024) [65]. Kapolda Bali (Desember 2025): dari 225 WNA pelaku tindak pidana pada 2025, Rusia 17 orang, tetapi polisi mengindikasikan mulai ada pemalsuan dalam pembuatan PMA [66]. DPRD Bali menutup pabrik bahan bangunan milik PMA WN Rusia di kawasan Tahura yang izinnya dinilai belum lengkap (September 2025) [67].
+  - Batas tafsir: jumlah yang ditindak sangat kecil dibanding kunjungan wisman Rusia (219.162 pada 2025), dan kasus adalah kejadian spesifik yang tidak mewakili seluruh WN Rusia.
+
+### 12.2 Pembedaan karakter
+- **(a) Wisatawan liburan murni Rusia:** pembeli paket hotel/resor jangka pendek–menengah melalui tur operator Rusia (Butir 7) atau penerbangan langsung Aeroflot, dengan maksud berlibur. Kelompok ini paling relevan bagi pemasaran Kemenpar.
+- **(b) Pelancong tinggal lama / *digital nomad* / pencari peluang usaha dan investor vila:** masuk dengan visa kunjungan/VoA atau izin tinggal lain sehingga sebagian tercatat sebagai wisman, tinggal berminggu-minggu hingga berbulan-bulan di vila atau rumah sewa (Canggu, Ubud), dan sebagian diduga menjalankan atau menyiapkan usaha. Kelompok ini cenderung menekan rata-rata belanja per malam.
+- **Yang tidak dapat diukur:** PES mencatat maksud kunjungan berlibur 89,21% dan bisnis hanya 3,82% (2025) [19]. Maksud kunjungan adalah jawaban responden sendiri, sehingga kegiatan usaha atau kerja jarak jauh selama tinggal lama tidak selalu tercatat sebagai "bisnis". **Tidak ada data resmi yang mengukur porsi kunjungan Rusia yang sekaligus bertujuan berusaha.** Pembedaan (a) dan (b) adalah kerangka analisis, bukan hasil pengukuran.
+
+### 12.3 Catatan kehati-hatian pemaknaan
+- Fakta resmi mendukung bahwa **ada** aktivitas investasi, usaha, dan tinggal lama WN Rusia di Bali. Fakta tersebut **tidak** membuktikan bahwa sebagian besar kunjungan Rusia bertujuan berusaha, dan tidak boleh digeneralisasi kepada seluruh WN Rusia.
+- Belanja per malam yang rendah (USD 68,37 pada 2024; USD 75,56 pada 2025) **konsisten** dengan dugaan tinggal lama yang hemat dan berorientasi usaha, tetapi juga dapat dijelaskan oleh lama tinggal yang sangat panjang (biaya harian menurun pada masa tinggal panjang), sewa vila/rumah bulanan yang lebih murah daripada hotel, dan perjalanan mandiri. Hubungan sebab-akibat belum dapat dipastikan.
+- Pergeseran akomodasi dari hotel (67,57% → 54,29%) ke akomodasi komersial lainnya (28,09% → 42,31%) sejalan dengan pola tinggal lama di vila dan dengan peralihan wisatawan ke vila yang dicatat Colliers, tetapi data PES tidak menunjukkan siapa pemilik vila tersebut.
+- Lama tinggal wisman Rusia tetap terpanjang: 23,49 malam pada Juli 2026, dibanding rata-rata seluruh wisman 11,05 malam (DT-RUS-14) [68].
+- Implikasi: volume kunjungan dan nilai pasar Rusia (≈ USD 404,58 juta pada 2025) sebaiknya dibaca sebagai **batas atas** kontribusi wisata murni sampai tersedia data yang memisahkan tujuan kunjungan, jenis izin tinggal, dan lama tinggal.
+
+## Diagnosis Bab II dan Arahan Bab III (final — disetujui Galih, 25 Des 2026)
 
 ### A. Diagnosis Kunci & Insight Situasi (Bab II — basis 2024 revisi BPS, penguat 2025–2026)
 1. **Pasar besar dan bernilai tinggi yang terus tumbuh:** kunjungan 2024 revisi 180.125, naik 21,67% menjadi 219.162 pada 2025 (peringkat kunjungan 15), dan Jan–Okt 2026 naik 12,42% menjadi 200.645. Nilai pasar ≈ USD 380,76 juta (2024) dan ≈ USD 404,58 juta (2025). Belanja per kunjungan tinggi (USD 2.113,85 pada 2024; USD 1.846,05 pada 2025) karena **lama tinggal terpanjang** (30,92 dan 24,43 malam), sementara belanja per malam rendah (USD 68–76).
 2. **Pangsa di kompetitor masih kecil dan tertahan:** Indonesia peringkat 4 dari 7 tujuan (6,81% pada 2024; 6,38% pada 2025), jauh di bawah Thailand (1,90 juta) dan Vietnam yang melonjak ke 689.714 pada 2025. Penetrasi terhadap outbound indikatif di bawah 1,1%.
 3. **Sangat terpusat di Bali (92,64% pada 2025) dengan long-stay dan pergeseran ke vila:** hanya satu rute langsung (Aeroflot Moskwa–Denpasar; 99.224 kursi PP pada 2025; 4 kali seminggu saat libur Tahun Baru 2026/2027), sehingga sebagian besar datang lewat hub transit. Akomodasi komersial lainnya naik ke 42,31% (2025). Minat Bahari 72,67%, dan pencarian Lombok mendekati Bali.
 4. **Data merek dan pencarian tidak tersedia, kanal perantara signifikan:** BAI 2025 tidak mencakup Rusia; Amadeus 2024 dan *Intention Index* SV tidak tersedia. Sekitar sepertiga wisatawan Rusia memakai agen perjalanan, dan perjalanan jauh ke Asia lebih sering lewat agen; enam penyedia paket Rusia terverifikasi menjual Bali/Indonesia. UGC hanya sekitar 33 ulasan.
+5. **Catatan kehati-hatian pemaknaan volume dan belanja Rusia (catatan Galih, 25 Des 2026):** sebagian kunjungan Rusia ke Bali diduga sekaligus mencari peluang usaha, tinggal lama, atau berinvestasi. Pendukung terverifikasi: Rusia adalah negara asal PMA terbanyak di Bali pada Januari–September 2025 (505 PMA) dan termasuk tiga besar nilai PMA (Rp2,26 triliun hingga Triwulan III 2025; Rp1,95 triliun hingga Triwulan III 2026); ada komunitas tinggal lama dan bisnis WN Rusia di Canggu, Ubud, dan Uluwatu; Gubernur Bali menyoroti vila/rumah pribadi yang disewakan kepada kenalan dari Rusia dan Ukraina; WN Rusia menjadi kebangsaan terbanyak yang dideportasi pada 2023 dan 2025 (porsi 25,8% dan 18,3%). Namun, PES mencatat maksud berlibur 89,21% dan bisnis 3,82% (2025), dan tidak ada data yang mengukur porsi kunjungan yang bertujuan berusaha. Karena itu, volume kunjungan, nilai pasar, dan posisi Rusia di 15 besar **tidak dibaca sebagai kunjungan wisata murni seluruhnya**; belanja per malam yang rendah (USD 68–76) konsisten dengan tinggal lama yang hemat, tetapi penyebabnya belum dapat dipastikan (lihat Bagian 12).
 
-### B. Arahan Strategis & Taktis (Bab III — draf untuk direviu Galih; funnel dipisah)
+### B. Arahan Strategis & Taktis (Bab III — final, disetujui Galih 25 Des 2026; funnel dipisah)
 
-**Usulan penetapan tahap *funnel* awal Rusia (untuk diputuskan Galih):** saat ini `Belum ditetapkan`. **Usulan: Pertimbangan dan Konversi**, sama dengan usulan Tim Penyusun. Alasan: kunjungan sudah besar dan tumbuh (+21,67% pada 2025; +12,42% Jan–Okt 2026), maksud berlibur 89,21%, dan lama tinggal sangat panjang, sehingga hambatan utama bukan ketiadaan permintaan, melainkan penyebaran ke luar Bali, ketersediaan paket, dan akses transit/langsung. *Awareness*/Inspirasi tetap ditulis sebagai jalur terpisah untuk audiens baru dan destinasi di luar Bali, tetapi kekuatannya tidak dapat diukur karena BAI tidak mencakup Rusia.
+**Tahap *funnel* awal Rusia (ditetapkan Galih, 25 Des 2026): Pertimbangan dan Konversi** (sebelumnya `Belum ditetapkan`). Alasan: kunjungan sudah besar dan tumbuh (+21,67% pada 2025; +12,42% Jan–Okt 2026), maksud berlibur 89,21%, dan lama tinggal sangat panjang, sehingga hambatan utama bukan ketiadaan permintaan, melainkan penyebaran ke luar Bali, ketersediaan paket, dan akses transit/langsung. *Awareness*/Inspirasi tetap ditulis sebagai jalur terpisah untuk audiens baru dan destinasi di luar Bali, tetapi kekuatannya tidak dapat diukur karena BAI tidak mencakup Rusia.
 
-1. ***Funnel* CONSIDERATION / PERTIMBANGAN** (wisatawan Rusia yang sudah mempertimbangkan Indonesia, terutama Bali, termasuk calon long-stay):
-   - **Fokus penawaran:** panduan berbahasa Rusia tentang Bali untuk tinggal lama (vila, wellness, kuliner) dan lanjutan perjalanan ke Lombok–Gili, dengan opsi Komodo/Labuan Bajo dan Jawa; informasi praktis rute langsung Aeroflot Moskwa–Bali dan pilihan transit.
-   - **Konten:** konten **berbahasa Rusia asli** (bukan sekadar terjemahan), terstruktur dan faktual agar mudah dirujuk mesin pencari dan platform.
+1. ***Funnel* CONSIDERATION / PERTIMBANGAN** (tahap awal yang ditetapkan; sasaran: wisatawan liburan murni Rusia yang sudah mempertimbangkan Indonesia, terutama Bali — keluarga dan pasangan):
+   - **Fokus konten:** panduan liburan Bali dan lanjutan ke Lombok–Gili untuk wisatawan liburan, keluarga, dan pasangan (bahari, wellness, kuliner), termasuk pilihan hotel/resor dan paket, dengan opsi Komodo/Labuan Bajo dan Jawa; informasi praktis rute langsung Aeroflot Moskwa–Bali dan pilihan transit.
+   - **Konten:** konten **berbahasa Rusia asli** (bukan sekadar terjemahan) dan bahasa Inggris, terstruktur dan faktual agar mudah ditemukan dan dirujuk mesin pencari dan platform AI (lihat aturan konten ramah pencarian AI di bawah).
    - **Ide pesan promosi:**
-     - EN: *"Stay Longer in Bali, Discover the Next Island — Lombok and the Gilis Await."*
-     - RU: *"Останьтесь на Бали подольше и откройте следующий остров — Ломбок и Гили ждут."*
-     - EN: *"Bali for Long Stays: Villas, Wellness and Island Adventures."*
-     - RU: *"Бали для долгого отдыха: виллы, велнес и островные приключения."*
-   - **Kanal:** mesin pencari (53% mencari langsung nama lokasi), YouTube (hampir 40%), Telegram (sekitar 25%), panduan berbahasa Rusia.
-2. ***Funnel* CONVERSION / KONVERSI** (calon pembeli menjelang puncak Desember–Februari; mulai penawaran sekitar September):
-   - **Fokus penawaran:** paket Bali–Lombok/Gili dan paket long-stay, dengan pilihan penerbangan langsung Aeroflot atau transit.
+     - EN: *"Plan Your Bali Holiday — Beaches, Wellness and Island Escapes, All in One Guide."*
+     - RU: *"Спланируйте отпуск на Бали — пляжи, велнес и островные путешествия в одном гиде."*
+   - **Kanal:** mesin pencari (53% mencari langsung nama lokasi), YouTube (hampir 40%), Telegram (sekitar 25%), panduan berbahasa Rusia, platform AI.
+2. ***Funnel* CONVERSION / KONVERSI** (tahap awal yang ditetapkan; calon pembeli paket liburan menjelang puncak Desember–Februari; mulai penawaran sekitar September):
+   - **Fokus penawaran:** paket liburan hotel/resor dan paket Bali + Lombok/Gili, dengan pilihan penerbangan langsung Aeroflot atau transit.
    - **Kerja sama rantai paket wisata B2B di Rusia** (kanal perantara signifikan):
-     - (i) *Co-creation* 2–3 paket standar (Bali long-stay; Bali + Lombok–Gili; Bali + Komodo) bersama tur operator dan jaringan agen terverifikasi: **Библио-Глобус, ANEX Tour, TEZ TOUR, Coral Travel, Space Travel**, serta agregator **Level.Travel**.
+     - (i) *Co-creation* 2–3 paket liburan standar (Bali hotel/resor; Bali + Lombok–Gili; Bali + Komodo) bersama tur operator dan jaringan agen terverifikasi: **Библио-Глобус, ANEX Tour, TEZ TOUR, Coral Travel, Space Travel**, serta agregator **Level.Travel**.
      - (ii) Paket dengan kursi blok pada rute transit (Emirates, Turkish Airlines, Etihad, Air Arabia) dan penerbangan langsung Aeroflot, dipasok operator *inbound* Indonesia yang melayani wisatawan berbahasa Rusia.
      - (iii) Manfaatkan perluasan frekuensi Aeroflot Moskwa–Denpasar dan forum industri pariwisata Rusia sebagai titik temu.
      - Catatan: tidak ada data publik volume penjualan tiap penyedia, sehingga daftar adalah daftar terverifikasi, bukan peringkat.
    - **Ide pesan promosi:**
-     - EN: *"Book Your Bali and Lombok Journey — Long-Stay Packages, Direct or Easy Connections."*
-     - RU: *"Забронируйте путешествие на Бали и Ломбок — пакеты для долгого отдыха, прямой рейс или удобная стыковка."*
-     - EN: *"Bali + Lombok Packages — More Islands, One Easy Booking."*
-     - RU: *"Пакеты Бали + Ломбок — больше островов, одно простое бронирование."*
+     - EN: *"Book Your Bali Holiday Package — Resort Stay, Island Tours and Easy Flights."*
+     - RU: *"Забронируйте тур на Бали — отдых в отеле, островные экскурсии и удобные перелёты."*
 3. ***Funnel* AWARENESS / INSPIRASI** (jalur terpisah; untuk audiens baru dan destinasi di luar Bali; tidak ada data BAI untuk Rusia):
-   - **Fokus cerita:** Indonesia sebagai tempat tinggal lama di alam tropis — pantai, pulau, wellness — dalam video pendek.
+   - **Fokus cerita:** Indonesia sebagai destinasi liburan tropis di luar Bali — pantai, pulau, wellness — disajikan sebagai konten faktual berbahasa Rusia asli dan bahasa Inggris yang mudah dirujuk mesin pencari dan platform AI.
    - **Ide pesan promosi:**
-     - EN: *"Indonesia: Warm Islands for a Long, Slow Escape."*
-     - RU: *"Индонезия: тёплые острова для долгого и спокойного отдыха."*
-     - EN: *"Beyond Bali: Indonesia's Islands Are Waiting."*
-     - RU: *"За пределами Бали: острова Индонезии ждут вас."*
+     - EN: *"Indonesia: Islands Beyond Bali for Your Next Holiday."*
+     - RU: *"Индонезия: острова за пределами Бали для вашего следующего отпуска."*
    - **Kanal:** YouTube, Telegram, blogger media sosial (23%), VK/Dzen.
-4. **Catatan ditangguhkan (*PENDING* — di luar kewenangan langsung Kemenpar):**
+
+**Pemisahan sasaran pemasaran (catatan Galih, 25 Des 2026):** arahan Bab III difokuskan pada **wisatawan liburan murni Rusia** (kelompok a), yaitu pembeli paket hotel/resor dan liburan keluarga atau pasangan yang berbelanja harian lebih tinggi dan memakai tur operator atau penerbangan langsung. **Segmen tinggal lama berbelanja harian rendah** (kelompok b), termasuk yang diduga mencari peluang usaha atau berinvestasi, tidak dijadikan sasaran utama promosi wisata; keberadaannya dicatat sebagai konteks pemaknaan data dan pengawasan lintas lembaga. Pemisahan sasaran ini disetujui Galih bersama penetapan tahap *funnel* awal Pertimbangan dan Konversi (25 Des 2026). Butir 1–3 di atas telah diselaraskan dengan penajaman sasaran wisatawan liburan murni pada butir 4–6, sehingga tidak lagi menonjolkan tinggal lama (*long stay*).
+
+**Konten ramah pencarian AI (aturan lintas 15 pasar, Galih, 25 Des 2026):** memperkuat kehadiran destinasi wisata Indonesia di pencarian berbasis AI wajib masuk strategi Bab III semua pasar, termasuk Rusia yang data adopsi AI-nya terbatas. Siapkan **konten yang mudah ditemukan dan dirujuk platform AI (*AI-retrievable content*) dalam bahasa Rusia asli dan bahasa Inggris**: halaman panduan faktual dan terstruktur (pertanyaan-jawaban, itinerary, biaya, akses, musim), data resmi yang konsisten, serta versi bahasa Rusia yang ditulis asli, bukan sekadar terjemahan.
+
+4. ***Funnel* CONSIDERATION / PERTIMBANGAN — penajaman sasaran wisatawan liburan murni (disetujui; sama dengan butir 1):**
+   - **Fokus konten:** panduan liburan Bali dan lanjutan ke Lombok–Gili untuk wisatawan liburan, keluarga, dan pasangan (bahari, wellness, kuliner), termasuk pilihan hotel/resor dan paket, dalam bahasa Rusia asli dan bahasa Inggris yang ramah pencarian AI.
+   - **Ide pesan promosi:**
+     - EN: *"Plan Your Bali Holiday — Beaches, Wellness and Island Escapes, All in One Guide."*
+     - RU: *"Спланируйте отпуск на Бали — пляжи, велнес и островные путешествия в одном гиде."*
+5. ***Funnel* CONVERSION / KONVERSI — penajaman sasaran wisatawan liburan murni (disetujui; sama dengan butir 2):**
+   - **Fokus penawaran:** paket liburan hotel/resor dan paket Bali + Lombok/Gili melalui enam penyedia paket Rusia terverifikasi, dengan penerbangan langsung Aeroflot atau transit.
+   - **Ide pesan promosi:**
+     - EN: *"Book Your Bali Holiday Package — Resort Stay, Island Tours and Easy Flights."*
+     - RU: *"Забронируйте тур на Бали — отдых в отеле, островные экскурсии и удобные перелёты."*
+6. ***Funnel* AWARENESS / INSPIRASI — konten ramah pencarian AI (disetujui; sama dengan butir 3):**
+   - **Fokus cerita:** Indonesia sebagai destinasi liburan tropis di luar Bali, disajikan sebagai konten faktual berbahasa Rusia asli dan bahasa Inggris yang mudah dirujuk mesin pencari dan platform AI.
+   - **Ide pesan promosi:**
+     - EN: *"Indonesia: Islands Beyond Bali for Your Next Holiday."*
+     - RU: *"Индонезия: острова за пределами Бали для вашего следующего отпуска."*
+
+7. **Catatan ditangguhkan (*PENDING* — di luar kewenangan langsung Kemenpar):**
    - Penegakan keimigrasian dan ketertiban: 73 WN Rusia dideportasi dari Bali pada Jan–Okt 2026 (melebihi izin tinggal, pelanggaran peraturan setempat, penyalahgunaan izin tinggal). Dicatat sebagai konteks risiko lintas lembaga (imigrasi dan pemerintah daerah), bukan aksi utama Kemenpar.
    - Keterbatasan pembayaran kartu Rusia di Indonesia (konteks praktis lintas lembaga keuangan).
    - UGC Rusia hanya sekitar 33 ulasan sehingga keluhan fisik/mutu destinasi tidak dapat disimpulkan; jika muncul pada data lanjutan, dicatat sebagai konteks yang ditangguhkan.
+   - Penegakan izin usaha, investasi, dan ketenagakerjaan terkait dugaan aktivitas usaha WN Rusia di Bali (PMA, vila/rumah pribadi yang disewakan, kerja yang tidak sesuai izin tinggal) berada pada kewenangan pemerintah daerah, DPMPTSP, imigrasi, dan aparat penegak hukum. Dicatat sebagai konteks *PENDING* lintas lembaga, bukan aksi pemasaran Kemenpar.
 
 ## Daftar Pustaka
 1. World Bank. WDI SP.POP.TOTL — Rusia, via Teable publik_indikator_pasar_v1. https://api.worldbank.org/v2/country/RUS/indicator/SP.POP.TOTL?format=json
@@ -213,3 +267,21 @@ Basis 2024 (revisi BPS) + penguat 2025–2026. Sumber: Teable "Tourism - Facts a
 48. Kementerian Pariwisata. Catatan folder dok-t508 — daftar Intention Index 15 pasar (tanpa Rusia).
 49. Kementerian Pariwisata. Tourism Snapshot Vol. 1 No. 3 2025.
 50. Российская газета. Власти Индонезии депортировали 73 россиянина, находившихся на Бали, 27 Nov 2026. https://rg.ru/2026/11/27/vlasti-indonezii-deportirovali-73-rossiianina-nahodivshihsia-na-bali.html
+51. BaleBengong. Investasi WNA di Bali: Meningkat, Didominasi Rusia, Usahanya dari Real Estate sampai Rental Motor, 12 Feb 2026 (data DPMPTSP Provinsi Bali). https://balebengong.id/investasi-wna-di-bali-meningkat-didominasi-rusia-usahanya-dari-real-estate-sampai-rental-motor/
+52. detikBali. Investasi Asing di Bali Capai Rp 18,7 Triliun, Australia Penyumbang Tertinggi, 3 Des 2025 (data DPMPTSP Bali). https://www.detik.com/bali/bisnis/d-8240835/investasi-asing-di-bali-capai-rp-18-7-triliun-australia-penyumbang-tertinggi
+53. BALIPOST.com. Triwulan III, Negara Ini Geser Rusia Jadi PMA Terbesar di Bali, 3 Nov 2026 (data DPMPTSP Provinsi Bali). https://www.balipost.com/news/2026/11/03/594282/Triwulan-III,Negara-Ini-Geser...html
+54. detikBali. Asing Dominasi Investasi di Bali, Singapura Terbanyak, 22 Jan 2026 (pemaparan BKPM). https://www.detik.com/bali/bisnis/d-8319724/asing-dominasi-investasi-di-bali-singapura-terbanyak
+55. Kompas.com. Investor Asal Rusia Mendominasi Pembangunan Apartemen di Bali, 7 Jan 2026 (Colliers Indonesia). https://money.kompas.com/read/2026/01/07/212953026/investor-asal-rusia-mendominasi-pembangunan-apartemen-di-bali
+56. merdeka.com. Asal Usul Munculnya Kampung dan Hingga Warung Rusia di Bali, 22 Mar 2023. https://www.merdeka.com/peristiwa/read/7857287/asal-usul-munculnya-kampung-dan-hingga-warung-rusia-di-bali
+57. Kompas.com. Resmi Dibongkar, Eks Kampung Rusia di Ubud Bakal Jadi Pusat Seni, 12 Jul 2025. https://www.kompas.com/jawa-barat/read/2025/07/12/190000388/resmi-dibongkar-eks-kampung-rusia-di-ubud-bakal-jadi-pusat-seni
+58. ANTARA News. ParQ Ubud diakuisisi, pastikan patuhi hukum dan hormati budaya lokal, 2025. https://www.antaranews.com/berita/4913201/parq-ubud-diakuisisi-pastikan-patuhi-hukum-dan-hormati-budaya-lokal
+59. BaleBengong. Pertumbuhan Warga Negara Rusia di Bali Membentuk Enklave, 13 Nov 2026. https://balebengong.id/pertumbuhan-warga-negara-rusia-di-bali-membentuk-enklave/
+60. РИА Новости. Посол в Индонезии назвал число россиян, проживающих на Бали, 14 Feb 2026. https://ria.ru/20260214/bali-2074391674.html ; Известия. https://iz.ru/2043004/2026-02-14/nazvano-chislo-prozhivaiushchikh-na-bali-rossiian
+61. Kompas.com. Koster: Ada Vila dan Rumah Pribadi Disewakan ke Temannya dari Rusia dan Ukraina, Ini Merugikan Kita, 29 Jun 2025. https://denpasar.kompas.com/read/2025/06/29/230411078/koster-ada-vila-dan-rumah-pribadi-disewakan-ke-temannya-dari-rusia-dan
+62. Ведомости. Число сделок по покупке россиянами недвижимости в Индонезии выросло в 1,5 раза, 22 Jan 2024. https://www.vedomosti.ru/realty/articles/2024/01/22/1016068-chislo-sdelok-po-pokupke-rossiyanami-nedvizhimosti-v-indonezii-viroslo
+63. detikBali. 178 WNA Dideportasi dari Bali Sejak Januari, Terbanyak Rusia, 13 Jul 2023. https://news.detik.com/berita/d-6821889/178-wna-dideportasi-dari-bali-sejak-januari-terbanyak-rusia
+64. BALIPOST.com. Banyak WNA di Bali Bermasalah, Ratusan Orang Telah Dideportasi, 14 Nov 2025. https://www.balipost.com/news/2025/11/14/506067/Banyak-WNA-di-Bali-Bermasalah,...html
+65. Kompas.com. 6 WNA di Canggu Bali Ditangkap karena Jadi Pekerja Ilegal, 15 Agu 2024. https://denpasar.kompas.com/read/2024/08/15/195853278/6-wna-di-canggu-bali-ditangkap-karena-jadi-pekerja-ilegal
+66. tirto.id. 225 WNA Jadi Pelaku Tindak Pidana di Bali selama Tahun 2025, 30 Des 2025. https://tirto.id/225-wna-jadi-pelaku-tindak-pidana-di-bali-selama-tahun-2025-hoxV
+67. detikBali. Bali Kecolongan, Bule Rusia Bangun Pabrik di Tahura Denpasar, 19 Sep 2025. https://travel.detik.com/travel-news/d-8119531/bali-kecolongan-bule-rusia-bangun-pabrik-di-tahura-denpasar
+68. Kompas.com. Turis Rusia Paling Lama Tinggal di Indonesia per Juli 2026, 5 Sep 2026 (siaran resmi BPS). https://travel.kompas.com/read/2026/09/05/060600727/turis-rusia-paling-lama-tinggal-di-indonesia-per-juli-2026
