@@ -358,6 +358,13 @@ Tidak ada perubahan dashboard yang tercatat sejak 23 Desember 2026. Aplikasi bar
 
 ---
 
+### 6.4 Pembaruan dashboard yang perlu dimasukkan saat pembaruan aplikasi Teable berikutnya (arahan Galih, 25 Desember 2026)
+
+- Tambahkan tampilan profil utuh **Bagian 0 + 11 informasi kunci per negara** (dengan pemilih 15 negara fokus) pada **menu 2.3 Pasar Wisatawan (Segmentasi)** — termasuk Butir 5 (penerbangan langsung & *seating capacity*), Butir 6 (wisnas Indonesia ke negara asal), posisi kompetitor ASEAN, dan pemisahan tegas Amadeus vs *Intention Index* (SV).
+- Tampilkan **hasil analisis dan *insight* tim peneliti per segmen negara** dengan tetap memisahkan Bab II dan Bab III: **Diagnosis Kunci Bab II** muncul di **menu 2.3 (Pasar Wisatawan / Segmentasi)** bersama profil 11 butir negara terkait, sedangkan **Arahan Strategis & Taktis Bab III** (termasuk penekanan khusus Galih per negara) muncul di **menu 3.1.A (Fokus Pasar Wisman)** dan **menu 3.3 (Strategi & Kanal)** dengan tautan silang dari menu 2.3. Rincian lengkap ada di `docs/progres_dashboard.md` bagian 6.
+
+---
+
 ## 7. Prompt Awal Siap Tempel
 
 ```text

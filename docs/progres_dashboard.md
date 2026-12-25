@@ -96,3 +96,15 @@ Tidak ditemukan catatan progres dashboard yang lebih baru dari 23 Desember 2026.
 - Pengisian tabel klasifikasi dan pencocokan yang masih kosong (`pencocokan_provinsi_destinasi_v1`, `klasifikasi_popularitas_dtw_v1`, `kanal_promosi_distribusi_v1`) oleh tim.
 - Data internal Kemenpar yang belum tersedia (lihat `BRIEF.md` bagian 6.3).
 - Perubahan aplikasi lama, pemulihan atau pengosongan Trash Teable, dan penerbitan ulang aplikasi tidak dilakukan tanpa perintah eksplisit Galih.
+
+## 6. Rencana pembaruan tampilan halaman segmen pasar (arahan Galih, 25 Desember 2026)
+
+Aplikasi Teable `Strategi Pemasaran Pariwisata Indonesia` (v2) diterbitkan pada 23 Desember 2026 sebelum templat baku 11 informasi kunci ditetapkan pada 24 Desember 2026. Saat aplikasi diperbarui berikutnya (oleh Chief atau platform penerus), tambahkan kebutuhan berikut:
+
+1. **Tampilan utuh 11 informasi kunci per negara di menu 2.3 (Pasar Wisatawan / Segmentasi)** dengan pemilih (*dropdown*) 15 negara fokus, menyatukan:
+   - Bagian 0 (Karakteristik negara asal) & Butir 4 (rasio *outbound* ke Indonesia) yang sebelumnya masih terpisah di menu 3.1.A;
+   - Butir 1 (Minat PES), Butir 2 (Gaya hidup, nilai, motivasi), Butir 3 (Demografi), Butir 7 (Perilaku pencarian informasi termasuk Semrush & Google Trends), Butir 8 (UGC/Tripadvisor), Butir 9–10 (Destinasi & DTW favorit serta usulan kecocokan);
+   - Butir yang belum tampil di v2: **Butir 5** (penerbangan langsung, *seating capacity*, *load factor*, dan rasio wisman dibanding penumpang), **Butir 6** (jumlah wisnas Indonesia ke negara tersebut), serta **Butir 11 lanjutan** (posisi Indonesia vs kompetitor ASEAN, serta pemisahan tegas *benchmark* penerbangan Amadeus vs *Intention Index* SV).
+2. **Penempatan hasil analisis dan *insight* tim peneliti per segmen negara** (tetap menjaga pemisahan Bab II dan Bab III):
+   - **Diagnosis Kunci & *Insight* Situasi (Bab II)** tampil langsung pada halaman **menu 2.3 (Pasar Wisatawan / Segmentasi)** di bawah/samping profil 11 butir negara yang dipilih, dan dapat disunting melalui Panel Sunting Tim Peneliti (`/ruang-kerja`).
+   - **Arahan Strategis & Taktis (Bab III)** (termasuk penekanan khusus Galih per negara, seperti *last-minute deals* Singapura, selancar & kemitraan maskapai Australia, *dual destination* Tiongkok, *bleisure* India, serta standar kebersihan & *Joshi Tabi* Jepang) tampil pada halaman **menu 3.1.A (Fokus Pasar Wisman)** dan **menu 3.3 (Strategi & Kanal)**, dengan tautan silang cepat dari halaman 2.3 ke rekomendasi Bab III negara yang sama.
