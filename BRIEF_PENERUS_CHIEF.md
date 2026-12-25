@@ -259,6 +259,8 @@ Tanpa izin atau perintah **eksplisit** dari Galih, jangan:
 - membuat repositori remote atau mengunggah ke layanan Git sebelum Galih menentukan tujuan;
 - menyimpan token, kunci API, kata sandi, atau kredensial di repositori atau catatan.
 
+- **Data tambahan pelengkap wajib dicatat ke Teable (arahan Galih, 25 Desember 2026):** setiap data tambahan yang dicari sebagai pelengkap informasi/analisis (misalnya riset publik pembanding seperti JTB 2026 atau PATA) **wajib dicatat ke Teable TFF** lengkap dengan `sumber_resmi` dan `tautan_sumber`; **boleh membuat tabel baru** di Teable jika belum ada tabel yang cocok (tanpa mengubah atau menimpa tabel data terverifikasi yang sudah ada).
+
 ### 4.8 Templat baku 11 butir *Pertanyaan Inti Segmen Pasar*
 
 Setiap negara disajikan dengan bagian **0. Karakteristik [Negara] sebagai Negara Asal Wisatawan** (penduduk, PDB/pendapatan per kapita dan kurs, belanja perjalanan luar negeri, total perjalanan *outbound*, posisi Indonesia di kawasan ASEAN, visa ke Indonesia, kategori pasar dan pola libur), lalu 11 butir:
