@@ -4,6 +4,7 @@
 **Dasar:** *Pedoman Penyusunan Strategi Pemasaran Pariwisata* (Kementerian Pariwisata, Desember 2025); Draf Bab 3 v3 dan Laporan Kegiatan Penyelarasan Dokumen Strategi Pemasaran Pariwisata 2025–2027 (draf versi 1 tim kita, 7 dan 15 Desember 2026); matriks konektivitas penerbangan domestik wisnus; perbandingan dan justifikasi funnel 15 negara; keputusan final Galih 26 Desember 2026.
 **Keputusan final funnel 15 negara (Galih, 26 Desember 2026):** Konversi & Advokasi — Malaysia, Singapura (fokus utama), Australia, India; Pertimbangan & Konversi — Jepang, Arab Saudi, Uni Emirat Arab; Inspirasi & Pertimbangan — Tiongkok, Korea Selatan, Inggris, Belanda, Amerika Serikat, Rusia (wisatawan liburan murni, bukan wirausaha atau tinggal jangka panjang), Jerman dan Prancis (wisatawan non-petualang); jalur terpisah segmen petualang Jerman dan Prancis — Pertimbangan & Konversi.
 **Keputusan funnel wisnus dan aturan transit (Galih, 26 Desember 2026):** 5 Pasar Utama Jawa — Jalur A Pertimbangan & Konversi, Jalur B Inspirasi & Pertimbangan dengan Konversi terarah pada destinasi 0 transit; 10 Pasar Potensial penopang — Pertimbangan & Konversi, dengan Advokasi pada DI Yogyakarta dan Bali; 23 Pasar Potensial berkembang — Inspirasi & Pertimbangan, dengan catatan jalur Konversi pada kantong berdaya beli sangat tinggi. Pemasaran destinasi dibatasi maksimal 1 kali transit, dan rute 1 transit dipromosikan secara terpadu antara destinasi transit dan destinasi akhir.
+**Pengetatan kanal ATL (Galih, 26 Desember 2026):** efektivitas ATL konvensional cenderung semakin menurun; iklan televisi sebaiknya dihindari dan jangkauan berbayar dialihkan ke iklan digital berbayar yang menargetkan audiens spesifik; media luar ruang hanya digunakan sangat selektif bila kesesuaian antara segmen pasar yang memiliki minat khusus dan daya tarik destinasi sangat kuat (AN-B3-33, AN-B3-35, AN-B3-36).
 **Catatan penyebutan.** Draf Bab 3 v3 (7 Desember 2026) dan Laporan Kegiatan Penyelarasan (15 Desember 2026) adalah draf versi 1 yang disusun oleh tim kita sendiri. Naskah ini adalah pemutakhiran versi 2-nya.
 
 ---
@@ -447,12 +448,16 @@ Bagian ini dipisahkan agar mudah ditinjau dan ditambah lagi oleh Galih.
 2. Mengikuti keputusan final funnel 26 Desember 2026, pasar dengan tahap Inspirasi & Pertimbangan adalah Tiongkok, Korea Selatan, Inggris, Belanda, Amerika Serikat, Rusia, serta Jerman dan Prancis untuk wisatawan non-petualang. ATL sebagai pendukung jangkauan luas paling relevan bagi kelompok ini.
 3. Materi ATL untuk wisman memakai bahasa Inggris, atau bahasa Inggris dan bahasa asli negara sasaran.
 4. Catatan pembanding: laporan 15 Desember 2026 menambahkan Rusia pada daftar pasar *awareness* lemah yang mendapat ATL pendukung, sejalan dengan keputusan final Rusia pada Inspirasi & Pertimbangan.
+5. **Pengetatan ATL (arahan Galih, 26 Desember 2026).** Efektivitas ATL konvensional, yaitu televisi, media cetak, dan media luar ruang, cenderung semakin menurun. Karena itu, penggunaan ATL konvensional harus sangat hati-hati, dan perannya sebagai pendukung jangkauan luas pada butir 1 dan 2 dibatasi oleh arahan pada butir 6 dan 7.⁷
+6. **Iklan televisi sebaiknya dihindari.** Apabila dibutuhkan jangkauan berbayar, jangkauan tersebut dialihkan ke iklan digital berbayar yang menargetkan audiens spesifik (*targeted paid digital advertising*) di YouTube, Instagram, atau media sosial lain yang relevan dengan pasar sasaran.⁷
+7. **Media luar ruang (*out-of-home*/OOH) digunakan sangat selektif dengan syarat ketat.** OOH hanya dipakai bila ada kesesuaian yang sangat kuat antara segmen pasar yang memiliki minat khusus dan daya tarik destinasi Indonesia. Materi iklannya wajib dirancang spesifik mengikuti pasangan segmen dan daya tarik tersebut, bukan sebagai iklan massal umum, dan tetap dihubungkan ke kanal digital melalui kode QR atau *landing page* agar dampaknya dapat diukur.⁷
+8. **Media cetak** juga digunakan sangat hati-hati karena efektivitas ATL konvensional cenderung menurun, dan setiap penempatannya perlu dinilai berdasarkan kesesuaian dengan pasar sasaran serta keterukurannya.⁷
 
 ### implikasi_atau_rekomendasi
 
-1. ATL dipakai terutama untuk tahap Inspirasi/Awareness dan sebagai pendukung jangkauan luas.
-2. Setiap penempatan ATL sebaiknya dihubungkan dengan kanal digital melalui kode QR atau tautan agar dampaknya dapat diukur.
-3. Penggunaan media luar ruang dievaluasi berdasarkan keterukuran aksi audiens sebelum diperluas.
+1. ATL konvensional (televisi, media cetak, dan media luar ruang) digunakan sangat hati-hati karena efektivitasnya cenderung semakin menurun, sesuai arahan Galih (26 Desember 2026).
+2. Iklan televisi sebaiknya dihindari. Apabila dibutuhkan jangkauan berbayar, jangkauan tersebut dialihkan ke iklan digital berbayar yang menargetkan audiens spesifik di YouTube, Instagram, atau media sosial lain yang relevan dengan pasar sasaran.
+3. Media luar ruang hanya digunakan sangat selektif, yaitu bila kesesuaian antara segmen pasar yang memiliki minat khusus dan daya tarik destinasi Indonesia sangat kuat. Materi iklannya dirancang spesifik untuk pasangan segmen dan daya tarik tersebut, bukan sebagai iklan massal umum, dan tetap dihubungkan ke kanal digital melalui kode QR atau *landing page* agar dampaknya dapat diukur.
 4. Materi ATL untuk wisman memakai bahasa Inggris, atau bahasa Inggris dan bahasa asli negara sasaran.
 
 **Sumber:**
@@ -462,6 +467,7 @@ Bagian ini dipisahkan agar mudah ditinjau dan ditambah lagi oleh Galih.
 4. Galih. Catatan rekomendasi Bab III. Butir 13 dan 16.
 5. Tim Penyusun. Draf Bab 3 Formulasi Strategi Pemasaran Pariwisata v3 (draf versi 1). 2026. Subbab 3.3.3.2.
 6. Tim Penyusun. Laporan Kegiatan Penyelarasan Dokumen Strategi Pemasaran Pariwisata 2025–2027 (draf versi 1). 15 Desember 2026. Subbab 3.3.3. https://drive.google.com/file/d/1xsGq0BARm-2uSp1_r1wtTgE3MQiOCyS7/view
+7. Galih. Arahan pengetatan kanal Above the Line (ATL). 26 Desember 2026.
 
 ---
 
@@ -542,18 +548,26 @@ Bagian ini dipisahkan agar mudah ditinjau dan ditambah lagi oleh Galih.
 
 Contoh penerapan TTL versi 2 mengikuti keputusan final funnel 26 Desember 2026: untuk Jerman dan Prancis, TTL segmen petualang menghubungkan konten petualangan dengan *landing page* paket operator spesialis; untuk Rusia, TTL menghubungkan konten pengenalan destinasi dengan panduan liburan berbahasa Rusia dan Inggris. Konten TTL untuk wisman ditulis dalam bahasa Inggris, atau bahasa Inggris dan bahasa asli negara sasaran.
 
+**Pengetatan unsur jangkauan luas (arahan Galih, 26 Desember 2026).** Efektivitas ATL konvensional cenderung semakin menurun, dan iklan televisi sebaiknya dihindari. Karena itu, unsur jangkauan luas pada TTL versi 2 diprioritaskan melalui iklan digital berbayar yang menargetkan audiens spesifik di YouTube, Instagram, atau media sosial lain yang relevan, dengan tautan ke *landing page* atau titik pemesanan. Media luar ruang berkode QR hanya digunakan secara selektif, yaitu bila segmen pasar yang memiliki minat khusus dan daya tarik destinasinya memiliki kecocokan yang sangat kuat, dengan materi iklan yang dirancang spesifik untuk pasangan segmen dan daya tarik tersebut.⁵ Contoh draf versi 1 pada bagian A yang memakai iklan luar ruang tetap menjadi panduan pembanding, sedangkan pelaksanaannya mengikuti pengetatan ini.
+
+**Penerapan TTL untuk wisnus.** Kampanye bersama maskapai dan OTA untuk wisnus diarahkan pada tiga bentuk paket: paket penerbangan langsung (0 transit) bagi segmen berdaya beli tinggi dari 5 Pasar Utama Jawa ke luar Jawa; paket promosi terpadu destinasi transit dan destinasi akhir bagi destinasi dengan maksimal 1 kali transit, misalnya Bali dan Labuan Bajo, Makassar dan Raja Ampat, atau Medan dan Pulau Weh; serta paket menginap jarak dekat di koridor Jawa–Bali. Destinasi dengan 2 kali transit atau lebih tidak diprioritaskan dari pasar asal tersebut, sesuai aturan batas maksimal 1 kali transit pada AN-B3-31 dan penetapan funnel wisnus pada AN-B3-32.⁶
+
 ### implikasi_atau_rekomendasi
 
 1. TTL menjadi bentuk utama penghubung antara jangkauan luas dan titik pemesanan.
 2. Konten yang ramah pencarian AI diperlakukan sebagai bagian TTL digital dan disiapkan untuk seluruh 15 pasar.
 3. Keberhasilan TTL diukur dari aksi audiens: pemindaian, klik, kunjungan *landing page*, dan pemesanan.
 4. Konten TTL untuk wisman ditulis dalam bahasa Inggris, atau bahasa Inggris dan bahasa asli negara sasaran.
+5. Unsur jangkauan luas pada TTL diprioritaskan melalui iklan digital berbayar yang menargetkan audiens spesifik, bukan televisi. Media luar ruang berkode QR hanya digunakan secara selektif bila segmen pasar yang memiliki minat khusus dan daya tarik destinasinya memiliki kecocokan yang sangat kuat.
+6. Untuk wisnus, kampanye bersama maskapai dan OTA diarahkan pada paket penerbangan langsung (0 transit), paket promosi terpadu destinasi transit dan destinasi akhir (maksimal 1 kali transit), serta paket menginap jarak dekat di koridor Jawa–Bali.
 
 **Sumber:**
 1. Kementerian Pariwisata. Pedoman Penyusunan Strategi Pemasaran Pariwisata. Jakarta: Kementerian Pariwisata; 2025. hlm. 59.
 2. Galih. Catatan rekomendasi Bab III — aturan tetap lintas 15 pasar. 25 Desember 2026.
 3. Tim Penyusun. Draf Bab 3 Formulasi Strategi Pemasaran Pariwisata v3 (draf versi 1). 2026. Subbab 3.3.3.3, Tabel 3.22.
 4. Tim Penyusun. Laporan Kegiatan Penyelarasan Dokumen Strategi Pemasaran Pariwisata 2025–2027 (draf versi 1). 15 Desember 2026. Subbab 3.3.3. https://drive.google.com/file/d/1xsGq0BARm-2uSp1_r1wtTgE3MQiOCyS7/view
+5. Galih. Arahan pengetatan kanal Above the Line (ATL). 26 Desember 2026.
+6. Teable `analisis_tim_peneliti_v1`, AN-B3-31 (Tabel AN-B3-31c) dan AN-B3-32. Aturan batas maksimal 1 kali transit dan penetapan tahap funnel wisnus: keputusan Galih, 26 Desember 2026.
 
 ---
 
@@ -601,7 +615,16 @@ Bagian ini dipisahkan agar mudah ditinjau dan ditambah lagi oleh Galih.
 4. **Rusia.** Fokus kanal Rusia berada pada Inspirasi dan Pertimbangan untuk wisatawan liburan murni; penjualan paket hotel/resor menjadi pendukung.
 5. **Catatan pembanding laporan 15 Desember 2026.** Acuan fokus kanal laporan tersebut sama dengan draf versi 1, tetapi daftar negaranya mengikuti bauran funnel versi 1 yang berbeda dari keputusan final pada Singapura, Jepang, Amerika Serikat, Prancis, Jerman, Arab Saudi, dan Uni Emirat Arab. Perbedaan ini tidak mengubah keputusan final.⁵
 
-**Wisnus.** Untuk wisnus, fokus kanal mengikuti catatan Galih: media sosial dan kreator lokal untuk inspirasi, OTA untuk paket menginap, kerja sama kereta api dan maskapai, serta promosi bersama pemerintah daerah dan pengelola destinasi.² Iklan televisi untuk wisnus perlu diuji biayanya lebih dulu karena data kebiasaan menonton dan biaya belum ada.³
+**Wisnus.** Untuk wisnus, fokus kanal mengikuti catatan Galih: media sosial dan kreator lokal untuk inspirasi, OTA untuk paket menginap, kerja sama kereta api dan maskapai, serta promosi bersama pemerintah daerah dan pengelola destinasi.² Sesuai arahan Galih (26 Desember 2026), iklan televisi untuk wisnus dihindari karena efektivitas ATL konvensional cenderung semakin menurun. Bila dibutuhkan jangkauan berbayar, digunakan iklan digital berbayar yang menargetkan audiens spesifik di YouTube, Instagram, dan media sosial yang relevan. Media luar ruang hanya digunakan secara selektif bila kesesuaian antara segmen pasar yang memiliki minat khusus dan daya tarik destinasinya sangat kuat.⁶ Catatan sebelumnya yang menganjurkan pengujian biaya iklan televisi untuk wisnus digantikan oleh arahan ini.³
+
+Fokus kanal wisnus per kelompok provinsi mengikuti penetapan tahap funnel wisnus yang telah disetujui Galih (26 Desember 2026) pada AN-B3-32, dengan aturan batas maksimal 1 kali transit pada AN-B3-31:⁷
+
+| Kelompok pasar provinsi wisnus | Tahap funnel yang ditetapkan | Fokus kanal wisnus |
+|---|---|---|
+| 5 Pasar Utama Jawa — Jalur A: jangkauan jarak dekat (koridor Jawa–Bali), daya beli mayoritas | Pertimbangan & Konversi | Panduan rute dan harga, paket menginap 2–3 malam di OTA, paket kereta, serta iklan digital berbayar bertarget untuk promosi di luar musim puncak. |
+| 5 Pasar Utama Jawa — Jalur B: segmen berdaya beli tinggi ke luar Jawa | Inspirasi & Pertimbangan, dengan Konversi terarah pada destinasi 0 transit | Konten inspirasi dan kejelasan akses serta harga di media sosial dan iklan digital berbayar bertarget; kampanye bersama maskapai dan OTA untuk paket penerbangan langsung (0 transit); promosi terpadu destinasi transit dan destinasi akhir untuk destinasi dengan maksimal 1 kali transit. Destinasi dengan 2 kali transit atau lebih tidak diprioritaskan dari pasar asal tersebut. |
+| 10 Pasar Potensial penopang (peringkat 6–15) | Pertimbangan & Konversi, dengan Advokasi khusus pada DI Yogyakarta dan Bali | Kerja sama maskapai regional melalui hub Medan, Makassar, dan Bali, kerja sama OTA, serta promosi *event* daerah dan promosi bersama pemerintah daerah. Pada DI Yogyakarta dan Bali, Advokasi dijalankan melalui konten kreator lokal, ulasan wisatawan, dan penyebaran digital untuk menjaga frekuensi kunjungan ulang. |
+| 23 Pasar Potensial berkembang (provinsi luar Jawa lainnya) | Inspirasi & Pertimbangan, dengan catatan jalur Konversi pada kantong berdaya beli sangat tinggi | Konten pengenalan daya tarik di wilayah sendiri dan antarpulau serta informasi kejelasan akses laut dan udara melalui media sosial, kreator lokal, dan iklan digital berbayar bertarget. Kantong berdaya beli sangat tinggi (Kalimantan Timur, Kalimantan Utara, Kepulauan Riau, dan Papua Barat) digarap dengan paket maskapai atau OTA ke hub terdekat. |
 
 ### implikasi_atau_rekomendasi
 
@@ -609,7 +632,8 @@ Bagian ini dipisahkan agar mudah ditinjau dan ditambah lagi oleh Galih.
 2. Tahap Inspirasi dan Pertimbangan bertumpu pada kanal digital, konten tematik, dan konten ramah pencarian AI (SEO dan GEO) di seluruh 15 pasar.
 3. Tahap Konversi menggabungkan kanal digital dan mitra penjualan; tahap Advokasi menggabungkan famtrip, media trip, dan penyebaran konten.
 4. Pesan pada setiap kanal untuk wisman ditulis dalam bahasa Inggris, atau bahasa Inggris dan bahasa asli negara sasaran.
-5. Untuk wisnus, kanal digital, OTA, kereta api, maskapai, dan promosi bersama pemerintah daerah menjadi fokus, dengan pengujian biaya untuk media massa.
+5. Untuk wisnus, kanal digital, OTA, kereta api, maskapai, dan promosi bersama pemerintah daerah menjadi fokus. Iklan televisi dihindari dan diganti iklan digital berbayar yang menargetkan audiens spesifik di YouTube, Instagram, dan media sosial yang relevan; media luar ruang hanya digunakan secara selektif bila kesesuaian antara segmen dan daya tarik sangat kuat.
+6. Fokus kanal wisnus mengikuti penetapan funnel wisnus pada AN-B3-32: Jalur A 5 Pasar Utama melalui OTA, kereta, dan paket menginap jarak dekat; Jalur B melalui paket penerbangan langsung (0 transit) dan promosi terpadu destinasi transit dan destinasi akhir (maksimal 1 kali transit); 10 Pasar Potensial penopang melalui maskapai regional, OTA, dan *event* daerah, dengan Advokasi khusus pada DI Yogyakarta dan Bali; serta 23 Pasar Potensial berkembang melalui pengenalan daya tarik dan kejelasan akses laut dan udara, dengan paket maskapai atau OTA bagi kantong berdaya beli sangat tinggi.
 
 **Sumber:**
 1. Kementerian Pariwisata. Pedoman Penyusunan Strategi Pemasaran Pariwisata. Jakarta: Kementerian Pariwisata; 2025. hlm. 60.
@@ -617,6 +641,8 @@ Bagian ini dipisahkan agar mudah ditinjau dan ditambah lagi oleh Galih.
 3. Teable `usulan_strategi_nusantara_v1`, baris Jawa Barat.
 4. Tim Penyusun. Draf Bab 3 Formulasi Strategi Pemasaran Pariwisata v3 (draf versi 1). 7 Desember 2026. Subbab 3.3.3.2, Tabel 3.19. https://drive.google.com/file/d/1zPgaxzVZlb3Cz8PZAMFQkr4BWYA1AUMY/view
 5. Tim Penyusun. Laporan Kegiatan Penyelarasan Dokumen Strategi Pemasaran Pariwisata 2025–2027 (draf versi 1). 15 Desember 2026. Subbab 3.3.3.2, Tabel 3.18. https://drive.google.com/file/d/1xsGq0BARm-2uSp1_r1wtTgE3MQiOCyS7/view
+6. Galih. Arahan pengetatan kanal Above the Line (ATL). 26 Desember 2026.
+7. Teable `analisis_tim_peneliti_v1`, AN-B3-31 (Tabel AN-B3-31c) dan AN-B3-32 (Tabel AN-B3-32c). Penetapan tahap funnel wisnus dan aturan batas maksimal 1 kali transit: keputusan Galih, 26 Desember 2026.
 
 ---
 
@@ -635,7 +661,7 @@ Bagian ini dipisahkan agar mudah ditinjau dan ditambah lagi oleh Galih.
 | *Indirect* | Luring/B2B | Agen perjalanan dan operator tur | Jepang: H.I.S. dan JTB. Rusia: enam penyedia paket (Библио-Глобус, ANEX Tour, TEZ TOUR, Coral Travel, Level.Travel, Space Travel). Jerman: TUI, DERTOUR, Tischler Reisen, FIT Reisen. Belanda: TUI NL, Corendon, Sawadee, ANWB. Prancis: operator spesialis. Inggris: operator *long-haul* UK, Viator, Airbnb.² |
 | *Indirect* | B2B | Rantai paket wisata Timur Tengah | Arab Saudi: Almosafer; agen spesialis (Khobra Travel, Otlaat, Sky Global, Koon, Desert Rose, Al Anwan); panel operator *inbound*. UEA: Emirates Holidays, dnata Travel, Rayna Tours, Holiday Factory Premium, Travelwings UAE, Musafir.com.² |
 | *Indirect* | Maskapai | *Joint promotion* dan penjualan tiket | Australia: situs maskapai (83%). Singapura: Singapore Airlines Group (SQ/Scoot) dan operator feri. Jepang: Garuda, ANA, JAL. Arab Saudi: MoU Saudia–Garuda Indonesia. UEA: Emirates dan Etihad. Rusia: Aeroflot. Korea Selatan: maskapai rute langsung termasuk Incheon–Manado. AS: maskapai *hub* Singapura dan Jepang.² |
-| *Indirect* | Wisnus | OTA populer wisnus, kereta api, maskapai domestik | Paket menginap desa wisata di OTA; paket kereta; kerja sama maskapai untuk arus dari Jawa ke luar daerah.⁴ |
+| *Indirect* | Wisnus | OTA populer wisnus, kereta api, maskapai domestik | Paket menginap jarak dekat, termasuk desa wisata, di OTA dan paket kereta di koridor Jawa–Bali. Bagi segmen berdaya beli tinggi dari Jawa ke luar Jawa, kerja sama maskapai domestik dan OTA untuk paket penerbangan langsung (0 transit) serta paket terpadu destinasi transit dan destinasi akhir (maksimal 1 kali transit). Destinasi dengan 2 kali transit atau lebih tidak diprioritaskan dari pasar asal tersebut.⁴ ⁶ |
 | *Direct* | Destinasi/pemerintah | BPO Borobudur, BPO Labuan Bajo Flores, BPO Danau Toba | Tiket kawasan dan paket resmi yang terhubung dengan website promosi.¹ ³ |
 | *Direct* | Pemerintah | Website resmi dan media sosial resmi Kementerian | *Landing page* kampanye TTL yang meneruskan ke mitra pemesanan.¹ |
 
@@ -645,11 +671,13 @@ Bagian ini dipisahkan agar mudah ditinjau dan ditambah lagi oleh Galih.
 
 **Rusia.** Sesuai keputusan final funnel 26 Desember 2026, Rusia berada pada Inspirasi & Pertimbangan untuk wisatawan liburan murni. Enam penyedia paket Rusia tetap dicatat sebagai kanal distribusi pendukung bagi wisatawan liburan murni pembeli paket hotel/resor, bukan bagi segmen wirausaha atau tinggal jangka panjang.
 
+**Wisnus dan aturan transit (keputusan Galih, 26 Desember 2026).** Distribusi wisnus mengikuti penetapan tahap funnel wisnus pada AN-B3-32. Untuk Jalur A 5 Pasar Utama, kanal utamanya adalah OTA dan kereta api untuk paket menginap jarak dekat di koridor Jawa–Bali. Untuk Jalur B, yaitu segmen berdaya beli tinggi dari Jawa ke luar Jawa, maskapai domestik dan OTA menyediakan paket penerbangan langsung (0 transit) serta paket terpadu destinasi transit dan destinasi akhir bagi destinasi dengan maksimal 1 kali transit. Untuk 10 Pasar Potensial penopang, distribusi bertumpu pada maskapai regional melalui hub Medan, Makassar, dan Bali serta OTA, sedangkan untuk 23 Pasar Potensial berkembang, paket maskapai atau OTA ke hub terdekat diarahkan pada kantong berdaya beli sangat tinggi.⁶
+
 ### implikasi_atau_rekomendasi
 
 1. Kanal *indirect* (OTA, platform mitra, TA/TO, dan maskapai) menjadi tulang punggung transaksi, dengan mitra yang disesuaikan per negara.
 2. Kanal *direct* melalui BPO dan website resmi dikembangkan sebagai titik transaksi dan sumber data konversi.
-3. *Joint promotion* berbasis penjualan aktual diperluas ke lebih banyak mitra, termasuk maskapai dan OTA wisnus.
+3. *Joint promotion* berbasis penjualan aktual diperluas ke lebih banyak mitra, termasuk maskapai domestik dan OTA wisnus. Untuk wisnus, kerja sama ini mencakup paket menginap jarak dekat dan paket kereta di koridor Jawa–Bali, serta paket penerbangan langsung (0 transit) dan paket terpadu destinasi transit dan destinasi akhir (maksimal 1 kali transit) bagi segmen berdaya beli tinggi dari Jawa ke luar Jawa.
 4. Setiap kanal promosi BTL dan TTL diarahkan berujung pada titik pemesanan yang dapat diukur.
 5. Data transaksi per negara dari mitra dan BPO perlu dihimpun agar keberhasilan strategi dapat diukur sampai tingkat destinasi.
 
@@ -659,6 +687,7 @@ Bagian ini dipisahkan agar mudah ditinjau dan ditambah lagi oleh Galih.
 3. Tim Penyusun. Draf Bab 3 Formulasi Strategi Pemasaran Pariwisata v3 (draf versi 1). 2026. Subbab 3.3.4.
 4. Galih. Catatan rekomendasi Bab III. Butir 14. Teable `usulan_strategi_nusantara_v1`.
 5. Galih. Catatan rekomendasi Bab III. Butir 11.
+6. Teable `analisis_tim_peneliti_v1`, AN-B3-31 (Tabel AN-B3-31c) dan AN-B3-32 (Tabel AN-B3-32c). Penetapan tahap funnel wisnus dan aturan batas maksimal 1 kali transit: keputusan Galih, 26 Desember 2026.
 
 ---
 
