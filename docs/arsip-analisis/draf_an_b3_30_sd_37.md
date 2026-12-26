@@ -5,6 +5,7 @@
 **Keputusan final funnel 15 negara (Galih, 26 Desember 2026):** Konversi & Advokasi — Malaysia, Singapura (fokus utama), Australia, India; Pertimbangan & Konversi — Jepang, Arab Saudi, Uni Emirat Arab; Inspirasi & Pertimbangan — Tiongkok, Korea Selatan, Inggris, Belanda, Amerika Serikat, Rusia (wisatawan liburan murni, bukan wirausaha atau tinggal jangka panjang), Jerman dan Prancis (wisatawan non-petualang); jalur terpisah segmen petualang Jerman dan Prancis — Pertimbangan & Konversi.
 **Keputusan funnel wisnus dan aturan transit (Galih, 26 Desember 2026):** 5 Pasar Utama Jawa — Jalur A Pertimbangan & Konversi, Jalur B Inspirasi & Pertimbangan dengan Konversi terarah pada destinasi 0 transit; 10 Pasar Potensial penopang — Pertimbangan & Konversi, dengan Advokasi pada DI Yogyakarta dan Bali; 23 Pasar Potensial berkembang — Inspirasi & Pertimbangan, dengan catatan jalur Konversi pada kantong berdaya beli sangat tinggi. Pemasaran destinasi dibatasi maksimal 1 kali transit, dan rute 1 transit dipromosikan secara terpadu antara destinasi transit dan destinasi akhir.
 **Pengetatan kanal ATL (Galih, 26 Desember 2026):** efektivitas ATL konvensional cenderung semakin menurun; iklan televisi sebaiknya dihindari dan jangkauan berbayar dialihkan ke iklan digital berbayar yang menargetkan audiens spesifik; media luar ruang hanya digunakan sangat selektif bila kesesuaian antara segmen pasar yang memiliki minat khusus dan daya tarik destinasi sangat kuat (AN-B3-33, AN-B3-35, AN-B3-36).
+**Penegasan ATL dan ketentuan pameran/bursa BTL (Galih, 26 Desember 2026):** iklan televisi dihindari dan diganti dengan video promosi berbayar yang sangat tertarget di YouTube, media sosial, atau platform digital lain yang relevan, diarahkan langsung kepada segmen pasar sesuai minat spesifiknya terhadap Indonesia (AN-B3-33); pameran/bursa dan misi penjualan dijalankan melalui kerja sama yang melekat dengan *tour operator* lokal Indonesia yang terpercaya, diukur berdasarkan pembelian riil pada 3, 6, 9, dan 12 bulan setelah kegiatan dengan evaluasi pertumbuhan hingga 5 tahun bila efektif, dan wajib menampilkan serta menawarkan paket wisata yang mencakup 13 destinasi prioritas Kementerian Pariwisata di samping paket reguler *tour operator* (AN-B3-34).
 **Catatan penyebutan.** Draf Bab 3 v3 (7 Desember 2026) dan Laporan Kegiatan Penyelarasan (15 Desember 2026) adalah draf versi 1 yang disusun oleh tim kita sendiri. Naskah ini adalah pemutakhiran versi 2-nya.
 
 ---
@@ -449,14 +450,14 @@ Bagian ini dipisahkan agar mudah ditinjau dan ditambah lagi oleh Galih.
 3. Materi ATL untuk wisman memakai bahasa Inggris, atau bahasa Inggris dan bahasa asli negara sasaran.
 4. Catatan pembanding: laporan 15 Desember 2026 menambahkan Rusia pada daftar pasar *awareness* lemah yang mendapat ATL pendukung, sejalan dengan keputusan final Rusia pada Inspirasi & Pertimbangan.
 5. **Pengetatan ATL (arahan Galih, 26 Desember 2026).** Efektivitas ATL konvensional, yaitu televisi, media cetak, dan media luar ruang, cenderung semakin menurun. Karena itu, penggunaan ATL konvensional harus sangat hati-hati, dan perannya sebagai pendukung jangkauan luas pada butir 1 dan 2 dibatasi oleh arahan pada butir 6 dan 7.⁷
-6. **Iklan televisi sebaiknya dihindari.** Apabila dibutuhkan jangkauan berbayar, jangkauan tersebut dialihkan ke iklan digital berbayar yang menargetkan audiens spesifik (*targeted paid digital advertising*) di YouTube, Instagram, atau media sosial lain yang relevan dengan pasar sasaran.⁷
+6. **Iklan televisi dihindari dan diganti dengan video promosi berbayar yang sangat tertarget.** Iklan televisi dihindari. Apabila dibutuhkan jangkauan berbayar, iklan televisi diganti dengan video promosi berbayar yang sangat tertarget (*targeted paid promotional video*) di YouTube, media sosial (termasuk Instagram), atau platform digital lain yang relevan dan memungkinkan calon wisatawan melihatnya secara langsung. Video tersebut diarahkan langsung kepada segmen pasar sesuai minat spesifiknya terhadap Indonesia.⁷ ⁸
 7. **Media luar ruang (*out-of-home*/OOH) digunakan sangat selektif dengan syarat ketat.** OOH hanya dipakai bila ada kesesuaian yang sangat kuat antara segmen pasar yang memiliki minat khusus dan daya tarik destinasi Indonesia. Materi iklannya wajib dirancang spesifik mengikuti pasangan segmen dan daya tarik tersebut, bukan sebagai iklan massal umum, dan tetap dihubungkan ke kanal digital melalui kode QR atau *landing page* agar dampaknya dapat diukur.⁷
 8. **Media cetak** juga digunakan sangat hati-hati karena efektivitas ATL konvensional cenderung menurun, dan setiap penempatannya perlu dinilai berdasarkan kesesuaian dengan pasar sasaran serta keterukurannya.⁷
 
 ### implikasi_atau_rekomendasi
 
 1. ATL konvensional (televisi, media cetak, dan media luar ruang) digunakan sangat hati-hati karena efektivitasnya cenderung semakin menurun, sesuai arahan Galih (26 Desember 2026).
-2. Iklan televisi sebaiknya dihindari. Apabila dibutuhkan jangkauan berbayar, jangkauan tersebut dialihkan ke iklan digital berbayar yang menargetkan audiens spesifik di YouTube, Instagram, atau media sosial lain yang relevan dengan pasar sasaran.
+2. Iklan televisi dihindari dan diganti dengan video promosi berbayar yang sangat tertarget di YouTube, media sosial (termasuk Instagram), atau platform digital lain yang relevan dan memungkinkan calon wisatawan melihatnya secara langsung. Video tersebut diarahkan langsung kepada segmen pasar sesuai minat spesifiknya terhadap Indonesia.
 3. Media luar ruang hanya digunakan sangat selektif, yaitu bila kesesuaian antara segmen pasar yang memiliki minat khusus dan daya tarik destinasi Indonesia sangat kuat. Materi iklannya dirancang spesifik untuk pasangan segmen dan daya tarik tersebut, bukan sebagai iklan massal umum, dan tetap dihubungkan ke kanal digital melalui kode QR atau *landing page* agar dampaknya dapat diukur.
 4. Materi ATL untuk wisman memakai bahasa Inggris, atau bahasa Inggris dan bahasa asli negara sasaran.
 
@@ -468,6 +469,7 @@ Bagian ini dipisahkan agar mudah ditinjau dan ditambah lagi oleh Galih.
 5. Tim Penyusun. Draf Bab 3 Formulasi Strategi Pemasaran Pariwisata v3 (draf versi 1). 2026. Subbab 3.3.3.2.
 6. Tim Penyusun. Laporan Kegiatan Penyelarasan Dokumen Strategi Pemasaran Pariwisata 2025–2027 (draf versi 1). 15 Desember 2026. Subbab 3.3.3. https://drive.google.com/file/d/1xsGq0BARm-2uSp1_r1wtTgE3MQiOCyS7/view
 7. Galih. Arahan pengetatan kanal Above the Line (ATL). 26 Desember 2026.
+8. Galih. Arahan kanal promosi Above the Line (video promosi berbayar tertarget) dan Below the Line (pameran/bursa dan misi penjualan). 26 Desember 2026.
 
 ---
 
@@ -503,13 +505,18 @@ Bagian ini dipisahkan agar mudah ditinjau dan ditambah lagi oleh Galih.
 3. **Jalur terpisah segmen petualang Jerman dan Prancis.** Untuk segmen petualang kedua negara, BTL diarahkan pada Pertimbangan & Konversi: konten dan panduan petualangan, bursa pariwisata, serta operator tur spesialis.
 4. **Rusia.** Untuk wisatawan liburan murni Rusia, BTL pada tahap Pertimbangan berupa konten dan panduan liburan di platform yang digunakan pasar Rusia; penjualan paket hotel/resor melalui penyedia paket menjadi pendukung.
 5. **Event dan komunitas.** Laporan 15 Desember 2026 mengusulkan *event* dan komunitas sebagai bahan kegiatan BTL, khususnya sponsorship program, dengan kalender *event* yang ditetapkan 12–18 bulan sebelumnya agar dapat dijual oleh agen perjalanan dan operator tur.⁶
+6. **Kemitraan melekat dengan *tour operator* lokal Indonesia yang terpercaya (arahan Galih, 26 Desember 2026).** Pameran/bursa pariwisata tetap sangat penting bagi tahap Konversi dan Advokasi. Setiap partisipasi pada pameran/bursa internasional, seperti ITB Berlin, serta pada misi penjualan wajib dijalankan melalui kerja sama yang melekat dengan *tour operator* lokal Indonesia yang terpercaya.⁷
+7. **Pengukuran berbasis pembelian riil (*actual sales*), bukan potensi transaksi.** Pengukuran pameran/bursa dan misi penjualan tidak lagi bertumpu pada potensi pembelian, melainkan pada pembelian riil. Setiap kegiatan dilacak berdasarkan realisasi jumlah transaksi dan nilai pembelian aktual pada 3, 6, 9, dan 12 bulan setelah kegiatan, kemudian ditinjau pada akhir tahun pertama. Apabila dalam satu tahun kemitraan dan paket terbukti efektif, keduanya dikembangkan lebih jauh, dan pertumbuhannya dipantau serta dievaluasi hingga jangka waktu 5 tahun.⁷
+8. **Kewajiban penyelarasan paket dengan 13 destinasi prioritas Kementerian Pariwisata.** Paket dan promosi yang dijual *tour operator* di pameran harus diselaraskan dengan sasaran Kementerian Pariwisata. Di samping paket komersial reguler milik *tour operator* sendiri, paket wisata yang mencakup 13 destinasi prioritas Kementerian Pariwisata wajib ikut ditampilkan dan ditawarkan di pameran. Dengan demikian, keterukurannya jelas sampai tingkat destinasi, yaitu dari 13 destinasi prioritas, berapa yang diminati dan berapa yang akhirnya terbeli dalam periode evaluasi.⁷
 
 ### implikasi_atau_rekomendasi
 
 1. BTL menjadi kanal utama untuk tahap Pertimbangan, Konversi, dan Advokasi karena sifatnya terarah dan interaktif.
-2. Pameran, misi penjualan, dan *consumer selling* dievaluasi berdasarkan realisasi penjualan paket dan kunjungan, bukan jumlah peserta.
+2. Pameran/bursa pariwisata dan misi penjualan pada tahap Konversi dan Advokasi diukur berdasarkan pembelian riil (*actual sales*), bukan potensi transaksi dan bukan jumlah peserta. Realisasi jumlah transaksi dan nilai pembelian aktual dilacak pada 3, 6, 9, dan 12 bulan setelah kegiatan. Apabila dalam satu tahun terbukti efektif, kemitraan dan paket dikembangkan lebih jauh, dengan pemantauan dan evaluasi pertumbuhan hingga jangka waktu 5 tahun. *Consumer selling* tetap dievaluasi berdasarkan realisasi penjualan paket dan kunjungan, bukan jumlah peserta.
 3. Kanal digital BTL disesuaikan dengan platform yang sudah dipakai tiap pasar.
 4. Famtrip dan media trip dipakai untuk tahap Advokasi, dan hasil kontennya disebarkan ulang secara digital.
+5. Setiap partisipasi pada pameran/bursa internasional, seperti ITB Berlin, serta pada misi penjualan dijalankan melalui kerja sama yang melekat dengan *tour operator* lokal Indonesia yang terpercaya.
+6. Di samping paket komersial reguler milik *tour operator* sendiri, paket wisata yang mencakup 13 destinasi prioritas Kementerian Pariwisata wajib ikut ditampilkan dan ditawarkan di pameran, sehingga keterukurannya jelas sampai tingkat destinasi: dari 13 destinasi prioritas, berapa yang diminati dan berapa yang akhirnya terbeli dalam periode evaluasi.
 
 **Sumber:**
 1. Kementerian Pariwisata. Pedoman Penyusunan Strategi Pemasaran Pariwisata. Jakarta: Kementerian Pariwisata; 2025. hlm. 59.
@@ -518,6 +525,7 @@ Bagian ini dipisahkan agar mudah ditinjau dan ditambah lagi oleh Galih.
 4. Galih. Catatan rekomendasi Bab III. Butir 1 dan 12.
 5. Tim Penyusun. Draf Bab 3 Formulasi Strategi Pemasaran Pariwisata v3 (draf versi 1). 7 Desember 2026. Subbab 3.3.3.2. https://drive.google.com/file/d/1zPgaxzVZlb3Cz8PZAMFQkr4BWYA1AUMY/view
 6. Tim Penyusun. Laporan Kegiatan Penyelarasan Dokumen Strategi Pemasaran Pariwisata 2025–2027 (draf versi 1). 15 Desember 2026. Subbab 3.3.3.1 dan 3.3.3.2. https://drive.google.com/file/d/1xsGq0BARm-2uSp1_r1wtTgE3MQiOCyS7/view
+7. Galih. Arahan kanal promosi Below the Line (pameran/bursa dan misi penjualan). 26 Desember 2026.
 
 ---
 
