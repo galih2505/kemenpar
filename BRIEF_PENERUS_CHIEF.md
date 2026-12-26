@@ -265,7 +265,14 @@ Tanpa izin atau perintah **eksplisit** dari Galih, jangan:
   - Skema: `id_entri` (teks, mis. `DT-JPN-01`; kode negara 3 huruf: MYS, SGP, AUS, CHN, IND, JPN, KOR, GBR, DEU, NLD, FRA, USA, SAU, ARE, RUS), `negara` (ejaan baku 15 negara fokus), `butir_11` (mis. `Bagian 0: Karakteristik negara`, `Butir 2: Gaya hidup, nilai & motivasi`), `topik`, `nilai_atau_temuan` (teks panjang), `tahun_data`, `status_sumber` (mis. `Riset publik pembanding (di luar dokumen Kemenpar)` atau `Dokumen proyek belum masuk tabel Teable`), `sumber_resmi` (teks panjang), `tautan_sumber` (teks panjang; URL resmi, atau ID/nama berkas Drive/path dokumen bila sumber lokal), `catatan_metode` (teks panjang), `tanggal_catat`. Semua kolom bertipe teks.
   - Isi awal (audit segmen #1–#7, 25 Desember 2026): 8 entri Jepang `DT-JPN-01` s.d. `DT-JPN-08` dari JTB Outbound Tourism Report 2026 (terbit 17 Agustus 2026) dan PATA *Tourism in Focus* Agustus 2026 (bersama JTB), termasuk outbound Jepang 2025 = 14.732.000, tingkat outbound perempuan usia 20-an 34,0% vs rata-rata 12,0%, dan 2,1 juta perjalanan perempuan usia 20-an. Data profil segmen #1–#5 dan #7 (Malaysia, Singapura, Australia, Tiongkok, India, Korea Selatan) serta data JTB 2025 Jepang ternyata sudah tersimpan di tabel Teable (antara lain `profil_wisatawan_negara_v1`, `platform_info_wisatawan_v1`, `ai_perjalanan_umum_negara_v1`, `stat_internasional_un_tourism_wttc`, `publik_indikator_pasar_v1`, `sumber_publik_kemenpar_v1`), sehingga tidak diduplikasi.
   - Sebelum mencatat data pelengkap baru, cek dulu apakah data itu sudah ada di tabel Teable lain; catat hanya yang belum ada, dan jangan menyalin ulang data yang sudah tersimpan.
+- **Daftar 6 negara kompetitor utama & tabel riset kompetitor (disepakati dan dicatat 25 Desember 2026):**
+  - **6 negara kompetitor utama Indonesia:** **Thailand, Malaysia, Singapura, Vietnam** (ASEAN) serta **Jepang dan Korea Selatan** (Asia Timur). **Filipina diabaikan** dari daftar pembanding kompetitor.
+  - **Tabel pasar asal kompetitor:** `kompetitor_pasar_utama_v1` — Table ID `tblB4e5Xj3v09cbHmZL` di base TFF `bsemLeX4HiUacV4SzTO` (**179 baris terverifikasi**: Top 30 Thailand, Malaysia, Singapura, Jepang, Korea Selatan; Top 29 Vietnam [seluruh pasar bernama VNAT]; basis 2024 + penguat 2025 resmi).
+  - **Tabel alasan & minat berkunjung kompetitor:** `kompetitor_minat_alasan_v1` — Table ID `tbl7lvB4GNdNH8zp3cD` di base TFF `bsemLeX4HiUacV4SzTO` (**44 baris terverifikasi** dari survei resmi MOTS/TAT, Tourism Malaysia, STB, VNAT/GSO, JNTO/JTA, dan MCST/KTO).
+  - Ringkasan lokal lengkap tersimpan di `/workspace/riset-6-kompetitor/ringkasan_6_kompetitor.md`.
 
+
+- **Daftar 6 negara kompetitor utama (keputusan Galih, 25 Desember 2026):** **Thailand, Malaysia, Singapura, Vietnam** (ASEAN) serta **Jepang dan Korea Selatan** (Asia Timur). **Filipina diabaikan** dari fokus perbandingan kompetitor.
 
 ### 4.8 Templat baku 11 butir *Pertanyaan Inti Segmen Pasar*
 
