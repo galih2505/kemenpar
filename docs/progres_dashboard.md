@@ -1,6 +1,6 @@
-# Progres Pembuatan Dashboard dan Aplikasi — per 25 Desember 2026
+# Progres Pembuatan Dashboard dan Aplikasi — per 26 Desember 2026
 
-- **Diperbarui:** 25 Desember 2026 (WIB, UTC+7)
+- **Diperbarui:** 26 Desember 2026, malam WIB (UTC+7)
 - **Cakupan:** status seluruh aplikasi dashboard proyek, keputusan desain dan aturan isi yang sudah disetujui Galih, serta catatan dashboard lain yang ditemukan di komputer kerja.
 - **Cara pemeriksaan:** catatan ini disusun dari `BRIEF.md`, `docs/cetak_biru_aplikasi_baru.md`, `docs/prompt_app_baru_teable.txt`, log tugas tim, dan folder kerja dashboard. Halaman publik aplikasi dibuka secara hanya-baca pada 25 Desember 2026. Tidak ada aplikasi, tabel, atau data yang diubah.
 
@@ -108,3 +108,13 @@ Aplikasi Teable `Strategi Pemasaran Pariwisata Indonesia` (v2) diterbitkan pada 
 2. **Penempatan hasil analisis dan *insight* tim peneliti per segmen negara** (tetap menjaga pemisahan Bab II dan Bab III):
    - **Diagnosis Kunci & *Insight* Situasi (Bab II)** tampil langsung pada halaman **menu 2.3 (Pasar Wisatawan / Segmentasi)** di bawah/samping profil 11 butir negara yang dipilih, dan dapat disunting melalui Panel Sunting Tim Peneliti (`/ruang-kerja`).
    - **Arahan Strategis & Taktis (Bab III)** (termasuk penekanan khusus Galih per negara, seperti *last-minute deals* Singapura, selancar & kemitraan maskapai Australia, *dual destination* Tiongkok, *bleisure* India, serta standar kebersihan & *Joshi Tabi* Jepang) tampil pada halaman **menu 3.1.A (Fokus Pasar Wisman)** dan **menu 3.3 (Strategi & Kanal)**, dengan tautan silang cepat dari halaman 2.3 ke rekomendasi Bab III negara yang sama.
+
+---
+
+## 5. Syarat Paritas Penuh Laporan ↔ Aplikasi Teable (Arahan Galih, 26 Desember 2026)
+
+Sebagai syarat utama pada pembaruan berikutnya atas aplikasi **Strategi Pemasaran Pariwisata Indonesia** (`appFSxPsMjKvP2BDoAW`):
+
+1. **Paritas konten & *insight*:** Aplikasi Teable perlu menghasilkan konten dan *insight* yang **sama persis** dengan naskah laporan (mengikuti format Laporan Versi 1, 15 Desember 2026, `1xsGq0BARm-2uSp1_r1wtTgE3MQiOCyS7`, tanpa Bab IV Pedoman) serta hasil telaah bersama di `analisis_tim_peneliti_v1` (56 baris per 26 Desember 2026, termasuk `AN-B3-38` dan `AN-B3-39`).
+2. **Akses & kemampuan sunting menyeluruh:** Semua komponen yang tampil di laporan — termasuk **data, gambar, grafis, ilustrasi, serta penjelasan/analisis/*insight* dari tim penyusun** — dapat **diakses DAN diedit** langsung di dalam aplikasi Teable.
+3. **Nada konsultan halus:** Seluruh teks rekomendasi yang tampil di aplikasi menggunakan bahasa saran yang halus dan terbuka (bebas kata imperatif/kaku).
