@@ -118,3 +118,18 @@ Sebagai syarat utama pada pembaruan berikutnya atas aplikasi **Strategi Pemasara
 1. **Paritas konten & *insight*:** Aplikasi Teable perlu menghasilkan konten dan *insight* yang **sama persis** dengan naskah laporan (mengikuti format Laporan Versi 1, 15 Desember 2026, `1xsGq0BARm-2uSp1_r1wtTgE3MQiOCyS7`, tanpa Bab IV Pedoman) serta hasil telaah bersama di `analisis_tim_peneliti_v1` (56 baris per 26 Desember 2026, termasuk `AN-B3-38` dan `AN-B3-39`).
 2. **Akses & kemampuan sunting menyeluruh:** Semua komponen yang tampil di laporan — termasuk **data, gambar, grafis, ilustrasi, serta penjelasan/analisis/*insight* dari tim penyusun** — dapat **diakses DAN diedit** langsung di dalam aplikasi Teable.
 3. **Nada konsultan halus:** Seluruh teks rekomendasi yang tampil di aplikasi menggunakan bahasa saran yang halus dan terbuka (bebas kata imperatif/kaku).
+
+---
+
+## 7. Daftar Kerja Lanjutan Setelah Bab III 3.3 (Diperbarui 26 Desember 2026, pukul 22.51 WIB)
+
+Daftar kerja berikut diperbarui sesuai arahan Galih pada 26 Desember 2026 pukul 22.50–22.51 WIB, dengan penambahan Langkah 4 baru (desain & pengembangan elemen visual pendukung dokumen) di antara verifikasi temuan revisi tim dan penyusunan naskah Laporan Versi 2. Galih menyampaikan bahwa Langkah 1 akan dikerjakan lebih dahulu.
+
+1. **Penyelarasan Pasar Nusantara (wisnus) di Bab III 3.3:** merapikan pemetaan kanal promosi, distribusi, dan waktu promosi wisnus agar setara dengan 15 negara wisman.
+2. **Penguncian 3 tabel klasifikasi di Teable:** menetapkan status akhir `klasifikasi_pasar_minat_v1`, `klasifikasi_kesiapan_destinasi_v1`, dan `klasifikasi_popularitas_dtw_v1` (saat ini masih `"Belum ditetapkan"`).
+3. **Verifikasi 2 temuan menarik dari revisi tim (opsional):** mengecek sumber asli *Laporan Brand Monitoring 2024* dan perbandingan BAI 2024→2025 sebelum diputuskan ikut dikutip atau tidak.
+4. **Desain & pengembangan elemen visual pendukung dokumen (BARU, arahan Galih 26 Desember 2026 pukul 22.50–22.51 WIB):** merancang desain yang menarik dan profesional untuk setiap komponen penting dokumen — meliputi grafik, *figure*, ilustrasi, spektrum, kuadran, diagram, peta, dan tabel — yang dapat dikerjakan bersama `@Grafis` (grafik dan tabel data) serta `@Desainer` (diagram dan ilustrasi konseptual). Seluruh elemen visual ini disiapkan agar dapat dilihat langsung di aplikasi Teable sekaligus dapat diunduh.
+5. **Penyusunan & audit naskah Laporan Versi 2:** mengikuti struktur Laporan Versi 1 yang disepakati Kemenpar (tanpa Bab IV Pedoman), memakai seluruh keputusan final bernada konsultan halus, terintegrasi dengan elemen visual Langkah 4, lalu diaudit sitasi, rujukan Kemenpar, dan mutunya.
+6. **Pembaruan Aplikasi Teable menuju paritas penuh dengan laporan:** memastikan seluruh data, elemen visual yang dapat diunduh, serta analisis tim tampil persis seperti laporan sekaligus dapat diakses dan diedit di aplikasi (termasuk perapihan ejaan nama negara menjadi `"Prancis"` di aplikasi Kinerja).
+
+Terkait Langkah 4 dan Langkah 6, elemen visual (grafik, *figure*, ilustrasi, spektrum, kuadran, diagram, peta, dan tabel) sebaiknya disiapkan dalam format yang dapat ditampilkan di aplikasi Teable dan diunduh, sehingga mendukung syarat paritas penuh Laporan ↔ Aplikasi pada bagian di atas.

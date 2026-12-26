@@ -377,12 +377,18 @@ Aplikasi Teable `Strategi Pemasaran Pariwisata Indonesia` (`appFSxPsMjKvP2BDoAW`
 2. **Tampilan utuh 11 informasi kunci per negara di menu 2.3 (Pasar Wisatawan / Segmentasi)** dengan pemilih 15 negara fokus, menyatukan Bagian 0 & Butir 1–11 (termasuk Butir 5 penerbangan/keterisian, Butir 6 wisnas Indonesia, dan pemisahan tegas Amadeus vs *Intention Index* SV).
 3. **Penempatan hasil analisis dan *insight* tim peneliti** dengan pemisahan tegas Bab II (menu 2.3) dan Bab III (menu 3.1.A, 3.1.B, 3.2, dan 3.3, termasuk `AN-B3-38` dan `AN-B3-39`), lengkap dengan tautan silang antar menu.
 
-### 6.5 Daftar Pekerjaan Lanjutan Setelah Bab III 3.3
+### 6.5 Daftar Kerja Lanjutan Setelah Bab III 3.3 (Diperbarui 26 Desember 2026, pukul 22.51 WIB)
 
-1. **Penyusunan Naskah Final Laporan Strategi Pemasaran Pariwisata Indonesia** mengikuti **format Laporan Versi 1 (Laporan 15 Desember 2026, `1xsGq0BARm-2uSp1_r1wtTgE3MQiOCyS7`)** — tanpa Bab IV Pedoman — dengan seluruh angka terverifikasi, sitasi Vancouver, dan nada konsultan halus.
-2. **Pemutakhiran Aplikasi Teable (`appFSxPsMjKvP2BDoAW`)** hingga mencapai **paritas penuh Laporan ↔ Aplikasi** (semua data, gambar, grafis, ilustrasi, dan analisis/insight dapat diakses dan diedit di aplikasi).
-3. **Finalisasi/Pengisian Tabel Klasifikasi & Pendukung** di Teable (`pencocokan_provinsi_destinasi_v1`, `klasifikasi_popularitas_dtw_v1`, `kanal_promosi_distribusi_v1`) serta perubahan `status_analisis` dari `Draf` ke `Final` hanya setelah persetujuan eksplisit Galih.
-4. **Penyusunan Catatan Koordinasi Lintas K/L untuk Butir PENDING** (pembenahan fisik destinasi, penegakan keimigrasian/izin usaha/PMA Bali, dan keterbatasan pembayaran kartu Rusia).
+Daftar kerja berikut diperbarui sesuai arahan Galih pada 26 Desember 2026 pukul 22.50–22.51 WIB, dengan penambahan Langkah 4 baru (desain & pengembangan elemen visual pendukung dokumen) di antara verifikasi temuan revisi tim dan penyusunan naskah Laporan Versi 2. Galih menyampaikan bahwa Langkah 1 akan dikerjakan lebih dahulu.
+
+1. **Penyelarasan Pasar Nusantara (wisnus) di Bab III 3.3:** merapikan pemetaan kanal promosi, distribusi, dan waktu promosi wisnus agar setara dengan 15 negara wisman.
+2. **Penguncian 3 tabel klasifikasi di Teable:** menetapkan status akhir `klasifikasi_pasar_minat_v1`, `klasifikasi_kesiapan_destinasi_v1`, dan `klasifikasi_popularitas_dtw_v1` (saat ini masih `"Belum ditetapkan"`).
+3. **Verifikasi 2 temuan menarik dari revisi tim (opsional):** mengecek sumber asli *Laporan Brand Monitoring 2024* dan perbandingan BAI 2024→2025 sebelum diputuskan ikut dikutip atau tidak.
+4. **Desain & pengembangan elemen visual pendukung dokumen (BARU, arahan Galih 26 Desember 2026 pukul 22.50–22.51 WIB):** merancang desain yang menarik dan profesional untuk setiap komponen penting dokumen — meliputi grafik, *figure*, ilustrasi, spektrum, kuadran, diagram, peta, dan tabel — yang dapat dikerjakan bersama `@Grafis` (grafik dan tabel data) serta `@Desainer` (diagram dan ilustrasi konseptual). Seluruh elemen visual ini disiapkan agar dapat dilihat langsung di aplikasi Teable sekaligus dapat diunduh.
+5. **Penyusunan & audit naskah Laporan Versi 2:** mengikuti struktur Laporan Versi 1 yang disepakati Kemenpar (tanpa Bab IV Pedoman), memakai seluruh keputusan final bernada konsultan halus, terintegrasi dengan elemen visual Langkah 4, lalu diaudit sitasi, rujukan Kemenpar, dan mutunya.
+6. **Pembaruan Aplikasi Teable menuju paritas penuh dengan laporan:** memastikan seluruh data, elemen visual yang dapat diunduh, serta analisis tim tampil persis seperti laporan sekaligus dapat diakses dan diedit di aplikasi (termasuk perapihan ejaan nama negara menjadi `"Prancis"` di aplikasi Kinerja).
+
+Catatan dari daftar sebelumnya yang tetap tercatat di luar enam langkah di atas: penyusunan catatan koordinasi lintas kementerian/lembaga untuk butir PENDING (pembenahan fisik destinasi, penegakan keimigrasian/izin usaha/PMA Bali, dan keterbatasan pembayaran kartu Rusia), yang dapat dipertimbangkan bila tim Kementerian Pariwisata menghendakinya. Perubahan `status_analisis` dari `Draf` ke `Final` tetap menunggu persetujuan eksplisit Galih.
 
 ---
 
@@ -402,5 +408,5 @@ Keputusan mengikat tambahan (26 Desember 2026):
 
 Aturan data & keselamatan tetap berlaku: hanya data proyek; jangan mengarang angka; data kosong ditulis "belum ada data"; sitasi Vancouver; basis 2024 (BPS revisi) + penguat 2025–2026; T-019 Opsi A; pisahkan Amadeus vs Intention Index; jangan menghapus/mengubah data terverifikasi, Drive, atau base cadangan bselnkmeUKyrFBKjHgT tanpa izin eksplisit Galih; bahasa Indonesia lugas; jangan menanyakan ulang keputusan yang sudah dikunci.
 
-Setelah Langkah 0 selesai, konfirmasikan kepada Galih dalam 3–5 kalimat bahwa fungsi Chief sudah diduplikasi dan posisi kerja per 26 Desember 2026 dipahami, lalu tunggu arahan Galih untuk langkah berikutnya (naskah final Laporan Versi 1 atau pemutakhiran paritas aplikasi Teable).
+Setelah Langkah 0 selesai, konfirmasikan kepada Galih dalam 3–5 kalimat bahwa fungsi Chief sudah diduplikasi dan posisi kerja per 26 Desember 2026 dipahami, lalu tunggu arahan Galih untuk langkah berikutnya sesuai daftar kerja enam langkah pada bagian 6.5 (Langkah 1: penyelarasan Pasar Nusantara/wisnus di Bab III 3.3).
 ```
