@@ -3,6 +3,7 @@
 **Status:** draf final untuk disimpan ke Teable sebagai *Draf* (penulis Galih & Tim, 26 Desember 2026).
 **Dasar:** *Pedoman Penyusunan Strategi Pemasaran Pariwisata* (Kementerian Pariwisata, Desember 2025); Draf Bab 3 v3 dan Laporan Kegiatan Penyelarasan Dokumen Strategi Pemasaran Pariwisata 2025–2027 (draf versi 1 tim kita, 7 dan 15 Desember 2026); matriks konektivitas penerbangan domestik wisnus; perbandingan dan justifikasi funnel 15 negara; keputusan final Galih 26 Desember 2026.
 **Keputusan final funnel 15 negara (Galih, 26 Desember 2026):** Konversi & Advokasi — Malaysia, Singapura (fokus utama), Australia, India; Pertimbangan & Konversi — Jepang, Arab Saudi, Uni Emirat Arab; Inspirasi & Pertimbangan — Tiongkok, Korea Selatan, Inggris, Belanda, Amerika Serikat, Rusia (wisatawan liburan murni, bukan wirausaha atau tinggal jangka panjang), Jerman dan Prancis (wisatawan non-petualang); jalur terpisah segmen petualang Jerman dan Prancis — Pertimbangan & Konversi.
+**Keputusan funnel wisnus dan aturan transit (Galih, 26 Desember 2026):** 5 Pasar Utama Jawa — Jalur A Pertimbangan & Konversi, Jalur B Inspirasi & Pertimbangan dengan Konversi terarah pada destinasi 0 transit; 10 Pasar Potensial penopang — Pertimbangan & Konversi, dengan Advokasi pada DI Yogyakarta dan Bali; 23 Pasar Potensial berkembang — Inspirasi & Pertimbangan, dengan catatan jalur Konversi pada kantong berdaya beli sangat tinggi. Pemasaran destinasi dibatasi maksimal 1 kali transit, dan rute 1 transit dipromosikan secara terpadu antara destinasi transit dan destinasi akhir.
 **Catatan penyebutan.** Draf Bab 3 v3 (7 Desember 2026) dan Laporan Kegiatan Penyelarasan (15 Desember 2026) adalah draf versi 1 yang disusun oleh tim kita sendiri. Naskah ini adalah pemutakhiran versi 2-nya.
 
 ---
@@ -213,6 +214,43 @@ Sumber: Kementerian Perhubungan, *Statistik Angkutan Udara* 2023–2025, tabel r
 - Dari sisi akses udara, destinasi luar Jawa yang terhubung langsung dan bervolume tinggi dari Jakarta (Bali, Lombok–Gili Tramena, Labuan Bajo, Danau Toba, Manado–Likupang, Kepulauan Riau, dan Bangka Belitung) paling mudah dikemas sebagai paket penerbangan langsung bagi Pasar Utama Jawa. Destinasi yang perlu transit atau sambungan laut lebih sesuai ditawarkan dengan informasi akses lengkap dan paket terusan.
 - Bagi wisnus Jawa Timur, Surabaya menyediakan rute langsung rutin ke Bali, Lombok, Batam, dan Berau, tetapi terbatas ke Labuan Bajo dan Manado serta tidak lagi langsung ke Sorong sejak 2023.
 
+**Batas maksimal 1 kali transit dan promosi terpadu destinasi transit (Kemenhub 2025).** Galih menetapkan aturan strategi versi 2 tentang jumlah transit penerbangan (26 Desember 2026). Menurut arahan tersebut, kemudahan dan keinginan berkunjung berkaitan dengan jumlah transit: bila penerbangan langsung, keinginan berkunjung ke destinasi tinggi; bila perlu satu kali transit, keinginan itu turun drastis; dan bila transit mencapai dua kali, penurunannya lebih besar lagi. Karena itu, pemasaran sebuah destinasi kepada suatu pasar asal dibatasi sampai maksimal satu kali transit. Jumlah transit juga menjadi ukuran kesesuaian antara pasar dan destinasi. Aturan ini berlaku sebagai berikut.
+
+- **0 transit (penerbangan langsung).** Minat dan kemudahan berkunjung tinggi. Destinasi layak didorong langsung sampai tahap Konversi bagi segmen berdaya beli tinggi, misalnya melalui paket penerbangan langsung dan hotel.
+- **1 kali transit.** Minat turun drastis, sehingga pemasaran berhenti pada batas maksimal satu kali transit. Promosi **wajib dipadukan antara destinasi transit dan destinasi akhir** (*dual-destination*/*stopover*), misalnya *Bali + Labuan Bajo*, *Makassar + Raja Ampat/Toraja*, *Medan + Danau Toba/Pulau Weh*, *Balikpapan + Derawan*, *Kendari + Wakatobi*, dan *Ternate + Morotai*.
+- **2 kali transit atau lebih (≥ 2 transit).** Pemasaran destinasi tersebut terlalu berat dari pasar asal yang bersangkutan, sehingga destinasi itu tidak dijadikan prioritas promosi dari pasar asal tersebut. Contohnya Wakatobi dan Morotai dari Jawa Tengah/DI Yogyakarta.
+
+**Cara hitung.** Matriks dihitung dari jumlah penumpang per rute dalam negeri (PP) Kementerian Perhubungan, *Statistik Angkutan Udara* 2025, dengan menjumlahkan data bulanan Januari–Desember 2025. Baris total tahunan tidak digabungkan agar tidak terhitung ganda.¹⁰ Tiga hub asal mewakili 5 Pasar Utama Jawa: Jakarta (CGK/HLP) untuk DKI Jakarta, Banten, dan Jawa Barat; Surabaya (SUB) untuk Jawa Timur; serta Yogyakarta/Semarang (YIA/SRG) untuk Jawa Tengah dan DI Yogyakarta. Cakupan destinasi adalah 15 destinasi luar Jawa, yaitu 10 dari 13 destinasi prioritas yang berada di luar Jawa ditambah 5 destinasi tambahan sebagai masukan kepada Kementerian Pariwisata. Jumlah transit adalah jumlah penerbangan yang diperlukan untuk mencapai bandara gerbang destinasi dikurangi satu. Rute dihitung tersedia bila aktif paling sedikit 3 bulan pada 2025. Karena itu, YIA–BEJ (hanya Januari 2025) dan CGK–MKW (2 bulan) tidak dihitung sebagai rute langsung. Sambungan darat atau laut setelah bandara gerbang, misalnya Sorong–Waisai, Banda Aceh–Sabang, atau Kualanamu–Danau Toba, dicatat terpisah dan tidak dihitung sebagai transit. Data Kemenhub tidak memuat tujuan akhir penumpang transit, sehingga angka penumpang rute menuju bandara penghubung tidak dapat dibaca sebagai jumlah wisatawan ke destinasi akhir.
+
+**Tabel AN-B3-31c. Jumlah transit penerbangan dari hub asal Jawa ke 15 destinasi luar Jawa, 2025**
+
+| Destinasi luar Jawa (bandara gerbang) | Dari Jakarta (CGK/HLP) | Dari Surabaya (SUB) | Dari Yogyakarta/Semarang (YIA/SRG) | Kombinasi promosi terpadu destinasi transit (untuk 1 transit) |
+|---|---|---|---|---|
+| Bali (DPS) | 0 transit | 0 transit | 0 transit | Langsung; Bali sekaligus hub transit menuju Labuan Bajo |
+| Lombok–Gili Tramena (LOP) | 0 transit | 0 transit | 0 transit (YIA rutin; SRG musiman, 5 bulan) | Langsung; penyeberangan pendek ke Gili Tramena |
+| Labuan Bajo (LBJ) | 0 transit | 0 transit (volume terbatas: 83.622) | 1 transit via Bali (DPS) | Bali + Labuan Bajo (bagi Yogyakarta/Semarang; penguat bagi Surabaya) |
+| Danau Toba (DTB/KNO) | 0 transit (DTB dan KNO) | 0 transit ke Medan (KNO), lanjut darat | 0 transit ke Medan (KNO), lanjut darat | Langsung; Medan + Danau Toba bagi penumpang yang mendarat di Kualanamu |
+| Manado–Likupang (MDC) | 0 transit | 0 transit (volume terbatas: 89.777) | 1 transit via Makassar (UPG) atau Jakarta (CGK) | Makassar + Manado–Likupang (bagi Yogyakarta/Semarang) |
+| Kepulauan Riau (BTH/TNJ) | 0 transit (BTH dan TNJ) | 0 transit (BTH) | 0 transit (BTH) | Langsung |
+| Bangka Belitung (PGK/TJQ) | 0 transit (PGK dan TJQ) | 1 transit via Jakarta (CGK) | 0 transit (YIA–PGK) | Jakarta + Bangka Belitung (bagi Surabaya) |
+| Raja Ampat (SOQ) | 0 transit ke Sorong, lanjut kapal ke Waisai | 1 transit via Makassar (UPG) atau Jakarta (CGK), lanjut kapal | 1 transit via Makassar (UPG) atau Jakarta (CGK), lanjut kapal | Makassar + Raja Ampat (bagi Surabaya dan Yogyakarta/Semarang) |
+| Medan (KNO) — tambahan | 0 transit | 0 transit (volume terbatas: 33.041) | 0 transit | Langsung; Medan sekaligus hub menuju Danau Toba dan Pulau Weh |
+| Pulau Weh (BTJ) — tambahan | 0 transit ke Banda Aceh, lanjut penyeberangan | 1 transit via Medan (KNO) atau Jakarta (CGK), lanjut penyeberangan | 1 transit via Medan (KNO) atau Jakarta (CGK), lanjut penyeberangan | Medan/Banda Aceh + Pulau Weh (bagi Surabaya dan Yogyakarta/Semarang) |
+| Derawan (BEJ) — tambahan | 0 transit ke Berau, lanjut darat dan speedboat | 0 transit ke Berau, lanjut darat dan speedboat | 1 transit praktis via Balikpapan (BPN) | Balikpapan + Derawan (bagi Yogyakarta/Semarang) |
+| Wakatobi (WNI) | 1 transit via Kendari (KDI); pengumpan KDI–WNI aktif 6 bulan | 1 transit via Kendari (KDI); pengumpan KDI–WNI aktif 6 bulan | ≥ 2 transit (via Makassar dan Kendari) | Kendari + Wakatobi (bagi Jakarta dan Surabaya); tidak dipasarkan langsung kepada Yogyakarta/Semarang |
+| Morotai (OTI) | 1 transit via Ternate (TTE) | 1 transit via Ternate (TTE) | ≥ 2 transit (via Makassar dan Ternate) | Ternate + Morotai (bagi Jakarta dan Surabaya); tidak dipasarkan langsung kepada Yogyakarta/Semarang |
+| Toraja (TRT) — tambahan | 1 transit via Makassar (UPG) atau Balikpapan (BPN) | 1 transit via Makassar (UPG) atau Balikpapan (BPN) | 1 transit via Makassar (UPG) atau Balikpapan (BPN) | Makassar + Toraja |
+| Taman Nasional Teluk Cenderawasih (MKW/NBX/BIK) — tambahan | 1 transit praktis via Makassar (UPG), lanjut laut | 1 transit via Makassar (UPG), lanjut laut | 1 transit via Makassar (UPG), lanjut laut | Makassar + Manokwari/Nabire (batas atas: 1 transit ditambah sambungan laut) |
+
+Sumber: Kementerian Perhubungan, *Statistik Angkutan Udara* 2025, tabel jumlah penumpang per rute dalam negeri (PP), data bulanan Januari–Desember 2025; diolah.¹⁰ Matriks lengkap beserta angka penumpang tiap ruas rute: `matriks_transit_penerbangan_jawa_ke_luar_jawa_2025.csv`.
+
+**Pembacaan matriks transit.**
+- Dari Jakarta, 11 dari 15 destinasi luar Jawa dapat dicapai tanpa transit, termasuk Raja Ampat, Pulau Weh, dan Derawan yang masih memerlukan sambungan laut atau darat setelah bandara gerbang. Empat destinasi memerlukan 1 kali transit, yaitu Wakatobi (via Kendari), Morotai (via Ternate), Toraja (via Makassar atau Balikpapan), dan Taman Nasional Teluk Cenderawasih (via Makassar). Tidak ada destinasi yang memerlukan 2 kali transit atau lebih dari Jakarta.
+- Dari Surabaya, 8 destinasi dapat dicapai tanpa transit. Labuan Bajo, Manado–Likupang, dan Medan terhubung langsung, tetapi volumenya terbatas. Tujuh destinasi memerlukan 1 kali transit, yaitu Bangka Belitung (via Jakarta), Raja Ampat (via Makassar atau Jakarta), Pulau Weh (via Medan atau Jakarta), Wakatobi (via Kendari), Morotai (via Ternate), Toraja (via Makassar atau Balikpapan), dan Taman Nasional Teluk Cenderawasih (via Makassar). Tidak ada destinasi yang memerlukan 2 kali transit atau lebih dari Surabaya.
+- Dari Yogyakarta/Semarang, 6 destinasi dapat dicapai tanpa transit. Tujuh destinasi memerlukan 1 kali transit, yaitu Labuan Bajo (via Bali), Manado–Likupang (via Makassar atau Jakarta), Raja Ampat, Pulau Weh, Derawan (via Balikpapan), Toraja, dan Taman Nasional Teluk Cenderawasih. Dua destinasi, yaitu Wakatobi dan Morotai, memerlukan 2 kali transit, sehingga keduanya tidak dijadikan prioritas promosi langsung kepada pasar Jawa Tengah dan DI Yogyakarta.
+- Contoh yang diajukan Galih, yaitu Jakarta–Lombok lalu Lombok–Raja Ampat, tidak didukung data rute 2025. Tidak ada rute langsung Lombok–Sorong (LOP–SOQ) pada 2025. Hub transit nyata menuju Raja Ampat dari Jawa Timur dan Jawa Tengah/DI Yogyakarta adalah Makassar (UPG–SOQ 279.377 penumpang PP) atau Jakarta (CGK–SOQ 235.585). Bali juga terhubung ke Sorong, tetapi terbatas (DPS–SOQ 22.717; aktif 9 bulan).
+- Hasil ini dipakai pada penetapan tahap funnel Jalur B bagi segmen berdaya beli tinggi dari 5 Pasar Utama Jawa (AN-B3-32): destinasi 0 transit didorong sampai Konversi, destinasi 1 transit dipasarkan melalui promosi terpadu destinasi transit dan destinasi akhir, dan destinasi ≥ 2 transit tidak diprioritaskan dari pasar asal tersebut.
+
 ### implikasi_atau_rekomendasi
 
 1. Untuk 5 Pasar Utama Jawa, produk yang dipromosikan bertumpu pada destinasi di koridor Jawa dan Bali: desa wisata dan pegunungan Jawa Barat, Bromo–Tengger–Semeru, Borobudur–Yogyakarta–Prambanan, serta Bali, dengan kuliner khas daerah sebagai pendamping.
@@ -221,6 +259,7 @@ Sumber: Kementerian Perhubungan, *Statistik Angkutan Udara* 2023–2025, tabel r
 4. Jendela keberangkatan di luar Idul Fitri, Natal, dan Tahun Baru dipetakan bersama pemerintah daerah untuk mengisi bulan sepi.
 5. Pesan akses bagi pasar Jawa Barat menyebut keberangkatan dari Jakarta (CGK), karena Kertajati dan Bandung belum menjadi pintu domestik yang berarti pada 2025.
 6. Pencocokan memadukan jumlah penduduk, intensitas perjalanan, PDRB per kapita, struktur kelas ekonomi, dan konektivitas penerbangan domestik. Dorongan perjalanan dari Jawa ke luar Jawa diarahkan terutama pada kelas menengah di 5 Pasar Utama, dengan paket penerbangan langsung yang menjaga keterjangkauan, karena realisasi perjalanan ke luar Jawa masih 2,76% dari perjalanan 5 Pasar Utama.
+7. Sesuai aturan batas maksimal 1 kali transit (keputusan Galih, 26 Desember 2026), destinasi luar Jawa dengan penerbangan langsung (0 transit) dari hub asal didorong sampai Konversi bagi segmen berdaya beli tinggi; destinasi dengan 1 kali transit dipasarkan melalui promosi terpadu destinasi transit dan destinasi akhir; dan destinasi dengan 2 kali transit atau lebih tidak dijadikan prioritas promosi dari pasar asal tersebut.
 
 **Sumber:**
 1. Kementerian Pariwisata. Pedoman Penyusunan Strategi Pemasaran Pariwisata. Jakarta: Kementerian Pariwisata; 2025. hlm. 55.
@@ -232,6 +271,7 @@ Sumber: Kementerian Perhubungan, *Statistik Angkutan Udara* 2023–2025, tabel r
 7. Badan Pusat Statistik. Statistik Indonesia 2026. Jakarta: BPS; 2026. Tabel 15.2.5, Produk Domestik Regional Bruto per Kapita Atas Dasar Harga Berlaku Menurut Provinsi (ribu rupiah), 2021–2025, hlm. 813. https://www.bps.go.id/id/publication/2026/02/27/a43f03f45543dc4e9942f44c/statistik-indonesia-2026.html
 8. Badan Pusat Statistik. Statistik Indonesia 2026. Jakarta: BPS; 2026. Tabel 3.1.1, Jumlah Penduduk Menurut Provinsi, 2025.
 9. Badan Pusat Statistik. Kelas Menengah Indonesia Krusial sebagai Bantalan Ekonomi Nasional. 25 Oktober 2024. https://www.bps.go.id/id/news/2024/10/25/622/kelas-menengah-indonesia-krusial-sebagai-bantalan-ekonomi-nasional.html; paparan BPS tentang kelas menengah, 28–30 Agustus 2024, sebagaimana diberitakan CNBC Indonesia (28 Agustus 2024, https://www.cnbcindonesia.com/news/20240828135227-4-567097/bps-948-juta-warga-kelas-menengah-ri-turun-kelas-gara-gara-pandemi) dan Investortrust (31 Agustus 2024, https://investortrust.id/macro/39187/bps-kelas-menengah-indonesia-47-85-juta-orang-ini-profilnya).
+10. Kementerian Perhubungan. Statistik Angkutan Udara Tahun 2025. Jakarta: Kementerian Perhubungan. Tabel jumlah penumpang per rute dalam negeri (PP), data bulanan Januari–Desember 2025; diolah tim. Berkas matriks: `matriks_transit_penerbangan_jawa_ke_luar_jawa_2025.csv`. Aturan batas maksimal 1 kali transit: keputusan Galih, 26 Desember 2026.
 
 ---
 
@@ -310,7 +350,7 @@ Catatan keputusan:
 
 Sumber: Teable `keputusan_funnel_pasar_v1`; catatan analisis segmen per negara yang disetujui Galih, 24–25 Desember 2026; keputusan Galih, 26 Desember 2026; diolah. Tanda "–" berarti tahap tersebut bukan tahap final untuk negara itu; aktivitas pada tahap itu tetap dapat dijalankan bila menyasar segmen lain, sesuai aturan pemisahan tahap.
 
-**Kerangka funnel wisnus.** Belum ada keputusan tahap funnel wisnus per provinsi. Satu-satunya usulan yang tercatat adalah Jawa Barat: tahap Pertimbangan dan Konversi, mengubah perjalanan singkat menjadi liburan menginap di desa dan pegunungan, dengan pesan "Dekat saja, tapi menginaplah." (usulan Tim Penyusun, belum menjadi kebijakan).⁵ Kerangka usulan tim:
+**Kerangka funnel wisnus (usulan awal tim, sebelum penetapan).** Sebelum penetapan 26 Desember 2026, belum ada keputusan tahap funnel wisnus per provinsi. Satu-satunya usulan yang tercatat adalah Jawa Barat: tahap Pertimbangan dan Konversi, mengubah perjalanan singkat menjadi liburan menginap di desa dan pegunungan, dengan pesan "Dekat saja, tapi menginaplah." (usulan Tim Penyusun, belum menjadi kebijakan).⁵ Kerangka usulan tim:
 
 | Kelompok pasar wisnus | Inspirasi/Awareness | Pertimbangan/Consideration | Konversi | Advokasi |
 |---|---|---|---|---|
@@ -318,7 +358,31 @@ Sumber: Teable `keputusan_funnel_pasar_v1`; catatan analisis segmen per negara y
 | Pasar Potensial penopang (peringkat 6–15) | Pengenalan destinasi di wilayahnya dan destinasi prioritas lain | Panduan destinasi dalam wilayah dan antarwilayah | Kerja sama maskapai dan OTA | *Event* daerah dan konten pengguna |
 | Pasar Potensial berkembang (23 provinsi) | Pengenalan destinasi prioritas dan tambahan di wilayahnya | Informasi akses kapal dan pesawat | Paket bersama maskapai dan pemda | Komunitas lokal |
 
-Kerangka ini adalah usulan, bukan penetapan. [belum ditetapkan: tahap funnel wisnus per provinsi]
+Kerangka ini adalah usulan awal tim. Penetapan tahap funnel wisnus kemudian disetujui Galih pada 26 Desember 2026 (lihat bagian berikut).
+
+**Penetapan tahap marketing funnel untuk pasar provinsi wisnus (Galih, 26 Desember 2026).** Galih menyetujui penetapan tahap funnel untuk tiga kelompok provinsi wisnus beserta argumen berbasis datanya pada 26 Desember 2026. Penetapan ini menggantikan kerangka usulan tim di atas. Kelompok pasar mengikuti pembagian pada AN-B3-31: 5 Pasar Utama Jawa, 10 Pasar Potensial penopang (peringkat 6–15), dan 23 Pasar Potensial berkembang.⁷ Tahap funnel ditulis terpisah sesuai aturan pemisahan tahap Kementerian Pariwisata. Untuk segmen berdaya beli tinggi dari 5 Pasar Utama Jawa yang menuju destinasi luar Jawa, tahap funnel juga mengikuti aturan batas maksimal 1 kali transit dan promosi terpadu destinasi transit pada AN-B3-31 (Tabel AN-B3-31c).⁸
+
+**Tabel AN-B3-32c. Penetapan tahap marketing funnel untuk pasar provinsi wisnus**
+
+| Kelompok pasar provinsi wisnus | Tahap funnel yang ditetapkan | Arah aktivitas |
+|---|---|---|
+| 5 Pasar Utama Jawa (Jawa Barat, Jawa Timur, Jawa Tengah, DKI Jakarta, Banten) — Jalur A: jangkauan jarak dekat (koridor Jawa–Bali), daya beli mayoritas | Pertimbangan & Konversi (*Consideration & Conversion*) | Mengubah perjalanan harian (*same-day trip*) menjadi menginap 2–3 malam di luar musim puncak, melalui panduan rute dan harga serta paket OTA dan kereta. |
+| 5 Pasar Utama Jawa — Jalur B: segmen berdaya beli tinggi ke luar Jawa (terutama DKI Jakarta, Surabaya, serta kelas menengah-atas dan kelas atas) | Inspirasi & Pertimbangan (*Awareness & Consideration*), dengan Konversi terarah pada destinasi 0 transit | Membangun alasan berkunjung dan kejelasan akses serta harga di luar musim puncak. Konversi terarah pada destinasi dengan penerbangan langsung (0 transit). Destinasi dengan 1 kali transit dipasarkan melalui promosi terpadu destinasi transit dan destinasi akhir. Destinasi dengan 2 kali transit atau lebih tidak diprioritaskan dari pasar asal tersebut. |
+| 10 Pasar Potensial penopang, peringkat 6–15 (Sumatera Utara, Sulawesi Selatan, DI Yogyakarta, Lampung, Sumatera Selatan, Bali, Riau, Sumatera Barat, Kalimantan Selatan, Aceh) | Pertimbangan & Konversi, dengan Advokasi (*Advocacy*) khusus pada DI Yogyakarta dan Bali | Mengubah mobilitas lokal menjadi kunjungan berbayar atau menginap ke destinasi prioritas dan provinsi tetangga. Advokasi menjaga frekuensi kunjungan ulang pada provinsi berintensitas perjalanan sangat tinggi. |
+| 23 Pasar Potensial berkembang (provinsi luar Jawa lainnya) | Inspirasi & Pertimbangan sebagai fokus utama, dengan catatan jalur Konversi pada kantong berdaya beli sangat tinggi | Mengenalkan daya tarik di wilayah sendiri dan antarpulau serta menjelaskan akses laut dan udara. Kantong berdaya beli sangat tinggi digarap dengan paket maskapai atau OTA ke hub terdekat. |
+
+**1. Lima Pasar Utama Jawa: dua jalur terpisah sesuai daya beli.**
+
+*Jalur A — jangkauan jarak dekat (koridor Jawa–Bali), daya beli mayoritas: Pertimbangan & Konversi.* Lima provinsi ini menghasilkan 61,80% perjalanan nasional, dan 71,3% perjalanan wisnus berlangsung di dalam provinsi sendiri.⁷ Pengenalan destinasi di koridor Jawa–Bali sudah sangat tinggi, sehingga tantangannya bukan membangun pengenalan awal. Tantangannya adalah mendorong konversi dari perjalanan harian menjadi menginap 2–3 malam di luar musim puncak, misalnya ke desa wisata, kawasan pegunungan, kota, dan *event*. Sarana yang sesuai adalah panduan rute dan harga serta paket OTA dan kereta.
+
+*Jalur B — segmen berdaya beli tinggi ke luar Jawa: Inspirasi & Pertimbangan, dengan Konversi terarah pada destinasi 0 transit.* Segmen ini terutama berasal dari DKI Jakarta, yang memiliki PDRB per kapita tertinggi nasional (Rp367,7 juta per kapita), dari Surabaya, serta dari kelas menengah-atas dan kelas atas. Realisasi perjalanan dari 5 Pasar Utama Jawa ke luar Pulau Jawa baru 2,76% bila Bali dihitung, dan 2,18% bila tujuan di luar Jawa dan Bali.⁷ Karena arus ini masih kecil, hambatan awalnya adalah membangun alasan berkunjung serta kejelasan akses dan harga di luar musim puncak. Karena itu, tahap umumnya adalah Inspirasi & Pertimbangan. Jumlah transit kemudian membedakan perlakuan per destinasi:⁸
+- Destinasi **0 transit (penerbangan langsung)** didorong dengan **Konversi terarah**, misalnya paket penerbangan langsung dan hotel. Dari Jakarta, destinasi ini mencakup Bali, Lombok–Gili Tramena, Labuan Bajo, Danau Toba, Manado–Likupang, Kepulauan Riau, Bangka Belitung, Medan, serta Raja Ampat, Pulau Weh, dan Derawan yang masih memerlukan sambungan laut atau darat setelah bandara gerbang.
+- Destinasi dengan **maksimal 1 kali transit** dipasarkan melalui **promosi terpadu destinasi transit dan destinasi akhir**. Dari Jakarta, destinasi ini adalah Wakatobi (via Kendari), Morotai (via Ternate), Toraja (via Makassar), dan Taman Nasional Teluk Cenderawasih (via Makassar). Dari Surabaya, termasuk pula Bangka Belitung (via Jakarta), Raja Ampat (via Makassar atau Jakarta), dan Pulau Weh (via Medan atau Jakarta). Dari Yogyakarta/Semarang, termasuk pula Labuan Bajo (via Bali), Manado–Likupang (via Makassar atau Jakarta), Raja Ampat, Pulau Weh, dan Derawan (via Balikpapan).
+- Destinasi dengan **2 kali transit atau lebih** tidak diprioritaskan dari pasar asal tersebut. Dari Yogyakarta/Semarang, destinasi ini adalah Wakatobi dan Morotai.
+
+**2. Sepuluh Pasar Potensial penopang (peringkat 6–15): Pertimbangan & Konversi, dengan Advokasi pada DI Yogyakarta dan Bali.** Volume perjalanan kelompok ini sudah besar, yaitu sekitar 20–56 juta perjalanan per provinsi, tetapi 73–88% perjalanan masih berlangsung di dalam provinsi sendiri.⁷ Pengenalan dasar karena itu tidak perlu dimulai dari nol. Intervensi yang paling sesuai adalah mengubah mobilitas lokal menjadi kunjungan berbayar atau menginap ke destinasi prioritas dan provinsi tetangga, seperti Danau Toba, Medan, Sumatera Barat, Pulau Weh, Toraja, koridor Yogyakarta–Jawa Tengah, dan Bali–Jawa Timur. Sarana yang sesuai adalah kerja sama dengan maskapai regional melalui hub Medan, Makassar, dan Bali, kerja sama dengan OTA, serta *event* daerah. Advokasi ditambahkan khusus sebagai penjaga frekuensi kunjungan ulang pada provinsi berintensitas perjalanan sangat tinggi, yaitu DI Yogyakarta dan Bali. Sumatera Utara menjadi kandidat utama kenaikan kelas karena penduduknya berada pada peringkat 4 nasional, sedangkan intensitas perjalanannya masih 3,57 perjalanan per penduduk.⁷
+
+**3. Dua puluh tiga Pasar Potensial berkembang (provinsi luar Jawa lainnya): Inspirasi & Pertimbangan sebagai fokus utama.** Kelompok ini menyumbang 13,3% perjalanan nasional, dan banyak provinsinya berada di wilayah kepulauan atau Indonesia timur yang bergantung pada pesawat dan kapal. Tantangan utamanya adalah pengenalan daya tarik di wilayah sendiri maupun antarpulau, serta kejelasan informasi akses laut dan udara agar calon wisatawan berani merencanakan perjalanan. Catatan jalur Konversi berlaku khusus bagi kantong berdaya beli sangat tinggi, yaitu Kalimantan Timur (Rp208,3 juta per kapita; peringkat 2), Kalimantan Utara (Rp208,2 juta; peringkat 3), Kepulauan Riau (Rp172,5 juta; peringkat 5), dan Papua Barat (Rp139,2 juta; peringkat 6).⁷ Kantong ini dapat langsung digarap dengan paket maskapai atau OTA ke hub terdekat.
 
 **C. Masukan Tambahan Versi 2**
 
@@ -341,7 +405,7 @@ Bagian ini dipisahkan agar mudah ditinjau dan ditambah lagi oleh Galih.
 5. Seluruh ide pesan promosi wisman ditulis dalam bahasa Inggris, atau bahasa Inggris dan bahasa asli negara sasaran.
 6. Penguatan konten yang mudah ditemukan dan dirujuk platform AI diterapkan di seluruh 15 pasar.
 7. Struktur dan arahan draf versi 1 (kategori aktivitas, diagnosis, dan aturan bauran) tetap menjadi panduan, sedangkan masukan tambahan versi 2 disajikan terpisah agar mudah ditinjau.
-8. Kerangka funnel wisnus dipakai sebagai usulan kerja sampai tahap funnel per provinsi ditetapkan.
+8. Tahap funnel pasar provinsi wisnus mengikuti penetapan Galih (26 Desember 2026): 5 Pasar Utama Jawa pada Pertimbangan & Konversi untuk Jalur A (jangkauan jarak dekat koridor Jawa–Bali) dan Inspirasi & Pertimbangan untuk Jalur B (segmen berdaya beli tinggi ke luar Jawa), dengan Konversi terarah pada destinasi 0 transit, promosi terpadu destinasi transit dan destinasi akhir untuk destinasi maksimal 1 kali transit, dan tanpa prioritas bagi destinasi 2 kali transit atau lebih; 10 Pasar Potensial penopang pada Pertimbangan & Konversi, dengan Advokasi pada DI Yogyakarta dan Bali; serta 23 Pasar Potensial berkembang pada Inspirasi & Pertimbangan, dengan catatan jalur Konversi pada kantong berdaya beli sangat tinggi.
 
 **Sumber:**
 1. Kementerian Pariwisata. Pedoman Penyusunan Strategi Pemasaran Pariwisata. Jakarta: Kementerian Pariwisata; 2025. hlm. 56–58.
@@ -350,6 +414,8 @@ Bagian ini dipisahkan agar mudah ditinjau dan ditambah lagi oleh Galih.
 4. Tim Penyusun. Draf Bab 3 Formulasi Strategi Pemasaran Pariwisata v3 (draf versi 1). 7 Desember 2026. Subbab 3.3.2, Tabel 3.14 dan Tabel 3.16. https://drive.google.com/file/d/1zPgaxzVZlb3Cz8PZAMFQkr4BWYA1AUMY/view
 5. Teable `usulan_strategi_nusantara_v1`, baris Jawa Barat.
 6. Tim Penyusun. Laporan Kegiatan Penyelarasan Dokumen Strategi Pemasaran Pariwisata 2025–2027 (draf versi 1). 15 Desember 2026. Subbab 3.3.2 dan 3.3.3. https://drive.google.com/file/d/1xsGq0BARm-2uSp1_r1wtTgE3MQiOCyS7/view
+7. Teable `analisis_tim_peneliti_v1`, AN-B3-13 s.d. AN-B3-18 dan AN-B3-31. Pembagian kelompok pasar wisnus, perjalanan, PDRB per kapita, dan realisasi perjalanan Jawa ke luar Jawa; diolah.
+8. Teable `analisis_tim_peneliti_v1`, AN-B3-31, Tabel AN-B3-31c. Kementerian Perhubungan, Statistik Angkutan Udara Tahun 2025. Penetapan tahap funnel wisnus dan aturan batas maksimal 1 kali transit: keputusan Galih, 26 Desember 2026.
 
 ---
 
@@ -598,6 +664,6 @@ Bagian ini dipisahkan agar mudah ditinjau dan ditambah lagi oleh Galih.
 
 ## Hal yang masih terbuka
 
-- [belum ditetapkan: tahap funnel wisnus per provinsi]
+- Tahap funnel wisnus per kelompok provinsi sudah ditetapkan (Galih, 26 Desember 2026; AN-B3-32).
 - [belum tersedia: skor kesiapan 4A lima destinasi tambahan]
 - [belum ditetapkan: target indikator funnel, kanal promosi, dan kanal distribusi]
