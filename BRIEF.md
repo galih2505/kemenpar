@@ -4,7 +4,7 @@ Dokumen ini adalah brief lengkap dan portabel untuk proyek aplikasi **Strategi P
 
 - **Disusun:** 23 Desember 2026 (WIB, UTC+7)
 - **Pembaruan posisi:** 26 Desember 2026, malam WIB (UTC+7); lihat bagian 6.7, [`docs/log_progres_2026-12-26.md`](docs/log_progres_2026-12-26.md), [`docs/arsip-analisis/konsolidasi_final_15_negara_bab3_dan_waktu_promosi.md`](docs/arsip-analisis/konsolidasi_final_15_negara_bab3_dan_waktu_promosi.md), dan [`docs/progres_dashboard.md`](docs/progres_dashboard.md).
-- **Panduan platform AI penerus:** [`BRIEF_PENERUS_CHIEF.md`](BRIEF_PENERUS_CHIEF.md) (Langkah 0 duplikasi fungsi Chief Bot, peran, kapabilitas, aturan, dan titik lanjut) serta [`docs/skills-dan-kapabilitas-chief.md`](docs/skills-dan-kapabilitas-chief.md).
+- **Panduan platform AI penerus:** [`BRIEF_PENERUS_CHIEF.md`](BRIEF_PENERUS_CHIEF.md) (Langkah 0 duplikasi fungsi Chief Bot, peran, kapabilitas, aturan, dan titik lanjut) serta [`docs/skills-dan-kapabilitas-chief.md`](docs/skills-dan-kapabilitas-chief.md). **Syarat wajib sebelum melanjutkan tugas proyek:** membentuk dan mengonfigurasi ketujuh bot (Chief, Library, Grafis, Statistisi, Strategist, Writer, Desainer) sesuai folder [`bots/`](bots/) dan [`BRIEF_PENERUS_CHIEF.md`](BRIEF_PENERUS_CHIEF.md) bagian 0A.
 - **Pemilik proyek/pengambil keputusan:** Galih (Ahmad Hudaiby Galihkusumah)
 - **Klien:** Kementerian Pariwisata Republik Indonesia (Kemenpar), khususnya Bidang Pemasaran
 - **Acuan utama:** *Pedoman Strategi Pemasaran Pariwisata* (Kementerian Pariwisata, Desember 2025), Bab II dan Bab III, yang dipecah menjadi 115 elemen berkode `B2-1` sampai `B3-83`.
@@ -401,7 +401,7 @@ Bagian 6.1 dan 6.2 menggambarkan posisi saat brief disusun (23 Desember 2026). S
 
 ## 7. Panduan Prompt Awal untuk Platform AI Baru
 
-Untuk platform penerus Chief Bot, gunakan prompt siap tempel pada bagian 7 [`BRIEF_PENERUS_CHIEF.md`](BRIEF_PENERUS_CHIEF.md). Prompt di bawah adalah versi sebelumnya.
+Untuk platform penerus Chief Bot, gunakan prompt siap tempel pada bagian 7 [`BRIEF_PENERUS_CHIEF.md`](BRIEF_PENERUS_CHIEF.md). **Syarat wajib sebelum melanjutkan tugas proyek:** membentuk dan mengonfigurasi ketujuh bot (Chief, Library, Grafis, Statistisi, Strategist, Writer, Desainer) sesuai folder [`bots/`](bots/) dan [`BRIEF_PENERUS_CHIEF.md`](BRIEF_PENERUS_CHIEF.md) bagian 0A. Prompt di bawah adalah versi sebelumnya.
 
 Salin blok berikut sebagai pesan pertama kepada asisten AI di platform baru, lalu lampirkan atau unggah repositori ini.
 
@@ -436,7 +436,8 @@ Konfirmasikan bahwa Anda sudah membaca BRIEF.md, ringkas posisi kerja dalam 3–
 |---|---|
 | `README.md` | Panduan cepat serah terima, cara memulihkan repositori, dan aturan keselamatan utama |
 | `BRIEF.md` | Dokumen ini |
-| `BRIEF_PENERUS_CHIEF.md` | Panduan platform AI penerus untuk menduplikasi fungsi Chief Bot sebelum melanjutkan pekerjaan |
+| `BRIEF_PENERUS_CHIEF.md` | Panduan platform AI penerus untuk menduplikasi fungsi Chief Bot sebelum melanjutkan pekerjaan; bagian 0A memuat syarat wajib pembentukan ketujuh bot |
+| `bots/` | Kapabilitas ketujuh bot (Chief, Library, Grafis, Statistisi, Strategist, Writer, Desainer) dan ringkasan tim |
 | `docs/skills-dan-kapabilitas-chief.md` | Katalog *skill* proyek dan kapabilitas fungsional Chief Bot |
 | `skills/` | Salinan *skill* kustom proyek: `analisis-konten-dokumen`, `laporan-resmi-indonesia`, `nilai-ekonomi-pasar-wisatawan` |
 | `docs/cetak_biru_aplikasi_baru.md` | Cetak biru aplikasi baru, susunan 16 menu, dan daftar final permintaan data ke Kemenpar |

@@ -4,11 +4,11 @@ Repositori ini berisi brief proyek, dokumen rancangan, salinan data awal, katalo
 
 **Posisi terakhir:** 26 Desember 2026, malam WIB (UTC+7). Seluruh Bab II (15 negara) dan Bab III (3.0–3.3, termasuk tinjauan final 15/15 negara & waktu promosi) telah dikunci Galih dan tercatat di Teable (`analisis_tim_peneliti_v1` = 56 baris `Draf`; `data_tambahan_segmen_pasar_v1` = 157 baris). Repositori ini disiapkan agar proyek mudah dilanjutkan ketika Galih berpindah platform AI.
 
-> **Untuk platform AI penerus:** mulai dari [`BRIEF_PENERUS_CHIEF.md`](BRIEF_PENERUS_CHIEF.md). Dokumen itu memuat Langkah 0 untuk menduplikasi fungsi **Chief Bot** sebelum mulai bekerja, peran dan kapabilitas Chief, aturan kerja yang mengikat, serta titik lanjut persis. Katalog *skill* proyek ada di [`docs/skills-dan-kapabilitas-chief.md`](docs/skills-dan-kapabilitas-chief.md), dan salinan *skill* ada di [`skills/`](skills/).
+> **Untuk platform AI penerus:** syarat wajib sebelum melanjutkan tugas adalah membentuk dan mengonfigurasi ketujuh bot (**Chief, Library, Grafis, Statistisi, Strategist, Writer, Desainer**) sesuai folder [`bots/`](bots/) dan [`BRIEF_PENERUS_CHIEF.md`](BRIEF_PENERUS_CHIEF.md) bagian 0A. Selama syarat ini belum terpenuhi dan belum dikonfirmasi kepada Galih, platform penerus tidak boleh memulai atau melanjutkan pekerjaan proyek. Setelah itu, mulai dari [`BRIEF_PENERUS_CHIEF.md`](BRIEF_PENERUS_CHIEF.md). Dokumen itu memuat Langkah 0 (termasuk prasyarat blokir 0.0) untuk menduplikasi fungsi **Chief Bot** sebelum mulai bekerja, peran dan kapabilitas Chief, aturan kerja yang mengikat, serta titik lanjut persis. Katalog *skill* proyek ada di [`docs/skills-dan-kapabilitas-chief.md`](docs/skills-dan-kapabilitas-chief.md), dan salinan *skill* ada di [`skills/`](skills/).
 
 ## Cara membaca
 
-1. Untuk menduplikasi fungsi Chief Bot, mulailah dari [`BRIEF_PENERUS_CHIEF.md`](BRIEF_PENERUS_CHIEF.md) dan kerjakan Langkah 0 di dalamnya.
+1. Untuk menduplikasi fungsi Chief Bot, mulailah dari [`BRIEF_PENERUS_CHIEF.md`](BRIEF_PENERUS_CHIEF.md) dan kerjakan Langkah 0 di dalamnya. Syarat wajib sebelum melanjutkan tugas: bentuk dan konfigurasikan ketujuh bot (Chief, Library, Grafis, Statistisi, Strategist, Writer, Desainer) sesuai [`bots/`](bots/) dan bagian 0A brief penerus.
 2. Baca [`BRIEF.md`](BRIEF.md). Brief memuat tujuan proyek, aturan kerja, keputusan final, arsitektur Teable dan aplikasi, tautan sumber, status pekerjaan, serta prompt awal untuk platform AI baru.
 3. Lanjutkan ke [`docs/cetak_biru_aplikasi_baru.md`](docs/cetak_biru_aplikasi_baru.md) untuk susunan 16 menu dan daftar permintaan data ke Kemenpar, lalu [`docs/prompt_app_baru_teable.txt`](docs/prompt_app_baru_teable.txt) untuk prompt pembangunan aplikasi.
 4. Baca [`docs/log_progres_2026-12-25.md`](docs/log_progres_2026-12-25.md) untuk posisi pekerjaan analisis per 25 Desember 2026, dan [`docs/progres_dashboard.md`](docs/progres_dashboard.md) untuk status seluruh aplikasi dashboard serta keputusan desain yang sudah disetujui.
@@ -21,6 +21,8 @@ Repositori ini berisi brief proyek, dokumen rancangan, salinan data awal, katalo
 ├── README.md
 ├── BRIEF.md
 ├── BRIEF_PENERUS_CHIEF.md   panduan platform AI penerus untuk menduplikasi fungsi Chief Bot
+├── bots/    kapabilitas ketujuh bot (Chief, Library, Grafis, Statistisi, Strategist, Writer, Desainer)
+│            beserta ringkasan tim; syarat wajib platform AI penerus sebelum melanjutkan tugas
 ├── docs/    cetak biru, prompt aplikasi, ringkasan RPJMN, hasil penelusuran sumber publik,
 │            log progres 25 Desember 2026, progres dashboard, katalog skill dan kapabilitas
 │            Chief, serta arsip analisis peneliti
