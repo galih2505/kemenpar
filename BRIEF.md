@@ -3,7 +3,7 @@
 Dokumen ini adalah brief lengkap dan portabel untuk proyek aplikasi **Strategi Pemasaran Pariwisata Indonesia**. Brief ini disusun agar proyek dapat dilanjutkan oleh asisten AI atau pengembang mana pun, termasuk saat Galih berpindah platform AI.
 
 - **Disusun:** 23 Desember 2026 (WIB, UTC+7)
-- **Pembaruan posisi:** 25 Desember 2026, pukul 09.16 WIB (UTC+7); lihat bagian 6.5 dan 6.6, [`docs/log_progres_2026-12-25.md`](docs/log_progres_2026-12-25.md), dan [`docs/progres_dashboard.md`](docs/progres_dashboard.md).
+- **Pembaruan posisi:** 26 Desember 2026, malam WIB (UTC+7); lihat bagian 6.7, [`docs/log_progres_2026-12-26.md`](docs/log_progres_2026-12-26.md), [`docs/arsip-analisis/konsolidasi_final_15_negara_bab3_dan_waktu_promosi.md`](docs/arsip-analisis/konsolidasi_final_15_negara_bab3_dan_waktu_promosi.md), dan [`docs/progres_dashboard.md`](docs/progres_dashboard.md).
 - **Panduan platform AI penerus:** [`BRIEF_PENERUS_CHIEF.md`](BRIEF_PENERUS_CHIEF.md) (Langkah 0 duplikasi fungsi Chief Bot, peran, kapabilitas, aturan, dan titik lanjut) serta [`docs/skills-dan-kapabilitas-chief.md`](docs/skills-dan-kapabilitas-chief.md). **Syarat wajib sebelum melanjutkan tugas proyek:** membentuk dan mengonfigurasi ketujuh bot (Chief, Library, Grafis, Statistisi, Strategist, Writer, Desainer) sesuai folder [`bots/`](bots/) dan [`BRIEF_PENERUS_CHIEF.md`](BRIEF_PENERUS_CHIEF.md) bagian 0A.
 - **Pemilik proyek/pengambil keputusan:** Galih (Ahmad Hudaiby Galihkusumah)
 - **Klien:** Kementerian Pariwisata Republik Indonesia (Kemenpar), khususnya Bidang Pemasaran
@@ -455,3 +455,20 @@ Konfirmasikan bahwa Anda sudah membaca BRIEF.md, ringkas posisi kerja dalam 3–
 | `geo/indonesia-38-provinsi-big-2026-ringan.geojson` | Batas 38 provinsi BIG Edisi 2026 Semester 1 (versi ringan untuk web) |
 | `geo/source-big-2026.json` | Keterangan sumber dan pengolahan GeoJSON BIG |
 | `.gitignore` | Daftar berkas yang tidak dilacak Git |
+
+---
+
+### 6.7 Pembaruan Posisi Proyek & Keputusan Mengikat (26 Desember 2026, malam WIB)
+
+1. **Bab II dan Bab III 3.0–3.3 (15/15 Negara) Rampung Dikunci:**
+   - Seluruh 15 negara pasar sasaran (Malaysia #1 s.d. Rusia #15) telah selesai ditinjau dan dikunci Galih pada 26 Desember 2026, termasuk keputusan final tahap *marketing funnel*, penyaringan OOH 4 gerbang (5 negara selektif TTL; 10 tidak disarankan), pengurangan ATL murni ke TTL, BTL→TTL, kehadiran di pencarian AI, *famtrip* TA/TO 3 tingkat, kemitraan aplikasi minat khusus, peta platform pesan & *newsletter* (`DT-MSG-01` s.d. `DT-MSG-15`), serta kerangka waktu tunggu pemesanan (*lead time*) dan waktu terbaik promosi untuk seluruh 15 negara.
+   - Tabel Teable `analisis_tim_peneliti_v1` (`tblWcynPfwViEoHvdxV`) kini berisi **56 baris** (seluruhnya berstatus `Draf`), mencakup `AN-B2-01` s.d. `AN-B2-08`, `AN-B2-06-GBR` s.d. `AN-B2-06-RUS`, `AN-B2-KOMP-01`, dan `AN-B3-01` s.d. `AN-B3-39` (termasuk `AN-B3-38` konsolidasi final 15 negara dan `AN-B3-39` kerangka *lead time* & waktu promosi).
+   - Tabel Teable `data_tambahan_segmen_pasar_v1` (`tblLJLZwJSOE6oPSipI`) kini berisi **157 baris** termasuk `DT-MSG-01` s.d. `DT-MSG-15`.
+2. **Aturan Nada Konsultan Halus (26 Desember 2026):**
+   - Seluruh analisis, rekomendasi, dan dokumen laporan proyek Kemenpar menggunakan bahasa saran dan pertimbangan terbuka (*disarankan*, *sebaiknya*, *dapat dipertimbangkan*, *direkomendasikan*), bebas dari kata imperatif/kaku (*wajib*, *harus*, *mengharuskan*, *utamakan*, *dorong*, *alihkan*, *kemas*, *lengkapi*, *fokuskan*, *sajikan*), dengan penjelasan singkat saat nama platform asing pertama kali disebut dan ejaan baku **Prancis**.
+3. **Struktur Laporan Disepakati Bersama Kemenpar (26 Desember 2026):**
+   - **TIDAK mengerjakan Bab IV** seperti di dokumen Pedoman.
+   - Struktur laporan mengikuti **format Laporan Versi 1 (Laporan 15 Desember 2026, ID Google Drive `1xsGq0BARm-2uSp1_r1wtTgE3MQiOCyS7`)**, dan ide pesan promosi tidak diminta eksplisit di Bab III Pedoman.
+4. **Syarat Paritas Penuh Laporan ↔ Aplikasi Teable (arahan Galih, 26 Desember 2026):**
+   - Aplikasi yang dibuat di Teable (`appFSxPsMjKvP2BDoAW`) perlu menghasilkan konten dan *insight* yang **sama persis** dengan laporan serta hasil telaah bersama.
+   - Semua yang ada di laporan — termasuk **data, gambar, grafis, ilustrasi, serta penjelasan/analisis/*insight* dari tim penyusun** — dapat **diakses DAN diedit** di dalam aplikasi Teable.

@@ -2,7 +2,7 @@
 
 Repositori ini berisi brief proyek, dokumen rancangan, salinan data awal, katalog base Teable, GeoJSON peta provinsi, serta catatan progres pekerjaan dan progres pembuatan dashboard untuk aplikasi **Strategi Pemasaran Pariwisata Indonesia** (klien: Kementerian Pariwisata).
 
-**Posisi terakhir:** 25 Desember 2026, pukul 09.16 WIB (UTC+7). Ringkasan posisi ada di bagian "Posisi proyek per 25 Desember 2026" di bawah. Repositori ini disiapkan agar proyek mudah dilanjutkan ketika Galih berpindah platform AI.
+**Posisi terakhir:** 26 Desember 2026, malam WIB (UTC+7). Seluruh Bab II (15 negara) dan Bab III (3.0–3.3, termasuk tinjauan final 15/15 negara & waktu promosi) telah dikunci Galih dan tercatat di Teable (`analisis_tim_peneliti_v1` = 56 baris `Draf`; `data_tambahan_segmen_pasar_v1` = 157 baris). Repositori ini disiapkan agar proyek mudah dilanjutkan ketika Galih berpindah platform AI.
 
 > **Untuk platform AI penerus:** syarat wajib sebelum melanjutkan tugas adalah membentuk dan mengonfigurasi ketujuh bot (**Chief, Library, Grafis, Statistisi, Strategist, Writer, Desainer**) sesuai folder [`bots/`](bots/) dan [`BRIEF_PENERUS_CHIEF.md`](BRIEF_PENERUS_CHIEF.md) bagian 0A. Selama syarat ini belum terpenuhi dan belum dikonfirmasi kepada Galih, platform penerus tidak boleh memulai atau melanjutkan pekerjaan proyek. Setelah itu, mulai dari [`BRIEF_PENERUS_CHIEF.md`](BRIEF_PENERUS_CHIEF.md). Dokumen itu memuat Langkah 0 (termasuk prasyarat blokir 0.0) untuk menduplikasi fungsi **Chief Bot** sebelum mulai bekerja, peran dan kapabilitas Chief, aturan kerja yang mengikat, serta titik lanjut persis. Katalog *skill* proyek ada di [`docs/skills-dan-kapabilitas-chief.md`](docs/skills-dan-kapabilitas-chief.md), dan salinan *skill* ada di [`skills/`](skills/).
 
@@ -82,3 +82,13 @@ git push -u origin main
 
 - Aplikasi publik: https://appfsxpsmjkvp2bdoaw.teable.app
 - Editor aplikasi: https://app.teable.ai/base/bsemLeX4HiUacV4SzTO/app/appFSxPsMjKvP2BDoAW
+
+## Posisi proyek per 26 Desember 2026 (malam WIB)
+
+- **Bab II & Bab III 3.0–3.3 (15/15 Negara) selesai dikunci:** Seluruh 15 negara pasar sasaran (Malaysia #1 s.d. Rusia #15) telah rampung ditinjau dan dicatat ke Teable `analisis_tim_peneliti_v1` (**56 baris**, seluruhnya `Draf`, termasuk `AN-B3-38` konsolidasi final 15 negara dan `AN-B3-39` kerangka *lead time* & waktu terbaik promosi) serta `data_tambahan_segmen_pasar_v1` (**157 baris**, termasuk `DT-MSG-01` s.d. `DT-MSG-15`).
+- **Arsip baru di `docs/arsip-analisis/`:** `konsolidasi_final_15_negara_bab3_dan_waktu_promosi.md` dan `kajian_platform_pesan_dan_newsletter_15_negara.md`.
+- **Log progres terbaru:** [`docs/log_progres_2026-12-26.md`](docs/log_progres_2026-12-26.md).
+- **Keputusan mengikat 26 Desember 2026:**
+  1. **Nada konsultan halus** di seluruh analisis, rekomendasi, dan laporan (bebas kata imperatif/kaku; jelaskan singkat platform asing saat pertama disebut; selalu tulis *Prancis*).
+  2. **Struktur laporan** mengikuti **format Laporan Versi 1 (15 Desember 2026, Google Drive `1xsGq0BARm-2uSp1_r1wtTgE3MQiOCyS7`)** — **TIDAK mengerjakan Bab IV** Pedoman, dan ide pesan promosi tidak diminta eksplisit di Bab III Pedoman.
+  3. **Syarat paritas Laporan ↔ Aplikasi Teable (`appFSxPsMjKvP2BDoAW`):** aplikasi Teable perlu menghasilkan konten dan *insight* yang sama persis dengan laporan serta hasil telaah bersama — semua data, gambar, grafis, ilustrasi, serta penjelasan/analisis/*insight* tim penyusun dapat **diakses DAN diedit** di dalam aplikasi Teable.
