@@ -2,7 +2,7 @@
 
 Repositori ini berisi brief proyek, dokumen rancangan, salinan data awal, katalog base Teable, GeoJSON peta provinsi, serta catatan progres pekerjaan dan progres pembuatan dashboard untuk aplikasi **Strategi Pemasaran Pariwisata Indonesia** (klien: Kementerian Pariwisata).
 
-**Posisi terakhir:** 26 Desember 2026, malam WIB (UTC+7). Seluruh Bab II (15 negara) dan Bab III (3.0–3.3, termasuk tinjauan final 15/15 negara & waktu promosi) telah dikunci Galih dan tercatat di Teable (`analisis_tim_peneliti_v1` = 56 baris `Draf`; `data_tambahan_segmen_pasar_v1` = 157 baris). Repositori ini disiapkan agar proyek mudah dilanjutkan ketika Galih berpindah platform AI.
+**Posisi terakhir:** 27 Desember 2026 (WIB, UTC+7). Gelombang 1 (11/11) dan Gelombang 2 (42/42 visual aktif; V-08 digabungkan ke V-07) elemen visual Laporan Versi 2 telah disetujui Galih; langkah berikutnya Gelombang 3. Sebelumnya, pada 26 Desember 2026, seluruh Bab II (15 negara) dan Bab III (3.0–3.3, termasuk tinjauan final 15/15 negara & waktu promosi) telah dikunci Galih dan tercatat di Teable (`analisis_tim_peneliti_v1` = 56 baris `Draf`; `data_tambahan_segmen_pasar_v1` = 157 baris). Repositori ini disiapkan agar proyek mudah dilanjutkan ketika Galih berpindah platform AI.
 
 > **Untuk platform AI penerus:** mulai dari [`BRIEF_PENERUS_CHIEF.md`](BRIEF_PENERUS_CHIEF.md). Dokumen itu memuat Langkah 0 untuk menduplikasi fungsi **Chief Bot** sebelum mulai bekerja, peran dan kapabilitas Chief, aturan kerja yang mengikat, serta titik lanjut persis. Katalog *skill* proyek ada di [`docs/skills-dan-kapabilitas-chief.md`](docs/skills-dan-kapabilitas-chief.md), dan salinan *skill* ada di [`skills/`](skills/).
 
@@ -24,6 +24,7 @@ Repositori ini berisi brief proyek, dokumen rancangan, salinan data awal, katalo
 ├── docs/    cetak biru, prompt aplikasi, ringkasan RPJMN, hasil penelusuran sumber publik,
 │            log progres 25 Desember 2026, progres dashboard, katalog skill dan kapabilitas
 │            Chief, serta arsip analisis peneliti
+├── docs/aset-visual-v2/  manifes, catatan teks pendamping, dan versi Markdown tabel visual Gelombang 1–2
 ├── skills/  salinan skill kustom proyek (analisis-konten-dokumen, laporan-resmi-indonesia,
 │            nilai-ekonomi-pasar-wisatawan)
 ├── data/    CSV data awal dan katalog tabel Teable
@@ -90,3 +91,10 @@ git push -u origin main
   1. **Nada konsultan halus** di seluruh analisis, rekomendasi, dan laporan (bebas kata imperatif/kaku; jelaskan singkat platform asing saat pertama disebut; selalu tulis *Prancis*).
   2. **Struktur laporan** mengikuti **format Laporan Versi 1 (15 Desember 2026, Google Drive `1xsGq0BARm-2uSp1_r1wtTgE3MQiOCyS7`)** — **TIDAK mengerjakan Bab IV** Pedoman, dan ide pesan promosi tidak diminta eksplisit di Bab III Pedoman.
   3. **Syarat paritas Laporan ↔ Aplikasi Teable (`appFSxPsMjKvP2BDoAW`):** aplikasi Teable perlu menghasilkan konten dan *insight* yang sama persis dengan laporan serta hasil telaah bersama — semua data, gambar, grafis, ilustrasi, serta penjelasan/analisis/*insight* tim penyusun dapat **diakses DAN diedit** di dalam aplikasi Teable.
+
+## Posisi proyek per 27 Desember 2026 (WIB)
+
+- **Langkah 4, elemen visual Laporan Versi 2:** Gelombang 1 (11/11) dan Gelombang 2 (42/42 visual aktif; V-08 digabungkan ke V-07) telah 100% disetujui Galih. Langkah berikutnya: Gelombang 3 (V-01–V-03 dan V-58–V-65).
+- **Manifes dan catatan teks pendamping visual:** [`docs/aset-visual-v2/`](docs/aset-visual-v2/), termasuk `gelombang-2/CATATAN_TEKS_PENDAMPING_G2.md` yang memuat aturan global 26–27 Desember 2026.
+- **Blueprint desain visual:** [`docs/arsip-analisis/blueprint_desain_visual_laporan_v2_26des2026.md`](docs/arsip-analisis/blueprint_desain_visual_laporan_v2_26des2026.md), diperbarui dengan status dan aturan global 27 Desember 2026.
+- **Aturan global terbaru:** nada konsultan yang menyarankan dan memberi opsi; "Disarankan" diganti "Pertimbangkan untuk"; "Usulan"/"diusulkan" diganti "Opsi"; istilah "Gerbang" dan "Jembatan" serta subjudul setengah kalimat tidak digunakan; judul, subjudul, dan judul kolom ringkas dan efektif; "Kuliner" menggantikan "Gastronomi"; tanpa "Pending"; tujuh aturan desain visual global; ejaan "Prancis". Rincian ada di BRIEF.md bagian 6.9.
