@@ -1,10 +1,10 @@
 # Manifes Aset Visual Gelombang 2 — Bab II dan Bab III
 
-Gelombang 2 mencakup 43 kode visual: 14 visual Gelombang 2A (termasuk tabel segmentasi), 15 visual Gelombang 2B, dan 14 visual Gelombang 2C. Terdapat 42 visual aktif karena V-08 telah digabungkan ke V-07.
+Gelombang 2 mencakup 50 kode visual: 43 kode awal (14 visual Gelombang 2A termasuk tabel segmentasi, 15 visual Gelombang 2B, dan 14 visual Gelombang 2C) serta tujuh visual tambahan V-38a–V-38g. Terdapat **49 visual aktif** karena V-08 telah digabungkan ke V-07.
 
 Seluruh visual baru tersedia dalam PNG 300 DPI (lebar 3.600 piksel), SVG, JPG, dan CSV data.
 
-*Diperbarui: 27 Desember 2026 (WIB). Seluruh 42 visual aktif Gelombang 2 telah disetujui Galih (Gelombang 1, 11 visual, juga telah disetujui). Judul pada tabel mengikuti judul aktual di dalam gambar. Aturan global 26–27 Desember 2026 dirangkum pada bagian akhir manifes ini dan pada `CATATAN_TEKS_PENDAMPING_G2.md`.*
+*Diperbarui: 27 Desember 2026 (WIB). Sebanyak 42 visual aktif awal Gelombang 2 telah disetujui Galih (Gelombang 1, 11 visual, juga telah disetujui); tujuh visual tambahan dicatat dengan status tinjauannya masing-masing. Judul pada tabel mengikuti judul aktual di dalam gambar. Aturan global 26–27 Desember 2026 dirangkum pada bagian akhir manifes ini dan pada `CATATAN_TEKS_PENDAMPING_G2.md`.*
 
 | Kode | Judul | Status | Berkas |
 |---|---|---|---|
@@ -50,6 +50,8 @@ Lima visual tambahan (V-38a, V-38b, V-38c, V-38d, V-38e) ditambahkan pada 42 vis
 | V-38c | Pencocokan Produk dan Pasar Nusantara | Tambahan 27 Desember 2026; untuk ditinjau Galih — Bab III 3.3 Langkah 1.2 | V-38c_tabel-pencocokan-pasar-nusantara.{png,svg,jpg,csv,md} |
 | V-38e | Kecocokan Minat 11 Provinsi dan Destinasi | Tambahan 27 Desember 2026; untuk ditinjau Galih — Bab III 3.3 Langkah 1.2 | V-38e_matriks-kecocokan-provinsi-destinasi.{png,svg,jpg,csv} |
 | V-38d | Fokus Kanal per Aktivitas Pemasaran | Tambahan 27 Desember 2026; untuk ditinjau Galih — Bab III 3.3 Langkah 3 | V-38d_tabel-fokus-kanal-aktivitas.{png,svg,jpg,csv,md} |
+| V-38f | Sebaran Penyedia Minat Khusus Menurut Provinsi | Tambahan 27 Desember 2026; untuk ditinjau Galih — Bab III Minat Khusus | V-38f_matriks-sebaran-penyedia-minat-khusus.{png,svg,jpg,csv} |
+| V-38g | Profil Penyedia Lima Segmen Minat Khusus | Tambahan 27 Desember 2026; untuk ditinjau Galih — Bab III Minat Khusus | V-38g_profil-contoh-penyedia-minat-khusus.{png,svg,jpg,csv} |
 
 - **V-28, V-29, dan V-31:** Nama, skor, dan tingkat kesiapan 13 destinasi prioritas sesuai dengan visual kesiapan destinasi final pada Gelombang 1.
 - **V-29:** Sumbu mendatar menggunakan volume pencarian nama destinasi karena tersedia untuk seluruh 13 destinasi. Jumlah daya tarik wisata Populer/Dikenal hanya tersedia untuk 7 destinasi dan ditampilkan pada kolom samping serta CSV.
@@ -104,13 +106,14 @@ Lima visual tambahan (V-38a, V-38b, V-38c, V-38d, V-38e) ditambahkan pada 42 vis
 
 - _scripts/bab3_product_market_matching.py — V-38a, V-38b, V-38c, V-38d.
 - _scripts/bab3_product_market_matching_wisnus.py — V-38e.
+- _scripts/bab3_v38fg_minat_khusus.py — V-38f dan V-38g (466 entri penyedia di 18 provinsi; Wastra 46 tanpa DTW-598).
 
 ## Status Persetujuan (27 Desember 2026)
 - Gelombang 1: 11 dari 11 visual disetujui Galih.
-- Gelombang 2: 42 dari 42 visual aktif disetujui Galih; V-08 digabungkan ke V-07 dan berkasnya disimpan di `_arsip/`.
-- Langkah berikutnya: Gelombang 3 (V-01–V-03 dan V-58–V-65) dengan seluruh aturan global diterapkan sejak awal.
+- Gelombang 2: 49 visual aktif; 42 visual aktif awal disetujui Galih dan V-38a–V-38g merupakan tambahan; V-08 digabungkan ke V-07 dan berkasnya disimpan di `_arsip/`.
+- Gelombang 3: 10 visual aktif disetujui Galih; V-65 diarsipkan. Total seluruh gelombang: 70 visual aktif.
 - PNG dan JPG `V-22` dirender ulang pada 27 Desember 2026 dari SVG terbaru (catatan kaki telah disesuaikan dengan aturan istilah 27 Desember 2026): 3.600 × 2.266 piksel, 300 DPI, JPG kualitas 94.
 - `V-25` memakai grafik batang horizontal dengan titik pembanding wisman (3.600 × 2.448 piksel); versi kotak lama disimpan di `_arsip/`.
 
 ## Aturan Global 26–27 Desember 2026
-Daftar lengkap aturan nada konsultan, penggantian istilah, judul ringkas, istilah kuliner, status butir koordinasi, tujuh aturan desain visual, dan keputusan khusus Gelombang 2 dicatat pada `CATATAN_TEKS_PENDAMPING_G2.md` bagian "Aturan Global 26–27 Desember 2026" dan "Keputusan Khusus Gelombang 2". Manifes ini tidak mengutip kata yang dilarang agar pemeriksaan otomatis `_scripts/bab2_audit.py` tetap dapat menilai manifes.
+Daftar lengkap aturan nada konsultan, penggantian istilah, judul ringkas, pembedaan wisata kuliner dan Wisata Gastronomi, status butir koordinasi, tujuh aturan desain visual, dan keputusan khusus Gelombang 2 dicatat pada `CATATAN_TEKS_PENDAMPING_G2.md` bagian "Aturan Global 26–27 Desember 2026" dan "Keputusan Khusus Gelombang 2". Manifes ini tidak mengutip kata yang dilarang agar pemeriksaan otomatis `_scripts/bab2_audit.py` tetap dapat menilai manifes.

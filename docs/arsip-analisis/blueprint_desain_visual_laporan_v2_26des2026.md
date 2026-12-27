@@ -1,10 +1,10 @@
 # Blueprint Desain Visual dan Katalog Elemen Visual Laporan Versi 2
 
 - **Disusun:** Sabtu, 26 Desember 2026, malam WIB (UTC+7).
-- **Tahap:** Langkah 4 (produksi elemen visual). Pembaruan 27 Desember 2026: Gelombang 1 (11/11) dan Gelombang 2 (42/42 visual aktif; V-08 digabungkan ke V-07) telah disetujui Galih; lihat bagian 8.
+- **Tahap:** Langkah 5 (penyusunan & audit naskah Laporan Versi 2). Pembaruan 27 Desember 2026, pukul 20.00 WIB: 70 visual aktif; lihat bagian 8.
 - **Acuan struktur:** Laporan Versi 1, *Laporan Kegiatan Penyelarasan Dokumen Strategi Pemasaran Pariwisata Tahun 2025–2027* (15 Desember 2026, Google Drive `1xsGq0BARm-2uSp1_r1wtTgE3MQiOCyS7`), dibaca dari salinan lokal `/workspace/laporan-terbaru-tim/sumber/` dan ekstraknya `/workspace/laporan-terbaru-tim/ekstrak/docx_teks_tabel.md`.
 - **Keputusan yang diikuti:** Laporan Versi 2 mengikuti struktur Laporan Versi 1 (tanpa Bab IV Pedoman); nada konsultan yang menyarankan; ejaan "Prancis"; syarat paritas penuh Laporan ↔ Aplikasi Teable, termasuk elemen visual yang dapat dilihat dan diunduh di aplikasi.
-- **Status awal (26 Desember 2026):** rancangan untuk ditinjau Galih sebelum produksi dimulai. **Status per 27 Desember 2026:** Gelombang 1 dan Gelombang 2 disetujui Galih; Gelombang 3 menjadi tahap berikutnya.
+- **Status awal (26 Desember 2026):** rancangan untuk ditinjau Galih sebelum produksi dimulai. **Status per 27 Desember 2026:** 63 visual awal dari Gelombang 1–3 disetujui Galih; tujuh visual tambahan V-38a–V-38g melengkapi katalog menjadi 70 visual aktif.
 
 ---
 
@@ -21,7 +21,7 @@ Laporan Versi 1 berjumlah 132 halaman A4, memakai huruf Arial, dan memuat 66 tab
 | Bab IV Monitoring dan Evaluasi Strategi Pemasaran Pariwisata | 4.1–4.7 | Tabel 4.1–4.10; Gambar 4.1–4.3 | Dipertahankan sebagai bagian struktur Laporan Versi 1; visual didesain ulang. Bab IV dokumen Pedoman tidak dikerjakan. |
 | Bab V Ringkasan Eksekutif | 5.1–5.6 | Tabel 5.1 | Ditambah satu *figure* ringkasan satu halaman dan tabel eksekutif. |
 | Bab VI Penutup | 6.1–6.6 | Tabel 6.1–6.5 | Tabel ajudikasi dirapikan. |
-| Bab VII Laporan Keuangan | — | Tabel biaya | Tabel biaya dirapikan bila Bab VII tetap dipertahankan. |
+| Bab VII Laporan Keuangan | — | Tabel biaya | Disimpan dalam arsip bersama V-65; tidak masuk Laporan Versi 2 saat ini. |
 
 **Catatan pemetaan subbab Bab III.** Penomoran analisis tim di Teable memakai 3.1.A (Fokus Pasar Wisman) dan 3.1.B (Fokus Pasar Wisnus). Pada Laporan Versi 1, 3.1.1 adalah Pasar Utama dan Pasar Potensial, 3.1.2 Penetapan Fokus Pasar, dan 3.1.3 Fokus Minat. Katalog di bawah memakai nomor subbab Laporan Versi 1 dan menyebut 3.1.A/3.1.B bila perlu. Penempatan Pasar Nusantara di dalam 3.1–3.4 mengikuti struktur Versi 1; bila tim Kementerian Pariwisata lebih memilih subbagian tersendiri untuk wisnus, kode visual tetap dapat dipakai tanpa perubahan isi.
 
@@ -329,27 +329,27 @@ Bagian ini memperbarui status dan aturan desain setelah peninjauan Gelombang 1 d
 
 ### 8.1 Status Produksi
 - **Gelombang 1 (11 visual):** 11/11 disetujui Galih — V-19, V-23, V-26, V-27, V-30, V-32, V-39, V-41, V-51, V-54, V-55.
-- **Gelombang 2 (42 visual aktif):** 42/42 disetujui Galih. V-08 digabungkan ke V-07.
-- **Gelombang 3:** V-01–V-03 dan V-58–V-65, diproduksi dengan seluruh aturan global di bawah sejak awal.
-- Manifes dan catatan teks pendamping: `docs/aset-visual-v2/`.
+- **Gelombang 2 (49 visual aktif):** 42 visual aktif awal disetujui Galih; V-38a–V-38g merupakan tambahan. V-08 digabungkan ke V-07.
+- **Gelombang 3 (10 visual aktif):** V-01–V-03 dan V-58–V-64 disetujui Galih. V-65 diarsipkan.
+- **Total:** 70 visual aktif. Manifes dan catatan teks pendamping: `docs/aset-visual-v2/`.
 
 ### 8.2 Aturan Global 26–27 Desember 2026
-1. **Nada konsultan:** rumusan menyarankan dan memberi opsi ("sebaiknya", "dapat dipertimbangkan", "direkomendasikan"). Kata imperatif atau kaku tidak digunakan: "wajib", "harus", "mengharuskan", "utamakan", "dorong", "alihkan", "kemas", "lengkapi", "sajikan", "fokuskan", beserta turunannya. Istilah, platform asing, dan akronim dijelaskan singkat pada kemunculan pertama.
-2. **"Disarankan"** diganti "Pertimbangkan untuk" atau "Dapat dipertimbangkan untuk"; **"Tidak disarankan"** diganti "Belum sesuai" atau "Belum menjadi prioritas".
-3. **"Usulan" dan "diusulkan"** diganti **"Opsi"** pada judul tabel, visual, judul kolom, maupun naskah.
-4. **Istilah dan subjudul anti-AI-slop:** "Gerbang" tidak digunakan (untuk tahap kelayakan gunakan "Kriteria"; untuk makna harfiah gunakan "pintu masuk"); "Jembatan" tidak digunakan (gunakan "Tautan Pelacakan" atau "Penghubung"); subjudul atau label setengah kalimat tidak digunakan (gunakan istilah lugas 1–2 kata seperti "Alur Promosi Luas – Terpadu", "Indikator Capaian", "Indikator Evaluasi").
-5. **Judul, subjudul, dan judul kolom ringkas dan efektif:** hindari frasa bertele-tele seperti "Alasan perlunya...", "Pihak yang dapat diajak...", atau "...yang dapat dipertimbangkan"; gunakan istilah langsung seperti "Keterangan", "Pihak Terkait", atau "Opsi Tindak Lanjut".
-6. **"Kuliner" menggantikan "Gastronomi".** Pada naskah laporan dan aplikasi, sertakan penjelasan bahwa BPS, Statistik Pengeluaran Wisatawan Mancanegara 2025 (PES 2025), Lampiran 7, hlm. 120 memakai "Wisata Gastronomi / Culinary Tourism", sedangkan laporan ini memakai "kuliner".
-7. **Tanpa "Pending" atau "Data Pending"** di mana pun. Butir di luar kewenangan langsung Kementerian Pariwisata ditulis sebagai butir yang optimalisasi atau perbaikannya memerlukan koordinasi dengan pihak lain. Baris "Status PENDING lintas kementerian" pada palet bagian 3.2 tidak lagi digunakan.
-8. **Tujuh aturan desain visual global:**
-   1. Tanpa metodologi di dalam gambar; metodologi ditempatkan sebagai teks pendamping tepat di bawah grafik, dengan pengingat khusus untuk V-15 dan V-28.
-   2. Tanpa gaya AI slop.
-   3. Tanpa kicker.
-   4. Tanpa subjudul penjelas di bawah judul.
-   5. Judul singkat berwarna hitam pekat `#000000` (menggantikan warna judul biru tua `#0B3A5B` pada bagian 3.2).
-   6. Palet pastel konsisten dengan teks gelap berkontras tinggi.
-   7. Catatan kaki tanpa nama laporan dan hanya memuat sumber publik resmi; tanpa nama tabel Teable, nama berkas internal, atau catatan pembersihan basis data.
-9. **Ejaan:** "Prancis" (bukan "Perancis").
+1. **Nada konsultan (26 Desember 2026):** seluruh analisis, rekomendasi, visual, tabel, dan naskah memakai rumusan yang memberi saran dan opsi ("sebaiknya", "dapat dipertimbangkan", "direkomendasikan"), agar keputusan akhir tetap berada di tangan tim Kementerian Pariwisata. Kata imperatif, kata yang menyatakan kewajiban atau paksaan, serta kata kerja yang menutup opsi lain tidak digunakan, termasuk bentuk turunannya. Istilah, platform asing, dan akronim dijelaskan singkat pada kemunculan pertama.
+2. **Rumusan saran (27 Desember 2026):** gunakan "Pertimbangkan untuk" atau "Dapat dipertimbangkan untuk" sebagai pengganti bentuk pasif dari kata kerja menyarankan. Untuk hal yang kurang tepat, gunakan "Belum sesuai" atau "Belum menjadi prioritas".
+3. **Pilihan tindakan (27 Desember 2026):** gunakan **"Opsi"** pada judul tabel, visual, judul kolom, maupun naskah (misalnya "Opsi Jendela Waktu Promosi ..."), menggantikan kata benda dan kata kerja untuk rancangan yang diajukan.
+4. **Istilah dan subjudul anti-AI-slop (27 Desember 2026):** gunakan "Kriteria" untuk tahap kelayakan dan "pintu masuk" untuk makna harfiah; gunakan "Tautan Pelacakan" atau "Penghubung" untuk keterkaitan antarelemen. Metafora klise untuk kedua makna tersebut tidak digunakan. Subjudul atau label setengah kalimat diganti istilah lugas 1–2 kata, seperti "Alur Promosi Luas – Terpadu", "Indikator Capaian", atau "Indikator Evaluasi".
+5. **Judul, subjudul, dan judul kolom (27 Desember 2026):** ringkas, lugas, dan efektif. Gunakan istilah langsung seperti "Keterangan", "Pihak Terkait", atau "Opsi Tindak Lanjut"; hindari frasa bertele-tele yang diawali keterangan alasan atau diakhiri keterangan pertimbangan.
+6. **Wisata kuliner dan Wisata Gastronomi (27 Desember 2026):** "kuliner" dipakai untuk wisata kuliner biasa sebagai motivasi sekunder atau minat pendamping. **"Wisata Gastronomi"** adalah istilah baku untuk segmen minat khusus yang menjadikan pengalaman makanan sebagai motivasi utama perjalanan. Penambahan kata "mewah" pada nama segmen tersebut tidak digunakan. Rincian definisi dan sitasi ada pada bagian Minat Khusus.
+7. **Koordinasi lintas pihak:** istilah bahasa Inggris untuk status tertunda tidak digunakan. Butir di luar kewenangan langsung Kementerian Pariwisata ditulis sebagai butir yang optimalisasi atau perbaikannya memerlukan koordinasi dengan pihak lain.
+8. **Tujuh aturan desain visual editorial:** (1) tanpa metodologi di dalam gambar — metodologi ditempatkan sebagai teks pendamping tepat di bawah grafik, dengan pengingat khusus untuk V-15 dan V-28; (2) tanpa gaya AI slop; (3) tanpa kicker (label kecil di atas judul); (4) tanpa subjudul penjelas di bawah judul; (5) judul singkat berwarna hitam pekat `#000000`; (6) palet pastel konsisten dengan teks gelap berkontras tinggi; (7) catatan kaki tanpa nama laporan dan hanya memuat sumber publik resmi — tanpa nama tabel Teable, nama berkas internal, atau catatan pembersihan basis data.
+9. **Ejaan:** selalu tulis **"Prancis"** sesuai ejaan baku Bahasa Indonesia.
+
+Daftar lengkap kata yang tidak digunakan tersimpan dalam skrip audit portabel `docs/audit_bahasa_brief.py`. Dari folder utama repositori, jalankan `python3 docs/audit_bahasa_brief.py --daftar` untuk melihat daftar tersebut, atau `python3 docs/audit_bahasa_brief.py <berkas>` untuk memeriksa naskah. Nama teknis tabel dan berkas yang sudah ada dipertahankan agar rujukan tetap berfungsi.
+
+### 8.2a Keputusan Laporan Versi 2 (27 Desember 2026)
+- Laporan Versi 2 mencakup Bab I–VI; Bab IV adalah Monitoring dan Evaluasi.
+- Bab II memakai baseline 2024 (13.886.678 wisman, BPS revisi 2024), dengan subbab terpisah di akhir bab untuk pengayaan data 2025 dan 2026. Bab III dapat langsung memakai data 2025 dan 2026 untuk memperbaiki implementasi strategi 2027.
+- Minat Khusus ditempatkan tepat setelah Minat Utama dan Minat Potensial pada Bab III. Rincian ada pada `BRIEF.md` bagian 6.10.
 
 ### 8.3 Keputusan Khusus Gelombang 2
 - **V-25:** grafik batang horizontal dengan titik pembanding wisman; kotak keterangan "1,20 miliar perjalanan wisnus (2025)"; jumlah persentase 11 kegiatan wisnus mencapai 157,72%.

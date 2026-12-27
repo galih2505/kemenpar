@@ -1,6 +1,6 @@
 # MANIFEST Aset Visual Gelombang 1 — Bab III (Formulasi Strategi Pemasaran)
 
-*Diperbarui: 27 Desember 2026 (WIB) — sapuan final 7 aturan desain global pada seluruh 11 visual. Seluruh 11 visual Gelombang 1 telah disetujui Galih (27 Desember 2026); Gelombang 2 (42 visual aktif) juga telah disetujui. Aturan global 26–27 Desember 2026 dirangkum pada `../gelombang-2/CATATAN_TEKS_PENDAMPING_G2.md`.*
+*Diperbarui: 27 Desember 2026 (WIB) — sapuan final 7 aturan desain global pada seluruh 11 visual. Seluruh 11 visual Gelombang 1 telah disetujui Galih (27 Desember 2026); Gelombang 2 kini mencakup 49 visual aktif, termasuk V-38a–V-38g; 42 visual aktif awal Gelombang 2 telah disetujui. Aturan global 26–27 Desember 2026 dirangkum pada `../gelombang-2/CATATAN_TEKS_PENDAMPING_G2.md`.*
 
 | No | Kode | Judul Visual | Status | Berkas Final |
 |---:|---|---|---|---|
@@ -8,7 +8,7 @@
 | 2 | V-23 | Koridor 38 Provinsi Asal Wisatawan Nusantara | Disetujui Galih — Final — 7 aturan desain global diterapkan | V-23_peta-koridor-38-provinsi-wisnus.{png,svg,jpg,csv} |
 | 3 | V-26 | Klasifikasi Pasar dan Minat Wisatawan (Wisman & Wisnus) | Disetujui Galih — Final — 7 aturan desain global diterapkan | V-26_tabel-klasifikasi-pasar-minat.{png,svg,jpg,csv,md} |
 | 4 | V-27 | Spektrum Kesiapan Destinasi Prioritas dan Alternatif | Disetujui Galih — Final — Tabel A di atas Tabel B; catatan di bawah kedua tabel | V-27_spektrum-kesiapan-destinasi.{png,svg,jpg,csv} |
-| 5 | V-30 | Sebaran dan Kepadatan 475 Daya Tarik Wisata Tercatat | Peta kepadatan diperbarui — menunggu tinjauan Galih | V-30_peta-sebaran-destinasi-476-dtw.{png,svg,jpg,csv} |
+| 5 | V-30 | Sebaran dan Kepadatan 475 Daya Tarik Wisata Tercatat | Disetujui Galih — 27 Desember 2026 | V-30_peta-sebaran-destinasi-476-dtw.{png,svg,jpg,csv} |
 | 6 | V-32 | Popularitas 18 DTW pada Pasar Wisman dan Wisnus | Disetujui Galih — Final — 7 aturan desain global diterapkan | V-32_popularitas-18-dtw-semrush.{png,svg,jpg,csv} |
 | 7 | V-39 | Spektrum Funnel 15 Negara Wisman dan Pasar Nusantara | Disetujui Galih — Final — 7 aturan desain global diterapkan | V-39_spektrum-funnel-15-negara-wisnus.{png,svg,jpg,csv} |
 | 8 | V-41 | Arsitektur 10 Pilar Strategi Pemasaran Pariwisata Indonesia | Disetujui Galih — Final — 7 aturan desain global diterapkan | V-41_arsitektur-10-pilar-strategi.{png,svg,jpg,csv} |
@@ -40,5 +40,6 @@
 
 ## Status Persetujuan (27 Desember 2026)
 - Gelombang 1: 11 dari 11 visual disetujui Galih.
-- Gelombang 2: 42 dari 42 visual aktif disetujui Galih (V-08 digabungkan ke V-07).
+- Gelombang 2: 49 visual aktif; 42 visual aktif awal disetujui Galih dan V-38a–V-38g merupakan tambahan (V-08 digabungkan ke V-07).
+- Gelombang 3: 10 visual aktif disetujui Galih; V-65 diarsipkan. Total seluruh gelombang: 70 visual aktif.
 - CSV `V-26`: empat sel `alasan_ringkas` yang terpotong pada penggalan istilah lama yang kini diganti "opsi" (baris 20, 68, 69, dan 71) disesuaikan menjadi "opsi", selaras dengan baris 72–76.

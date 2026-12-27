@@ -1,6 +1,6 @@
 # Progres Pembuatan Dashboard dan Aplikasi — per 26 Desember 2026
 
-- **Diperbarui:** 26 Desember 2026, malam WIB (UTC+7)
+- **Diperbarui:** 27 Desember 2026, pukul 20.00 WIB (UTC+7) — ditambahkan ringkasan posisi terkini pada bagian 8; catatan aplikasi sebelumnya tetap dipertahankan sesuai tanggal pemeriksaannya.
 - **Cakupan:** status seluruh aplikasi dashboard proyek, keputusan desain dan aturan isi yang sudah disetujui Galih, serta catatan dashboard lain yang ditemukan di komputer kerja.
 - **Cara pemeriksaan:** catatan ini disusun dari `BRIEF.md`, `docs/cetak_biru_aplikasi_baru.md`, `docs/prompt_app_baru_teable.txt`, log tugas tim, dan folder kerja dashboard. Halaman publik aplikasi dibuka secara hanya-baca pada 25 Desember 2026. Tidak ada aplikasi, tabel, atau data yang diubah.
 
@@ -135,3 +135,40 @@ Daftar kerja berikut diperbarui sesuai arahan Galih pada 26 Desember 2026 pukul 
 Status per 26 Desember 2026 pukul 23.54 WIB: **Langkah 1 (Penyelarasan Pasar Nusantara di Bab III 3.3)**, **Langkah 2 (Penguncian 3 tabel klasifikasi di Teable)**, dan **Langkah 3 (Verifikasi 2 temuan menarik dari revisi tim, opsional)** sudah selesai. Langkah aktif berikutnya: **Langkah 4 (Desain & pengembangan elemen visual pendukung dokumen)**.
 
 Terkait Langkah 4 dan Langkah 6, elemen visual (grafik, *figure*, ilustrasi, spektrum, kuadran, diagram, peta, dan tabel) sebaiknya disiapkan dalam format yang dapat ditampilkan di aplikasi Teable dan diunduh, sehingga mendukung syarat paritas penuh Laporan ↔ Aplikasi pada bagian di atas.
+
+## 8. Posisi Terkini (27 Desember 2026, pukul 20.00 WIB)
+
+**Cakupan Laporan Versi 2.** Laporan saat ini mencakup **Bab I–VI**: Bab I Pendahuluan, Bab II Analisis Situasi Pemasaran Pariwisata, Bab III Formulasi Strategi Pemasaran Pariwisata, **Bab IV Monitoring dan Evaluasi Strategi Pemasaran Pariwisata**, Bab V Ringkasan Eksekutif, dan Bab VI Penutup. **Bab VII (Realisasi Biaya) beserta visual V-65 disimpan dalam arsip dan tidak masuk laporan saat ini.** Bab IV Laporan Versi 2 berbeda dari Bab IV dokumen Pedoman, yang tetap tidak dikerjakan.
+
+**Tahun Data (keputusan Galih, 27 Desember 2026).**
+- **Bab II (Analisis Situasi):** analisis utama tetap menggunakan baseline **data 2024**, termasuk **13.886.678** wisatawan mancanegara menurut BPS revisi 2024. Di **akhir Bab II**, dibuat **subbab terpisah untuk pengayaan data 2025 dan 2026** guna menilai perkembangan dan memverifikasi tren.
+- **Bab III (Strategi Pemasaran):** data **2025 dan 2026** dapat digunakan secara langsung untuk memperbaiki implementasi strategi pada tahun **2027**.
+- Tahun setiap angka tetap disebutkan. Keputusan ini menggantikan pengaturan tahun data sebelumnya.
+
+**Minat Khusus — Lima Segmen Pariwisata Naik Kelas.**
+- **Posisi:** analisis tambahan pada Bab III, tepat setelah pembahasan Minat Utama dan Minat Potensial.
+- **Lima segmen:** **Wisata Gastronomi**, **Bahari**, **Kebugaran (*Wellness*)**, **Wastra**, serta **Seni dan Desain**, sesuai Strategi Pivot 2026 Kementerian Pariwisata (31 Juli 2026, hlm. 8).
+- **Penyajian:** sisi permintaan ditulis secara deskriptif, tanpa tabel atau grafik utama permintaan. Sajian data berfokus pada sisi penyediaan/penyedia melalui **V-38f** (sebaran penyedia menurut provinsi) dan **V-38g** (profil contoh penyedia).
+- **Inventaris:** **466 entri di 18 provinsi** = Bahari **124** + Wisata Gastronomi **197** + Kebugaran **85** + Wastra **46** (tanpa DTW-598; DI Yogyakarta 4 tempat) + Seni dan Desain **14**. Inventaris ini merupakan hasil pemetaan, bukan sensus seluruh penyedia di Indonesia; satuan antarsegmen berbeda dan satu lokasi dapat tercatat pada lebih dari satu segmen.
+- **Definisi dan sitasi:** wisata kuliner biasa (*culinary / rural-urban tourism*) merupakan motivasi sekunder atau minat pendamping wisata lain. **Wisata Gastronomi** (*gourmet / gastronomic / cuisine tourism*) merupakan wisata minat khusus dengan makanan sebagai motivasi utama perjalanan. Rujukan: **Hall & Sharples (2003, Bab 1, hlm. 9–10 & Figur 1.1; mengutip Hall & Mitchell, 2001a: 308)** dalam *Food Tourism Around the World* (ed. Hall, Sharples, Mitchell, Macionis, & Cambourne). Literatur tersebut mendefinisikan gastronomi berdasarkan motivasi perjalanan, bukan semata-mata harga.
+- **Catatan BPS:** Statistik Pengeluaran Wisatawan Mancanegara 2025 (PES 2025), Lampiran 7, hlm. 120, memakai label **"Wisata Gastronomi / Culinary Tourism"** untuk kegiatan kuliner umum. Dalam laporan ini, kategori BPS tersebut dibaca sebagai wisata kuliner pendamping dan tidak digunakan sebagai ukuran khusus permintaan Wisata Gastronomi.
+- **Sudut pandang:** paparkan fakta dan data mengenai daya tarik wisata sebagai bahan pertimbangan, disertai tantangan setiap segmen.
+
+| Minat Khusus | Potensi | Tantangan |
+|---|---|---|
+| Wisata Gastronomi | Banyak makanan khas daerah yang dapat ditingkatkan menjadi produk berkualitas tinggi dan menarik bagi wisatawan. | Produk eksklusif menarik wisnus kelas menengah atas, terutama lapisan atas kelas menengah, tetapi pasarnya terbatas dan bergantung pada kemampuan ekonomi. Kelompok ini juga cenderung berwisata ke luar negeri. Bagi wisman, belum ada daya tarik Wisata Gastronomi setara daya tarik unggulan (*flagship*) yang mampu menarik wisatawan dari luar negeri untuk datang khusus menikmatinya. |
+| Bahari | Negara kepulauan dengan lebih dari 17.000 pulau, garis pantai sangat panjang, dan keindahan alam bawah laut di seluruh Indonesia. | Akses menuju sebagian besar pulau masih sangat terbatas. |
+| Kebugaran (*Wellness*) | Telah berkembang di sejumlah destinasi dan berpotensi terus tumbuh seiring meningkatnya perhatian pada kesehatan dan keinginan kembali ke alam. | Biaya relatif tinggi, pasar sempit, dan memerlukan kanal pemasaran khusus. |
+| Wastra | Budaya yang sangat kaya dari ratusan suku bangsa, sebagian dengan tradisi seni busana dan tekstil, dapat menjadi alternatif daya tarik wisata. | Pasar sangat ceruk (*niche*). Dapat dipertimbangkan sebagai minat pendamping, terutama bagi wisatawan kelas atas. |
+| Seni dan Desain | Kekayaan seni Indonesia dan daya tarik karya pengrajin yang kuat. | Pasar sangat ceruk dan biaya relatif tinggi. Dapat dipertimbangkan sebagai minat pendamping bagi wisatawan kelas atas. |
+
+Kelima segmen dalam konteks Pariwisata Naik Kelas memerlukan biaya relatif lebih tinggi daripada wisata lain. Sasarannya diperkirakan sekitar **2–5% audiens dengan pendapatan tertinggi**; kisaran ini merupakan perkiraan analitis, bukan hasil pengukuran statistik. Pasarnya sempit, tetapi potensi pendapatannya tinggi. Kanal pemasaran dan upaya (*effort*) penjangkauannya berbeda dari segmen lain. Saat ini belum tersedia data yang akurat mengenai cara menjangkau segmen berpendapatan tinggi, sehingga kelima segmen ini dapat dipertimbangkan secara hati-hati dan bertahap, dengan membandingkan biaya serta upaya promosi terhadap hasilnya. Keputusan akhir berada pada Kementerian Pariwisata.
+
+Arsip analisis: `docs/arsip-analisis/analisis_kelayakan_minat_khusus_kemenpar_v2.md`. Catatan Teable: `AN-B3-71` s.d. `AN-B3-76`.
+
+**Aset, Database, dan Halaman Tim.**
+- **70 visual aktif:** Gelombang 1 = **11**, Gelombang 2 = **49** (termasuk V-38f dan V-38g), Gelombang 3 = **10**. V-65 diarsipkan; V-08 telah digabungkan ke V-07. Sebanyak 63 visual awal (11 + 42 + 10) telah disetujui Galih; tujuh visual tambahan V-38a–V-38g dicatat sesuai status tinjauannya pada manifes.
+- **Teable `analisis_tim_peneliti_v1`** (`tblWcynPfwViEoHvdxV`): **103 baris**, mencakup `AN-B3-01` s.d. `AN-B3-76` beserta analisis Bab II; **0 temuan audit bahasa**. Teable merupakan sumber data terkini; CSV awal di `data/` adalah salinan historis 25 Desember 2026.
+- **Halaman Tim (Canvas):** [Rujukan Konten Laporan Versi 2](https://cursor.com/canvas/store-a4756e86-f112-4c33-b3e1-16732657ce7a/c8294fe7-7af7-49f2-a889-7fe5daa66965).
+- **Repositori GitHub:** [galih2505/kemenpar](https://github.com/galih2505/kemenpar), branch `main`.
+- **Langkah lanjutan:** sesuaikan naskah dengan pembagian tahun data di atas, lanjutkan penyusunan dan audit naskah Laporan Versi 2 (Bab I–VI), lalu perbarui aplikasi Teable menuju paritas penuh dengan laporan. Platform AI penerus memulai pekerjaan setelah ketujuh bot terbentuk dan Galih mengonfirmasinya.

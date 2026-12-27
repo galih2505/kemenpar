@@ -4,8 +4,9 @@
 
 ## Status Persetujuan (27 Desember 2026)
 - **Gelombang 1:** 11 dari 11 visual disetujui Galih.
-- **Gelombang 2:** 42 dari 42 visual aktif disetujui Galih; `V-08` digabungkan ke `V-07`, dan berkas `V-08` yang berdiri sendiri disimpan di `_arsip/`.
-- **Langkah berikutnya:** Gelombang 3 (`V-01`–`V-03` dan `V-58`–`V-65`), dengan seluruh aturan global di bawah diterapkan sejak awal.
+- **Gelombang 2:** 49 visual aktif; 42 visual aktif awal disetujui Galih dan V-38a–V-38g merupakan tambahan. V-08 digabungkan ke V-07.
+- **Gelombang 3:** 10 visual aktif disetujui Galih; V-65 diarsipkan.
+- **Total:** 70 visual aktif.
 
 ---
 
@@ -38,8 +39,14 @@
 ### V-56 — Strategi Pemasaran dan Koordinasi Lintas Kementerian dan Lembaga
 - Kolom ringkas: "Butir Strategi", "Pasar Terkait", "Keterangan", "Pihak Terkait", dan "Opsi Tindak Lanjut". Tabel memuat butir strategi yang optimalisasi atau perbaikannya memerlukan koordinasi dengan pihak lain.
 
-### Catatan Istilah "Kuliner"
-- Dalam seluruh laporan, tabel, grafik, dan aplikasi, kategori ini ditulis **kuliner**. Pada naskah laporan dan aplikasi, sertakan penjelasan bahwa BPS, Statistik Pengeluaran Wisatawan Mancanegara 2025 (PES 2025), Lampiran 7, hlm. 120 memakai "Wisata Gastronomi / Culinary Tourism", sedangkan laporan ini memakai "kuliner". Rincian verifikasi dokumen BPS tersedia pada `../gelombang-1/CATATAN_TEKS_PENDAMPING.md`.
+### Catatan Istilah Kuliner dan Wisata Gastronomi
+- **Kuliner** dipakai untuk wisata kuliner biasa sebagai motivasi sekunder atau minat pendamping wisata lain.
+- **Wisata Gastronomi** adalah istilah baku untuk wisata minat khusus dengan makanan sebagai motivasi utama perjalanan (Hall & Sharples, 2003, Bab 1, hlm. 9–10 & Figur 1.1; mengutip Hall & Mitchell, 2001a: 308, dalam *Food Tourism Around the World*).
+- BPS, Statistik Pengeluaran Wisatawan Mancanegara 2025 (PES 2025), Lampiran 7, hlm. 120 memakai label "Wisata Gastronomi / Culinary Tourism" untuk kegiatan kuliner umum. Kategori tersebut dibaca sebagai wisata kuliner pendamping. Rincian tersedia pada `../../arsip-analisis/analisis_kelayakan_minat_khusus_kemenpar_v2.md`.
+
+### V-38f–V-38g — Penyedia Minat Khusus
+- V-38f menampilkan sebaran penyedia dan V-38g menampilkan profil contoh penyedia lima segmen Minat Khusus: 466 entri di 18 provinsi (Bahari 124, Wisata Gastronomi 197, Kebugaran 85, Wastra 46 tanpa DTW-598, Seni dan Desain 14).
+- Sisi permintaan pada subbagian Minat Khusus diuraikan secara deskriptif.
 
 ---
 
@@ -140,25 +147,17 @@ Padanan Tabel 3.3 Pedoman (Langkah 2 Penentuan Aktivitas Pemasaran, hlm. 58) tel
 
 ## 2. Aturan Global 26–27 Desember 2026
 
-1. **Nada konsultan (26 Desember 2026):** seluruh analisis, rekomendasi, visual, tabel, dan naskah memakai rumusan yang menyarankan dan memberi opsi ("sebaiknya", "dapat dipertimbangkan", "direkomendasikan"). Kata imperatif atau kaku tidak digunakan: "wajib", "harus", "mengharuskan", "utamakan", "dorong", "alihkan", "kemas", "lengkapi", "sajikan", "fokuskan", beserta turunannya, agar keputusan akhir tetap berada di tangan tim Kementerian Pariwisata. Istilah, platform asing, dan akronim dijelaskan singkat pada kemunculan pertama.
-2. **"Disarankan" (27 Desember 2026):** diganti "Pertimbangkan untuk" atau "Dapat dipertimbangkan untuk"; "Tidak disarankan" diganti "Belum sesuai" atau "Belum menjadi prioritas".
-3. **"Usulan" dan "diusulkan" (27 Desember 2026):** diganti "Opsi" pada judul tabel, visual, judul kolom, maupun naskah (misalnya "Opsi Jendela Waktu Promosi ..."). Pemeriksaan larangan ini sudah dimasukkan ke `_scripts/bab2_audit.py`.
-4. **Istilah dan subjudul anti-AI-slop (27 Desember 2026):**
-   - "Gerbang" tidak digunakan; untuk tahap kelayakan gunakan "Kriteria", dan untuk makna harfiah gunakan "pintu masuk".
-   - "Jembatan" tidak digunakan; gunakan "Tautan Pelacakan" atau "Penghubung".
-   - Subjudul atau label setengah kalimat (misalnya "Dari promosi luas menuju promosi terpadu" atau "Hasil yang dipantau") tidak digunakan; gunakan istilah lugas 1–2 kata seperti "Alur Promosi Luas – Terpadu", "Indikator Capaian", atau "Indikator Evaluasi".
-5. **Judul, subjudul, dan judul kolom ringkas dan efektif (27 Desember 2026):** hindari frasa bertele-tele seperti "Alasan perlunya...", "Pihak yang dapat diajak...", atau "...yang dapat dipertimbangkan"; gunakan istilah langsung seperti "Keterangan", "Pihak Terkait", atau "Opsi Tindak Lanjut".
-6. **"Kuliner" menggantikan "Gastronomi"**, dengan penjelasan sumber BPS sebagaimana pada bagian 1.
-7. **Tanpa "Pending" atau "Data Pending"** di mana pun. Butir di luar kewenangan langsung Kementerian Pariwisata ditulis sebagai butir yang optimalisasi atau perbaikannya memerlukan koordinasi dengan pihak lain.
-8. **Tujuh aturan desain visual global:**
-   1. Tanpa metodologi di dalam gambar; metodologi ditempatkan sebagai teks pendamping tepat di bawah grafik, dengan pengingat khusus untuk `V-15` dan `V-28`.
-   2. Tanpa gaya AI slop.
-   3. Tanpa kicker.
-   4. Tanpa subjudul penjelas di bawah judul.
-   5. Judul singkat berwarna hitam pekat `#000000`.
-   6. Palet pastel konsisten dengan teks gelap berkontras tinggi.
-   7. Catatan kaki tanpa nama laporan dan hanya memuat sumber publik resmi; tanpa nama tabel Teable, nama berkas internal, atau catatan pembersihan basis data.
-9. **Ejaan:** "Prancis" (bukan "Perancis").
+1. **Nada konsultan (26 Desember 2026):** seluruh analisis, rekomendasi, visual, tabel, dan naskah memakai rumusan yang memberi saran dan opsi ("sebaiknya", "dapat dipertimbangkan", "direkomendasikan"), agar keputusan akhir tetap berada di tangan tim Kementerian Pariwisata. Kata imperatif, kata yang menyatakan kewajiban atau paksaan, serta kata kerja yang menutup opsi lain tidak digunakan, termasuk bentuk turunannya. Istilah, platform asing, dan akronim dijelaskan singkat pada kemunculan pertama.
+2. **Rumusan saran (27 Desember 2026):** gunakan "Pertimbangkan untuk" atau "Dapat dipertimbangkan untuk" sebagai pengganti bentuk pasif dari kata kerja menyarankan. Untuk hal yang kurang tepat, gunakan "Belum sesuai" atau "Belum menjadi prioritas".
+3. **Pilihan tindakan (27 Desember 2026):** gunakan **"Opsi"** pada judul tabel, visual, judul kolom, maupun naskah (misalnya "Opsi Jendela Waktu Promosi ..."), menggantikan kata benda dan kata kerja untuk rancangan yang diajukan.
+4. **Istilah dan subjudul anti-AI-slop (27 Desember 2026):** gunakan "Kriteria" untuk tahap kelayakan dan "pintu masuk" untuk makna harfiah; gunakan "Tautan Pelacakan" atau "Penghubung" untuk keterkaitan antarelemen. Metafora klise untuk kedua makna tersebut tidak digunakan. Subjudul atau label setengah kalimat diganti istilah lugas 1–2 kata, seperti "Alur Promosi Luas – Terpadu", "Indikator Capaian", atau "Indikator Evaluasi".
+5. **Judul, subjudul, dan judul kolom (27 Desember 2026):** ringkas, lugas, dan efektif. Gunakan istilah langsung seperti "Keterangan", "Pihak Terkait", atau "Opsi Tindak Lanjut"; hindari frasa bertele-tele yang diawali keterangan alasan atau diakhiri keterangan pertimbangan.
+6. **Wisata kuliner dan Wisata Gastronomi (27 Desember 2026):** "kuliner" dipakai untuk wisata kuliner biasa sebagai motivasi sekunder atau minat pendamping. **"Wisata Gastronomi"** adalah istilah baku untuk segmen minat khusus yang menjadikan pengalaman makanan sebagai motivasi utama perjalanan. Penambahan kata "mewah" pada nama segmen tersebut tidak digunakan. Rincian definisi dan sitasi ada pada bagian Minat Khusus.
+7. **Koordinasi lintas pihak:** istilah bahasa Inggris untuk status tertunda tidak digunakan. Butir di luar kewenangan langsung Kementerian Pariwisata ditulis sebagai butir yang optimalisasi atau perbaikannya memerlukan koordinasi dengan pihak lain.
+8. **Tujuh aturan desain visual editorial:** (1) tanpa metodologi di dalam gambar — metodologi ditempatkan sebagai teks pendamping tepat di bawah grafik, dengan pengingat khusus untuk V-15 dan V-28; (2) tanpa gaya AI slop; (3) tanpa kicker (label kecil di atas judul); (4) tanpa subjudul penjelas di bawah judul; (5) judul singkat berwarna hitam pekat `#000000`; (6) palet pastel konsisten dengan teks gelap berkontras tinggi; (7) catatan kaki tanpa nama laporan dan hanya memuat sumber publik resmi — tanpa nama tabel Teable, nama berkas internal, atau catatan pembersihan basis data.
+9. **Ejaan:** selalu tulis **"Prancis"** sesuai ejaan baku Bahasa Indonesia.
+
+Daftar lengkap kata yang tidak digunakan tersimpan dalam skrip audit portabel `docs/audit_bahasa_brief.py`. Dari folder utama repositori, jalankan `python3 docs/audit_bahasa_brief.py --daftar` untuk melihat daftar tersebut, atau `python3 docs/audit_bahasa_brief.py <berkas>` untuk memeriksa naskah. Nama teknis tabel dan berkas yang sudah ada dipertahankan agar rujukan tetap berfungsi.
 
 ## 3. Keputusan Khusus Gelombang 2
 - `V-25`: batang horizontal + titik pembanding wisman; "1,20 miliar perjalanan wisnus (2025)"; 157,72%.
