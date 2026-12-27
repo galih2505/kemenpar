@@ -24,7 +24,7 @@ Seluruh visual baru tersedia dalam PNG 300 DPI (lebar 3.600 piksel), SVG, JPG, d
 | V-17 | Faktor Internal dan Eksternal Pemasaran Pariwisata Indonesia | Disetujui Galih | V-17_faktor-internal-eksternal-pemasaran.{png,svg,jpg,csv} |
 
 ## Tambahan Pencocokan Produk dan Pasar (27 Desember 2026)
-Empat visual tambahan (V-38a, V-38b, V-38c, V-38d) ditambahkan pada 42 visual aktif Gelombang 2 yang telah disetujui. Seluruh visual aktif menjadi 67, terdiri atas 63 visual sebelumnya dan 4 visual tambahan. Kode visual sebelumnya tetap.
+Lima visual tambahan (V-38a, V-38b, V-38c, V-38d, V-38e) ditambahkan pada 42 visual aktif Gelombang 2 yang telah disetujui. Seluruh visual aktif menjadi 68, terdiri atas 63 visual sebelumnya dan 5 visual tambahan. Kode visual sebelumnya tetap. Dengan V-38e, seluruh 26 gambar dan tabel Pedoman telah terwakili.
 
 ## Gelombang 2B — Bab III Subbab 3.0–3.3.1
 
@@ -48,6 +48,7 @@ Empat visual tambahan (V-38a, V-38b, V-38c, V-38d) ditambahkan pada 42 visual ak
 | V-38a | Kecocokan Minat 15 Negara dan Destinasi | Tambahan 27 Desember 2026; untuk ditinjau Galih — Bab III 3.3 Langkah 1.2 | V-38a_matriks-kecocokan-negara-destinasi.{png,svg,jpg,csv} |
 | V-38b | Pencocokan Produk dan Pasar Negara | Tambahan 27 Desember 2026; untuk ditinjau Galih — Bab III 3.3 Langkah 1.2 | V-38b_tabel-pencocokan-pasar-negara.{png,svg,jpg,csv,md} |
 | V-38c | Pencocokan Produk dan Pasar Nusantara | Tambahan 27 Desember 2026; untuk ditinjau Galih — Bab III 3.3 Langkah 1.2 | V-38c_tabel-pencocokan-pasar-nusantara.{png,svg,jpg,csv,md} |
+| V-38e | Kecocokan Minat 11 Provinsi dan Destinasi | Tambahan 27 Desember 2026; untuk ditinjau Galih — Bab III 3.3 Langkah 1.2 | V-38e_matriks-kecocokan-provinsi-destinasi.{png,svg,jpg,csv} |
 | V-38d | Fokus Kanal per Aktivitas Pemasaran | Tambahan 27 Desember 2026; untuk ditinjau Galih — Bab III 3.3 Langkah 3 | V-38d_tabel-fokus-kanal-aktivitas.{png,svg,jpg,csv,md} |
 
 - **V-28, V-29, dan V-31:** Nama, skor, dan tingkat kesiapan 13 destinasi prioritas sesuai dengan visual kesiapan destinasi final pada Gelombang 1.
@@ -102,6 +103,7 @@ Empat visual tambahan (V-38a, V-38b, V-38c, V-38d) ditambahkan pada 42 visual ak
 - _scripts/bab3_bagian4.py, _scripts/bab3_bagian5.py, _scripts/bab3_bagian6.py — pembuatan 14 visual Gelombang 2C.
 
 - _scripts/bab3_product_market_matching.py — V-38a, V-38b, V-38c, V-38d.
+- _scripts/bab3_product_market_matching_wisnus.py — V-38e.
 
 ## Status Persetujuan (27 Desember 2026)
 - Gelombang 1: 11 dari 11 visual disetujui Galih.

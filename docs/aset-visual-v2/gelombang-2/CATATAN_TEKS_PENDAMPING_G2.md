@@ -43,7 +43,7 @@
 
 ---
 
-### V-38a–V-38d — Pencocokan Produk dan Pasar
+### V-38a–V-38e — Pencocokan Produk dan Pasar
 
 Bagian ini mengikuti Pedoman Strategi Pemasaran Pariwisata Kementerian Pariwisata, Bab III, **Subbab 3.3 Penyusunan Strategi Pemasaran**, **Langkah 1 Penentuan Produk yang sesuai dengan Minat Fokus Pasar (Product–Market Matching)**, khususnya Langkah 1.2 Pencocokan Minat dengan Destinasi (Direct Match), hlm. 54–55. Subbab 3.1 membahas penentuan fokus pasar dan Subbab 3.2 membahas penentuan fokus produk. Seluruh hasil pencocokan merupakan opsi bagi Kementerian Pariwisata.
 
@@ -97,7 +97,28 @@ Bali dan Borobudur–Yogyakarta–Prambanan mencakup jenis minat paling beragam.
 - **Pasar regional luar Jawa.** Sumatera Utara, dengan 56,38 juta perjalanan, merupakan kandidat teratas untuk menjadi Pasar Utama dan berpasangan langsung dengan Danau Toba. Sulawesi Selatan dapat menjadi pasar bagi Raja Ampat dan Manado–Likupang melalui Makassar. Riau, Sumatera Barat, dan Aceh berdekatan dengan Sumatera Barat dan Danau Toba.
 - **Keterbatasan akses.** Wakatobi dan Morotai bergantung pada penerbangan pengumpan yang terbatas. Promosi kedua destinasi dapat dipertimbangkan secara bertahap bersama informasi akses laut dan udara.
 
-### V-38d — Fokus Kanal per Aktivitas Pemasaran
+### V-38e — Kecocokan Minat 11 Provinsi dan Destinasi
+
+#### Metodologi
+V-38e merupakan padanan Gambar 3.19 Pedoman (hlm. 55) dan pasangan V-38a untuk Pasar Nusantara. Baris mencakup lima Pasar Utama Jawa dan enam Pasar Potensial penopang. Kolom mencakup 13 destinasi prioritas dan tiga destinasi alternatif yang sama dengan V-38c.
+
+Skor setiap pasangan provinsi dan destinasi merupakan rata-rata tertimbang kekuatan daya tarik destinasi pada 11 minat di V-37. Bobotnya adalah persentase perjalanan wisatawan dari provinsi asal yang melakukan setiap kegiatan pada 2025, yaitu data per provinsi yang mendasari kelompok Pasar Nusantara pada V-38. Kekuatan daya tarik diambil dari V-37: 1 untuk daya tarik utama, 0,5 untuk daya tarik pendukung, dan 0 apabila destinasi tidak tercatat pada minat tersebut.
+
+Skor (0–100) = 100 × jumlah (persentase minat × kekuatan daya tarik) / jumlah persentase ke-11 minat.
+
+Penanda mengikuti pasangan pada V-38c dan pemetaan pasar provinsi wisatawan nusantara yang mendasarinya. Garis tegas menandai destinasi utama, yaitu destinasi di koridor jarak dekat atau di wilayah provinsi asal dan sekitarnya. Garis putus-putus menandai destinasi pengembangan, yaitu destinasi lain yang tercatat sebagai pasangan provinsi tersebut, terutama destinasi luar Jawa bagi pasar Jawa dan destinasi yang dijangkau melalui kota transit. Pembagian ini merupakan cara penyajian untuk V-38e dan dapat ditinjau kembali oleh tim peneliti.
+
+#### Deskripsi
+Bali memperoleh skor tertinggi pada seluruh 11 provinsi, dengan rentang 78,7 (Sumatera Utara) hingga 87,0 (Riau). Puncak–Bogor–Bandung menempati peringkat kedua pada seluruh 11 provinsi, dengan skor 67,5–73,2. Rata-rata skor berikutnya terdapat pada Sumatera Barat (65,5), Borobudur–Yogyakarta–Prambanan (64,3), dan Greater Jakarta (63,3). Dari 176 pasangan provinsi dan destinasi, 21 pasangan ditandai sebagai destinasi utama dan 49 pasangan sebagai destinasi pengembangan.
+
+#### Insight
+- **Destinasi alternatif di koridor Jawa.** Puncak–Bogor–Bandung memperoleh skor tinggi bagi lima Pasar Utama Jawa (70,1–72,0), tetapi hanya tercatat sebagai destinasi utama bagi Jawa Barat, DKI Jakarta, dan Banten. Paket akhir pekan ke kawasan ini dapat dipertimbangkan bagi Jawa Tengah dan Jawa Timur apabila akses dan biaya perjalanannya sesuai.
+- **Perbedaan antara kecocokan dan pola perjalanan.** Bali memiliki skor tertinggi bagi Jawa Barat (81,2) dan Banten (82,4), tetapi sebagian besar perjalanan wisnus berlangsung di dalam provinsi asal (71,3% secara nasional). Hanya 2,76% perjalanan dari lima Pasar Utama menuju luar Pulau Jawa, termasuk Bali. Destinasi di koridor Jawa dapat tetap menjadi basis promosi, sedangkan Bali dan destinasi luar Jawa dapat dipertimbangkan bagi segmen dengan daya beli lebih tinggi.
+- **Pasar Potensial di luar Jawa.** Sumatera Utara memiliki minat pegunungan 20,04% dan pedesaan 18,93%. Danau Toba, destinasi utamanya, memperoleh skor 46,3, sedangkan Sumatera Barat memperoleh 66,2. Sumatera Barat dapat dipertimbangkan sebagai opsi destinasi tambahan bagi Sumatera Utara. Sulawesi Selatan dipasangkan dengan Manado–Likupang (36,0) dan Raja Ampat (24,7) melalui Makassar; kedua destinasi ini menawarkan daya tarik bahari yang lebih khusus.
+- **Provinsi tanpa pasangan tercatat.** Lampung dan Sumatera Selatan terutama melakukan perjalanan di dalam provinsi asal atau ke provinsi tetangga, sehingga belum ditandai dengan pasangan destinasi tertentu pada matriks ini. Bagi kedua provinsi, skor tertinggi setelah Bali terdapat pada Puncak–Bogor–Bandung (69,7 dan 72,0), Greater Jakarta (65,5 dan 66,3), serta Borobudur–Yogyakarta–Prambanan (65,0 dan 66,1). Ketiga destinasi tersebut dapat menjadi bahan awal untuk menelaah arus perjalanan dari Lampung dan Sumatera Selatan.
+- **Keterbatasan skor.** Destinasi dengan jenis daya tarik yang lebih khusus memperoleh skor lebih rendah. Pegunungan Jawa Barat–Jawa Tengah, termasuk Dieng, hanya tercatat pada minat pegunungan di V-37 sehingga skornya 5,5–12,6, meskipun Dieng populer bagi wisnus. Skor dapat dibaca bersama keunikan daya tarik, jarak, daya beli, dan akses. Wakatobi dan Morotai tidak ditandai bagi Jawa Tengah karena memerlukan dua kali transit atau lebih.
+
+ Fokus Kanal per Aktivitas Pemasaran
 
 #### Metodologi
 Tabel mengikuti Tabel 3.4 Pedoman pada Langkah 3 Penentuan Kanal Promosi (hlm. 60), dengan tambahan kolom pasar negara dan Pasar Nusantara. Pembagian tahap mengikuti keputusan final *marketing funnel* (tahapan perjalanan wisatawan dari mengenal hingga merekomendasikan destinasi) Versi 2.
@@ -114,7 +135,7 @@ Padanan Tabel 3.3 Pedoman (Langkah 2 Penentuan Aktivitas Pemasaran, hlm. 58) tel
 3. **Uji sensitivitas skor.** Tim peneliti dapat menghitung ulang skor tanpa kuliner atau dengan bobot khusus bagi destinasi ceruk, karena rumus saat ini memberi keuntungan pada destinasi serbaguna. Hasilnya dapat menunjukkan apakah peringkat Raja Ampat, Bromo–Tengger–Semeru, Wakatobi, dan Morotai berubah.
 4. **DTW khusus per segmen.** Peran DTW di luar ikon arus utama dapat ditelaah lebih lanjut, misalnya DTW di Kepulauan Riau bagi Malaysia dan Singapura, Puncak–Bogor–Bandung bagi Arab Saudi, serta Tana Toraja bagi Jerman dan Prancis. Data pencarian pada platform lokal Tiongkok, Korea Selatan, dan Rusia juga dapat digunakan bersama data Google.
 5. **Keseimbangan destinasi prioritas dan alternatif wisnus.** Tim peneliti dapat menilai porsi promosi antara 13 destinasi prioritas dan destinasi alternatif, seperti Puncak–Bogor–Bandung, Sumatera Barat, dan Dieng. DTW unggulan Puncak–Bogor–Bandung belum tercatat dalam data yang digunakan.
-6. **Pasar provinsi yang belum terpetakan.** Lampung dan Sumatera Selatan belum memiliki pasangan destinasi tertentu dalam data yang digunakan. Tim peneliti dapat menelaah arus perjalanan dari kedua provinsi tersebut serta dari 23 Pasar Potensial berkembang.
+6. **Pasar provinsi yang belum terpetakan.** Lampung dan Sumatera Selatan terutama melakukan perjalanan di dalam provinsi asal atau ke provinsi tetangga, sehingga belum ditandai dengan pasangan destinasi tertentu pada matriks ini. Tim peneliti dapat menelaah arus perjalanan dari kedua provinsi tersebut serta dari 23 Pasar Potensial berkembang.
 7. **Daya dukung dan akses penerbangan.** Sebelum peningkatan promosi, dapat dipertimbangkan pemeriksaan kapasitas daya dukung destinasi, terutama Raja Ampat, Wakatobi, Morotai, dan Bali, serta jadwal penerbangan langsung terbaru. Untuk Rusia, pemeriksaan juga mencakup keterisian rute Moskwa–Denpasar dan pemisahan wisatawan liburan murni dari wisatawan tinggal lama.
 
 ## 2. Aturan Global 26–27 Desember 2026

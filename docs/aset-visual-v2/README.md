@@ -13,3 +13,5 @@
 ## Tambahan 27 Desember 2026
 
 Visual tambahan V-38a–V-38d (Bab III Subbab 3.3) disertakan dalam PNG, SVG, JPG, dan CSV, bersama skrip pembuatnya di `gelombang-2/_scripts/bab3_product_market_matching.py`. Analisisnya tersedia di `docs/arsip-analisis/analisis_product_market_matching_pedoman_bab3.md`.
+
+Visual tambahan V-38e (Bab III Subbab 3.3, Langkah 1.2) tersedia dalam PNG, SVG, JPG, dan CSV. Skrip pembuatnya adalah `gelombang-2/_scripts/bab3_product_market_matching_wisnus.py`. Katalog memuat 68 visual aktif.

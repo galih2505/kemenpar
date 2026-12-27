@@ -170,7 +170,7 @@ for c in all_codes:
    if value.startswith("Sumber:") and re.search(bytes.fromhex("746561626c657c64617461626173657c5c2e6373767c5c2e6a736f6e7c2f776f726b73706163657c414e2d427c44542d4d53477c44542d49444e7c6b657075747573616e5f7c5f7631").decode(),value,re.I):add_issue("source",c,value)
   bg=list(root)[1]
   if bg.tag.split("}")[-1]!="rect" or bg.get("fill")!="#FFFFFF":add_issue("background",c)
-for extra in ['V-38a_matriks-kecocokan-negara-destinasi', 'V-38b_tabel-pencocokan-pasar-negara', 'V-38c_tabel-pencocokan-pasar-nusantara', 'V-38d_tabel-fokus-kanal-aktivitas']:
+for extra in ['V-38a_matriks-kecocokan-negara-destinasi', 'V-38b_tabel-pencocokan-pasar-negara', 'V-38c_tabel-pencocokan-pasar-nusantara', 'V-38d_tabel-fokus-kanal-aktivitas', 'V-38e_matriks-kecocokan-provinsi-destinasi']:
  expected_slugs.append(extra)
  if extra not in manifest:add_issue('missing manifest',extra)
  for ext in ['.png','.svg','.jpg','.csv']:
