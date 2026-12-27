@@ -72,3 +72,91 @@
 - `V-53`: judul dan kolom memakai "Opsi".
 - `V-56`: judul "Strategi Pemasaran dan Koordinasi Lintas Kementerian dan Lembaga" dengan kolom "Butir Strategi", "Pasar Terkait", "Keterangan", "Pihak Terkait", dan "Opsi Tindak Lanjut".
 - Ejaan "Prancis".
+
+---
+
+## V-11 — Lama Tinggal dan Pengeluaran per Malam 15 Negara, 2025
+
+Pada 2025, negara asal wisatawan mancanegara dengan rata-rata lama tinggal lebih panjang cenderung memiliki pengeluaran per malam lebih rendah (korelasi Pearson −0,875). Sebaliknya, total pengeluaran per kunjungan cenderung lebih tinggi pada negara dengan lama tinggal lebih panjang (korelasi Pearson +0,610). Pengeluaran per malam dihitung dari rata-rata pengeluaran per kunjungan dibagi rata-rata lama tinggal. Data lama tinggal 14 negara berasal dari Badan Pusat Statistik (BPS), Statistik Kunjungan Wisatawan Mancanegara 2025, Lampiran 12. Lama tinggal Uni Emirat Arab (9,69 malam) berasal dari BPS, Statistik Pengeluaran Wisatawan Mancanegara 2025, Lampiran 27. Pengeluaran per kunjungan seluruh negara berasal dari publikasi yang sama, Lampiran 14.
+
+Warna titik membedakan pasar jarak dekat (Malaysia dan Singapura), jarak menengah (Australia, Tiongkok, India, Jepang, dan Korea Selatan), serta jarak jauh (Inggris, Jerman, Belanda, Prancis, Amerika Serikat, Arab Saudi, Uni Emirat Arab, dan Rusia). Garis putus-putus merupakan garis iso-belanja, yaitu garis yang menghubungkan titik dengan total pengeluaran per kunjungan yang sama, \( S = C/L \), untuk \( C \) sebesar US$600, US$1.200, dan US$1.800.
+
+### Opsi Rumus
+
+Model pangkat dapat dipertimbangkan sebagai rumus utama karena menggambarkan penurunan pengeluaran per malam yang semakin melandai, sementara total pengeluaran per kunjungan tetap meningkat dengan tambahan yang semakin kecil. Model ini juga selalu menghasilkan nilai positif. Kedua fungsi berikut memiliki kegunaan yang berbeda.
+
+**1. Kurva Deskriptif**
+
+Untuk membandingkan 15 negara pada 2025, kurva tren diestimasi dengan metode kuadrat terkecil nonlinier terhadap pengeluaran per malam, dengan bobot yang sama untuk setiap negara:
+
+$$
+S_{\text{malam}}(L) = 314{,}24 \times L^{-0{,}344} \qquad (R^2 = 0{,}520)
+$$
+
+$$
+\text{Total}(L) = L \times S_{\text{malam}}(L) = 314{,}24 \times L^{0{,}656}
+$$
+
+\( L \) adalah rata-rata lama tinggal (malam), \( S_{\text{malam}} \) adalah estimasi pengeluaran per malam (US$), dan \( \text{Total} \) adalah estimasi pengeluaran per kunjungan (US$). Koefisien determinasi \( R^2 \) menunjukkan bahwa kurva ini menjelaskan sekitar 52,0% variasi pengeluaran per malam antarnegara.
+
+Menurut kurva tersebut, lama tinggal yang 10% lebih panjang berkaitan dengan pengeluaran per malam sekitar 3,2% lebih rendah dan total pengeluaran per kunjungan sekitar 6,5% lebih tinggi. Kurva ini berguna untuk membaca posisi relatif pasar. Korea Selatan (+33,2%), Uni Emirat Arab (+27,8%), Amerika Serikat (+23,5%), dan Jepang (+19,5%) berada cukup jauh di atas kurva. Tiongkok (−50,4%), Rusia (−27,8%), dan Malaysia (−27,5%) berada cukup jauh di bawah kurva. Posisi di atas atau di bawah kurva dapat menjadi bahan telaah lanjutan mengenai karakteristik tiap pasar.
+
+**2. Skenario per Negara**
+
+Untuk simulasi target Kementerian Pariwisata, rumus yang berangkat dari data aktual masing-masing negara dapat dipertimbangkan:
+
+$$
+\widehat{\text{Total}}(L) = K_0 \left(\frac{L}{L_0}\right)^{b}
+\qquad
+\widehat{S}_{\text{malam}}(L) = \frac{K_0}{L_0}\left(\frac{L}{L_0}\right)^{b-1}
+$$
+
+\( K_0 \) adalah pengeluaran per kunjungan pada tahun acuan, \( L_0 \) adalah lama tinggal pada tahun acuan, dan \( L \) adalah lama tinggal pada skenario. Nilai \( b \) merupakan elastisitas total pengeluaran per kunjungan terhadap lama tinggal. Untuk perubahan kecil, peningkatan lama tinggal sebesar 1% berkaitan dengan peningkatan total pengeluaran sekitar \( b \)%. Ketika \( L = L_0 \), rumus ini menghasilkan kembali nilai aktual negara tersebut. Kurva lintas negara kurang sesuai untuk simulasi per negara karena tidak berangkat dari nilai aktual masing-masing pasar. Bentuk total kurva lintas negara juga hanya menjelaskan 7,6% variasi total pengeluaran per kunjungan antarnegara pada 2025.
+
+| Skenario | Elastisitas \( b \) | Keterangan | Galat Prediksi (%) |
+|---|---:|---|---:|
+| Konservatif | 0,0 | Total pengeluaran per kunjungan tetap | 19,76% |
+| Tengah | 0,2 | Total pengeluaran meningkat terbatas | 18,48% |
+| Optimistis | 0,5 | Batas atas skenario, mendekati elastisitas lintas negara | 19,99% |
+| Pembanding linear | 1,0 | Pengeluaran per malam tetap; total meningkat proporsional | 30,29% |
+
+Galat prediksi di atas diukur dengan MAPE (*mean absolute percentage error*, rata-rata persentase kesalahan absolut) dan berasal dari validasi di luar sampel (*out-of-sample*) pada 437 pasangan pengamatan panel BPS 2009–2025. Setiap perhitungan menggunakan data negara pada satu tahun dan lama tinggal aktual pada tahun pengamatan berikutnya untuk memperkirakan pengeluaran tahun berikutnya. Skenario tengah memiliki MAPE terendah di antara ketiga skenario. Meskipun demikian, pada periode 2022–2025, elastisitas dengan kesalahan terkecil lebih dekat ke 0,0–0,1.
+
+Sebagai contoh, Singapura pada 2025 memiliki \( K_0 = \) US$623,75 dan \( L_0 = 3{,}29 \) malam. Jika lama tinggal menjadi 4,29 malam, hasil simulasinya sebagai berikut.
+
+| Skenario | Lama Tinggal (malam) | Pengeluaran per Kunjungan (US$) | Pengeluaran per Malam (US$) |
+|---|---:|---:|---:|
+| Data acuan 2025 | 3,29 | 623,75 | 189,59 |
+| Konservatif | 4,29 | 623,75 | 145,40 |
+| Tengah | 4,29 | 657,75 | 153,32 |
+| Optimistis | 4,29 | 712,26 | 166,03 |
+
+Tim Kementerian Pariwisata dapat mempertimbangkan penyajian ketiga skenario sebagai rentang, dengan skenario tengah sebagai acuan awal. Hasil tersebut merupakan simulasi, bukan ramalan, dan sebaiknya dibatasi pada perubahan lama tinggal yang tidak terlalu jauh dari tahun acuan.
+
+### Landasan Literatur
+
+- **Wang dkk. (2018)**, *Journal of Travel Research* (terbit daring 2017), menemukan efek kejenuhan ketika lama perjalanan diperpanjang pada pengunjung destinasi kasino di Makau. Model dengan transformasi logaritma lama tinggal memberikan hasil yang lebih baik daripada model linear.
+- **Gómez-Déniz dan Pérez-Rodríguez (2020)**, *Tourism Economics*, memodelkan ketergantungan antara pengeluaran harian dan jumlah malam tanpa mengasumsikan hubungan linear. Keduanya menemukan korelasi negatif dengan tingkat ketergantungan yang lemah.
+- **García-Sánchez dkk. (2013)**, *Tourism Economics*, memodelkan logaritma pengeluaran harian wisatawan di Spanyol dengan lama tinggal dan kuadratnya. Pengeluaran harian menurun 6,33% dari hari pertama ke hari kedua, dan 2,95% dari hari ke-14 ke hari ke-15.
+- **Thrane dan Farstad (2011)**, *Tourism Management*, menemukan bahwa hubungan lama tinggal dan pengeluaran wisatawan domestik Norwegia positif, tetapi tambahan pengeluarannya semakin kecil.
+- **Brida dan Scuderi (2013)**, tinjauan dalam *Tourism Management Perspectives* (versi kerja MPRA), mencatat bahwa transformasi logaritma sering digunakan dalam analisis pengeluaran wisatawan. Tinjauan ini juga menunjukkan pentingnya membedakan pengeluaran total dan pengeluaran per hari.
+- **Rahmiati dan Misnawati (2021)** menggunakan regresi linear berganda pada data Survei Pengeluaran Wisatawan Mancanegara BPS 2013–2016 untuk 34 negara. Setiap tambahan satu hari lama tinggal berkaitan dengan pengeluaran harian yang lebih rendah sebesar US$3,12.
+
+Literatur tersebut mendukung bentuk hubungan yang tidak linear, tetapi tidak menyediakan rumus proyeksi siap pakai. Parameter dalam kedua rumus di atas dihitung dari data BPS. Sebagai pembanding, regresi linear \( S_{\text{malam}}(L) = 215{,}91 - 5{,}99L \) memiliki kecocokan lebih tinggi pada 15 negara tahun 2025 (\( R^2 = 0{,}766 \)). Namun, model linear mengasumsikan penurunan yang tetap dan menghasilkan nilai negatif di atas sekitar 36 malam. Pembanding linear pada validasi historis berbeda dari regresi ini: validasi tersebut menguji asumsi pengeluaran per malam yang tetap (\( b = 1 \)).
+
+### Keterbatasan
+
+Data BPS yang digunakan merupakan rata-rata per negara, bukan data per wisatawan atau per kelompok lama tinggal. Oleh karena itu, kurva 2025 menggambarkan pola perbandingan antarnegara. Sesuai Sun dan Stynes (2006), grafik ini membagi rata-rata pengeluaran per perjalanan dengan rata-rata lama tinggal untuk memperoleh rata-rata pengeluaran per malam. Nilai tersebut merupakan rata-rata seluruh perjalanan, bukan pengeluaran aktual pada malam tertentu.
+
+Thrane (2015) menunjukkan bahwa lama tinggal bersifat endogen, yaitu dipengaruhi oleh faktor lain yang juga memengaruhi pengeluaran. Dalam kajiannya, estimasi dengan variabel instrumen menghasilkan hubungan yang lebih kecil daripada regresi biasa. Dengan demikian, hubungan pada grafik ini sebaiknya dibaca sebagai asosiasi, bukan bukti bahwa memperpanjang lama tinggal akan mengubah pengeluaran sebesar hasil perhitungan. Validasi historis juga mencakup perubahan harga dan perbedaan sumber data lama tinggal antarperiode. Jika tersedia data mikro atau tabulasi pengeluaran menurut kelompok lama tinggal, elastisitas dapat diestimasi ulang untuk setiap segmen pasar.
+
+### Referensi
+
+- Brida, J. G., & Scuderi, R. (2013). Determinants of tourist expenditure: A review of microeconometric models. *Tourism Management Perspectives*. Versi kerja: MPRA Paper 38468.
+- García-Sánchez, A., Fernández-Rubio, E., & Collado, M. D. (2013). Daily expenses of foreign tourists, length of stay and activities: Evidence from Spain. *Tourism Economics*, 19(3), 613–630.
+- Gómez-Déniz, E., & Pérez-Rodríguez, J. V. (2020). Modelling dependence between daily tourist expenditure and length of stay. *Tourism Economics*. https://doi.org/10.1177/1354816620925192
+- Rahmiati, F., & Misnawati, R. (2021). Factors affecting the expenditure of foreign tourists: The evidence from Indonesia. Prosiding SINTESA, Universitas Dhyana Pura.
+- Sun, Y.-Y., & Stynes, D. J. (2006). A note on estimating visitor spending on a per-day/night basis. *Tourism Management*, 27(4). https://doi.org/10.1016/j.tourman.2005.04.008
+- Thrane, C. (2015). On the relationship between length of stay and total trip expenditures: A case study of instrumental variable (IV) regression analysis. *Tourism Economics*. https://doi.org/10.5367/te.2014.0357
+- Thrane, C., & Farstad, E. (2011). Domestic tourism expenditures: The non-linear effects of length of stay and travel party size. *Tourism Management*, 32(1). https://doi.org/10.1016/j.tourman.2009.11.002
+- Wang, L., Fong, D. K. C., Law, R., & Fang, B. (2018). Length of stay: Its determinants and outcomes. *Journal of Travel Research*, 57(4). https://doi.org/10.1177/0047287517700315

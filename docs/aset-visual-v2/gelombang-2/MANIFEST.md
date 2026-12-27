@@ -15,7 +15,7 @@ Seluruh visual baru tersedia dalam PNG 300 DPI (lebar 3.600 piksel), SVG, JPG, d
 | V-08 | Perubahan Indeks Kesadaran Merek, 2024–2025 | Digabungkan ke V-07 — disetujui Galih | _arsip/V-08_perubahan-bai-2024-2025.{png,svg,jpg,csv} |
 | V-09 | Kinerja Pariwisata Indonesia dan Enam Negara Pesaing | Disetujui Galih | V-09_kinerja-indonesia-vs-6-pesaing.{png,svg,jpg,csv} |
 | V-10 | Matriks Volume dan Nilai 15 Negara Wisatawan Mancanegara, 2025 | Disetujui Galih | V-10_matriks-volume-nilai-15-negara.{png,svg,jpg,csv} |
-| V-11 | Lama Tinggal dan Pengeluaran per Malam 15 Negara Wisatawan Mancanegara, 2025 | Disetujui Galih | V-11_lama-tinggal-pengeluaran-per-malam.{png,svg,jpg,csv} |
+| V-11 | Lama Tinggal dan Pengeluaran per Malam 15 Negara, 2025 | Diperbarui 27 Desember 2026; menunggu tinjauan Galih | V-11_lama-tinggal-pengeluaran-per-malam.{png,svg,jpg,csv} |
 | V-12 | Sebaran Perjalanan dan Nilai Belanja Wisatawan Nusantara menurut Kelompok Pulau, 2025 | Disetujui Galih | V-12_sebaran-wisnus-kelompok-pulau.{png,svg,jpg,csv} |
 | V-13 | Sebaran Perjalanan Wisatawan Nusantara menurut Provinsi Asal, 2025 | Disetujui Galih | V-13_peta-asal-aliran-wisnus.{png,svg,jpg,csv} |
 | V-14 | Segmentasi Wisatawan Mancanegara dan Nusantara | Disetujui Galih | tabel-segmentasi-wisatawan-kemenpar.{png,svg,jpg,csv,md} |

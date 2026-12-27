@@ -8,7 +8,7 @@
 | 2 | V-23 | Koridor 38 Provinsi Asal Wisatawan Nusantara | Disetujui Galih — Final — 7 aturan desain global diterapkan | V-23_peta-koridor-38-provinsi-wisnus.{png,svg,jpg,csv} |
 | 3 | V-26 | Klasifikasi Pasar dan Minat Wisatawan (Wisman & Wisnus) | Disetujui Galih — Final — 7 aturan desain global diterapkan | V-26_tabel-klasifikasi-pasar-minat.{png,svg,jpg,csv,md} |
 | 4 | V-27 | Spektrum Kesiapan Destinasi Prioritas dan Alternatif | Disetujui Galih — Final — Tabel A di atas Tabel B; catatan di bawah kedua tabel | V-27_spektrum-kesiapan-destinasi.{png,svg,jpg,csv} |
-| 5 | V-30 | Sebaran Destinasi Prioritas, Destinasi Alternatif, dan 476 DTW | Disetujui Galih — Final — 7 aturan desain global diterapkan | V-30_peta-sebaran-destinasi-476-dtw.{png,svg,jpg,csv} |
+| 5 | V-30 | Sebaran dan Kepadatan 475 Daya Tarik Wisata Tercatat | Peta kepadatan diperbarui — menunggu tinjauan Galih | V-30_peta-sebaran-destinasi-476-dtw.{png,svg,jpg,csv} |
 | 6 | V-32 | Popularitas 18 DTW pada Pasar Wisman dan Wisnus | Disetujui Galih — Final — 7 aturan desain global diterapkan | V-32_popularitas-18-dtw-semrush.{png,svg,jpg,csv} |
 | 7 | V-39 | Spektrum Funnel 15 Negara Wisman dan Pasar Nusantara | Disetujui Galih — Final — 7 aturan desain global diterapkan | V-39_spektrum-funnel-15-negara-wisnus.{png,svg,jpg,csv} |
 | 8 | V-41 | Arsitektur 10 Pilar Strategi Pemasaran Pariwisata Indonesia | Disetujui Galih — Final — 7 aturan desain global diterapkan | V-41_arsitektur-10-pilar-strategi.{png,svg,jpg,csv} |
@@ -17,6 +17,9 @@
 | 11 | V-55 | Ringkasan Strategi Pemasaran Pasar Wisatawan Nusantara | Disetujui Galih — Final — 7 aturan desain global diterapkan | V-55_tabel-ringkasan-strategi-wisnus.{png,svg,jpg,csv,md} |
 
 ## Berkas Pendamping
+- CATATAN_TEKS_PENDAMPING_V30.md — teks pendamping peta kepadatan dan peta pembanding ulasan.
+- _kandidat/V-30b_peta-heatmap-ulasan-dtw.{png,svg,jpg,csv} — kandidat peta pembanding berbobot ulasan daring.
+- _scripts/gen_v30_heatmap.py — menghasilkan kedua peta kepadatan.
 - CATATAN_TEKS_PENDAMPING.md — catatan istilah dan metodologi untuk teks dokumen laporan.
 - V-51_alt-a_kalender-dua-lapis_v3.{png,svg,jpg} — salinan identik dari V-51 utama.
 - _scripts/sapuan_final_global.py — menghasilkan 10 visual final dari salinan arsip sebelum sapuan.
@@ -25,6 +28,7 @@
 - _scripts/audit_final.py — audit teks, warna judul, dan posisi teks pada SVG.
 
 ## Arsip
+- _arsip/ — versi pertama V-30 dalam format PNG, SVG, JPG, dan CSV, sebelum pembaruan peta kepadatan.
 - _arsip/V-51_kalender-jendela-promosi-12-bulan.{png,svg,jpg,csv} — versi sebelumnya, Papan 4 Kuartal.
 - _arsip/sebelum-sapuan-final/ — seluruh aset dan skrip sebelum sapuan final.
 - _arsip/alternatif-sebelumnya/ — desain alternatif sebelumnya.
