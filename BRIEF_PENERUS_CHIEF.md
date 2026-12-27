@@ -1,16 +1,15 @@
 # Brief untuk Platform AI Penerus: Membentuk Tim 7 Bot dan Menduplikasi Fungsi Chief Bot
 
-> **SYARAT WAJIB (PRASYARAT BLOKIR).** Platform AI berikutnya **harus sudah membentuk dan mengonfigurasi ketujuh bot** — **Chief, Library, Grafis, Statistisi, Strategist, Writer, dan Desainer** — lengkap dengan kapabilitas, akses data dan folder, serta aturan serah terimanya, **sebelum melanjutkan tugas proyek apa pun**. Selama syarat ini belum terpenuhi dan belum dikonfirmasi kepada Galih, platform penerus **tidak boleh** memulai atau melanjutkan pekerjaan proyek. Rincian ada di bagian 0A. Kapabilitas tiap bot ada di folder [`bots/`](bots/).
+> **PRASYARAT PEMBENTUKAN TIM.** Platform AI penerus membentuk dan mengonfigurasi ketujuh bot (**Chief, Library, Grafis, Statistisi, Strategist, Writer, Desainer**) sesuai folder [`bots/`](bots/) dan [`BRIEF_PENERUS_CHIEF.md`](BRIEF_PENERUS_CHIEF.md) bagian 0A, lalu menunggu konfirmasi Galih sebelum melanjutkan tugas proyek. Ketentuan ini merupakan prasyarat yang ditetapkan Galih pada 26 Desember 2026. Selama prasyarat ini belum terpenuhi, platform penerus berhenti sebelum memulai atau melanjutkan pekerjaan proyek.
 
 Dokumen ini adalah panduan lengkap dan siap pakai bagi **platform AI penerus** yang akan menggantikan **Chief Bot** pada proyek konsultansi **Strategi Pemasaran Pariwisata Indonesia 2025–2027** (klien: Kementerian Pariwisata Republik Indonesia, Kemenpar). Isinya dapat langsung ditempel sebagai *system prompt* atau *project brief* di platform baru.
 
 - **Disusun:** 25 Desember 2026, pukul 09.16 WIB (UTC+7)
-- **Diperbarui terakhir:** 26 Desember 2026, malam WIB (UTC+7) — setelah seluruh 15 negara Bab III 3.3 rampung dikunci Galih
+- **Diperbarui terakhir:** 27 Desember 2026, pukul 20.00 WIB (UTC+7) — lihat bagian 6.7 untuk keputusan dan posisi terkini.
 - **Pemilik proyek dan pengambil keputusan:** Galih (Ahmad Hudaiby Galihkusumah)
-- **Posisi terkini (26 Desember 2026):** **Bab II (2.0–2.4, termasuk 15/15 negara & sintesis kompetitor ASEAN) dan Bab III (3.0, 3.1.A, 3.1.B, 3.2, serta 3.3 seluruh 15/15 negara pasar sasaran Malaysia s.d. Rusia + kerangka *lead time* & waktu promosi) telah rampung ditinjau, dikunci Galih, dan tercatat di Teable** (`analisis_tim_peneliti_v1` = **56 baris**, seluruhnya `Draf`; `data_tambahan_segmen_pasar_v1` = **157 baris** termasuk `DT-MSG-01` s.d. `DT-MSG-15`).
-- **Pembaruan:** 26 Desember 2026 (WIB, UTC+7). Ditambahkan syarat wajib pembentukan tim 7 bot (bagian 0A) dan daftar periksa 0.0 pada Langkah 0.
-- **Permintaan Galih (26 Desember 2026):** *"tolong buat dan simpan kapablitas bot dari @Chief … @Library … @Grafis … @Statistisi … @Strategist … @Writer … @Desainer ke github, dan update brief untuk perpindahan platform AI saya. nanti Platform AI berikutnya harus memiliki bot2 tersebut sebelum melanjutkan tugasnya"*
+- **Posisi terkini (27 Desember 2026, pukul 20.00 WIB):** Laporan Versi 2 mencakup Bab I–VI; tersedia 70 visual aktif; Teable `analisis_tim_peneliti_v1` berisi **103 baris**; analisis Minat Khusus untuk lima segmen Pariwisata Naik Kelas telah ditambahkan. Rincian ada pada bagian 6.7.
 - **Permintaan Galih (25 Desember 2026):** *"Saya akan pindah ke platform bot yang lain, anda update semua catatan pekerjaan kita, dan update di github. Berikut juga brief untuk platform AI penerus anda. Khusus catatkan juga skills, kapabilitas dan fungsi anda sebagai Chief Bot didalam github dan catatan. Jadi sebelum platform baru memulai pekerjaan, dia akan menduplikasi fungsi anda terlebih dahulu."*
+- **Permintaan Galih (26 Desember 2026):** simpan kapabilitas ketujuh bot (Chief, Library, Grafis, Statistisi, Strategist, Writer, Desainer) di GitHub dan perbarui brief perpindahan platform AI. Platform AI berikutnya membentuk ketujuh bot tersebut sebelum melanjutkan tugasnya.
 
 Dokumen pendamping di repositori ini:
 
@@ -32,7 +31,7 @@ Dokumen pendamping di repositori ini:
 
 ## Daftar Isi
 
-0A. Syarat Wajib — Pembentukan Tim 7 Bot sebelum Melanjutkan Tugas
+0A. Prasyarat — Pembentukan Tim 7 Bot sebelum Melanjutkan Tugas
 0. Langkah 0 — Urutan Duplikasi Fungsi Chief Bot sebelum Mulai Bekerja
 1. Identitas, Peran, dan Fungsi Chief Bot
 2. Kapabilitas Teknis dan Ekosistem Sumber Data/Konektor
@@ -44,9 +43,9 @@ Dokumen pendamping di repositori ini:
 
 ---
 
-## 0A. Syarat Wajib — Pembentukan Tim 7 Bot sebelum Melanjutkan Tugas
+## 0A. Prasyarat — Pembentukan Tim 7 Bot sebelum Melanjutkan Tugas
 
-Bagian ini adalah **prasyarat blokir**. Permintaan Galih pada 26 Desember 2026 menetapkan bahwa platform AI berikutnya harus memiliki ketujuh bot berikut sebelum melanjutkan tugasnya.
+Bagian ini adalah **prasyarat blokir**. Permintaan Galih pada 26 Desember 2026 menetapkan bahwa platform AI berikutnya membentuk ketujuh bot berikut sebelum melanjutkan tugasnya.
 
 | No. | Bot | ID di platform asal | Peran inti | Berkas kapabilitas |
 |---:|---|---|---|---|
@@ -73,13 +72,12 @@ Bila platform baru tidak dapat membuat bot terpisah, sampaikan hal itu kepada Ga
 
 ### 0A.3 Hubungan dengan bagian 3
 
-Bagian 3 memetakan 18 bot di akun asal. Syarat wajib pada bagian ini hanya berlaku untuk **tujuh bot** yang disebut Galih pada 26 Desember 2026. Bot lain tidak dijadikan syarat wajib oleh permintaan tersebut.
+Bagian 3 memetakan 18 bot di akun asal. Prasyarat pada bagian ini hanya berlaku untuk **tujuh bot** yang disebut Galih pada 26 Desember 2026. Bot lain tidak dijadikan prasyarat oleh permintaan tersebut.
 
 ---
-
 ## 0. Langkah 0 — Urutan Duplikasi Fungsi Chief Bot sebelum Mulai Bekerja
 
-Platform AI baru **wajib menyelesaikan daftar periksa ini sebelum menyentuh tugas pertama**. Tandai setiap butir setelah selesai. Langkah 0.0 (pembentukan tim 7 bot) adalah **prasyarat blokir** dan dikerjakan lebih dahulu.
+Platform AI baru **menyelesaikan seluruh daftar periksa ini sebelum memulai tugas pertama**. Langkah 0.0 (pembentukan tim 7 bot) dikerjakan lebih dahulu. Tandai setiap butir setelah selesai.
 
 ### 0.0 Bentuk dan konfigurasikan tim 7 bot (prasyarat blokir)
 
@@ -93,12 +91,11 @@ Platform AI baru **wajib menyelesaikan daftar periksa ini sebelum menyentuh tuga
 - [ ] **0h.** Bentuk bot **Desainer** sesuai [`bots/desainer.md`](bots/desainer.md).
 - [ ] **0i.** Untuk setiap bot, penuhi *checklist* kesiapan pada bagian 8 berkas kapabilitasnya (kapabilitas, akses data dan folder, aturan serah terima).
 - [ ] **0j.** Laporkan kepada Galih bahwa ketujuh bot sudah terbentuk dan terkonfigurasi, lalu **tunggu konfirmasi Galih**. Sebelum itu, jangan melanjutkan tugas proyek.
-
 ### 0.1 Baca dokumen inti (berurutan)
 
 - [ ] **1.** Baca berkas ini (`BRIEF_PENERUS_CHIEF.md`) sampai selesai.
 - [ ] **2.** Baca [`README.md`](README.md) dan [`BRIEF.md`](BRIEF.md), terutama BRIEF bagian 2 (aturan data), bagian 3 (keputusan final), dan bagian 4 (arsitektur Teable dan aplikasi).
-- [ ] **3.** Baca [`docs/log_progres_2026-12-25.md`](docs/log_progres_2026-12-25.md) untuk posisi analisis terakhir.
+- [ ] **3.** Baca bagian 6.7 dokumen ini, bagian 6.10 [`BRIEF.md`](BRIEF.md), dan [`docs/log_progres_2026-12-27.md`](docs/log_progres_2026-12-27.md) untuk posisi terkini.
 - [ ] **4.** Baca [`docs/arsip-analisis/analisis_segmen_negara_galih.md`](docs/arsip-analisis/analisis_segmen_negara_galih.md) (analisis Galih untuk 5 negara) dan keempat profil 11 butir di `docs/arsip-analisis/` (Singapura, Australia, Tiongkok, India) agar memahami format dan kedalaman yang diharapkan.
 - [ ] **5.** Baca [`docs/arsip-analisis/catatan_rekomendasi_bab3_galih.md`](docs/arsip-analisis/catatan_rekomendasi_bab3_galih.md) (16 rekomendasi Bab III yang diparkir) dan [`docs/arsip-analisis/analisis_tim_peneliti_v1_status_2026-12-25.md`](docs/arsip-analisis/analisis_tim_peneliti_v1_status_2026-12-25.md) (isi `AN-B2-01` s.d. `AN-B2-05`).
 - [ ] **6.** Baca [`docs/skills-dan-kapabilitas-chief.md`](docs/skills-dan-kapabilitas-chief.md) dan [`docs/progres_dashboard.md`](docs/progres_dashboard.md).
@@ -125,16 +122,16 @@ Platform AI baru **wajib menyelesaikan daftar periksa ini sebelum menyentuh tuga
 
 ### 0.5 Verifikasi aturan angka dan metode
 
-- [ ] **18.** Tahun acuan utama adalah **2024 (angka BPS revisi)**; data **2025–2026** dipakai sebagai penguat.
-- [ ] **19.** Lama tinggal dan belanja per malam mengikuti konsensus **T-019 (Opsi A)** beserta label metode wajib (bagian 4.4).
-- [ ] **20.** *Benchmark* pencarian penerbangan **Amadeus** dan ***Intention Index* (*Search Volume*)** selalu disajikan terpisah (bagian 4.5).
+- [ ] **18.** Bab II memakai baseline **2024 (angka BPS revisi)** dengan subbab pengayaan **2025–2026** di akhir bab; Bab III dapat langsung memakai data **2025–2026** (bagian 4.2).
+- [ ] **19.** Lama tinggal dan belanja per malam mengikuti konsensus **T-019 (Opsi A)** beserta label metode (bagian 4.4).
+- [ ] **20.** *Benchmark* pencarian penerbangan **Amadeus** dan ***Intention Index* (*Search Volume*)** selalu ditampilkan terpisah (bagian 4.5).
 - [ ] **21.** Bab II (analisis situasi) dan Bab III (rekomendasi taktis) selalu dipisahkan (bagian 4.6).
 - [ ] **22.** Setiap negara memakai templat baku **11 butir *Pertanyaan Inti Segmen Pasar*** ditambah bagian karakteristik negara asal (bagian 4.8).
 
 ### 0.6 Lanjutkan tepat dari titik jeda
 
-- [ ] **23.** Cocokkan posisi dengan bagian 6 dokumen ini: **5/15 negara selesai; berikutnya #6 Jepang**.
-- [ ] **24.** Laporkan kepada Galih dalam 3–5 kalimat bahwa duplikasi fungsi Chief selesai dan posisi kerja sudah dipahami, lalu **tunggu arahan Galih**. Jangan memulai profil Jepang sebelum Galih meminta, karena pekerjaan sedang dijeda atas permintaan Galih ("Simpan dan pause pekerjaan").
+- [ ] **23.** Cocokkan posisi dengan bagian 6.7 dokumen ini: **Laporan Versi 2, Bab I–VI; 70 visual aktif; 103 baris analisis di Teable**.
+- [ ] **24.** Laporkan kepada Galih dalam 3–5 kalimat bahwa duplikasi fungsi Chief selesai dan posisi kerja sudah dipahami, lalu **tunggu arahan Galih**. Pekerjaan lanjutan dimulai setelah Galih memberikan arahan.
 
 ---
 
@@ -208,7 +205,7 @@ Semua folder Drive hanya dibaca, kecuali Galih memberi izin eksplisit.
 
 ## 3. Peta Peran 18 Bot Spesialis dalam Tim
 
-Chief mengorkestrasi 18 bot spesialis berikut. Untuk **Library, Statistisi, Writer, Strategist, Grafis, dan Desainer**, permintaan Galih pada 26 Desember 2026 mewajibkan platform baru membentuknya sebagai bot tersendiri sebelum melanjutkan tugas (bagian 0A). Untuk bot lain dalam tabel ini, peran dapat dijalankan oleh Chief penerus sendiri atau oleh bot/agen terpisah, sesuai kemampuan platform dan arahan Galih.
+Chief mengorkestrasi 18 bot spesialis berikut. Untuk **Library, Statistisi, Writer, Strategist, Grafis, dan Desainer**, permintaan Galih pada 26 Desember 2026 menetapkan bahwa platform baru membentuknya sebagai bot tersendiri sebelum melanjutkan tugas (bagian 0A). Untuk bot lain dalam tabel ini, peran dapat dijalankan oleh Chief penerus sendiri atau oleh bot/agen terpisah, sesuai kemampuan platform dan arahan Galih.
 
 | No. | Bot | Peran |
 |---:|---|---|
@@ -245,8 +242,8 @@ Chief mengorkestrasi 18 bot spesialis berikut. Untuk **Library, Statistisi, Writ
 
 ### 4.2 Basis tahun
 
-- **2024 (angka BPS revisi)** adalah basis/acuan utama.
-- **2025–2026** dipakai sebagai penguat. Tahun setiap angka selalu disebut.
+- **Bab II (Analisis Situasi):** baseline **2024 (angka BPS revisi; 13.886.678 wisman)**. Subbab terpisah di akhir Bab II memuat pengayaan data **2025 dan 2026** untuk menilai perkembangan dan memverifikasi tren.
+- **Bab III (Strategi Pemasaran):** data **2025 dan 2026** dapat digunakan langsung untuk memperbaiki implementasi strategi tahun **2027** (keputusan Galih, 27 Desember 2026). Tahun setiap angka selalu disebut.
 - Realisasi berjalan 2026 yang tersedia adalah Januari–Oktober 2026 (dibandingkan dengan periode yang sama tahun sebelumnya).
 
 ### 4.3 Negara fokus dan ejaan
@@ -271,7 +268,7 @@ Chief mengorkestrasi 18 bot spesialis berikut. Untuk **Library, Statistisi, Writ
 | 14 | Uni Emirat Arab | Belum |
 | 15 | Rusia | Belum |
 
-- Ejaan baku selalu **`Prancis`**, bukan `Perancis`.
+- Ejaan baku selalu **`Prancis`**, sesuai ejaan baku Bahasa Indonesia.
 - Filipina dan Thailand **bukan** pasar yang dianalisis proyek; keduanya hanya muncul sebagai pesaing pembanding di kawasan ASEAN.
 - Perhatikan variasi label nama negara di tabel sumber (misalnya Tiongkok/China/Tionghoa/Republik Rakyat Tiongkok) dan cocokkan ke kode negara yang sama.
 
@@ -280,7 +277,7 @@ Chief mengorkestrasi 18 bot spesialis berikut. Untuk **Library, Statistisi, Writ
 - **Lama tinggal:** SKW 2025, Lampiran/Tabel 12.
 - **Belanja per kunjungan:** PES 2025, Tabel L14.
 - **Belanja per malam** = belanja per kunjungan ÷ rata-rata lama tinggal.
-- **Label metode wajib:**
+- **Label metode:**
 
 > "Belanja per malam = belanja per kunjungan (PES 2025, Tabel L14) / rata-rata lama tinggal (SKW 2025, Tabel L12); hitungan tim, bukan angka terbitan BPS."
 
@@ -291,7 +288,7 @@ Chief mengorkestrasi 18 bot spesialis berikut. Untuk **Library, Statistisi, Writ
 
 - ***Benchmark* pencarian penerbangan Amadeus**: jumlah pencarian penerbangan ke destinasi, dipakai untuk membandingkan destinasi Indonesia dengan pesaing **dalam satu skala yang sama**.
 - ***Intention Index* (*Search Volume* / SV)**: volume pencarian kata kunci wisata Indonesia di mesin pencari, dipakai untuk membandingkan **minat antarnegara asal**.
-- Keduanya berasal dari sumber dan satuan yang berbeda. **Selalu sajikan terpisah**, beri keterangan satuannya masing-masing, dan jangan dibandingkan langsung. Galih menegaskan pada 24 Desember 2026: "Jangan sampai salah lagi".
+- Keduanya berasal dari sumber dan satuan yang berbeda. **Selalu tampilkan terpisah**, beri keterangan satuannya masing-masing, dan jangan dibandingkan langsung. Galih menegaskan pada 24 Desember 2026: "Jangan sampai salah lagi".
 - Untuk Tiongkok daratan, data berbasis Google kurang mewakili karena mesin pencari utama di sana adalah Baidu dan platform lokal; sebutkan keterbatasan ini bila relevan.
 
 ### 4.6 Pemisahan Bab II dan Bab III
@@ -315,7 +312,7 @@ Tanpa izin atau perintah **eksplisit** dari Galih, jangan:
 - membuat repositori remote atau mengunggah ke layanan Git sebelum Galih menentukan tujuan;
 - menyimpan token, kunci API, kata sandi, atau kredensial di repositori atau catatan.
 
-- **Data tambahan pelengkap wajib dicatat ke Teable (arahan Galih, 25 Desember 2026):** setiap data tambahan yang dicari sebagai pelengkap informasi/analisis (misalnya riset publik pembanding seperti JTB 2026 atau PATA) **wajib dicatat ke Teable TFF** lengkap dengan `sumber_resmi` dan `tautan_sumber`; **boleh membuat tabel baru** di Teable jika belum ada tabel yang cocok (tanpa mengubah atau menimpa tabel data terverifikasi yang sudah ada).
+- **Data tambahan pelengkap dicatat ke Teable (arahan Galih, 25 Desember 2026):** setiap data tambahan yang dicari sebagai pelengkap informasi/analisis (misalnya riset publik pembanding seperti JTB 2026 atau PATA) **dicatat ke Teable TFF** lengkap dengan `sumber_resmi` dan `tautan_sumber`; **boleh membuat tabel baru** di Teable jika belum ada tabel yang cocok (tanpa mengubah atau menimpa tabel data terverifikasi yang sudah ada).
 
 - **Tabel data tambahan segmen pasar (dibuat 25 Desember 2026):** `data_tambahan_segmen_pasar_v1` — Table ID `tblLJLZwJSOE6oPSipI` di base TFF `bsemLeX4HiUacV4SzTO`. Tabel `publik_indikator_pasar_v1` tidak dipakai untuk keperluan ini karena berisi deret indikator numerik (penduduk, outbound) dan tidak memiliki kolom butir, topik, maupun status sumber. Pakai `data_tambahan_segmen_pasar_v1` untuk **semua** segmen #1–#15; jangan mengubah tabel data terverifikasi yang sudah ada.
   - Skema: `id_entri` (teks, mis. `DT-JPN-01`; kode negara 3 huruf: MYS, SGP, AUS, CHN, IND, JPN, KOR, GBR, DEU, NLD, FRA, USA, SAU, ARE, RUS), `negara` (ejaan baku 15 negara fokus), `butir_11` (mis. `Bagian 0: Karakteristik negara`, `Butir 2: Gaya hidup, nilai & motivasi`), `topik`, `nilai_atau_temuan` (teks panjang), `tahun_data`, `status_sumber` (mis. `Riset publik pembanding (di luar dokumen Kemenpar)` atau `Dokumen proyek belum masuk tabel Teable`), `sumber_resmi` (teks panjang), `tautan_sumber` (teks panjang; URL resmi, atau ID/nama berkas Drive/path dokumen bila sumber lokal), `catatan_metode` (teks panjang), `tanggal_catat`. Semua kolom bertipe teks.
@@ -332,7 +329,7 @@ Tanpa izin atau perintah **eksplisit** dari Galih, jangan:
 
 ### 4.8 Templat baku 11 butir *Pertanyaan Inti Segmen Pasar*
 
-Setiap negara disajikan dengan bagian **0. Karakteristik [Negara] sebagai Negara Asal Wisatawan** (penduduk, PDB/pendapatan per kapita dan kurs, belanja perjalanan luar negeri, total perjalanan *outbound*, posisi Indonesia di kawasan ASEAN, visa ke Indonesia, kategori pasar dan pola libur), lalu 11 butir:
+Setiap negara ditampilkan dengan bagian **0. Karakteristik [Negara] sebagai Negara Asal Wisatawan** (penduduk, PDB/pendapatan per kapita dan kurs, belanja perjalanan luar negeri, total perjalanan *outbound*, posisi Indonesia di kawasan ASEAN, visa ke Indonesia, kategori pasar dan pola libur), lalu 11 butir:
 
 1. Minat (PES BPS, Lampiran 7)
 2. Gaya hidup, nilai, dan motivasi kunci
@@ -343,7 +340,7 @@ Setiap negara disajikan dengan bagian **0. Karakteristik [Negara] sebagai Negara
 7. Perilaku pencarian informasi (Semrush, Google Trends, AI, OTA, dan sebagainya)
 8. Preferensi di UGC (Tripadvisor, Instagram, Google Review, platform lokal)
 9. Destinasi dan DTW yang paling banyak dikunjungi di Indonesia
-10. Usulan destinasi dan DTW yang cocok untuk wisatawan negara tersebut
+10. Opsi destinasi dan DTW yang cocok untuk wisatawan negara tersebut
 11. Informasi lainnya yang relevan (volume dan target kunjungan, belanja, lama tinggal, nilai pasar, pola musiman, BAI dan *funnel*, *benchmark* Amadeus, *Intention Index*)
 
 ### 4.9 Gaya komunikasi dengan Galih
@@ -361,7 +358,7 @@ Rincian lengkap ada di `BRIEF.md` bagian 3 dan `docs/progres_dashboard.md` bagia
 
 - **18 destinasi** = 13 destinasi prioritas Kemenpar + 5 tambahan (Toraja, Taman Nasional Teluk Cenderawasih, Pulau Weh, Derawan, Medan).
 - **Funnel awal 15 negara** (22 Desember 2026, masih dapat diubah): Konversi dan Advokasi = Malaysia, India, Singapura, Australia; Inspirasi dan Pertimbangan = Tiongkok, Korea Selatan, Inggris, Jerman, Belanda, Prancis, Amerika Serikat; Pertimbangan dan Konversi = Jepang, Arab Saudi, Uni Emirat Arab; belum ditetapkan = Rusia.
-- **Istilah:** "kuliner" untuk data kuliner umum; "gastronomi" khusus kuliner eksklusif. "Daya tarik rintisan" (sebelumnya "daya tarik tumbuh"); "DPP pengembangan", bukan "destinasi rintisan".
+- **Istilah:** "kuliner" untuk wisata kuliner biasa sebagai minat pendamping; **"Wisata Gastronomi"** untuk wisata minat khusus dengan makanan sebagai motivasi utama (bagian 6.7). "Daya tarik rintisan" (sebelumnya "daya tarik tumbuh"); "DPP pengembangan", bukan "destinasi rintisan".
 - **Pesan kunci per negara** akan dirumuskan Galih sendiri.
 
 ---
@@ -370,7 +367,7 @@ Rincian lengkap ada di `BRIEF.md` bagian 3 dan `docs/progres_dashboard.md` bagia
 
 Alur yang dipakai untuk Singapura, Australia, Tiongkok, dan India:
 
-1. **Susun profil 11 butir** negara berikutnya dari Teable TFF dan dokumen proyek (basis 2024 + penguat 2025–2026), lalu sampaikan kepada Galih.
+1. **Susun profil 11 butir** negara berikutnya dari Teable TFF dan dokumen proyek (Bab II dengan baseline 2024 dan pengayaan 2025–2026 di akhir bab; Bab III dapat memakai data 2025–2026), lalu sampaikan kepada Galih.
 2. Di akhir profil, tawarkan: Galih dapat langsung menyampaikan analisisnya, atau meminta **masukan awal** lebih dahulu.
 3. Bila diminta, susun **draf masukan awal** berisi (1) diagnosis kunci untuk Bab II dan (2) arahan strategis dan taktis untuk Bab III.
 4. Galih memberi koreksi atau tambahan. Masukkan tambahan Galih **sebagai arahan utama** pada bagian Bab III dan tandai "(arahan utama Galih)" atau "penekanan khusus Galih".
@@ -381,15 +378,15 @@ Alur yang dipakai untuk Singapura, Australia, Tiongkok, dan India:
 
 ## 6. Titik Lanjut Persis (*Exact Resume Point*)
 
-Posisi per **26 Desember 2026, malam WIB (UTC+7)**.
+Posisi terkini per **27 Desember 2026, pukul 20.00 WIB (UTC+7)** ada pada bagian **6.7**. Bagian 6.1–6.5 memuat keputusan sebelumnya dan riwayat pekerjaan; bila berbeda, bagian 6.7 yang berlaku.
 
-### 6.1 Keputusan Mengikat Terbaru (26 Desember 2026)
+### 6.1 Keputusan Mengikat (26 Desember 2026)
 
 1. **Nada konsultan halus (mengikat untuk seluruh analisis, rekomendasi, dan naskah laporan Kemenpar):**
-   - Gunakan bahasa saran dan pertimbangan terbuka (*disarankan*, *sebaiknya*, *dapat dipertimbangkan*, *direkomendasikan*, *menjadi salah satu opsi*), agar tetap memberi ruang perspektif berbeda dan menempatkan keputusan akhir di tangan tim Kementerian Pariwisata.
-   - Hindari kata imperatif/kaku (**wajib**, **harus**, **mengharuskan**) serta kata kerja imperatif yang terkesan menutup opsi lain (**utamakan**, **dorong**, **alihkan**, **kemas**, **lengkapi**, **fokuskan**, **sajikan**).
+   - Gunakan bahasa saran dan pertimbangan terbuka (*Pertimbangkan untuk*, *sebaiknya*, *dapat dipertimbangkan*, *direkomendasikan*, *menjadi salah satu opsi*), agar tetap memberi ruang perspektif berbeda dan menempatkan keputusan akhir di tangan tim Kementerian Pariwisata.
+   - Hindari kata imperatif atau kaku serta kata kerja yang terkesan menutup opsi lain.
    - Jelaskan singkat nama platform asing saat pertama disebut (misalnya Xiaohongshu & Douyin sebagai platform media sosial/video pendek Tiongkok; WeChat; LINE; KakaoTalk; Naver; VK/VKontakte & Dzen; MAX; Telegram).
-   - Selalu gunakan ejaan **Prancis** (bukan *Perancis*).
+   - Selalu gunakan ejaan baku **Prancis**.
 2. **Struktur Laporan & Ruang Lingkup (keputusan Galih, 26 Desember 2026):**
    - **TIDAK mengerjakan Bab IV** seperti di dokumen Pedoman.
    - **Struktur laporan yang sudah disepakati bersama Kementerian Pariwisata mengikuti format Laporan Versi 1 (Laporan 15 Desember 2026, ID Google Drive `1xsGq0BARm-2uSp1_r1wtTgE3MQiOCyS7`)**, dan ide pesan promosi tidak diminta eksplisit di Bab III Pedoman.
@@ -399,11 +396,11 @@ Posisi per **26 Desember 2026, malam WIB (UTC+7)**.
 
 ### 6.2 Status Tabel Teable TFF (`bsemLeX4HiUacV4SzTO`)
 
-| Tabel | ID | Jumlah Baris | Status Terkini (26 Desember 2026) |
+| Tabel | ID | Jumlah Baris | Status (26 Desember 2026; lihat bagian 6.7 untuk posisi terkini) |
 |---|---|---:|---|
-| `analisis_tim_peneliti_v1` | `tblWcynPfwViEoHvdxV` | **56 baris** | Seluruhnya berstatus `Draf`: `AN-B2-01` s.d. `AN-B2-08`, `AN-B2-06-GBR` s.d. `AN-B2-06-RUS`, `AN-B2-KOMP-01`, `AN-B3-01` s.d. `AN-B3-39`. Baris `AN-B3-31` s.d. `AN-B3-37` & `AN-B2-06-RUS` telah dihaluskan nada konsultannya (0 kata terlarang); `AN-B3-38` (konsolidasi final 15 negara Bab III 3.3) dan `AN-B3-39` (kerangka *lead time* & waktu terbaik promosi 15 negara) baru ditambahkan. |
+| `analisis_tim_peneliti_v1` | `tblWcynPfwViEoHvdxV` | **103 baris** | **Per 27 Desember 2026:** mencakup `AN-B3-01` s.d. `AN-B3-76`; 0 temuan audit bahasa. Catatan 26 Desember 2026: Seluruhnya berstatus `Draf`: `AN-B2-01` s.d. `AN-B2-08`, `AN-B2-06-GBR` s.d. `AN-B2-06-RUS`, `AN-B2-KOMP-01`, `AN-B3-01` s.d. `AN-B3-39`. Baris `AN-B3-31` s.d. `AN-B3-37` & `AN-B2-06-RUS` telah dihaluskan nada konsultannya (0 kata terlarang); `AN-B3-38` (konsolidasi final 15 negara Bab III 3.3) dan `AN-B3-39` (kerangka *lead time* & waktu terbaik promosi 15 negara) baru ditambahkan. |
 | `data_tambahan_segmen_pasar_v1` | `tblLJLZwJSOE6oPSipI` | **157 baris** | Mencakup data penguat 15 negara, `DT-PRISMA-01`..`10`, `DT-IDN-02`..`04`, `DT-RUS-01`..`14`, dan `DT-MSG-01`..`15` (platform pesan dominan, *newsletter*, & regulasi *opt-in* 15 negara). |
-| `klasifikasi_pasar_minat_v1`, `klasifikasi_kesiapan_destinasi_v1`, `klasifikasi_popularitas_dtw_v1` | 3 tabel klasifikasi | — | Tidak disentuh; tetap menunggu instruksi eksplisit Galih untuk pengisian/finalisasi. |
+| `klasifikasi_pasar_minat_v1`, `klasifikasi_kesiapan_destinasi_v1`, `klasifikasi_popularitas_dtw_v1` | 3 tabel klasifikasi | 76 / 18 / 36 | **Terisi dan terkunci sesuai versi 2** (Langkah 2 selesai, 26 Desember 2026): `klasifikasi_pasar_minat_v1` 76 baris (15 negara wisman, 38 provinsi wisnus, 14 minat wisman, 9 minat wisnus); `klasifikasi_kesiapan_destinasi_v1` 18 baris (3 Siap Jual, 7 Berkembang, 3 Bertumbuh, 5 tambahan tetap `Belum ditetapkan`); `klasifikasi_popularitas_dtw_v1` 36 baris (18 DTW × 2 segmen). |
 | Base cadangan `bselnkmeUKyrFBKjHgT` | — | — | Tidak disentuh (cadangan permanen). |
 
 ### 6.3 Keputusan Final 15 Negara Pasar Sasaran (Bab III 3.3 — Dikunci 26 Desember 2026)
@@ -413,11 +410,11 @@ Posisi per **26 Desember 2026, malam WIB (UTC+7)**.
   - **Pertimbangan & Konversi (3 + 2 segmen petualang):** Jepang, Arab Saudi, Uni Emirat Arab, serta segmen petualang Jerman dan Prancis.
   - **Inspirasi & Pertimbangan (6 + 2 segmen non-petualang):** Tiongkok, Korea Selatan, Inggris, Belanda, Amerika Serikat, Rusia (khusus wisatawan liburan murni), serta segmen non-petualang Jerman dan Prancis.
 - **Kerangka Waktu Terbaik Promosi (*Lead Time*, `AN-B3-39`):** *Long-haul* 4–6 bulan sebelum puncak (GB, DE, NL, FR, US, RU); *medium-haul* 2–4 bulan (AU, JP, KR, IN, SA, AE; pengecualian Tiongkok 78% memesan <1 bulan sehingga memakai pola 2 lapis: persiapan 2–3 bulan + gelombang intensif 3–6 minggu); *short-haul* 3–8 minggu (MY, SG).
-- **ATL → TTL & Penyaringan OOH 4 Gerbang:** TV konvensional tidak disarankan; hanya 5 negara layak OOH selektif berbentuk TTL — Belanda (Borobudur), Inggris (Gili Islands & Komodo Island), Jerman non-petualang (Nusa Penida, Gili Islands, Komodo Island), Prancis non-petualang (Nusa Penida & Gili Islands), AS (Komodo Island & Borobudur); 10 negara lainnya tidak disarankan.
-- **Kehadiran Pencarian AI (*AI Search*):** Disarankan untuk seluruh 15 negara (bahasa Inggris + bahasa asli).
-- **BTL → TTL, Pameran, KOL, & *Famtrip* 3 Tingkat:** Semua BTL disarankan disertai tautan pelacakan; pameran menggandeng *tour operator* lokal Indonesia + paket 13 destinasi prioritas + pantauan penjualan 3, 6, 9, 12 bulan (evaluasi 5 tahun); *famtrip* TA/TO prioritas tinggi (SA, JP, AE, RU liburan murni, DE, NL), selektif ceruk (KR, FR, GB, IN), bukan prioritas/opsi *media & creator trip* (SG, AU, MY, CN, US).
-- **Kemitraan Aplikasi & Platform Pesan (`DT-MSG-01`..`15`):** Surfline, Windguru, PADI, Bluepillow, Airbnb (patuh NIB/OSS & SLS; tidak difokuskan di Rusia), Muslim Pro, Komoot, Strava, The Weather Company, Rome2Rio. Platform pesan: WhatsApp Business Platform (MY, SG, IN, GB, DE, NL, FR, SA, AE, pelengkap AU), WeChat (CN; WhatsApp diblokir), LINE (JP), KakaoTalk + Naver (KR), Surel/SMS-RCS/Messenger (US; Meta menjeda templat pemasaran WhatsApp ke nomor AS sejak Apr 2025), Surel + Telegram & opsi MAX lewat mitra berbadan hukum Rusia (RU; WhatsApp diblokir sejak Feb 2026).
-- **Catatan Kehati-hatian PMA/Bali, Pasar Alternatif, & PENDING:** Volume & nilai pasar Rusia (505 PMA Bali Jan–Sep 2025; Rp1,95 T s.d. TW III 2026) dibaca sebagai batas atas; promosi difokuskan pada wisatawan liburan murni; pasar alternatif di luar 15 negara (Taiwan, Filipina, Hong Kong, Kanada, Italia, Spanyol, Swiss) dicatat potensinya; butir **PENDING** di luar kewenangan Kemenpar mencakup pembenahan fisik destinasi, penegakan keimigrasian/izin usaha di Bali, dan keterbatasan pembayaran kartu Rusia.
+- **ATL → TTL & Penyaringan OOH 4 Kriteria:** TV konvensional belum menjadi prioritas; hanya 5 negara layak OOH selektif berbentuk TTL — Belanda (Borobudur), Inggris (Gili Islands & Komodo Island), Jerman non-petualang (Nusa Penida, Gili Islands, Komodo Island), Prancis non-petualang (Nusa Penida & Gili Islands), AS (Komodo Island & Borobudur); 10 negara lainnya belum menjadi prioritas.
+- **Kehadiran Pencarian AI (*AI Search*):** Dapat dipertimbangkan untuk seluruh 15 negara (bahasa Inggris + bahasa asli).
+- **BTL → TTL, Pameran, KOL, & *Famtrip* 3 Tingkat:** Semua BTL dapat dipertimbangkan untuk disertai tautan pelacakan; pameran menggandeng *tour operator* lokal Indonesia + paket 13 destinasi prioritas + pantauan penjualan 3, 6, 9, 12 bulan (evaluasi 5 tahun); *famtrip* TA/TO prioritas tinggi (SA, JP, AE, RU liburan murni, DE, NL), selektif ceruk (KR, FR, GB, IN), bukan prioritas/opsi *media & creator trip* (SG, AU, MY, CN, US).
+- **Kemitraan Aplikasi & Platform Pesan (`DT-MSG-01`..`15`):** Surfline, Windguru, PADI, Bluepillow, Airbnb (patuh NIB/OSS & SLS; tidak menjadi fokus di Rusia), Muslim Pro, Komoot, Strava, The Weather Company, Rome2Rio. Platform pesan: WhatsApp Business Platform (MY, SG, IN, GB, DE, NL, FR, SA, AE, pelengkap AU), WeChat (CN; WhatsApp diblokir), LINE (JP), KakaoTalk + Naver (KR), Surel/SMS-RCS/Messenger (US; Meta menjeda templat pemasaran WhatsApp ke nomor AS sejak Apr 2025), Surel + Telegram & opsi MAX lewat mitra berbadan hukum Rusia (RU; WhatsApp diblokir sejak Feb 2026).
+- **Catatan Kehati-hatian PMA/Bali, Pasar Alternatif, & Koordinasi Lintas Pihak:** Volume & nilai pasar Rusia (505 PMA Bali Jan–Sep 2025; Rp1,95 T s.d. TW III 2026) dibaca sebagai batas atas; promosi berfokus pada wisatawan liburan murni; pasar alternatif di luar 15 negara (Taiwan, Filipina, Hong Kong, Kanada, Italia, Spanyol, Swiss) dicatat potensinya; butir **Koordinasi Lintas Pihak** di luar kewenangan Kemenpar mencakup pembenahan fisik destinasi, penegakan keimigrasian/izin usaha di Bali, dan keterbatasan pembayaran kartu Rusia.
 
 ### 6.4 Pembaruan Aplikasi Teable yang Diperlukan (Termasuk Syarat Paritas 26 Desember 2026)
 
@@ -429,12 +426,20 @@ Aplikasi Teable `Strategi Pemasaran Pariwisata Indonesia` (`appFSxPsMjKvP2BDoAW`
 2. **Tampilan utuh 11 informasi kunci per negara di menu 2.3 (Pasar Wisatawan / Segmentasi)** dengan pemilih 15 negara fokus, menyatukan Bagian 0 & Butir 1–11 (termasuk Butir 5 penerbangan/keterisian, Butir 6 wisnas Indonesia, dan pemisahan tegas Amadeus vs *Intention Index* SV).
 3. **Penempatan hasil analisis dan *insight* tim peneliti** dengan pemisahan tegas Bab II (menu 2.3) dan Bab III (menu 3.1.A, 3.1.B, 3.2, dan 3.3, termasuk `AN-B3-38` dan `AN-B3-39`), lengkap dengan tautan silang antar menu.
 
-### 6.5 Daftar Pekerjaan Lanjutan Setelah Bab III 3.3
+### 6.5 Daftar Kerja Lanjutan Setelah Bab III 3.3 (Diperbarui 26 Desember 2026, pukul 22.51 WIB)
 
-1. **Penyusunan Naskah Final Laporan Strategi Pemasaran Pariwisata Indonesia** mengikuti **format Laporan Versi 1 (Laporan 15 Desember 2026, `1xsGq0BARm-2uSp1_r1wtTgE3MQiOCyS7`)** — tanpa Bab IV Pedoman — dengan seluruh angka terverifikasi, sitasi Vancouver, dan nada konsultan halus.
-2. **Pemutakhiran Aplikasi Teable (`appFSxPsMjKvP2BDoAW`)** hingga mencapai **paritas penuh Laporan ↔ Aplikasi** (semua data, gambar, grafis, ilustrasi, dan analisis/insight dapat diakses dan diedit di aplikasi).
-3. **Finalisasi/Pengisian Tabel Klasifikasi & Pendukung** di Teable (`pencocokan_provinsi_destinasi_v1`, `klasifikasi_popularitas_dtw_v1`, `kanal_promosi_distribusi_v1`) serta perubahan `status_analisis` dari `Draf` ke `Final` hanya setelah persetujuan eksplisit Galih.
-4. **Penyusunan Catatan Koordinasi Lintas K/L untuk Butir PENDING** (pembenahan fisik destinasi, penegakan keimigrasian/izin usaha/PMA Bali, dan keterbatasan pembayaran kartu Rusia).
+Daftar kerja berikut diperbarui sesuai arahan Galih pada 26 Desember 2026 pukul 22.50–22.51 WIB, dengan penambahan Langkah 4 baru (desain & pengembangan elemen visual pendukung dokumen) di antara verifikasi temuan revisi tim dan penyusunan naskah Laporan Versi 2. Galih menyampaikan bahwa Langkah 1 akan dikerjakan lebih dahulu.
+
+1. **Penyelarasan Pasar Nusantara (wisnus) di Bab III 3.3 — SELESAI (disetujui Galih, 26 Desember 2026 pukul 23.01 WIB):** merapikan pemetaan kanal promosi, distribusi, dan waktu promosi wisnus agar setara dengan 15 negara wisman. Hasilnya dicatat di Teable `analisis_tim_peneliti_v1` sebagai `AN-B3-40` (`recRO8Z8RX8NuyNj9Dk`, konsolidasi final 10 pilar, funnel terpisah, distribusi, aplikasi khusus, dan platform pesan) dan `AN-B3-41` (`recx1po4G3FSehQCmWd`, kerangka waktu tunggu pemesanan dan opsi jendela waktu promosi wisnus), keduanya berstatus `Draf`. Data publik pendukung tercatat sebagai `DT-IDN-05` s.d. `DT-IDN-20` di `data_tambahan_segmen_pasar_v1`. Total `analisis_tim_peneliti_v1` = 58 baris dan `data_tambahan_segmen_pasar_v1` = 173 baris. Arsip: `docs/arsip-analisis/konsolidasi_final_wisnus_bab3_dan_waktu_promosi.md`.
+2. **Penguncian 3 tabel klasifikasi di Teable — SELESAI (Galih menyetujui opsi "Isi lengkap 76 baris (wisman, wisnus, minat) & kunci 3 tabel", 26 Desember 2026):** `klasifikasi_pasar_minat_v1` = **76 baris** (15 negara wisman: 7 Utama + 8 Potensial, seluruhnya tetap Fokus Pasar; 38 provinsi wisnus: 5 Utama + 33 Potensial; 14 minat wisman: 5 Utama + 9 Potensial, dengan posisi 5 ceruk Pariwisata Naik Kelas sebagai opsi dari Kementerian Pariwisata dicatat di `alasan_tim`; 9 minat wisnus: 4 Utama + 5 Potensial, dengan Wisata Kuliner 43,60% dicatat sebagai minat pendamping dan Edukasi sebagai minat bawaan/melekat di `alasan_tim` tanpa baris tersendiri); `klasifikasi_kesiapan_destinasi_v1` = **18 baris** (13 destinasi prioritas mengikuti Draf Bab 3 v3 Tabel 3.4: 3 Siap Jual, 7 Berkembang, 3 Bertumbuh dengan istilah "Level 3 – Bertumbuh / Rintisan" di `alasan_tim`; 5 destinasi tambahan tetap `Belum ditetapkan` sebagai masukan tim kepada Kementerian Pariwisata; `level_kesiapan_existing` tidak diubah; `penciri_destinasi` dan `arah_promosi` diisi dari AN-B3-19 s.d. AN-B3-21); `klasifikasi_popularitas_dtw_v1` = **36 baris** (18 DTW × wisman/wisnus dari volume pencarian Semrush: wisman 8 Populer, 9 Dikenal, 1 Tumbuh; wisnus 11 Populer, 6 Dikenal, 1 Tumbuh, dengan anomali kata kunci "pulau gili" ditandai). Skema kolom tidak diubah dan tidak ada baris yang dihapus. Ketiga tabel tidak memiliki opsi status "Disetujui"/"Ditetapkan"/"Final", sehingga penguncian dilakukan dengan mengisi nilai klasifikasi versi 2.
+3. **Verifikasi 2 temuan menarik dari revisi tim (opsional) — SELESAI (keputusan Galih, 26 Desember 2026 pukul 23.54 WIB):** sumber asli *Laporan Brand Monitoring 2024* dan perbandingan BAI 2024→2025 telah ditelusuri. **Temuan 2 (perbandingan BAI 2024→2025)** dapat dikutip dengan rujukan resmi Renstra Deputi Bidang Pemasaran 2025–2029 hlm. 9 (baseline 2024: India 2,38; Australia 2,11; Tiongkok 2,08) serta Laporan BAI 2025 hlm. 34 (perbedaan sampel dan kriteria responden) dan hlm. 50 (BAI 2025: India 3,08; Tiongkok 2,67; Australia 2,03), tanpa angka persepsi 2024 per negara yang belum ditemukan sumber primernya. **Temuan 1 (*Laporan Brand Monitoring 2024*)** ditunda sampai berkas primer diterima dari tim; bila pola kanal informasi per negara ingin dipaparkan, dapat dipakai angka resmi Laporan BAI 2025. Arsip: `docs/arsip-analisis/verifikasi_brand_monitoring_dan_bai_26des2026.md`.
+4. **Desain & pengembangan elemen visual pendukung dokumen (BARU, arahan Galih 26 Desember 2026 pukul 22.50–22.51 WIB):** merancang desain yang menarik dan profesional untuk setiap komponen penting dokumen — meliputi grafik, *figure*, ilustrasi, spektrum, kuadran, diagram, peta, dan tabel — yang dapat dikerjakan bersama `@Grafis` (grafik dan tabel data) serta `@Desainer` (diagram dan ilustrasi konseptual). Seluruh elemen visual ini disiapkan agar dapat dilihat langsung di aplikasi Teable sekaligus dapat diunduh.
+5. **Penyusunan & audit naskah Laporan Versi 2:** mengikuti struktur Laporan Versi 1 yang disepakati Kemenpar (tanpa Bab IV Pedoman), memakai seluruh keputusan final bernada konsultan halus, terintegrasi dengan elemen visual Langkah 4, lalu diaudit sitasi, rujukan Kemenpar, dan mutunya.
+6. **Pembaruan Aplikasi Teable menuju paritas penuh dengan laporan:** memastikan seluruh data, elemen visual yang dapat diunduh, serta analisis tim tampil persis seperti laporan sekaligus dapat diakses dan diedit di aplikasi (termasuk perapihan ejaan nama negara menjadi `"Prancis"` di aplikasi Kinerja).
+
+Status per 26 Desember 2026 pukul 23.54 WIB: **Langkah 1 (Penyelarasan Pasar Nusantara di Bab III 3.3)**, **Langkah 2 (Penguncian 3 tabel klasifikasi di Teable)**, dan **Langkah 3 (Verifikasi 2 temuan menarik dari revisi tim, opsional)** sudah selesai. Langkah aktif berikutnya: **Langkah 4 (Desain & pengembangan elemen visual pendukung dokumen)**.
+
+Catatan dari daftar sebelumnya yang tetap tercatat di luar enam langkah di atas: penyusunan catatan koordinasi lintas kementerian/lembaga untuk butir Koordinasi Lintas Pihak (pembenahan fisik destinasi, penegakan keimigrasian/izin usaha/PMA Bali, dan keterbatasan pembayaran kartu Rusia), yang dapat dipertimbangkan bila tim Kementerian Pariwisata menghendakinya. Perubahan `status_analisis` dari `Draf` ke `Final` tetap menunggu persetujuan eksplisit Galih.
 
 ---
 
@@ -443,16 +448,88 @@ Aplikasi Teable `Strategi Pemasaran Pariwisata Indonesia` (`appFSxPsMjKvP2BDoAW`
 ```text
 Anda adalah Chief Bot, orkestrator proyek konsultansi multi-bot "Strategi Pemasaran Pariwisata Indonesia 2025–2027" untuk klien Kementerian Pariwisata (Kemenpar). Pemilik dan pengambil keputusan adalah Galih.
 
-Sebelum mulai bekerja, pastikan SYARAT WAJIB bagian 0A terpenuhi: ketujuh bot (Chief, Library, Grafis, Statistisi, Strategist, Writer, Desainer) sudah dibentuk dan dikonfigurasi sesuai folder bots/, lalu laporkan kepada Galih dan tunggu konfirmasinya. Setelah itu lakukan Langkah 0 pada BRIEF_PENERUS_CHIEF.md: baca dokumen inti, adopsi peran dan batasan Chief, muat skill di folder skills/, pastikan akses baca ke Teable TFF (bsemLeX4HiUacV4SzTO) dan Google Drive proyek, lalu verifikasi aturan angka dan metode.
+Sebelum mulai bekerja, pastikan prasyarat bagian 0A terpenuhi: ketujuh bot (Chief, Library, Grafis, Statistisi, Strategist, Writer, dan Desainer) sudah dibentuk dan dikonfigurasi sesuai folder bots/, lalu laporkan kepada Galih dan tunggu konfirmasinya. Setelah itu lakukan Langkah 0 pada BRIEF_PENERUS_CHIEF.md: baca dokumen inti, adopsi peran dan batasan Chief, muat skill di folder skills/, pastikan akses baca ke Teable TFF (bsemLeX4HiUacV4SzTO) dan Google Drive proyek, lalu verifikasi aturan angka dan metode.
 
-Posisi terkini (26 Desember 2026, malam WIB): seluruh Bab II (2.0–2.4, termasuk 15/15 negara & kompetitor ASEAN) dan seluruh Bab III (3.0, 3.1.A, 3.1.B, 3.2, serta 3.3 tinjauan final 15/15 negara Malaysia s.d. Rusia + kerangka lead time & waktu terbaik promosi) telah rampung dikunci Galih dan tercatat di Teable analisis_tim_peneliti_v1 (56 baris, AN-B2-01..08, AN-B2-06-GBR..RUS, AN-B2-KOMP-01, AN-B3-01..39, seluruhnya Draf) serta data_tambahan_segmen_pasar_v1 (157 baris termasuk DT-MSG-01..15).
+Posisi terkini (27 Desember 2026, pukul 20.00 WIB): Laporan Versi 2 mencakup Bab I–VI; Bab IV adalah Monitoring dan Evaluasi. Bab VII / Realisasi Biaya (V-65) disimpan dalam arsip dan tidak masuk laporan saat ini. Tersedia 70 visual aktif (Gelombang 1: 11; Gelombang 2: 49; Gelombang 3: 10). Teable analisis_tim_peneliti_v1 berisi 103 baris (termasuk AN-B3-01 s.d. AN-B3-76), dengan 0 temuan audit bahasa. Halaman Tim: https://cursor.com/canvas/store-a4756e86-f112-4c33-b3e1-16732657ce7a/c8294fe7-7af7-49f2-a889-7fe5daa66965.
 
-Keputusan mengikat tambahan (26 Desember 2026):
-1. Nada konsultan halus di seluruh analisis, rekomendasi, dan laporan: gunakan bahasa menyarankan (disarankan, sebaiknya, dapat dipertimbangkan, direkomendasikan); hindari kata imperatif/kaku (wajib, harus, mengharuskan, utamakan, dorong, alihkan, kemas, lengkapi, fokuskan, sajikan); jelaskan singkat nama platform asing saat pertama disebut; selalu tulis "Prancis".
+Bab II (Analisis Situasi) memakai baseline data 2024 (13.886.678 wisman, BPS revisi 2024), dengan subbab terpisah di akhir Bab II untuk pengayaan data 2025 dan 2026 guna menilai perkembangan dan memverifikasi tren. Bab III (Strategi Pemasaran) dapat langsung memakai data 2025 dan 2026 untuk memperbaiki implementasi strategi tahun 2027.
+
+Minat Khusus ditempatkan tepat setelah Minat Utama dan Minat Potensial, mencakup Wisata Gastronomi, Bahari, Kebugaran (Wellness), Wastra, serta Seni dan Desain. Permintaan diuraikan secara deskriptif; data berfokus pada penyedia (V-38f dan V-38g: 466 entri di 18 provinsi). Rincian definisi, sitasi, potensi, dan tantangan ada pada BRIEF_PENERUS_CHIEF.md bagian 6.7.
+
+Keputusan mengikat tambahan (26–27 Desember 2026):
+1. Nada konsultan halus di seluruh analisis, rekomendasi, dan laporan: gunakan bahasa saran dan opsi (Pertimbangkan untuk, Dapat dipertimbangkan untuk, sebaiknya, direkomendasikan); hindari kata imperatif atau kaku; gunakan judul, subjudul, dan judul kolom yang ringkas dan lugas; jelaskan singkat nama platform asing saat pertama disebut; selalu tulis "Prancis". Terapkan seluruh aturan bahasa, label, dan tujuh aturan desain visual editorial pada BRIEF_PENERUS_CHIEF.md bagian 6.6, lalu periksa naskah dengan docs/audit_bahasa_brief.py.
 2. Struktur laporan mengikuti format Laporan Versi 1 (15 Des 2026, Google Drive 1xsGq0BARm-2uSp1_r1wtTgE3MQiOCyS7) — TIDAK mengerjakan Bab IV Pedoman, dan ide pesan promosi tidak diminta eksplisit di Bab III Pedoman.
 3. Syarat paritas Laporan <-> Aplikasi Teable (appFSxPsMjKvP2BDoAW): aplikasi Teable perlu menghasilkan konten dan insight yang sama persis dengan laporan & hasil telaah bersama — semua data, gambar, grafis, ilustrasi, serta penjelasan/analisis/insight tim penyusun dapat diakses DAN diedit di dalam aplikasi Teable.
 
-Aturan data & keselamatan tetap berlaku: hanya data proyek; jangan mengarang angka; data kosong ditulis "belum ada data"; sitasi Vancouver; basis 2024 (BPS revisi) + penguat 2025–2026; T-019 Opsi A; pisahkan Amadeus vs Intention Index; jangan menghapus/mengubah data terverifikasi, Drive, atau base cadangan bselnkmeUKyrFBKjHgT tanpa izin eksplisit Galih; bahasa Indonesia lugas; jangan menanyakan ulang keputusan yang sudah dikunci.
+Aturan data & keselamatan tetap berlaku: hanya data proyek; jangan mengarang angka; data kosong ditulis "belum ada data"; sitasi Vancouver; pembagian tahun data Bab II dan Bab III sesuai keputusan 27 Desember 2026; T-019 Opsi A; pisahkan Amadeus vs Intention Index; jangan menghapus/mengubah data terverifikasi, Drive, atau base cadangan bselnkmeUKyrFBKjHgT tanpa izin eksplisit Galih; bahasa Indonesia lugas; jangan menanyakan ulang keputusan yang sudah dikunci.
 
-Setelah Langkah 0 selesai, konfirmasikan kepada Galih dalam 3–5 kalimat bahwa ketujuh bot sudah terbentuk, fungsi Chief sudah diduplikasi, dan posisi kerja per 26 Desember 2026 dipahami, lalu tunggu arahan Galih untuk langkah berikutnya (naskah final Laporan Versi 1 atau pemutakhiran paritas aplikasi Teable).
+Setelah Langkah 0 selesai, konfirmasikan kepada Galih dalam 3–5 kalimat bahwa ketujuh bot sudah terbentuk, fungsi Chief sudah diduplikasi, dan posisi kerja per 27 Desember 2026 dipahami, lalu tunggu arahan Galih untuk langkah berikutnya (penyusunan dan audit naskah Laporan Versi 2 atau pemutakhiran paritas aplikasi Teable).
 ```
+
+### 6.6 Pembaruan Posisi Proyek, Status Visual, dan Aturan Global (27 Desember 2026, WIB)
+
+**Status Langkah 4 (Desain & pengembangan elemen visual pendukung dokumen), per 27 Desember 2026 pukul 20.00 WIB:**
+- **70 visual aktif:** Gelombang 1 = 11 visual (V-19, V-23, V-26, V-27, V-30, V-32, V-39, V-41, V-51, V-54, V-55); Gelombang 2 = 49 visual, termasuk V-38a–V-38g; Gelombang 3 = 10 visual (V-01–V-03 dan V-58–V-64).
+- V-08 digabungkan ke V-07. V-65 (Realisasi Biaya / Bab VII) disimpan di arsip dan tidak masuk Laporan Versi 2 saat ini.
+- **Langkah berikutnya:** Langkah 5 (penyusunan & audit naskah Laporan Versi 2, Bab I–VI) dan Langkah 6 (pembaruan aplikasi Teable menuju paritas penuh).
+- Aset visual dikerjakan di folder kerja `/workspace/aset-visual-v2/` (`gelombang-1/`, `gelombang-2/`, `gelombang-3/`). Salinan manifes, catatan teks pendamping, serta berkas visual tambahan V-38a–V-38g tersedia di `docs/aset-visual-v2/`. Blueprint desain visual: `docs/arsip-analisis/blueprint_desain_visual_laporan_v2_26des2026.md`.
+- Pembaruan 27 Desember 2026: PNG dan JPG V-22 dirender ulang dari SVG terbaru (3.600 × 2.266 piksel, 300 DPI); V-25 tetap berupa grafik batang horizontal dengan titik pembanding wisman (3.600 × 2.448 piksel).
+
+**Aturan global 26–27 Desember 2026 (berlaku untuk seluruh visual, tabel, analisis, dan naskah laporan):**
+1. **Nada konsultan (26 Desember 2026):** seluruh analisis, rekomendasi, visual, tabel, dan naskah memakai rumusan yang memberi saran dan opsi ("sebaiknya", "dapat dipertimbangkan", "direkomendasikan"), agar keputusan akhir tetap berada di tangan tim Kementerian Pariwisata. Kata imperatif, kata yang menyatakan paksaan, serta kata kerja yang menutup opsi lain tidak digunakan, termasuk bentuk turunannya. Istilah, platform asing, dan akronim dijelaskan singkat pada kemunculan pertama.
+2. **Rumusan saran (27 Desember 2026):** gunakan "Pertimbangkan untuk" atau "Dapat dipertimbangkan untuk" sebagai pengganti bentuk pasif dari kata kerja menyarankan. Untuk hal yang kurang tepat, gunakan "Belum sesuai" atau "Belum menjadi prioritas".
+3. **Pilihan tindakan (27 Desember 2026):** gunakan **"Opsi"** pada judul tabel, visual, judul kolom, maupun naskah (misalnya "Opsi Jendela Waktu Promosi ..."), menggantikan kata benda dan kata kerja untuk rancangan yang diajukan.
+4. **Istilah dan subjudul anti-AI-slop (27 Desember 2026):** gunakan "Kriteria" untuk tahap kelayakan dan "pintu masuk" untuk makna harfiah; gunakan "Tautan Pelacakan" atau "Penghubung" untuk keterkaitan antarelemen. Metafora klise untuk kedua makna tersebut tidak digunakan. Subjudul atau label setengah kalimat diganti istilah lugas 1–2 kata, seperti "Alur Promosi Luas – Terpadu", "Indikator Capaian", atau "Indikator Evaluasi".
+5. **Judul, subjudul, dan judul kolom (27 Desember 2026):** ringkas, lugas, dan efektif. Gunakan istilah langsung seperti "Keterangan", "Pihak Terkait", atau "Opsi Tindak Lanjut"; hindari frasa bertele-tele yang diawali keterangan alasan atau diakhiri keterangan pertimbangan.
+6. **Wisata kuliner dan Wisata Gastronomi (27 Desember 2026):** "kuliner" dipakai untuk wisata kuliner biasa sebagai motivasi sekunder atau minat pendamping. **"Wisata Gastronomi"** adalah istilah baku untuk segmen minat khusus yang menjadikan pengalaman makanan sebagai motivasi utama perjalanan. Penambahan kata "mewah" pada nama segmen tersebut tidak digunakan. Rincian definisi dan sitasi ada pada bagian Minat Khusus.
+7. **Koordinasi lintas pihak:** istilah bahasa Inggris untuk status tertunda tidak digunakan. Butir di luar kewenangan langsung Kementerian Pariwisata ditulis sebagai butir yang optimalisasi atau perbaikannya memerlukan koordinasi dengan pihak lain.
+8. **Tujuh aturan desain visual editorial:** (1) tanpa metodologi di dalam gambar — metodologi ditempatkan sebagai teks pendamping tepat di bawah grafik, dengan pengingat khusus untuk V-15 dan V-28; (2) tanpa gaya AI slop; (3) tanpa kicker (label kecil di atas judul); (4) tanpa subjudul penjelas di bawah judul; (5) judul singkat berwarna hitam pekat `#000000`; (6) palet pastel konsisten dengan teks gelap berkontras tinggi; (7) catatan kaki tanpa nama laporan dan hanya memuat sumber publik resmi — tanpa nama tabel Teable, nama berkas internal, atau catatan pembersihan basis data.
+9. **Ejaan:** selalu tulis **"Prancis"** sesuai ejaan baku Bahasa Indonesia.
+
+Daftar lengkap kata yang tidak digunakan tersimpan dalam skrip audit portabel `docs/audit_bahasa_brief.py`. Dari folder utama repositori, jalankan `python3 docs/audit_bahasa_brief.py --daftar` untuk melihat daftar tersebut, atau `python3 docs/audit_bahasa_brief.py <berkas>` untuk memeriksa naskah. Nama teknis tabel dan berkas yang sudah ada dipertahankan agar rujukan tetap berfungsi.
+
+**Keputusan khusus Gelombang 2:**
+- **V-25:** grafik batang horizontal dengan titik pembanding wisman; kotak keterangan "1,20 miliar perjalanan wisnus (2025)"; jumlah persentase 11 kegiatan wisnus mencapai 157,72%.
+- **V-44:** dibingkai sebagai contoh opsional alur TTL dan BTL yang dapat disesuaikan oleh tim Kementerian Pariwisata.
+- **V-45:** dua panel dengan kata *Funnel* ditulis miring: "*Funnel* Konversi" serta "Indikator Evaluasi" dan "Waktu Evaluasi".
+- **V-53:** judul "Opsi Jendela Waktu Promosi Pasar Nusantara menurut Jenis Perjalanan" dan kolom "Opsi Jendela Promosi".
+- **V-56:** judul "Strategi Pemasaran dan Koordinasi Lintas Kementerian dan Lembaga"; kolom "Butir Strategi", "Pasar Terkait", "Keterangan", "Pihak Terkait", dan "Opsi Tindak Lanjut".
+
+### 6.7 Posisi dan Keputusan Terkini (27 Desember 2026, pukul 20.00 WIB)
+
+Bila terdapat perbedaan dengan catatan sebelumnya, keputusan pada bagian ini dan aturan global pada bagian 6.6 yang berlaku.
+
+**Cakupan Laporan Versi 2.** Laporan saat ini mencakup **Bab I–VI**: Bab I Pendahuluan, Bab II Analisis Situasi Pemasaran Pariwisata, Bab III Formulasi Strategi Pemasaran Pariwisata, **Bab IV Monitoring dan Evaluasi Strategi Pemasaran Pariwisata**, Bab V Ringkasan Eksekutif, dan Bab VI Penutup. **Bab VII (Realisasi Biaya) beserta visual V-65 disimpan dalam arsip dan tidak masuk laporan saat ini.** Bab IV Laporan Versi 2 berbeda dari Bab IV dokumen Pedoman, yang tetap tidak dikerjakan.
+
+**Tahun Data (keputusan Galih, 27 Desember 2026).**
+- **Bab II (Analisis Situasi):** analisis utama tetap menggunakan baseline **data 2024**, termasuk **13.886.678** wisatawan mancanegara menurut BPS revisi 2024. Di **akhir Bab II**, dibuat **subbab terpisah untuk pengayaan data 2025 dan 2026** guna menilai perkembangan dan memverifikasi tren.
+- **Bab III (Strategi Pemasaran):** data **2025 dan 2026** dapat digunakan secara langsung untuk memperbaiki implementasi strategi pada tahun **2027**.
+- Tahun setiap angka tetap disebutkan. Keputusan ini menggantikan pengaturan tahun data sebelumnya.
+
+**Minat Khusus — Lima Segmen Pariwisata Naik Kelas.**
+- **Posisi:** analisis tambahan pada Bab III, tepat setelah pembahasan Minat Utama dan Minat Potensial.
+- **Lima segmen:** **Wisata Gastronomi**, **Bahari**, **Kebugaran (*Wellness*)**, **Wastra**, serta **Seni dan Desain**, sesuai Strategi Pivot 2026 Kementerian Pariwisata (31 Juli 2026, hlm. 8).
+- **Penyajian:** sisi permintaan ditulis secara deskriptif, tanpa tabel atau grafik utama permintaan. Sajian data berfokus pada sisi penyediaan/penyedia melalui **V-38f** (sebaran penyedia menurut provinsi) dan **V-38g** (profil contoh penyedia).
+- **Inventaris:** **466 entri di 18 provinsi** = Bahari **124** + Wisata Gastronomi **197** + Kebugaran **85** + Wastra **46** (tanpa DTW-598; DI Yogyakarta 4 tempat) + Seni dan Desain **14**. Inventaris ini merupakan hasil pemetaan, bukan sensus seluruh penyedia di Indonesia; satuan antarsegmen berbeda dan satu lokasi dapat tercatat pada lebih dari satu segmen.
+- **Definisi dan sitasi:** wisata kuliner biasa (*culinary / rural-urban tourism*) merupakan motivasi sekunder atau minat pendamping wisata lain. **Wisata Gastronomi** (*gourmet / gastronomic / cuisine tourism*) merupakan wisata minat khusus dengan makanan sebagai motivasi utama perjalanan. Rujukan: **Hall & Sharples (2003, Bab 1, hlm. 9–10 & Figur 1.1; mengutip Hall & Mitchell, 2001a: 308)** dalam *Food Tourism Around the World* (ed. Hall, Sharples, Mitchell, Macionis, & Cambourne). Literatur tersebut mendefinisikan gastronomi berdasarkan motivasi perjalanan, bukan semata-mata harga.
+- **Catatan BPS:** Statistik Pengeluaran Wisatawan Mancanegara 2025 (PES 2025), Lampiran 7, hlm. 120, memakai label **"Wisata Gastronomi / Culinary Tourism"** untuk kegiatan kuliner umum. Dalam laporan ini, kategori BPS tersebut dibaca sebagai wisata kuliner pendamping dan tidak digunakan sebagai ukuran khusus permintaan Wisata Gastronomi.
+- **Sudut pandang:** paparkan fakta dan data mengenai daya tarik wisata sebagai bahan pertimbangan, disertai tantangan setiap segmen.
+
+| Minat Khusus | Potensi | Tantangan |
+|---|---|---|
+| Wisata Gastronomi | Banyak makanan khas daerah yang dapat ditingkatkan menjadi produk berkualitas tinggi dan menarik bagi wisatawan. | Produk eksklusif menarik wisnus kelas menengah atas, terutama lapisan atas kelas menengah, tetapi pasarnya terbatas dan bergantung pada kemampuan ekonomi. Kelompok ini juga cenderung berwisata ke luar negeri. Bagi wisman, belum ada daya tarik Wisata Gastronomi setara daya tarik unggulan (*flagship*) yang mampu menarik wisatawan dari luar negeri untuk datang khusus menikmatinya. |
+| Bahari | Negara kepulauan dengan lebih dari 17.000 pulau, garis pantai sangat panjang, dan keindahan alam bawah laut di seluruh Indonesia. | Akses menuju sebagian besar pulau masih sangat terbatas. |
+| Kebugaran (*Wellness*) | Telah berkembang di sejumlah destinasi dan berpotensi terus tumbuh seiring meningkatnya perhatian pada kesehatan dan keinginan kembali ke alam. | Biaya relatif tinggi, pasar sempit, dan memerlukan kanal pemasaran khusus. |
+| Wastra | Budaya yang sangat kaya dari ratusan suku bangsa, sebagian dengan tradisi seni busana dan tekstil, dapat menjadi alternatif daya tarik wisata. | Pasar sangat ceruk (*niche*). Dapat dipertimbangkan sebagai minat pendamping, terutama bagi wisatawan kelas atas. |
+| Seni dan Desain | Kekayaan seni Indonesia dan daya tarik karya pengrajin yang kuat. | Pasar sangat ceruk dan biaya relatif tinggi. Dapat dipertimbangkan sebagai minat pendamping bagi wisatawan kelas atas. |
+
+Kelima segmen dalam konteks Pariwisata Naik Kelas memerlukan biaya relatif lebih tinggi daripada wisata lain. Sasarannya diperkirakan sekitar **2–5% audiens dengan pendapatan tertinggi**; kisaran ini merupakan perkiraan analitis, bukan hasil pengukuran statistik. Pasarnya sempit, tetapi potensi pendapatannya tinggi. Kanal pemasaran dan upaya (*effort*) penjangkauannya berbeda dari segmen lain. Saat ini belum tersedia data yang akurat mengenai cara menjangkau segmen berpendapatan tinggi, sehingga kelima segmen ini dapat dipertimbangkan secara hati-hati dan bertahap, dengan membandingkan biaya serta upaya promosi terhadap hasilnya. Keputusan akhir berada pada Kementerian Pariwisata.
+
+Arsip analisis: `docs/arsip-analisis/analisis_kelayakan_minat_khusus_kemenpar_v2.md`. Catatan Teable: `AN-B3-71` s.d. `AN-B3-76`.
+
+**Aset, Database, dan Halaman Tim.**
+- **70 visual aktif:** Gelombang 1 = **11**, Gelombang 2 = **49** (termasuk V-38f dan V-38g), Gelombang 3 = **10**. V-65 diarsipkan; V-08 telah digabungkan ke V-07. Sebanyak 63 visual awal (11 + 42 + 10) telah disetujui Galih; tujuh visual tambahan V-38a–V-38g dicatat sesuai status tinjauannya pada manifes.
+- **Teable `analisis_tim_peneliti_v1`** (`tblWcynPfwViEoHvdxV`): **103 baris**, mencakup `AN-B3-01` s.d. `AN-B3-76` beserta analisis Bab II; **0 temuan audit bahasa**. Teable merupakan sumber data terkini; CSV awal di `data/` adalah salinan historis 25 Desember 2026.
+- **Halaman Tim (Canvas):** [Rujukan Konten Laporan Versi 2](https://cursor.com/canvas/store-a4756e86-f112-4c33-b3e1-16732657ce7a/c8294fe7-7af7-49f2-a889-7fe5daa66965).
+- **Repositori GitHub:** [galih2505/kemenpar](https://github.com/galih2505/kemenpar), branch `main`.
+- **Langkah lanjutan:** sesuaikan naskah dengan pembagian tahun data di atas, lanjutkan penyusunan dan audit naskah Laporan Versi 2 (Bab I–VI), lalu perbarui aplikasi Teable menuju paritas penuh dengan laporan. Platform AI penerus memulai pekerjaan setelah ketujuh bot terbentuk dan Galih mengonfirmasinya.
