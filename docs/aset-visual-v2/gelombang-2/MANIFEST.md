@@ -23,6 +23,9 @@ Seluruh visual baru tersedia dalam PNG 300 DPI (lebar 3.600 piksel), SVG, JPG, d
 | V-16 | Kuadran Popularitas Daya Tarik Wisata bagi Wisatawan Mancanegara dan Nusantara | Disetujui Galih | V-16_kuadran-popularitas-dtw.{png,svg,jpg,csv} |
 | V-17 | Faktor Internal dan Eksternal Pemasaran Pariwisata Indonesia | Disetujui Galih | V-17_faktor-internal-eksternal-pemasaran.{png,svg,jpg,csv} |
 
+## Tambahan Pencocokan Produk dan Pasar (27 Desember 2026)
+Empat visual tambahan (V-38a, V-38b, V-38c, V-38d) ditambahkan pada 42 visual aktif Gelombang 2 yang telah disetujui. Seluruh visual aktif menjadi 67, terdiri atas 63 visual sebelumnya dan 4 visual tambahan. Kode visual sebelumnya tetap.
+
 ## Gelombang 2B — Bab III Subbab 3.0–3.3.1
 
 | Kode | Judul | Status | Berkas |
@@ -42,6 +45,10 @@ Seluruh visual baru tersedia dalam PNG 300 DPI (lebar 3.600 piksel), SVG, JPG, d
 | V-36 | Matriks Kesesuaian Minat dan Destinasi Wisatawan Mancanegara | Disetujui Galih | V-36_matriks-minat-destinasi-wisman.{png,svg,jpg,csv} |
 | V-37 | Matriks Kesesuaian Minat dan Destinasi Wisatawan Nusantara | Disetujui Galih | V-37_matriks-minat-destinasi-wisnus.{png,svg,jpg,csv,md} |
 | V-38 | Matriks Minat Utama menurut Negara dan Kelompok Pasar Nusantara, 2025 | Disetujui Galih | V-38_matriks-minat-pasar.{png,svg,jpg,csv} |
+| V-38a | Kecocokan Minat 15 Negara dan Destinasi | Tambahan 27 Desember 2026; untuk ditinjau Galih — Bab III 3.3 Langkah 1.2 | V-38a_matriks-kecocokan-negara-destinasi.{png,svg,jpg,csv} |
+| V-38b | Pencocokan Produk dan Pasar Negara | Tambahan 27 Desember 2026; untuk ditinjau Galih — Bab III 3.3 Langkah 1.2 | V-38b_tabel-pencocokan-pasar-negara.{png,svg,jpg,csv,md} |
+| V-38c | Pencocokan Produk dan Pasar Nusantara | Tambahan 27 Desember 2026; untuk ditinjau Galih — Bab III 3.3 Langkah 1.2 | V-38c_tabel-pencocokan-pasar-nusantara.{png,svg,jpg,csv,md} |
+| V-38d | Fokus Kanal per Aktivitas Pemasaran | Tambahan 27 Desember 2026; untuk ditinjau Galih — Bab III 3.3 Langkah 3 | V-38d_tabel-fokus-kanal-aktivitas.{png,svg,jpg,csv,md} |
 
 - **V-28, V-29, dan V-31:** Nama, skor, dan tingkat kesiapan 13 destinasi prioritas sesuai dengan visual kesiapan destinasi final pada Gelombang 1.
 - **V-29:** Sumbu mendatar menggunakan volume pencarian nama destinasi karena tersedia untuk seluruh 13 destinasi. Jumlah daya tarik wisata Populer/Dikenal hanya tersedia untuk 7 destinasi dan ditampilkan pada kolom samping serta CSV.
@@ -93,6 +100,8 @@ Seluruh visual baru tersedia dalam PNG 300 DPI (lebar 3.600 piksel), SVG, JPG, d
 - _scripts/bab2_audit.py — audit teks, judul, format berkas, dan posisi teks.
 - _scripts/bab3_dasar.py, _scripts/bab3_bagian1.py, _scripts/bab3_bagian2.py, _scripts/bab3_bagian3.py — pembuatan 15 visual Gelombang 2B.
 - _scripts/bab3_bagian4.py, _scripts/bab3_bagian5.py, _scripts/bab3_bagian6.py — pembuatan 14 visual Gelombang 2C.
+
+- _scripts/bab3_product_market_matching.py — V-38a, V-38b, V-38c, V-38d.
 
 ## Status Persetujuan (27 Desember 2026)
 - Gelombang 1: 11 dari 11 visual disetujui Galih.

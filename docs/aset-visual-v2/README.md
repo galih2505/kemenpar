@@ -9,3 +9,7 @@
 - `gelombang-2/CATATAN_TEKS_PENDAMPING_G2.md` — teks pendamping V-15, V-28, V-44 dan rangkuman aturan global 26–27 Desember 2026.
 - `gelombang-2/_scripts/bab2_audit.py` — skrip audit, termasuk pemeriksaan larangan "usulan" dan "diusulkan". Skrip membaca folder kerja `/workspace/aset-visual-v2/`.
 - Berkas `*.md` lain — versi Markdown tabel visual.
+
+## Tambahan 27 Desember 2026
+
+Visual tambahan V-38a–V-38d (Bab III Subbab 3.3) disertakan dalam PNG, SVG, JPG, dan CSV, bersama skrip pembuatnya di `gelombang-2/_scripts/bab3_product_market_matching.py`. Analisisnya tersedia di `docs/arsip-analisis/analisis_product_market_matching_pedoman_bab3.md`.
