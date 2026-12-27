@@ -1,0 +1,322 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1138" width="1600" height="1138"><defs></defs><rect width="1600" height="1138" fill="#FFFFFF"/><text x="56.0" y="58.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="30" font-weight="700" fill="#000000" text-anchor="start">Sebaran Penyedia Minat Khusus Menurut Provinsi</text>
+<line x1="56.00" y1="80.00" x2="1544.00" y2="80.00" stroke="#0F172A" stroke-width="1.2" />
+<text x="56.0" y="116.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="600" fill="#334155" text-anchor="start">Jumlah Penyedia</text>
+<rect x="210.00" y="104.00" width="20.00" height="15.00" fill="#F3F5F8" stroke="none" stroke-width="1" />
+<text x="239.0" y="116.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#334155" text-anchor="start">–</text>
+<rect x="277.82" y="104.00" width="20.00" height="15.00" fill="#E5F1F3" stroke="none" stroke-width="1" />
+<text x="306.8" y="116.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#334155" text-anchor="start">1–3</text>
+<rect x="363.64" y="104.00" width="20.00" height="15.00" fill="#C9E5E5" stroke="none" stroke-width="1" />
+<text x="392.6" y="116.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#334155" text-anchor="start">4–9</text>
+<rect x="449.46" y="104.00" width="20.00" height="15.00" fill="#BBD7F0" stroke="none" stroke-width="1" />
+<text x="478.5" y="116.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#334155" text-anchor="start">10–19</text>
+<rect x="553.28" y="104.00" width="20.00" height="15.00" fill="#9CC4E6" stroke="none" stroke-width="1" />
+<text x="582.3" y="116.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#334155" text-anchor="start">20–39</text>
+<rect x="657.10" y="104.00" width="20.00" height="15.00" fill="#7DAEDB" stroke="none" stroke-width="1" />
+<text x="686.1" y="116.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#334155" text-anchor="start">≥ 40</text>
+<rect x="56.00" y="138.00" width="328.00" height="76.00" fill="#EEF2F6" stroke="none" stroke-width="1" />
+<text x="72.0" y="181.8" font-family="IBM Plex Sans, Arial, sans-serif" font-size="18" font-weight="700" fill="#000000" text-anchor="start">Provinsi</text>
+<rect x="386.00" y="138.00" width="204.00" height="76.00" fill="#DCEBFA" stroke="none" stroke-width="1" />
+<text x="488.0" y="171.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="18" font-weight="700" fill="#000000" text-anchor="middle">Bahari</text>
+<text x="488.0" y="195.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#334155" text-anchor="middle">DTW</text>
+<rect x="594.00" y="138.00" width="204.00" height="76.00" fill="#FDECC8" stroke="none" stroke-width="1" />
+<text x="696.0" y="171.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="18" font-weight="700" fill="#000000" text-anchor="middle">Wisata Gastronomi</text>
+<text x="696.0" y="195.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#334155" text-anchor="middle">Restoran</text>
+<rect x="802.00" y="138.00" width="204.00" height="76.00" fill="#D5F2E8" stroke="none" stroke-width="1" />
+<text x="904.0" y="171.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="18" font-weight="700" fill="#000000" text-anchor="middle">Kebugaran</text>
+<text x="904.0" y="195.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#334155" text-anchor="middle">Tempat</text>
+<rect x="1010.00" y="138.00" width="204.00" height="76.00" fill="#F9DFE9" stroke="none" stroke-width="1" />
+<text x="1112.0" y="171.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="18" font-weight="700" fill="#000000" text-anchor="middle">Wastra</text>
+<text x="1112.0" y="195.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#334155" text-anchor="middle">Tempat</text>
+<rect x="1218.00" y="138.00" width="204.00" height="76.00" fill="#E8E3F5" stroke="none" stroke-width="1" />
+<text x="1320.0" y="171.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="18" font-weight="700" fill="#000000" text-anchor="middle">Seni &amp; Desain</text>
+<text x="1320.0" y="195.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#334155" text-anchor="middle">DTW</text>
+<rect x="1426.00" y="138.00" width="118.00" height="76.00" fill="#EEF2F6" stroke="none" stroke-width="1" />
+<text x="1484.0" y="181.8" font-family="IBM Plex Sans, Arial, sans-serif" font-size="18" font-weight="700" fill="#000000" text-anchor="middle">Total</text>
+<rect x="56.00" y="218.00" width="328.00" height="42.00" fill="#FFFFFF" stroke="none" stroke-width="1" />
+<text x="72.0" y="244.4" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17" font-weight="500" fill="#000000" text-anchor="start">Bali</text>
+<rect x="386.00" y="219.50" width="204.00" height="39.00" fill="#9CC4E6" stroke="none" stroke-width="1" />
+<text x="488.0" y="244.4" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17" font-weight="700" fill="#000000" text-anchor="middle">26</text>
+<rect x="594.00" y="219.50" width="204.00" height="39.00" fill="#7DAEDB" stroke="none" stroke-width="1" />
+<text x="696.0" y="244.4" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17" font-weight="700" fill="#000000" text-anchor="middle">67</text>
+<rect x="802.00" y="219.50" width="204.00" height="39.00" fill="#9CC4E6" stroke="none" stroke-width="1" />
+<text x="904.0" y="244.4" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17" font-weight="700" fill="#000000" text-anchor="middle">37</text>
+<rect x="1010.00" y="219.50" width="204.00" height="39.00" fill="#F3F5F8" stroke="none" stroke-width="1" />
+<text x="1112.0" y="244.4" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17" font-weight="500" fill="#475569" text-anchor="middle">–</text>
+<rect x="1218.00" y="219.50" width="204.00" height="39.00" fill="#C9E5E5" stroke="none" stroke-width="1" />
+<text x="1320.0" y="244.4" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17" font-weight="500" fill="#000000" text-anchor="middle">5</text>
+<rect x="1426.00" y="219.50" width="116.00" height="39.00" fill="#EEF2F6" stroke="none" stroke-width="1" />
+<text x="1484.0" y="244.4" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17" font-weight="700" fill="#000000" text-anchor="middle">135</text>
+<line x1="56.00" y1="260.00" x2="384.00" y2="260.00" stroke="#E2E8F0" stroke-width="1" />
+<rect x="56.00" y="260.00" width="328.00" height="42.00" fill="#FFFFFF" stroke="none" stroke-width="1" />
+<text x="72.0" y="286.4" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17" font-weight="500" fill="#000000" text-anchor="start">DKI Jakarta</text>
+<rect x="386.00" y="261.50" width="204.00" height="39.00" fill="#E5F1F3" stroke="none" stroke-width="1" />
+<text x="488.0" y="286.4" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17" font-weight="500" fill="#000000" text-anchor="middle">2</text>
+<rect x="594.00" y="261.50" width="204.00" height="39.00" fill="#7DAEDB" stroke="none" stroke-width="1" />
+<text x="696.0" y="286.4" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17" font-weight="700" fill="#000000" text-anchor="middle">63</text>
+<rect x="802.00" y="261.50" width="204.00" height="39.00" fill="#C9E5E5" stroke="none" stroke-width="1" />
+<text x="904.0" y="286.4" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17" font-weight="500" fill="#000000" text-anchor="middle">5</text>
+<rect x="1010.00" y="261.50" width="204.00" height="39.00" fill="#E5F1F3" stroke="none" stroke-width="1" />
+<text x="1112.0" y="286.4" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17" font-weight="500" fill="#000000" text-anchor="middle">3</text>
+<rect x="1218.00" y="261.50" width="204.00" height="39.00" fill="#E5F1F3" stroke="none" stroke-width="1" />
+<text x="1320.0" y="286.4" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17" font-weight="500" fill="#000000" text-anchor="middle">1</text>
+<rect x="1426.00" y="261.50" width="116.00" height="39.00" fill="#EEF2F6" stroke="none" stroke-width="1" />
+<text x="1484.0" y="286.4" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17" font-weight="700" fill="#000000" text-anchor="middle">74</text>
+<line x1="56.00" y1="302.00" x2="384.00" y2="302.00" stroke="#E2E8F0" stroke-width="1" />
+<rect x="56.00" y="302.00" width="328.00" height="42.00" fill="#FFFFFF" stroke="none" stroke-width="1" />
+<text x="72.0" y="328.4" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17" font-weight="500" fill="#000000" text-anchor="start">DI Yogyakarta</text>
+<rect x="386.00" y="303.50" width="204.00" height="39.00" fill="#BBD7F0" stroke="none" stroke-width="1" />
+<text x="488.0" y="328.4" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17" font-weight="500" fill="#000000" text-anchor="middle">14</text>
+<rect x="594.00" y="303.50" width="204.00" height="39.00" fill="#BBD7F0" stroke="none" stroke-width="1" />
+<text x="696.0" y="328.4" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17" font-weight="500" fill="#000000" text-anchor="middle">10</text>
+<rect x="802.00" y="303.50" width="204.00" height="39.00" fill="#C9E5E5" stroke="none" stroke-width="1" />
+<text x="904.0" y="328.4" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17" font-weight="500" fill="#000000" text-anchor="middle">9</text>
+<rect x="1010.00" y="303.50" width="204.00" height="39.00" fill="#C9E5E5" stroke="none" stroke-width="1" />
+<text x="1112.0" y="328.4" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17" font-weight="500" fill="#000000" text-anchor="middle">4</text>
+<rect x="1218.00" y="303.50" width="204.00" height="39.00" fill="#C9E5E5" stroke="none" stroke-width="1" />
+<text x="1320.0" y="328.4" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17" font-weight="500" fill="#000000" text-anchor="middle">6</text>
+<rect x="1426.00" y="303.50" width="116.00" height="39.00" fill="#EEF2F6" stroke="none" stroke-width="1" />
+<text x="1484.0" y="328.4" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17" font-weight="700" fill="#000000" text-anchor="middle">43</text>
+<line x1="56.00" y1="344.00" x2="384.00" y2="344.00" stroke="#E2E8F0" stroke-width="1" />
+<rect x="56.00" y="344.00" width="328.00" height="42.00" fill="#FFFFFF" stroke="none" stroke-width="1" />
+<text x="72.0" y="370.4" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17" font-weight="500" fill="#000000" text-anchor="start">Jawa Barat</text>
+<rect x="386.00" y="345.50" width="204.00" height="39.00" fill="#F3F5F8" stroke="none" stroke-width="1" />
+<text x="488.0" y="370.4" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17" font-weight="500" fill="#475569" text-anchor="middle">–</text>
+<rect x="594.00" y="345.50" width="204.00" height="39.00" fill="#9CC4E6" stroke="none" stroke-width="1" />
+<text x="696.0" y="370.4" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17" font-weight="700" fill="#000000" text-anchor="middle">22</text>
+<rect x="802.00" y="345.50" width="204.00" height="39.00" fill="#BBD7F0" stroke="none" stroke-width="1" />
+<text x="904.0" y="370.4" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17" font-weight="500" fill="#000000" text-anchor="middle">13</text>
+<rect x="1010.00" y="345.50" width="204.00" height="39.00" fill="#C9E5E5" stroke="none" stroke-width="1" />
+<text x="1112.0" y="370.4" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17" font-weight="500" fill="#000000" text-anchor="middle">8</text>
+<rect x="1218.00" y="345.50" width="204.00" height="39.00" fill="#F3F5F8" stroke="none" stroke-width="1" />
+<text x="1320.0" y="370.4" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17" font-weight="500" fill="#475569" text-anchor="middle">–</text>
+<rect x="1426.00" y="345.50" width="116.00" height="39.00" fill="#EEF2F6" stroke="none" stroke-width="1" />
+<text x="1484.0" y="370.4" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17" font-weight="700" fill="#000000" text-anchor="middle">43</text>
+<line x1="56.00" y1="386.00" x2="384.00" y2="386.00" stroke="#E2E8F0" stroke-width="1" />
+<rect x="56.00" y="386.00" width="328.00" height="42.00" fill="#FFFFFF" stroke="none" stroke-width="1" />
+<text x="72.0" y="412.4" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17" font-weight="500" fill="#000000" text-anchor="start">Jawa Tengah</text>
+<rect x="386.00" y="387.50" width="204.00" height="39.00" fill="#E5F1F3" stroke="none" stroke-width="1" />
+<text x="488.0" y="412.4" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17" font-weight="500" fill="#000000" text-anchor="middle">1</text>
+<rect x="594.00" y="387.50" width="204.00" height="39.00" fill="#C9E5E5" stroke="none" stroke-width="1" />
+<text x="696.0" y="412.4" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17" font-weight="500" fill="#000000" text-anchor="middle">9</text>
+<rect x="802.00" y="387.50" width="204.00" height="39.00" fill="#C9E5E5" stroke="none" stroke-width="1" />
+<text x="904.0" y="412.4" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17" font-weight="500" fill="#000000" text-anchor="middle">6</text>
+<rect x="1010.00" y="387.50" width="204.00" height="39.00" fill="#BBD7F0" stroke="none" stroke-width="1" />
+<text x="1112.0" y="412.4" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17" font-weight="500" fill="#000000" text-anchor="middle">12</text>
+<rect x="1218.00" y="387.50" width="204.00" height="39.00" fill="#F3F5F8" stroke="none" stroke-width="1" />
+<text x="1320.0" y="412.4" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17" font-weight="500" fill="#475569" text-anchor="middle">–</text>
+<rect x="1426.00" y="387.50" width="116.00" height="39.00" fill="#EEF2F6" stroke="none" stroke-width="1" />
+<text x="1484.0" y="412.4" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17" font-weight="700" fill="#000000" text-anchor="middle">28</text>
+<line x1="56.00" y1="428.00" x2="384.00" y2="428.00" stroke="#E2E8F0" stroke-width="1" />
+<rect x="56.00" y="428.00" width="328.00" height="42.00" fill="#FFFFFF" stroke="none" stroke-width="1" />
+<text x="72.0" y="454.4" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17" font-weight="500" fill="#000000" text-anchor="start">Jawa Timur</text>
+<rect x="386.00" y="429.50" width="204.00" height="39.00" fill="#E5F1F3" stroke="none" stroke-width="1" />
+<text x="488.0" y="454.4" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17" font-weight="500" fill="#000000" text-anchor="middle">3</text>
+<rect x="594.00" y="429.50" width="204.00" height="39.00" fill="#BBD7F0" stroke="none" stroke-width="1" />
+<text x="696.0" y="454.4" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17" font-weight="500" fill="#000000" text-anchor="middle">14</text>
+<rect x="802.00" y="429.50" width="204.00" height="39.00" fill="#C9E5E5" stroke="none" stroke-width="1" />
+<text x="904.0" y="454.4" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17" font-weight="500" fill="#000000" text-anchor="middle">4</text>
+<rect x="1010.00" y="429.50" width="204.00" height="39.00" fill="#C9E5E5" stroke="none" stroke-width="1" />
+<text x="1112.0" y="454.4" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17" font-weight="500" fill="#000000" text-anchor="middle">7</text>
+<rect x="1218.00" y="429.50" width="204.00" height="39.00" fill="#F3F5F8" stroke="none" stroke-width="1" />
+<text x="1320.0" y="454.4" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17" font-weight="500" fill="#475569" text-anchor="middle">–</text>
+<rect x="1426.00" y="429.50" width="116.00" height="39.00" fill="#EEF2F6" stroke="none" stroke-width="1" />
+<text x="1484.0" y="454.4" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17" font-weight="700" fill="#000000" text-anchor="middle">28</text>
+<line x1="56.00" y1="470.00" x2="384.00" y2="470.00" stroke="#E2E8F0" stroke-width="1" />
+<rect x="56.00" y="470.00" width="328.00" height="42.00" fill="#FFFFFF" stroke="none" stroke-width="1" />
+<text x="72.0" y="496.4" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17" font-weight="500" fill="#000000" text-anchor="start">Nusa Tenggara Timur</text>
+<rect x="386.00" y="471.50" width="204.00" height="39.00" fill="#BBD7F0" stroke="none" stroke-width="1" />
+<text x="488.0" y="496.4" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17" font-weight="500" fill="#000000" text-anchor="middle">15</text>
+<rect x="594.00" y="471.50" width="204.00" height="39.00" fill="#C9E5E5" stroke="none" stroke-width="1" />
+<text x="696.0" y="496.4" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17" font-weight="500" fill="#000000" text-anchor="middle">4</text>
+<rect x="802.00" y="471.50" width="204.00" height="39.00" fill="#E5F1F3" stroke="none" stroke-width="1" />
+<text x="904.0" y="496.4" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17" font-weight="500" fill="#000000" text-anchor="middle">1</text>
+<rect x="1010.00" y="471.50" width="204.00" height="39.00" fill="#F3F5F8" stroke="none" stroke-width="1" />
+<text x="1112.0" y="496.4" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17" font-weight="500" fill="#475569" text-anchor="middle">–</text>
+<rect x="1218.00" y="471.50" width="204.00" height="39.00" fill="#F3F5F8" stroke="none" stroke-width="1" />
+<text x="1320.0" y="496.4" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17" font-weight="500" fill="#475569" text-anchor="middle">–</text>
+<rect x="1426.00" y="471.50" width="116.00" height="39.00" fill="#EEF2F6" stroke="none" stroke-width="1" />
+<text x="1484.0" y="496.4" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17" font-weight="700" fill="#000000" text-anchor="middle">20</text>
+<line x1="56.00" y1="512.00" x2="384.00" y2="512.00" stroke="#E2E8F0" stroke-width="1" />
+<rect x="56.00" y="512.00" width="328.00" height="42.00" fill="#FFFFFF" stroke="none" stroke-width="1" />
+<text x="72.0" y="538.4" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17" font-weight="500" fill="#000000" text-anchor="start">Nusa Tenggara Barat</text>
+<rect x="386.00" y="513.50" width="204.00" height="39.00" fill="#BBD7F0" stroke="none" stroke-width="1" />
+<text x="488.0" y="538.4" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17" font-weight="500" fill="#000000" text-anchor="middle">15</text>
+<rect x="594.00" y="513.50" width="204.00" height="39.00" fill="#E5F1F3" stroke="none" stroke-width="1" />
+<text x="696.0" y="538.4" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17" font-weight="500" fill="#000000" text-anchor="middle">3</text>
+<rect x="802.00" y="513.50" width="204.00" height="39.00" fill="#F3F5F8" stroke="none" stroke-width="1" />
+<text x="904.0" y="538.4" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17" font-weight="500" fill="#475569" text-anchor="middle">–</text>
+<rect x="1010.00" y="513.50" width="204.00" height="39.00" fill="#F3F5F8" stroke="none" stroke-width="1" />
+<text x="1112.0" y="538.4" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17" font-weight="500" fill="#475569" text-anchor="middle">–</text>
+<rect x="1218.00" y="513.50" width="204.00" height="39.00" fill="#F3F5F8" stroke="none" stroke-width="1" />
+<text x="1320.0" y="538.4" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17" font-weight="500" fill="#475569" text-anchor="middle">–</text>
+<rect x="1426.00" y="513.50" width="116.00" height="39.00" fill="#EEF2F6" stroke="none" stroke-width="1" />
+<text x="1484.0" y="538.4" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17" font-weight="700" fill="#000000" text-anchor="middle">18</text>
+<line x1="56.00" y1="554.00" x2="384.00" y2="554.00" stroke="#E2E8F0" stroke-width="1" />
+<rect x="56.00" y="554.00" width="328.00" height="42.00" fill="#FFFFFF" stroke="none" stroke-width="1" />
+<text x="72.0" y="580.4" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17" font-weight="500" fill="#000000" text-anchor="start">Kepulauan Bangka Belitung</text>
+<rect x="386.00" y="555.50" width="204.00" height="39.00" fill="#BBD7F0" stroke="none" stroke-width="1" />
+<text x="488.0" y="580.4" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17" font-weight="500" fill="#000000" text-anchor="middle">13</text>
+<rect x="594.00" y="555.50" width="204.00" height="39.00" fill="#F3F5F8" stroke="none" stroke-width="1" />
+<text x="696.0" y="580.4" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17" font-weight="500" fill="#475569" text-anchor="middle">–</text>
+<rect x="802.00" y="555.50" width="204.00" height="39.00" fill="#F3F5F8" stroke="none" stroke-width="1" />
+<text x="904.0" y="580.4" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17" font-weight="500" fill="#475569" text-anchor="middle">–</text>
+<rect x="1010.00" y="555.50" width="204.00" height="39.00" fill="#F3F5F8" stroke="none" stroke-width="1" />
+<text x="1112.0" y="580.4" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17" font-weight="500" fill="#475569" text-anchor="middle">–</text>
+<rect x="1218.00" y="555.50" width="204.00" height="39.00" fill="#F3F5F8" stroke="none" stroke-width="1" />
+<text x="1320.0" y="580.4" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17" font-weight="500" fill="#475569" text-anchor="middle">–</text>
+<rect x="1426.00" y="555.50" width="116.00" height="39.00" fill="#EEF2F6" stroke="none" stroke-width="1" />
+<text x="1484.0" y="580.4" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17" font-weight="700" fill="#000000" text-anchor="middle">13</text>
+<line x1="56.00" y1="596.00" x2="384.00" y2="596.00" stroke="#E2E8F0" stroke-width="1" />
+<rect x="56.00" y="596.00" width="328.00" height="42.00" fill="#FFFFFF" stroke="none" stroke-width="1" />
+<text x="72.0" y="622.4" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17" font-weight="500" fill="#000000" text-anchor="start">Sulawesi Tenggara</text>
+<rect x="386.00" y="597.50" width="204.00" height="39.00" fill="#BBD7F0" stroke="none" stroke-width="1" />
+<text x="488.0" y="622.4" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17" font-weight="500" fill="#000000" text-anchor="middle">10</text>
+<rect x="594.00" y="597.50" width="204.00" height="39.00" fill="#E5F1F3" stroke="none" stroke-width="1" />
+<text x="696.0" y="622.4" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17" font-weight="500" fill="#000000" text-anchor="middle">1</text>
+<rect x="802.00" y="597.50" width="204.00" height="39.00" fill="#F3F5F8" stroke="none" stroke-width="1" />
+<text x="904.0" y="622.4" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17" font-weight="500" fill="#475569" text-anchor="middle">–</text>
+<rect x="1010.00" y="597.50" width="204.00" height="39.00" fill="#F3F5F8" stroke="none" stroke-width="1" />
+<text x="1112.0" y="622.4" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17" font-weight="500" fill="#475569" text-anchor="middle">–</text>
+<rect x="1218.00" y="597.50" width="204.00" height="39.00" fill="#E5F1F3" stroke="none" stroke-width="1" />
+<text x="1320.0" y="622.4" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17" font-weight="500" fill="#000000" text-anchor="middle">2</text>
+<rect x="1426.00" y="597.50" width="116.00" height="39.00" fill="#EEF2F6" stroke="none" stroke-width="1" />
+<text x="1484.0" y="622.4" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17" font-weight="700" fill="#000000" text-anchor="middle">13</text>
+<line x1="56.00" y1="638.00" x2="384.00" y2="638.00" stroke="#E2E8F0" stroke-width="1" />
+<rect x="56.00" y="638.00" width="328.00" height="42.00" fill="#FFFFFF" stroke="none" stroke-width="1" />
+<text x="72.0" y="664.4" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17" font-weight="500" fill="#000000" text-anchor="start">Kepulauan Riau</text>
+<rect x="386.00" y="639.50" width="204.00" height="39.00" fill="#C9E5E5" stroke="none" stroke-width="1" />
+<text x="488.0" y="664.4" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17" font-weight="500" fill="#000000" text-anchor="middle">6</text>
+<rect x="594.00" y="639.50" width="204.00" height="39.00" fill="#E5F1F3" stroke="none" stroke-width="1" />
+<text x="696.0" y="664.4" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17" font-weight="500" fill="#000000" text-anchor="middle">2</text>
+<rect x="802.00" y="639.50" width="204.00" height="39.00" fill="#E5F1F3" stroke="none" stroke-width="1" />
+<text x="904.0" y="664.4" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17" font-weight="500" fill="#000000" text-anchor="middle">1</text>
+<rect x="1010.00" y="639.50" width="204.00" height="39.00" fill="#F3F5F8" stroke="none" stroke-width="1" />
+<text x="1112.0" y="664.4" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17" font-weight="500" fill="#475569" text-anchor="middle">–</text>
+<rect x="1218.00" y="639.50" width="204.00" height="39.00" fill="#F3F5F8" stroke="none" stroke-width="1" />
+<text x="1320.0" y="664.4" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17" font-weight="500" fill="#475569" text-anchor="middle">–</text>
+<rect x="1426.00" y="639.50" width="116.00" height="39.00" fill="#EEF2F6" stroke="none" stroke-width="1" />
+<text x="1484.0" y="664.4" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17" font-weight="700" fill="#000000" text-anchor="middle">9</text>
+<line x1="56.00" y1="680.00" x2="384.00" y2="680.00" stroke="#E2E8F0" stroke-width="1" />
+<rect x="56.00" y="680.00" width="328.00" height="42.00" fill="#FFFFFF" stroke="none" stroke-width="1" />
+<text x="72.0" y="706.4" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17" font-weight="500" fill="#000000" text-anchor="start">Maluku Utara</text>
+<rect x="386.00" y="681.50" width="204.00" height="39.00" fill="#C9E5E5" stroke="none" stroke-width="1" />
+<text x="488.0" y="706.4" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17" font-weight="500" fill="#000000" text-anchor="middle">8</text>
+<rect x="594.00" y="681.50" width="204.00" height="39.00" fill="#F3F5F8" stroke="none" stroke-width="1" />
+<text x="696.0" y="706.4" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17" font-weight="500" fill="#475569" text-anchor="middle">–</text>
+<rect x="802.00" y="681.50" width="204.00" height="39.00" fill="#F3F5F8" stroke="none" stroke-width="1" />
+<text x="904.0" y="706.4" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17" font-weight="500" fill="#475569" text-anchor="middle">–</text>
+<rect x="1010.00" y="681.50" width="204.00" height="39.00" fill="#F3F5F8" stroke="none" stroke-width="1" />
+<text x="1112.0" y="706.4" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17" font-weight="500" fill="#475569" text-anchor="middle">–</text>
+<rect x="1218.00" y="681.50" width="204.00" height="39.00" fill="#F3F5F8" stroke="none" stroke-width="1" />
+<text x="1320.0" y="706.4" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17" font-weight="500" fill="#475569" text-anchor="middle">–</text>
+<rect x="1426.00" y="681.50" width="116.00" height="39.00" fill="#EEF2F6" stroke="none" stroke-width="1" />
+<text x="1484.0" y="706.4" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17" font-weight="700" fill="#000000" text-anchor="middle">8</text>
+<line x1="56.00" y1="722.00" x2="384.00" y2="722.00" stroke="#E2E8F0" stroke-width="1" />
+<rect x="56.00" y="722.00" width="328.00" height="42.00" fill="#FFFFFF" stroke="none" stroke-width="1" />
+<text x="72.0" y="748.4" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17" font-weight="500" fill="#000000" text-anchor="start">Sumatera Barat</text>
+<rect x="386.00" y="723.50" width="204.00" height="39.00" fill="#F3F5F8" stroke="none" stroke-width="1" />
+<text x="488.0" y="748.4" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17" font-weight="500" fill="#475569" text-anchor="middle">–</text>
+<rect x="594.00" y="723.50" width="204.00" height="39.00" fill="#F3F5F8" stroke="none" stroke-width="1" />
+<text x="696.0" y="748.4" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17" font-weight="500" fill="#475569" text-anchor="middle">–</text>
+<rect x="802.00" y="723.50" width="204.00" height="39.00" fill="#F3F5F8" stroke="none" stroke-width="1" />
+<text x="904.0" y="748.4" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17" font-weight="500" fill="#475569" text-anchor="middle">–</text>
+<rect x="1010.00" y="723.50" width="204.00" height="39.00" fill="#C9E5E5" stroke="none" stroke-width="1" />
+<text x="1112.0" y="748.4" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17" font-weight="500" fill="#000000" text-anchor="middle">8</text>
+<rect x="1218.00" y="723.50" width="204.00" height="39.00" fill="#F3F5F8" stroke="none" stroke-width="1" />
+<text x="1320.0" y="748.4" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17" font-weight="500" fill="#475569" text-anchor="middle">–</text>
+<rect x="1426.00" y="723.50" width="116.00" height="39.00" fill="#EEF2F6" stroke="none" stroke-width="1" />
+<text x="1484.0" y="748.4" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17" font-weight="700" fill="#000000" text-anchor="middle">8</text>
+<line x1="56.00" y1="764.00" x2="384.00" y2="764.00" stroke="#E2E8F0" stroke-width="1" />
+<rect x="56.00" y="764.00" width="328.00" height="42.00" fill="#FFFFFF" stroke="none" stroke-width="1" />
+<text x="72.0" y="790.4" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17" font-weight="500" fill="#000000" text-anchor="start">Papua Barat Daya</text>
+<rect x="386.00" y="765.50" width="204.00" height="39.00" fill="#C9E5E5" stroke="none" stroke-width="1" />
+<text x="488.0" y="790.4" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17" font-weight="500" fill="#000000" text-anchor="middle">6</text>
+<rect x="594.00" y="765.50" width="204.00" height="39.00" fill="#E5F1F3" stroke="none" stroke-width="1" />
+<text x="696.0" y="790.4" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17" font-weight="500" fill="#000000" text-anchor="middle">1</text>
+<rect x="802.00" y="765.50" width="204.00" height="39.00" fill="#F3F5F8" stroke="none" stroke-width="1" />
+<text x="904.0" y="790.4" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17" font-weight="500" fill="#475569" text-anchor="middle">–</text>
+<rect x="1010.00" y="765.50" width="204.00" height="39.00" fill="#F3F5F8" stroke="none" stroke-width="1" />
+<text x="1112.0" y="790.4" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17" font-weight="500" fill="#475569" text-anchor="middle">–</text>
+<rect x="1218.00" y="765.50" width="204.00" height="39.00" fill="#F3F5F8" stroke="none" stroke-width="1" />
+<text x="1320.0" y="790.4" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17" font-weight="500" fill="#475569" text-anchor="middle">–</text>
+<rect x="1426.00" y="765.50" width="116.00" height="39.00" fill="#EEF2F6" stroke="none" stroke-width="1" />
+<text x="1484.0" y="790.4" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17" font-weight="700" fill="#000000" text-anchor="middle">7</text>
+<line x1="56.00" y1="806.00" x2="384.00" y2="806.00" stroke="#E2E8F0" stroke-width="1" />
+<rect x="56.00" y="806.00" width="328.00" height="42.00" fill="#FFFFFF" stroke="none" stroke-width="1" />
+<text x="72.0" y="832.4" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17" font-weight="500" fill="#000000" text-anchor="start">Banten</text>
+<rect x="386.00" y="807.50" width="204.00" height="39.00" fill="#F3F5F8" stroke="none" stroke-width="1" />
+<text x="488.0" y="832.4" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17" font-weight="500" fill="#475569" text-anchor="middle">–</text>
+<rect x="594.00" y="807.50" width="204.00" height="39.00" fill="#E5F1F3" stroke="none" stroke-width="1" />
+<text x="696.0" y="832.4" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17" font-weight="500" fill="#000000" text-anchor="middle">1</text>
+<rect x="802.00" y="807.50" width="204.00" height="39.00" fill="#C9E5E5" stroke="none" stroke-width="1" />
+<text x="904.0" y="832.4" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17" font-weight="500" fill="#000000" text-anchor="middle">5</text>
+<rect x="1010.00" y="807.50" width="204.00" height="39.00" fill="#F3F5F8" stroke="none" stroke-width="1" />
+<text x="1112.0" y="832.4" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17" font-weight="500" fill="#475569" text-anchor="middle">–</text>
+<rect x="1218.00" y="807.50" width="204.00" height="39.00" fill="#F3F5F8" stroke="none" stroke-width="1" />
+<text x="1320.0" y="832.4" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17" font-weight="500" fill="#475569" text-anchor="middle">–</text>
+<rect x="1426.00" y="807.50" width="116.00" height="39.00" fill="#EEF2F6" stroke="none" stroke-width="1" />
+<text x="1484.0" y="832.4" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17" font-weight="700" fill="#000000" text-anchor="middle">6</text>
+<line x1="56.00" y1="848.00" x2="384.00" y2="848.00" stroke="#E2E8F0" stroke-width="1" />
+<rect x="56.00" y="848.00" width="328.00" height="42.00" fill="#FFFFFF" stroke="none" stroke-width="1" />
+<text x="72.0" y="874.4" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17" font-weight="500" fill="#000000" text-anchor="start">Sumatera Utara</text>
+<rect x="386.00" y="849.50" width="204.00" height="39.00" fill="#E5F1F3" stroke="none" stroke-width="1" />
+<text x="488.0" y="874.4" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17" font-weight="500" fill="#000000" text-anchor="middle">2</text>
+<rect x="594.00" y="849.50" width="204.00" height="39.00" fill="#F3F5F8" stroke="none" stroke-width="1" />
+<text x="696.0" y="874.4" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17" font-weight="500" fill="#475569" text-anchor="middle">–</text>
+<rect x="802.00" y="849.50" width="204.00" height="39.00" fill="#E5F1F3" stroke="none" stroke-width="1" />
+<text x="904.0" y="874.4" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17" font-weight="500" fill="#000000" text-anchor="middle">1</text>
+<rect x="1010.00" y="849.50" width="204.00" height="39.00" fill="#E5F1F3" stroke="none" stroke-width="1" />
+<text x="1112.0" y="874.4" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17" font-weight="500" fill="#000000" text-anchor="middle">3</text>
+<rect x="1218.00" y="849.50" width="204.00" height="39.00" fill="#F3F5F8" stroke="none" stroke-width="1" />
+<text x="1320.0" y="874.4" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17" font-weight="500" fill="#475569" text-anchor="middle">–</text>
+<rect x="1426.00" y="849.50" width="116.00" height="39.00" fill="#EEF2F6" stroke="none" stroke-width="1" />
+<text x="1484.0" y="874.4" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17" font-weight="700" fill="#000000" text-anchor="middle">6</text>
+<line x1="56.00" y1="890.00" x2="384.00" y2="890.00" stroke="#E2E8F0" stroke-width="1" />
+<rect x="56.00" y="890.00" width="328.00" height="42.00" fill="#FFFFFF" stroke="none" stroke-width="1" />
+<text x="72.0" y="916.4" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17" font-weight="500" fill="#000000" text-anchor="start">Sulawesi Utara</text>
+<rect x="386.00" y="891.50" width="204.00" height="39.00" fill="#E5F1F3" stroke="none" stroke-width="1" />
+<text x="488.0" y="916.4" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17" font-weight="500" fill="#000000" text-anchor="middle">3</text>
+<rect x="594.00" y="891.50" width="204.00" height="39.00" fill="#F3F5F8" stroke="none" stroke-width="1" />
+<text x="696.0" y="916.4" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17" font-weight="500" fill="#475569" text-anchor="middle">–</text>
+<rect x="802.00" y="891.50" width="204.00" height="39.00" fill="#E5F1F3" stroke="none" stroke-width="1" />
+<text x="904.0" y="916.4" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17" font-weight="500" fill="#000000" text-anchor="middle">1</text>
+<rect x="1010.00" y="891.50" width="204.00" height="39.00" fill="#F3F5F8" stroke="none" stroke-width="1" />
+<text x="1112.0" y="916.4" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17" font-weight="500" fill="#475569" text-anchor="middle">–</text>
+<rect x="1218.00" y="891.50" width="204.00" height="39.00" fill="#F3F5F8" stroke="none" stroke-width="1" />
+<text x="1320.0" y="916.4" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17" font-weight="500" fill="#475569" text-anchor="middle">–</text>
+<rect x="1426.00" y="891.50" width="116.00" height="39.00" fill="#EEF2F6" stroke="none" stroke-width="1" />
+<text x="1484.0" y="916.4" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17" font-weight="700" fill="#000000" text-anchor="middle">4</text>
+<line x1="56.00" y1="932.00" x2="384.00" y2="932.00" stroke="#E2E8F0" stroke-width="1" />
+<rect x="56.00" y="932.00" width="328.00" height="42.00" fill="#FFFFFF" stroke="none" stroke-width="1" />
+<text x="72.0" y="958.4" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17" font-weight="500" fill="#000000" text-anchor="start">Sulawesi Selatan</text>
+<rect x="386.00" y="933.50" width="204.00" height="39.00" fill="#F3F5F8" stroke="none" stroke-width="1" />
+<text x="488.0" y="958.4" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17" font-weight="500" fill="#475569" text-anchor="middle">–</text>
+<rect x="594.00" y="933.50" width="204.00" height="39.00" fill="#F3F5F8" stroke="none" stroke-width="1" />
+<text x="696.0" y="958.4" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17" font-weight="500" fill="#475569" text-anchor="middle">–</text>
+<rect x="802.00" y="933.50" width="204.00" height="39.00" fill="#E5F1F3" stroke="none" stroke-width="1" />
+<text x="904.0" y="958.4" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17" font-weight="500" fill="#000000" text-anchor="middle">2</text>
+<rect x="1010.00" y="933.50" width="204.00" height="39.00" fill="#E5F1F3" stroke="none" stroke-width="1" />
+<text x="1112.0" y="958.4" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17" font-weight="500" fill="#000000" text-anchor="middle">1</text>
+<rect x="1218.00" y="933.50" width="204.00" height="39.00" fill="#F3F5F8" stroke="none" stroke-width="1" />
+<text x="1320.0" y="958.4" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17" font-weight="500" fill="#475569" text-anchor="middle">–</text>
+<rect x="1426.00" y="933.50" width="116.00" height="39.00" fill="#EEF2F6" stroke="none" stroke-width="1" />
+<text x="1484.0" y="958.4" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17" font-weight="700" fill="#000000" text-anchor="middle">3</text>
+<line x1="56.00" y1="974.00" x2="384.00" y2="974.00" stroke="#E2E8F0" stroke-width="1" />
+<line x1="56.00" y1="977.00" x2="1544.00" y2="977.00" stroke="#0F172A" stroke-width="1.2" />
+<rect x="56.00" y="980.00" width="328.00" height="52.00" fill="#EEF2F6" stroke="none" stroke-width="1" />
+<text x="72.0" y="1011.4" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17" font-weight="700" fill="#000000" text-anchor="start">Total Terdata</text>
+<rect x="386.00" y="981.50" width="204.00" height="49.00" fill="#EEF2F6" stroke="none" stroke-width="1" />
+<text x="488.0" y="1011.4" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17" font-weight="700" fill="#000000" text-anchor="middle">124</text>
+<rect x="594.00" y="981.50" width="204.00" height="49.00" fill="#EEF2F6" stroke="none" stroke-width="1" />
+<text x="696.0" y="1011.4" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17" font-weight="700" fill="#000000" text-anchor="middle">197</text>
+<rect x="802.00" y="981.50" width="204.00" height="49.00" fill="#EEF2F6" stroke="none" stroke-width="1" />
+<text x="904.0" y="1011.4" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17" font-weight="700" fill="#000000" text-anchor="middle">85</text>
+<rect x="1010.00" y="981.50" width="204.00" height="49.00" fill="#EEF2F6" stroke="none" stroke-width="1" />
+<text x="1112.0" y="1011.4" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17" font-weight="700" fill="#000000" text-anchor="middle">46</text>
+<rect x="1218.00" y="981.50" width="204.00" height="49.00" fill="#EEF2F6" stroke="none" stroke-width="1" />
+<text x="1320.0" y="1011.4" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17" font-weight="700" fill="#000000" text-anchor="middle">14</text>
+<rect x="1426.00" y="981.50" width="116.00" height="49.00" fill="#EEF2F6" stroke="none" stroke-width="1" />
+<text x="1484.0" y="1011.4" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17" font-weight="700" fill="#000000" text-anchor="middle">466</text>
+<line x1="56.00" y1="1062.00" x2="1544.00" y2="1062.00" stroke="#CBD5E1" stroke-width="1" />
+<text x="56.0" y="1087.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="14.5" font-weight="400" fill="#334155" text-anchor="start">Catatan: – = tidak ada penyedia tercatat. DTW = daya tarik wisata.</text>
+<text x="56.0" y="1108.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="14.5" font-weight="400" fill="#334155" text-anchor="start">Sumber: Kementerian Pariwisata (Indonesia Gourmet Guide 2026); Forbes Travel Guide; Tatler Best Indonesia; Google Maps; inventaris DTW nasional, diolah.</text></svg>
