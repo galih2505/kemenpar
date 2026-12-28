@@ -400,20 +400,20 @@ class Renderer:
         table.alignment = WD_TABLE_ALIGNMENT.CENTER
         table.autofit = False
         table_borders(table, TABLE_BORDER, "4")
-        widths = column_widths(rows, CONTENT_W)
+        size, pad, widths = fit_table(rows, CONTENT_W)
         fixed_layout(table, widths)
         for r, row in enumerate(rows):
             for c in range(ncol):
                 cell = table.cell(r, c)
                 text = row[c] if c < len(row) else ""
-                cell_margins(cell, top=70, bottom=70, left=100, right=100)
+                cell_margins(cell, top=70, bottom=70, left=pad, right=pad)
                 p = cell.paragraphs[0]
                 pf = p.paragraph_format
                 pf.alignment = WD_ALIGN_PARAGRAPH.LEFT
                 pf.space_before = Pt(0)
                 pf.space_after = Pt(0)
                 pf.line_spacing = 1.08
-                add_inline(p, text, size=9.5, bold=(r == 0))
+                add_inline(p, text, size=size, bold=(r == 0))
                 if r == 0:
                     shade(cell, TABLE_HEAD_FILL)
             row_flag(table.rows[r], "cantSplit")
@@ -423,6 +423,90 @@ class Renderer:
     def save(self, path):
         # Bersihkan paragraf kosong terakhir bila ada.
         self.doc.save(str(path))
+
+
+# ---------------------------------------------------------------- lebar kolom
+_FONT_FILES = {
+    False: ("/usr/share/fonts/truetype/crosextra/Carlito-Regular.ttf", "Carlito-Regular.ttf"),
+    True: ("/usr/share/fonts/truetype/crosextra/Carlito-Bold.ttf", "Carlito-Bold.ttf"),
+}
+_font_cache = {}
+
+
+def _font(bold, size_pt):
+    """Font Carlito (setara metrik Calibri) untuk mengukur lebar kata."""
+    key = (bold, round(size_pt, 2))
+    if key not in _font_cache:
+        from PIL import ImageFont
+        path = None
+        for cand in _FONT_FILES[bold]:
+            if Path(cand).exists():
+                path = cand
+                break
+        if path is None:
+            import subprocess
+            name = "Carlito:bold" if bold else "Carlito"
+            try:
+                path = subprocess.run(["fc-match", "-f", "%{file}", name], capture_output=True, text=True).stdout.strip() or None
+            except OSError:
+                path = None
+        _font_cache[key] = ImageFont.truetype(path, int(round(size_pt * 20))) if path else None
+    return _font_cache[key]
+
+
+def _pieces(word):
+    """Pengolah kata memutus baris setelah tanda hubung, tanda pisah, atau garis miring."""
+    return [x for x in re.split(r"(?<=[-\u2013\u2014/])", word) if x]
+
+
+def min_column_widths(rows, size_pt, pad_twip):
+    """Lebar minimum tiap kolom (EMU) agar tidak ada kata yang terpotong di tengah."""
+    ncol = len(rows[0])
+    out = []
+    for c in range(ncol):
+        widest = 0.0
+        for r, row in enumerate(rows):
+            text = re.sub(r"[*_]", "", row[c]) if c < len(row) else ""
+            f = _font(r == 0, size_pt)
+            for w in text.split():
+                for piece in _pieces(w):
+                    if f is not None:
+                        widest = max(widest, f.getlength(piece) / 20)   # pt
+                    else:
+                        widest = max(widest, len(piece) * size_pt * 0.55)
+        # margin kiri+kanan, sedikit ruang aman (4%), dan toleransi pembulatan.
+        pt = widest * 1.04 + 2 * pad_twip / 20 + 1.5
+        out.append(Pt(pt))
+    return out
+
+
+def fit_table(rows, total):
+    """Pilih ukuran huruf dan margin sel tabel, lalu hitung lebar kolom.
+
+    Lebar kolom mengikuti bobot isi, tetapi tidak boleh lebih sempit daripada
+    kata terpanjang pada kolom itu. Bila jumlah lebar minimum melebihi lebar
+    area konten, ukuran huruf (lalu margin sel) dikecilkan bertahap.
+    """
+    base = column_widths(rows, total)
+    for size, pad in ((9.5, 100), (9, 100), (8.5, 100), (8.5, 60), (8, 60), (7.5, 60), (7, 50)):
+        mins = min_column_widths(rows, size, pad)
+        if sum(mins) <= total:
+            widths = list(base)
+            for _ in range(len(widths) + 1):
+                short = [i for i, w in enumerate(widths) if w < mins[i]]
+                if not short:
+                    break
+                deficit = sum(mins[i] - widths[i] for i in short)
+                for i in short:
+                    widths[i] = mins[i]
+                donors = [i for i in range(len(widths)) if i not in short and widths[i] > mins[i]]
+                surplus = sum(widths[i] - mins[i] for i in donors)
+                if not donors or surplus <= 0:
+                    break
+                for i in donors:
+                    widths[i] -= deficit * (widths[i] - mins[i]) / surplus
+            return size, pad, widths
+    return 7, 50, [total * m / sum(mins) for m in mins]
 
 
 def column_widths(rows, total):
