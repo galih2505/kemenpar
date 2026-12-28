@@ -152,7 +152,7 @@ def keep_with_next(par):
 
 
 # ---------------------------------------------------------------- teks sebaris
-INLINE = re.compile(r"(\*\*[^*]+\*\*|\*[^*\s][^*]*\*)")
+INLINE = re.compile(r"(\*\*(?:[^*]|\*(?!\*))+?\*\*|\*[^*\s][^*]*\*)")
 
 
 def add_inline(par, text, size=None, bold=False, italic=False):
@@ -162,6 +162,9 @@ def add_inline(par, text, size=None, bold=False, italic=False):
         b, i, content = bold, italic, part
         if part.startswith("**") and part.endswith("**") and len(part) > 4:
             b, content = True, part[2:-2]
+            if "*" in content:
+                add_inline(par, content, size=size, bold=True, italic=italic)
+                continue
         elif part.startswith("*") and part.endswith("*") and len(part) > 2:
             i, content = True, part[1:-1]
         run = par.add_run(content)
@@ -279,6 +282,10 @@ class Renderer:
             pf.space_before = Pt(18)
             pf.space_after = Pt(8)
             add_inline(p, text, size=14, bold=True)
+        elif level == 5:
+            pf.space_before = Pt(10)
+            pf.space_after = Pt(4)
+            add_inline(p, text, size=11.5, bold=True)
         else:
             pf.space_before = Pt(12)
             pf.space_after = Pt(6)
@@ -567,6 +574,8 @@ def render(md_path: Path, out_path: Path, header_text: str):
             continue
         if s.startswith("## "):
             r.chapter_title(s[3:].strip())
+        elif s.startswith("##### "):
+            r.heading(s[6:].strip(), 5)
         elif s.startswith("#### "):
             r.heading(s[5:].strip(), 4)
         elif s.startswith("### "):

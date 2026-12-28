@@ -129,6 +129,8 @@ Sumber: Strategi Pemasaran Pariwisata April 2025 [13]; MarkPlus September 2025 [
 
 Sintesis Kemenpar tanggal 22 Oktober 2026 menyatukan arsitektur kampanye di bawah merek Wonderful Indonesia, dengan program Go Beyond the Ordinary, Di Indonesia Aja, Desa Wisata, Keep the Wonder, dan Event by Indonesia [9]. Penilaian terhadap setiap rekomendasi dari keempat dokumen diuraikan pada Subbab 5.5; laporan ini tetap memakai target Renstra sebagai acuan resmi, sedangkan angka target lain dicatat untuk menjelaskan perbedaan antardokumen.
 
+> **[INSIGHT]** RPJMN mengukur kegiatan menurut destinasi, sedangkan Renstra Deputi Bidang Pemasaran mengukurnya menurut kelompok pasar, sehingga hasil promosi sulit dikaitkan dengan kinerja destinasi tertentu. Pencatatan yang menghubungkan kelompok pasar dengan destinasi yang dipromosikan akan membuat kontribusi setiap kegiatan promosi lebih mudah ditelusuri.
+
 #### 2.1.5 Matriks Indikator Kinerja Pemasaran
 
 Matriks indikator kinerja pemasaran memuat 41 indikator pada empat tingkat (Tabel 2.7); sebanyak 30 di antaranya belum memiliki nilai dasar dalam dokumen perencanaannya [6, 7, 8]. Kekurangan ini paling banyak terdapat pada indikator kegiatan dan rincian keluaran, yang umumnya hanya mencatat target jumlah promosi atau publikasi.
@@ -168,6 +170,8 @@ Renstra Kemenpar menyediakan kerangka pendanaan indikatif sebesar Rp2.165,23 mil
 Sumber: Renstra Kemenpar 2025–2029 [7], diolah. Perbedaan penjumlahan disebabkan oleh pembulatan. Jumlah komponen kegiatan lebih kecil daripada total program karena program memuat kegiatan lain.
 
 Sebagian besar kenaikan kerangka pendanaan setelah 2025 berada pada kegiatan strategi dan komunikasi pemasaran. Alokasi untuk pemasaran nusantara relatif tetap, sekitar Rp28,9–32,0 miliar per tahun pada 2026–2029, meskipun pasar wisnus merupakan pasar dengan jumlah perjalanan terbesar. Pagu tahunan yang benar-benar tersedia dapat berbeda dari kerangka indikatif ini, seperti terlihat pada kesenjangan antara pagu 2026 sebesar Rp210,1 miliar dan rencana Renstra 2026 sebesar Rp484,8 miliar yang dibahas pada Subbab 2.6.4. Penyesuaian anggaran promosi dapat dipertimbangkan berdasarkan kesenjangan tersebut dan evaluasi kinerja yang terukur (R63).
+
+> **[INSIGHT]** Kenaikan kerangka pendanaan Renstra setelah tahun pertama sebagian besar berada pada kegiatan strategi dan komunikasi pemasaran, sementara alokasi pemasaran nusantara relatif tetap. Pola ini kurang sejalan dengan peran pasar wisnus sebagai pasar dengan jumlah perjalanan terbesar.
 
 #### 2.1.7 Realisme Target 2029
 
@@ -239,6 +243,8 @@ Malaysia menjadi negara asal terbesar pada 2024 dengan 2.270.556 kunjungan (16,3
 Kedatangan wisman juga terpusat pada sedikit pintu masuk. Bandara Ngurah Rai menerima 6.308.541 kunjungan atau 45,43% dari seluruh kunjungan, Bandara Soekarno-Hatta 2.524.253 kunjungan (18,18%), dan Pelabuhan Batam 1.316.219 kunjungan (9,48%) [3]. Pintu masuk perbatasan darat dan laut mencatat 1.936.330 kunjungan (13,94%) [3]. Sejalan dengan besarnya kedatangan melalui Bandara Ngurah Rai, Bali menjadi provinsi tujuan utama bagi 37,99% wisman, diikuti Kepulauan Riau (11,97%) dan Sumatera Utara (7,42%) [12].
 
 Pola bulanan 2024 menunjukkan kunjungan terendah pada Januari, yaitu 927.746 kunjungan, dan tertinggi pada Agustus, yaitu 1.339.946 kunjungan [3]. Kunjungan meningkat kembali pada Desember menjadi 1.228.630 kunjungan; selisih antara bulan terendah dan tertinggi memberi ruang bagi promosi pada awal tahun untuk meratakan kunjungan.
+
+> **[INSIGHT]** Terpusatnya kedatangan wisman di Bandara Ngurah Rai membuat penyebaran kunjungan bergantung pada ketersediaan perjalanan lanjutan dari Bali dan pada pemanfaatan pintu masuk lain. Rendahnya kunjungan pada awal tahun juga membuka ruang bagi promosi musiman untuk meratakan kedatangan sepanjang tahun.
 
 #### 2.2.3 Perjalanan Wisatawan Nusantara
 
@@ -325,6 +331,8 @@ Rata-rata pengeluaran wisman per malam pada 2024 sebesar US$121,88, dihitung dar
 
 Pola tersebut sesuai dengan temuan penelitian di berbagai negara. Di pantai Mediterania Spanyol, rata-rata pengeluaran harian wisatawan asing turun dari €162,30 untuk kunjungan 1–3 malam menjadi €51,91 untuk kunjungan lebih dari 14 malam [22]. Hubungan negatif yang lebih lemah ditemukan di Kepulauan Canaria [23], sedangkan data Indonesia tahun 2013–2016 juga menunjukkan pengaruh negatif lama tinggal terhadap pengeluaran harian wisatawan asing [24]. Total pengeluaran tetap dapat meningkat ketika perjalanan diperpanjang, tetapi tambahan manfaatnya cenderung mengecil [19]. Penelitian Wang dan kolega pada pengunjung destinasi perjudian juga menemukan efek kejenuhan ketika lama perjalanan bertambah, yang terlihat pada pengeluaran, kepuasan, serta niat untuk merekomendasikan dan mengunjungi kembali destinasi [25]. Park dan kolega menemukan bahwa lama tinggal tidak lagi berpengaruh signifikan terhadap total pengeluaran setelah endogenitas dikendalikan [26]. Karena itu, hubungan antara lama tinggal dan belanja dibaca sebagai kecenderungan, dan perpanjangan lama tinggal tidak dapat langsung diterjemahkan menjadi kenaikan belanja dengan proporsi yang sama.
 
+> **[INSIGHT]** Kecilnya pengeluaran wisman untuk penerbangan domestik mengindikasikan bahwa perjalanan lanjutan antardaerah belum banyak menjadi bagian dari kunjungan wisman. Paket yang menggabungkan penerbangan antardaerah dengan kegiatan di destinasi lain dapat menambah belanja sekaligus memperluas sebaran kunjungan.
+
 #### 2.2.5 Brand Awareness Index
 
 Pengukuran BAI 2024 dilakukan melalui survei daring di empat negara, yaitu Indonesia, Tiongkok, India, dan Australia, karena anggaran survei terbatas. Menurut Survei BAI 2024 yang dikutip dalam Renstra Deputi Bidang Pemasaran, skor BAI Wonderful Indonesia pada pasar internasional sebesar 2,52 [8]. India mencatat skor tertinggi (2,38), diikuti Australia (2,11) dan Tiongkok (2,08), sedangkan skor pasar nusantara sebesar 3,21 [8]. Seluruh skor tersebut berada di bawah target 2024 sebesar 4. Skor internasional 2,52 lebih tinggi daripada skor ketiga negara yang dilaporkan; kedua kelompok angka dicatat sesuai Renstra Deputi Bidang Pemasaran, yang tidak menjelaskan penyebab perbedaannya [8].
@@ -332,6 +340,8 @@ Pengukuran BAI 2024 dilakukan melalui survei daring di empat negara, yaitu Indon
 Komponen ingatan spontan menjadi penyebab utama rendahnya BAI; pada pasar internasional, skor ingatan merek (*brand recall*) sebesar 1,27, sementara skor pengenalan merek (*brand recognition*) mencapai 3,77 [8]. Pada pasar nusantara, skor ingatan merek turun dari 3,98 menjadi 2,11, dan 83% responden tidak dapat menyebutkan merek Wonderful Indonesia tanpa bantuan [8]. Wisatawan dengan demikian cukup mengenali Wonderful Indonesia ketika melihatnya, tetapi jarang mengingatnya sendiri saat memikirkan tujuan perjalanan.
 
 Penelitian di Uni Emirat Arab menunjukkan bahwa ekuitas merek destinasi dan keaslian merek memengaruhi niat berkunjung [27]. Evaluasi kampanye daring di Yunani juga menunjukkan bahwa perangkat digital lebih efektif memengaruhi pilihan destinasi apabila dipadukan dengan perencanaan pemasaran yang strategis [28]. Kedua temuan ini mendukung penyatuan pesan merek dan pengukuran kampanye pada setiap tahap perjalanan wisatawan. Perbandingan BAI 2024 dengan BAI 2025 pada Subbab 2.6.2 bersifat indikatif karena cakupan survei berbeda.
+
+> **[INSIGHT]** Wonderful Indonesia lebih sering dikenali ketika ditampilkan daripada diingat secara spontan, baik di pasar internasional maupun di pasar nusantara. Kampanye karena itu perlu membangun ingatan spontan agar Indonesia masuk dalam pertimbangan wisatawan sejak awal pemilihan destinasi.
 
 #### 2.2.6 Pelaksanaan Kegiatan Promosi dan Komunikasi
 
@@ -352,6 +362,8 @@ Sumber: Renstra Deputi Bidang Pemasaran 2025–2029 [8], diolah.
 Jangkauan promosi kementerian pada pasar domestik masih terbatas; hanya 19,40% perjalanan wisnus untuk berlibur/rekreasi pada 2024 yang terkait dengan paparan promosi kementerian, sedangkan 80,60% lainnya tidak [4]. Renstra Deputi Bidang Pemasaran juga mencatat koordinasi yang belum optimal antara pemerintah pusat, pemerintah daerah, dan industri, serta pemanfaatan teknologi digital yang masih terbatas [8].
 
 Kekuatan kegiatan promosi terletak pada keragaman kanal dan keterlibatan mitra industri; kelemahannya terletak pada pengukuran, karena uraian kegiatan lebih banyak menjelaskan pelaksanaan daripada hasil berupa pemesanan dan kunjungan. Penilaian kampanye daring akan lebih lengkap apabila setiap tahap, dari kesadaran hingga pemesanan, diukur dengan indikator yang saling berhubungan [28].
+
+> **[INSIGHT]** Sebagian besar perjalanan wisnus untuk berlibur berlangsung tanpa kaitan dengan paparan promosi kementerian, padahal kementerian telah menggunakan banyak kanal promosi. Jangkauan promosi domestik dapat diperluas melalui mitra yang sudah berhubungan langsung dengan wisatawan, seperti agen perjalanan, maskapai, dan platform digital.
 
 #### 2.2.7 Kinerja Dibandingkan Negara Pesaing
 
@@ -446,6 +458,8 @@ Pada tahun yang sama, penduduk Indonesia melakukan 8.946.794 perjalanan ke luar 
 
 Kampanye musiman #MudikYuk dan #LebaranDiJakartaAja [13] dapat menambahkan kegiatan wisata pada perjalanan untuk mengunjungi keluarga dan bekerja. Kedua kampanye itu layak dijalankan dengan syarat waktunya mengikuti pola bulanan perjalanan wisnus (R45). Pada 2024, puncak perjalanan semester pertama terjadi pada April, bertepatan dengan libur Idulfitri [4, 8].
 
+> **[INSIGHT]** Sebagian besar perjalanan wisnus dilakukan untuk tujuan selain berlibur, termasuk mengunjungi teman atau keluarga dan mudik. Penawaran kegiatan wisata selama perjalanan tersebut memungkinkan peningkatan belanja wisnus tanpa hanya bergantung pada penambahan perjalanan liburan.
+
 #### 2.3.3 Ringkasan Segmentasi Wisatawan
 
 Penggabungan keempat dimensi menghasilkan enam kelompok wisatawan yang menjadi dasar penentuan fokus pasar pada Bab III (Tabel 2.19). Pengelompokan ini merupakan sintesis tim penyusun dari data BPS 2024 dan kerangka segmentasi dalam Pedoman [2, 3, 4, 12].
@@ -478,6 +492,8 @@ Kemenpar menetapkan 13 destinasi prioritas yang tersebar dari Sumatera hingga Pa
 Enam DPP pengembangan sebagian besar berada di luar Jawa dan bertumpu pada wisata alam serta bahari. Keenamnya adalah Manado–Likupang, Bangka Belitung, Raja Ampat, Bromo–Tengger–Semeru, Wakatobi, dan Morotai [6]; Bromo–Tengger–Semeru di Jawa Timur merupakan satu-satunya DPP pengembangan yang bertema utama pegunungan.
 
 Tiga destinasi regeneratif telah menjadi pintu masuk utama wisman. RPJMN mengarahkan Bali pada penguatan merek sebagai destinasi dunia, Greater Jakarta pada wisata perkotaan dan MICE (pertemuan, insentif, konvensi, dan pameran), serta Kepulauan Riau pada pariwisata ramah muslim dan wisata kesehatan [6]. Ketiga destinasi ini dapat menjadi titik awal perjalanan lanjutan ke DPP lain.
+
+> **[INSIGHT]** Bali, Greater Jakarta, dan Kepulauan Riau telah menjadi pintu masuk utama wisman, sehingga ketiga destinasi ini dapat menghubungkan wisatawan dengan destinasi prioritas lainnya. Hubungan antardestinasi tersebut akan lebih mudah dipasarkan apabila tema khas setiap destinasi prioritas disusun menjadi satu rangkaian perjalanan.
 
 #### 2.4.2 Kesiapan Destinasi (4A)
 
@@ -613,6 +629,8 @@ Tamu domestik mendominasi penggunaan hotel, baik hotel bintang maupun nonbintang
 
 Kemampuan digital pelaku usaha menentukan seberapa jauh mereka dapat ikut serta dalam kampanye nasional. Sekitar tiga dari sepuluh usaha akomodasi belum menggunakan internet sebagai sarana promosi, dan 27,01% usaha daya tarik wisata komersial belum menggunakan internet [39, 40]. Pekerja pada usaha akomodasi yang berpendidikan kejuruan pariwisata, mulai dari sekolah menengah kejuruan hingga sarjana, berjumlah 27,86% [40]. Kondisi ini membatasi kecepatan pelaku usaha dalam menyesuaikan layanan dengan standar pasar internasional.
 
+> **[INSIGHT]** Wisatawan nusantara menopang kestabilan usaha akomodasi, sementara tingkat penghunian hotel masih menyisakan ruang untuk tambahan tamu. Karena sebagian besar usaha akomodasi dikelola sendiri oleh pemiliknya, pemanfaatan kapasitas kosong itu lebih mudah dilakukan melalui asosiasi dan platform digital.
+
 > **[INSIGHT]** Indonesia memiliki banyak destinasi dengan pembeda yang jelas, tetapi kunjungan wisman dan kapasitas layanan masih terpusat di Bali serta Jawa. Penyebaran promosi ke destinasi lain akan lebih berhasil jika disertai kesiapan akses, layanan, dan kemampuan digital pelaku usaha setempat.
 
 ### 2.5 Rangkuman Analisis Situasi
@@ -710,6 +728,8 @@ Dibandingkan dengan enam negara pesaing, pertumbuhan kedatangan ke Indonesia pad
 
 Sumber: BPS [3]; MOTS Thailand [31]; Tourism Malaysia [29]; Singapore Department of Statistics [33]; VNAT [32]; JNTO [30]; KTO [34]; World Economic Forum [18], diolah. Data Malaysia mencakup pengunjung harian; data Singapura tidak mencakup warga negara Malaysia yang tiba melalui jalur darat.
 
+> **[INSIGHT]** Capaian BAI total pada survei terbaru menutupi lemahnya kesadaran merek di pasar mancanegara, terutama di Jepang dan Australia. Australia memerlukan perhatian khusus karena pasar ini menghasilkan nilai belanja wisman terbesar, tetapi skor kesadaran mereknya justru menurun.
+
 #### 2.6.3 Perkembangan Pasar Wisatawan
 
 Pada 2025, kunjungan meningkat pada 13 dari 15 negara fokus pasar; pengecualiannya adalah Belanda, yang menurun 18,68%, dan Amerika Serikat, yang menurun 0,91% [3]. Sebaliknya, pengeluaran per kunjungan hanya meningkat pada tiga negara, yaitu Korea Selatan, Tiongkok, dan Prancis [20]. Nilai belanja Australia, pasar dengan nilai terbesar, turun dari US$2.862,39 juta menjadi US$2.521,30 juta meskipun jumlah kunjungannya bertambah.
@@ -757,6 +777,8 @@ Gambar 2.10 merangkum perkembangan segmentasi wisman dan wisnus; Milenial tetap 
 Sumber: BPS [3, 4, 12, 20, 35, 47]; Kemenpar [2, 8]; Laporan BAI 2025 [48], diolah.
 
 Kajian MarkPlus September 2025 membagi pasar menurut tingkatan pasar, sedangkan Dentsu 2026 membaginya menurut tingkat kesadaran merek [14, 15]. Kedua pendekatan tersebut dapat digunakan bersama segmentasi BPS; pembagian menurut tingkatan membantu menentukan intensitas anggaran, sementara pembagian menurut kesadaran merek membantu memilih pesan kampanye. Secara keseluruhan, profil dasar wisman dan wisnus pada 2024 tetap berlaku pada 2025.
+
+> **[INSIGHT]** Hampir seluruh perjalanan wisnus dilakukan tanpa paket wisata, sehingga informasi destinasi dan kemudahan memesan layanan secara terpisah menentukan pilihan wisatawan nusantara. Pada pasar wisman, bertambahnya kunjungan dari sebagian besar negara fokus pasar belum diikuti kenaikan pengeluaran per kunjungan.
 
 #### 2.6.4 Perkembangan 2026 dan Kinerja Kementerian Pariwisata
 
@@ -821,6 +843,8 @@ Popularitas daya tarik wisata berdasarkan data pencarian Semrush yang diambil pa
 **Gambar 2.15 Kuadran Popularitas Daya Tarik Wisata bagi Wisatawan Mancanegara dan Nusantara (V-16)**
 
 Sumber: Semrush, rata-rata volume pencarian bulanan, diambil 12 Desember 2026 [64], diolah.
+
+> **[INSIGHT]** Krisis geopolitik dan perlambatan pertumbuhan kunjungan wisman memperlihatkan kerentanan pasar jarak jauh, sedangkan kunjungan dari Tiongkok tetap meningkat pada periode yang sama. Pembagian pasar menjadi pasar aktif dan pasar yang dipertahankan memberi ruang untuk menyesuaikan promosi ketika kondisi eksternal berubah.
 
 #### 2.6.5 Implikasi bagi Strategi 2027
 
