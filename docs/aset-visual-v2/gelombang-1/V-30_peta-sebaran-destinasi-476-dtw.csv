@@ -1,0 +1,476 @@
+﻿id_dtw,nama_dtw,provinsi,lintang,bujur,kategori,inset,bobot
+DTW-001,Candi Borobudur,Jawa Tengah,-7.607874,110.203751,Budaya,DI Yogyakarta dan sekitarnya,1
+DTW-002,Candi Perwara,Jawa Tengah,-7.752005,110.4914,Budaya,DI Yogyakarta dan sekitarnya,1
+DTW-003,Candi Bubrah,Jawa Tengah,-7.746561,110.49294,Budaya,DI Yogyakarta dan sekitarnya,1
+DTW-004,Candi Brahma,DI Yogyakarta,-7.752318,110.491199,Budaya,DI Yogyakarta dan sekitarnya,1
+DTW-005,Candi Prambanan,DI Yogyakarta,-7.752005,110.4914,Budaya,DI Yogyakarta dan sekitarnya,1
+DTW-006,Kawasan Candi Prambanan,Jawa Tengah,-7.754213,110.49433,Lainnya,DI Yogyakarta dan sekitarnya,1
+DTW-007,Pintu Masuk Candi Prambanan,Jawa Tengah,-7.754027,110.495375,Budaya,DI Yogyakarta dan sekitarnya,1
+DTW-008,Candi Prambanan,DI Yogyakarta,-7.752021,110.491467,Budaya,DI Yogyakarta dan sekitarnya,1
+DTW-009,Tebing Breksi official,DI Yogyakarta,-7.782971,110.504461,Lainnya,DI Yogyakarta dan sekitarnya,1
+DTW-010,Tebing Breksi,DI Yogyakarta,-7.781571,110.504583,Lainnya,DI Yogyakarta dan sekitarnya,1
+DTW-012,Bukit Bintang,DI Yogyakarta,-7.84593,110.479828,Alam,DI Yogyakarta dan sekitarnya,1
+DTW-013,Pulo Kenanga,DI Yogyakarta,-7.808949,110.359887,Budaya,DI Yogyakarta dan sekitarnya,1
+DTW-014,Plengkung Jagabaya (Plengkung Tamansari),DI Yogyakarta,-7.808652,110.356179,Budaya,DI Yogyakarta dan sekitarnya,1
+DTW-015,Pantai Kuta Lombok,Nusa Tenggara Barat,-8.894752,116.28317,Alam,Nasional,1
+DTW-016,Sirkuit Internasional Pertamina Mandalika,Nusa Tenggara Barat,-8.895157,116.304228,Buatan,Nasional,1
+DTW-017,Taman Nasional Gunung Rinjani,Nusa Tenggara Barat,-8.359777,116.52431,Alam,Nasional,1
+DTW-018,Taman Nasional Gunung Rinjani,Nusa Tenggara Barat,-8.42543,116.395803,Alam,Nasional,1
+DTW-019,Pantai Senggigi,Nusa Tenggara Barat,-8.478734,116.037609,Alam,Nasional,1
+DTW-020,Gili Trawangan,Nusa Tenggara Barat,-8.348292,116.038433,Alam,Nasional,1
+DTW-021,Gili Air,Nusa Tenggara Barat,-8.359045,116.081283,Alam,Nasional,1
+DTW-022,Gili Meno beach,Nusa Tenggara Barat,-8.35247,116.061685,Alam,Nasional,1
+DTW-023,Pink Beach Lombok,Nusa Tenggara Barat,-8.855374,116.56225,Alam,Nasional,1
+DTW-024,Pantai Bebas Parapat,Sumatera Utara,2.668398,98.937043,Lainnya,Nasional,1
+DTW-025,Bukit Indah Simarjarunjung,Sumatera Utara,2.813761,98.781632,Alam,Nasional,1
+DTW-026,Air Terjun Sipiso-piso,Sumatera Utara,2.916487,98.519504,Alam,Nasional,1
+DTW-027,Menara Pandang Tele,Sumatera Utara,2.552062,98.639813,Alam,Nasional,1
+DTW-028,Bukit Holbung Samosir,Sumatera Utara,2.530006,98.697327,Alam,Nasional,1
+DTW-029,Makam Tua Raja Sidabutar,Sumatera Utara,2.651315,98.860582,Budaya,Nasional,1
+DTW-030,Museum Batak T.B. Silalahi Center,Sumatera Utara,2.332842,99.04817,Budaya,Nasional,1
+DTW-031,Danau Toba Parapat,Sumatera Utara,2.68382,98.926076,Lainnya,Nasional,1
+DTW-032,Batu Kursi Raja Siallagan ( Stone Chair of King Siallagan ),Sumatera Utara,2.678797,98.836493,Budaya,Nasional,1
+DTW-033,Museum Huta Bolon Simanindo,Sumatera Utara,2.752249,98.744103,Budaya,Nasional,1
+DTW-034,Taman Nasional Komodo,Nusa Tenggara Timur,-8.527716,119.48332,Alam,Nasional,1
+DTW-035,Gua Batu Cermin,Nusa Tenggara Timur,-8.479371,119.899196,Alam,Nasional,1
+DTW-036,Puncak Waringin,Nusa Tenggara Timur,-8.494919,119.879615,Lainnya,Nasional,1
+DTW-037,Pulau Padar,Nusa Tenggara Timur,-8.648991,119.583259,Alam,Nasional,1
+DTW-038,Pulau Komodo,Nusa Tenggara Timur,-8.585046,119.441148,Alam,Nasional,1
+DTW-039,Pantai Merah,Nusa Tenggara Timur,-8.601203,119.51979,Alam,Nasional,1
+DTW-040,Bukit Amelia,Nusa Tenggara Timur,-8.464688,119.876109,Alam,Nasional,1
+DTW-041,Sylvia Hills Labuan bajo,Nusa Tenggara Timur,-8.463358,119.875606,Alam,Nasional,1
+DTW-042,Pink Beach,Nusa Tenggara Timur,-8.656049,119.559262,Lainnya,Nasional,1
+DTW-043,Pantai Pede,Nusa Tenggara Timur,-8.506322,119.877845,Alam,Nasional,1
+DTW-044,Kanawa Island,Nusa Tenggara Timur,-8.494869,119.758718,Alam,Nasional,1
+DTW-045,Tugu Zero Point,Sulawesi Utara,1.490719,124.839143,Budaya,Nasional,1
+DTW-046,Monumen Yesus Memberkati,Sulawesi Utara,1.438019,124.847613,Budaya,Nasional,1
+DTW-047,Pantai Paal,Sulawesi Utara,1.651507,125.161881,Alam,Nasional,1
+DTW-048,Taman Berkat (GODBLESS PARK) Manado,Sulawesi Utara,1.467313,124.829161,Buatan,Nasional,1
+DTW-049,Taman Nasional Bunaken,Sulawesi Utara,1.619301,124.766174,Alam,Nasional,1
+DTW-050,Makatete Hills,Sulawesi Utara,1.429121,124.825261,Lainnya,Nasional,1
+DTW-051,Pantai Malalayang,Sulawesi Utara,1.460192,124.794792,Buatan,Nasional,1
+DTW-052,CitraLand WaterPark Manado,Sulawesi Utara,1.438143,124.849673,Buatan,Nasional,1
+DTW-053,Pantai Pulisan,Sulawesi Utara,1.682496,125.147043,Alam,Nasional,1
+DTW-054,Tokong Ban Hin Kiong,Sulawesi Utara,1.493979,124.844818,Budaya,Nasional,1
+DTW-055,Pantai Tj. Tinggi,Kepulauan Bangka Belitung,-2.551881,107.713777,Alam,Nasional,1
+DTW-056,Danau Kaolin,Kepulauan Bangka Belitung,-2.736802,107.681855,Alam,Nasional,1
+DTW-057,Museum Kata Andrea Hirata,Kepulauan Bangka Belitung,-2.967004,108.164107,Budaya,Nasional,1
+DTW-058,Pulau Lengkuas,Kepulauan Bangka Belitung,-2.537159,107.620535,Budaya,Nasional,1
+DTW-059,Pulau Langkuas,Kepulauan Bangka Belitung,-2.533333,107.6,Alam,Nasional,1
+DTW-060,"Lengkuas "" Old Light House "" Island",Kepulauan Bangka Belitung,-2.537063,107.620448,Lainnya,Nasional,1
+DTW-061,Pasir Padi Beach,Kepulauan Bangka Belitung,-2.107672,106.168786,Alam,Nasional,1
+DTW-062,Pantai Tanjung Kelayang,Kepulauan Bangka Belitung,-2.560438,107.672434,Alam,Nasional,1
+DTW-063,Replika Sekolah Laskar Pelangi,Kepulauan Bangka Belitung,-2.963833,108.152469,Lainnya,Nasional,1
+DTW-064,Leebong Island Resort,Kepulauan Bangka Belitung,-2.961339,107.533997,Lainnya,Nasional,1
+DTW-065,Pantai Batu Berakit,Kepulauan Bangka Belitung,-1.824206,106.119444,Alam,Nasional,1
+DTW-066,Pulau Batu Berlayar,Kepulauan Bangka Belitung,-2.557948,107.656691,Lainnya,Nasional,1
+DTW-067,Pantai Batu Bedil,Kepulauan Bangka Belitung,-2.560589,107.923628,Alam,Nasional,1
+DTW-068,Pantai Tj. Pendam,Kepulauan Bangka Belitung,-2.741181,107.624694,Alam,Nasional,1
+DTW-069,STAR LAKE,Papua Barat Daya,-0.5689,130.27099,Lainnya,Nasional,1
+DTW-070,Piaynemo Raja Ampat,Papua Barat,-0.564208,130.270814,Lainnya,Nasional,1
+DTW-071,Pulau Wajag,Papua Barat Daya,0.159262,130.050493,Alam,Nasional,1
+DTW-072,Pasir Timbul Mansuar Raja Ampat,Papua Barat Daya,-0.550633,130.669381,Alam,Nasional,1
+DTW-073,Kalibiru (Blue River) - Raja Ampat,Papua Barat Daya,-0.301882,130.934208,Alam,Nasional,1
+DTW-074,Raja Ampat Wisata,Papua Barat Daya,-0.42598,130.81034,Lainnya,Nasional,1
+DTW-075,Harfat Jaya Homestay,Papua Barat Daya,-2.042377,130.408404,Lainnya,Nasional,1
+DTW-076,Taman Nasional Bromo Tengger Semeru,Jawa Timur,-8.021875,112.952438,Alam,Nasional,1
+DTW-077,Gn. Bromo,Jawa Timur,-7.942494,112.953012,Alam,Nasional,1
+DTW-078,Lautan Pasir Bromo,Jawa Timur,-7.929121,112.954334,Lainnya,Nasional,1
+DTW-079,Penanjakan Bromo,Jawa Timur,-7.904591,112.951086,Alam,Nasional,1
+DTW-080,Lembah Watangan Bromo Tengger Semeru Nasional Park,Jawa Timur,-7.974333,112.955603,Lainnya,Nasional,1
+DTW-081,Bukit Cinta Taman Nasional Bromo Tengger Semeru,Jawa Timur,-7.914467,112.939603,Lainnya,Nasional,1
+DTW-082,Candi Jawi,Jawa Timur,-7.662501,112.66975,Budaya,Nasional,1
+DTW-083,Gn. Semeru,Jawa Timur,-8.107717,112.922408,Alam,Nasional,1
+DTW-084,Wana Wisata Coban Pelangi,Jawa Timur,-8.011027,112.860406,Lainnya,Nasional,1
+DTW-085,"Air Terjun Coban Pelangi, Malang",Jawa Timur,-8.011408,112.860397,Lainnya,Nasional,1
+DTW-086,"Coban Pelangi, pintu masuk",Jawa Timur,-8.011024,112.860294,Lainnya,Nasional,1
+DTW-087,Air Terjun Tumpak Sewu Lumajang,Jawa Timur,-8.231486,112.917619,Alam,Nasional,1
+DTW-088,Marina Togo Wakatobi,Sulawesi Tenggara,-5.3233,123.532128,Lainnya,Nasional,1
+DTW-089,Taman Nasional Wakatobi,Sulawesi Tenggara,-5.563474,123.930425,Alam,Nasional,1
+DTW-090,Masjid Keraton Liya,Sulawesi Tenggara,-5.376945,123.59202,Budaya,Nasional,1
+DTW-091,Balai Taman Nasional Wakatobi,Sulawesi Tenggara,-5.503683,123.757468,Alam,Nasional,1
+DTW-092,PANTAI WAIKESA,Sulawesi Tenggara,-5.250265,123.561692,Lainnya,Nasional,1
+DTW-093,Pulau Hoga,Sulawesi Tenggara,-5.465278,123.771111,Alam,Nasional,1
+DTW-094,Pantai Cemara,Sulawesi Tenggara,-5.261487,123.519977,Alam,Nasional,1
+DTW-095,Puri Kahyangan Tomia,Sulawesi Tenggara,-5.76032,123.940655,Lainnya,Nasional,1
+DTW-096,Sombu Pier,Sulawesi Tenggara,-5.266406,123.517942,Alam,Nasional,1
+DTW-097,Restoran Pantai Wambuliga Desa Sombu,Sulawesi Tenggara,-5.272202,123.52094,Lainnya,Nasional,1
+DTW-098,Moli'i Sahatu beach,Sulawesi Tenggara,-5.2485,123.587071,Lainnya,Nasional,1
+DTW-099,Sombu Dive,Sulawesi Tenggara,-5.26592,123.519244,Alam,Nasional,1
+DTW-100,Pantai Wambuliga,Sulawesi Tenggara,-5.272185,123.520849,Lainnya,Nasional,1
+DTW-101,Pulau Kapota,Sulawesi Tenggara,-5.355251,123.488794,Alam,Nasional,1
+DTW-102,Museum Trikora,Maluku Utara,2.034022,128.295819,Budaya,Nasional,1
+DTW-103,Dodola Seaport and Beach,Maluku Utara,2.08458,128.194457,Lainnya,Nasional,1
+DTW-104,Pasir Timbul Dodola,Maluku Utara,2.081454,128.193549,Lainnya,Nasional,1
+DTW-105,Private Museum of World War II,Maluku Utara,2.054186,128.35075,Budaya,Nasional,1
+DTW-106,Army Dock Beach,Maluku Utara,2.033819,128.287492,Lainnya,Nasional,1
+DTW-107,Museum Perang Dunia II,Maluku Utara,2.013847,128.283204,Budaya,Nasional,1
+DTW-108,Pantai Gorango,Maluku Utara,2.498296,128.671193,Lainnya,Nasional,1
+DTW-109,Air Kaca,Maluku Utara,2.040527,128.334034,Lainnya,Nasional,1
+DTW-110,Pantai Sopi,Maluku Utara,2.581042,128.5309,Lainnya,Nasional,1
+DTW-111,Garuda Wisnu Kencana Cultural Park,Bali,-8.806995,115.163572,Buatan,Bali,1
+DTW-112,Tanah Lot,Bali,-8.619541,115.086398,Lainnya,Bali,1
+DTW-113,Pintu Masuk Tanah Lot,Bali,-8.616065,115.090966,Lainnya,Bali,1
+DTW-114,Taman Budaya Garuda Wisnu Kencana,Bali,-8.810194,115.168061,Lainnya,Bali,1
+DTW-115,Tanah Lot Bali,Bali,-8.621103,115.086808,Lainnya,Bali,1
+DTW-116,GWK Festival Park,Bali,-8.810902,115.167195,Buatan,Bali,1
+DTW-117,TANAH LOT,Bali,-8.613586,115.086746,Lainnya,Bali,1
+DTW-118,Tanah Lot Temple Square,Bali,-8.616699,115.086899,Budaya,Bali,1
+DTW-119,Tanah Lot,Bali,-8.621172,115.086864,Buatan,Bali,1
+DTW-120,Tanah Lot,Bali,-8.621213,115.086807,Budaya,Bali,1
+DTW-121,Mandala Suci Wenara Wana,Bali,-8.519373,115.26063,Alam,Bali,1
+DTW-122,Pura Luhur Uluwatu,Bali,-8.829143,115.084907,Budaya,Bali,1
+DTW-123,Pura Ulun Danu Beratan Bedugul,Bali,-8.275181,115.166823,Budaya,Bali,1
+DTW-124,Pura Tunjung Beji Ulun Danu Beratan,Bali,-8.275208,115.166645,Budaya,Bali,1
+DTW-125,Abian Desa Rice Terrace,Bali,-8.42835,115.279203,Alam,Bali,1
+DTW-126,Taman Mini Indonesia Indah,DKI Jakarta,-6.304493,106.889339,Budaya,Nasional,1
+DTW-127,Monumen Nasional,DKI Jakarta,-6.175308,106.827111,Budaya,Nasional,1
+DTW-128,Pusat Primata Schmutzer Jakarta,DKI Jakarta,-6.312224,106.820134,Lainnya,Nasional,1
+DTW-129,Dunia Fantasi,DKI Jakarta,-6.127453,106.834346,Buatan,Nasional,1
+DTW-130,Taman Margasatwa Ragunan,DKI Jakarta,-6.306882,106.819252,Alam,Nasional,1
+DTW-131,Sea World Indonesia,DKI Jakarta,-6.125871,106.842794,Buatan,Nasional,1
+DTW-132,Masjid Istiqlal Jakarta,DKI Jakarta,-6.170017,106.830952,Budaya,Nasional,1
+DTW-133,Gereja Katedral Jakarta,DKI Jakarta,-6.169238,106.833376,Budaya,Nasional,1
+DTW-134,Museum Nasional Indonesia,DKI Jakarta,-6.17647,106.821812,Budaya,Nasional,1
+DTW-135,Kawasan Wisata Kota Tua Jakarta,DKI Jakarta,-6.135069,106.81368,Budaya,Nasional,1
+DTW-136,Kebun Raya Bogor,Jawa Barat,-6.597629,106.79957,Alam,Nasional,1
+DTW-137,Welcome To Batam Monument,Kepulauan Riau,1.122301,104.053429,Lainnya,Nasional,1
+DTW-138,Batam Centre Park,Kepulauan Riau,1.128599,104.054619,Buatan,Nasional,1
+DTW-139,Masjid Agung Raja Hamidah Batam Centre,Kepulauan Riau,1.12652,104.052998,Budaya,Nasional,1
+DTW-140,Mega Wisata New Ocarina Batam,Kepulauan Riau,1.152554,104.056834,Buatan,Nasional,1
+DTW-141,Masjid Agung Raja Hamidah Kota Batam,Kepulauan Riau,1.126493,104.053059,Budaya,Nasional,1
+DTW-142,Batam Zoo Paradise,Kepulauan Riau,1.153057,104.052137,Buatan,Nasional,1
+DTW-143,Gurun Pasir Bintan,Kepulauan Riau,1.013551,104.322167,Lainnya,Nasional,1
+DTW-144,Maha Vihara Duta Maitreya Monastery,Kepulauan Riau,1.129163,104.033863,Budaya,Nasional,1
+DTW-145,Kebun Raya Batam,Kepulauan Riau,1.170289,104.080921,Buatan,Nasional,1
+DTW-146,Taman BATAM,Kepulauan Riau,1.170469,104.081351,Buatan,Nasional,1
+DTW-147,Public Lagoi Bay,Kepulauan Riau,1.177282,104.372811,Alam,Nasional,1
+DTW-148,Pulau Penyengat,Kepulauan Riau,0.927778,104.4175,Alam,Nasional,1
+DTW-149,Hutan Pinus Pengger,DI Yogyakarta,-7.871204,110.459514,Alam,DI Yogyakarta dan sekitarnya,1
+DTW-150,Hutan Pinus Mangunan,DI Yogyakarta,-7.925916,110.43034,Buatan,DI Yogyakarta dan sekitarnya,1
+DTW-151,Keraton Ngayogyakarta Hadiningrat,DI Yogyakarta,-7.805442,110.364246,Budaya,DI Yogyakarta dan sekitarnya,1
+DTW-152,Puncak Pinus Becici,DI Yogyakarta,-7.901992,110.437381,Alam,DI Yogyakarta dan sekitarnya,1
+DTW-153,Museum Benteng Vredeburg,DI Yogyakarta,-7.800293,110.366164,Budaya,DI Yogyakarta dan sekitarnya,1
+DTW-154,Pantai Selong Belanak,Nusa Tenggara Barat,-8.873035,116.162438,Alam,Nasional,1
+DTW-155,Pantai Tanjung Aan,Nusa Tenggara Barat,-8.90931,116.321162,Alam,Nasional,1
+DTW-156,Pantai Pandawa,Bali,-8.84528,115.187068,Alam,Bali,1
+DTW-157,Tegallalang Rice Terrace,Bali,-8.431711,115.279303,Alam,Bali,1
+DTW-158,Pantai Kuta,Bali,-8.718493,115.168632,Alam,Bali,1
+DTW-159,Pura Tirta Empul,Bali,-8.415659,115.315328,Budaya,Bali,1
+DTW-160,Tegenungan Waterfall,Bali,-8.575362,115.28896,Alam,Bali,1
+DTW-161,Cunca Wulang Waterfall,Nusa Tenggara Timur,-8.54511,119.99394,Alam,Nasional,1
+DTW-162,Loh Liang National Park,Nusa Tenggara Timur,-8.656418,119.71841,Alam,Nasional,1
+DTW-163,Kelor Island,Nusa Tenggara Timur,-8.5475,119.81472,Alam,Nasional,1
+DTW-164,Rangko Cave,Nusa Tenggara Timur,-8.43267,119.96398,Alam,Nasional,1
+DTW-165,Gili Lawa Darat,Nusa Tenggara Timur,-8.473275,119.55933,Alam,Nasional,1
+DTW-166,SO Bajo Night Market,Nusa Tenggara Timur,-8.488962,119.8756,Buatan,Nasional,1
+DTW-168,Visit Bajo,Nusa Tenggara Timur,-7.345078,112.80426,Lainnya,Nasional,1
+DTW-169,Kalong (Flying Foxes) Island,Nusa Tenggara Timur,-8.613609,119.486115,Alam,Nasional,1
+DTW-170,Bajo Explore,Nusa Tenggara Timur,-8.489232,119.87703,Alam,Nasional,1
+DTW-171,Kukusan Island,Nusa Tenggara Timur,-8.466515,119.86753,Alam,Nasional,1
+DTW-172,Kampung Ujung Beach,Nusa Tenggara Timur,-8.488743,119.87603,Alam,Nasional,1
+DTW-173,Taka Makassar Island,Nusa Tenggara Timur,-8.45378,119.87284,Alam,Nasional,1
+DTW-176,Cunca Plias Waterfall,Nusa Tenggara Timur,-8.610476,120.02133,Alam,Nasional,1
+DTW-177,Yogyakarta Palace,,-7.80635,110.36278,Budaya,DI Yogyakarta dan sekitarnya,1
+DTW-178,Ramayana Ballet at Prambanan,,-7.753015,110.48848,Budaya,DI Yogyakarta dan sekitarnya,1
+DTW-179,Taman Pintar Science Park,DI Yogyakarta,-7.800672,110.36765,Buatan,DI Yogyakarta dan sekitarnya,1
+DTW-180,Yogyakarta Monument,,-7.78299,110.36712,Budaya,DI Yogyakarta dan sekitarnya,1
+DTW-181,Punthuk Setumbu,,-7.609334,110.17777,Lainnya,DI Yogyakarta dan sekitarnya,1
+DTW-182,Mount Merapi Museum,,-7.599405,110.42672,Budaya,DI Yogyakarta dan sekitarnya,1
+DTW-183,Taman Pelangi,,-7.75026,110.36924,Buatan,DI Yogyakarta dan sekitarnya,1
+DTW-184,Gili Islands,Nusa Tenggara Barat,-8.351851,116.05616,Alam,Nasional,1
+DTW-185,Sendang Gile and Tiu Kelep Waterfall,Nusa Tenggara Barat,-8.312742,116.40411,Alam,Nasional,1
+DTW-186,Mount Rinjani,Nusa Tenggara Barat,-8.41128,116.457344,Alam,Nasional,1
+DTW-187,Mawun Beach,Nusa Tenggara Barat,-8.900122,116.22967,Alam,Nasional,1
+DTW-188,Lake Toba,Sumatera Utara,2.726349,98.7998,Alam,Nasional,1
+DTW-189,Tomb of the Sidabutar Kings,Sumatera Utara,2.60878,98.69576,Budaya,Nasional,1
+DTW-190,King Siallagan's Stone Chair,Sumatera Utara,2.678855,98.8365,Budaya,Nasional,1
+DTW-191,TB Silalahi Centre (Museum Balige),Sumatera Utara,2.334307,99.04856,Budaya,Nasional,1
+DTW-192,Parbaba Beach,Sumatera Utara,2.696403,98.68942,Alam,Nasional,1
+DTW-193,Efrata Waterfall,Sumatera Utara,2.537779,98.64484,Alam,Nasional,1
+DTW-194,Tele Observation Tower,Sumatera Utara,2.552363,98.64017,Buatan,Nasional,1
+DTW-195,Soekarno Bridge,Sulawesi Utara,1.45434,124.82335,Buatan,Nasional,1
+DTW-196,Christ Blessing,Sulawesi Utara,1.439357,124.846985,Budaya,Nasional,1
+DTW-197,Boulevard area,Sulawesi Utara,1.46341,124.83068,Lainnya,Nasional,1
+DTW-198,Manado Town Square,Sulawesi Utara,1.4704,124.830666,Buatan,Nasional,1
+DTW-199,Museum Negeri Propinsi Sulawesi Utara,Sulawesi Utara,1.48752,124.84435,Budaya,Nasional,1
+DTW-200,Sekolah Dasar Muhammadiyah - Laskar Pelangi,Kepulauan Bangka Belitung,-2.96611,108.1503,Lainnya,Nasional,1
+DTW-201,Leebong Island,Kepulauan Bangka Belitung,-2.960978,107.534096,Alam,Nasional,1
+DTW-202,Lengkuas Beach,Kepulauan Bangka Belitung,-2.537355,107.621414,Alam,Nasional,1
+DTW-203,Pianemo Islands,Papua Barat Daya,-0.564169,130.27069,Alam,Nasional,1
+DTW-205,Pulau Wayag,Papua Barat Daya,0.158167,130.05304,Alam,Nasional,1
+DTW-206,Arborek Village,Papua Barat Daya,-0.564221,130.5181,Lainnya,Nasional,1
+DTW-207,Pasir Timbul Beach,Papua Barat Daya,-0.549693,130.68752,Alam,Nasional,1
+DTW-208,Painamo Star Lagoon,Papua Barat Daya,-0.383443,130.85776,Alam,Nasional,1
+DTW-211,Harfat Peak,Papua Barat Daya,-1.973366,130.46642,Lainnya,Nasional,1
+DTW-213,Madakaripura Waterfall,Jawa Timur,-7.847896,113.01612,Alam,Nasional,1
+DTW-214,Malang City Square,Jawa Timur,-7.981838,112.63252,Lainnya,Nasional,1
+DTW-215,Sempu Island,Jawa Timur,-8.442857,112.69734,Alam,Nasional,1
+DTW-216,Pantai Goa Cina,Jawa Timur,-8.447256,112.6529,Alam,Nasional,1
+DTW-217,Balekambang Beach,Jawa Timur,-8.402893,112.533585,Alam,Nasional,1
+DTW-218,Jodipan Colorful Village,Jawa Timur,-7.983594,112.63752,Lainnya,Nasional,1
+DTW-219,Jami Great Mosque Malang,Jawa Timur,-7.98239,112.63005,Budaya,Nasional,1
+DTW-220,Liya Togo Fort,Sulawesi Tenggara,-3.91523,122.25114,Budaya,Nasional,1
+DTW-222,Desa Wisata Kahianga (Dewi Kahyangan),Sulawesi Tenggara,-5.74968,123.951324,Lainnya,Nasional,1
+DTW-224,Desa Wisata Kahianga,Sulawesi Tenggara,-0.789275,113.921326,Lainnya,Nasional,1
+DTW-225,Barokah Crafting,Sulawesi Tenggara,-5.315963,123.55604,Buatan,Nasional,1
+DTW-226,Odhe Handy Craft,Sulawesi Tenggara,-5.375979,123.596375,Buatan,Nasional,1
+DTW-227,Dodola Island,Maluku Utara,2.081231,128.19379,Alam,Nasional,1
+DTW-228,Trikora Monument,Maluku Utara,2.034209,128.29593,Budaya,Nasional,1
+DTW-229,Dodola Island,Maluku Utara,2.082575,128.1938,Alam,Nasional,1
+DTW-230,Sacred Monkey Forest Sanctuary,Bali,-8.5184,115.25884,Alam,Bali,1
+DTW-231,Waterbom Bali,Bali,-8.728249,115.16935,Buatan,Bali,1
+DTW-232,Sanur Beach,Bali,-8.707153,115.26233,Alam,Bali,1
+DTW-233,Bali Zoo,Bali,-8.591682,115.265656,Buatan,Bali,1
+DTW-234,Campuhan Ridge Walk,Bali,-8.503543,115.25471,Alam,Bali,1
+DTW-235,Nusa Dua Beach,Bali,-8.800421,115.235985,Alam,Bali,1
+DTW-236,National Monument (MONAS),,-6.175392,106.82715,Budaya,Nasional,1
+DTW-237,Grand Indonesia Mall,,-6.195035,106.820816,Buatan,Nasional,1
+DTW-238,Beautiful Indonesia in Miniature Park,,-6.302025,106.88989,Buatan,Nasional,1
+DTW-239,National Museum,,-6.176444,106.82216,Budaya,Nasional,1
+DTW-240,Ancol Dreamland,DKI Jakarta,-6.123492,106.83198,Buatan,Nasional,1
+DTW-241,Museum Bank Indonesia,,-6.137093,106.81285,Budaya,Nasional,1
+DTW-242,Nagoya Hill Shopping Mall,Kepulauan Riau,1.146175,104.01213,Buatan,Nasional,1
+DTW-243,Batam Centre Ferry Terminal,Kepulauan Riau,1.14229,104.01078,Buatan,Nasional,1
+DTW-244,Barelang Bridge,Kepulauan Riau,0.981702,104.041565,Buatan,Nasional,1
+DTW-245,Mega Mall Batam Centre,Kepulauan Riau,1.129337,104.05589,Buatan,Nasional,1
+DTW-246,Ria Bintan Golf Club,Kepulauan Riau,1.17556,104.40091,Buatan,Nasional,1
+DTW-247,Plaza Lagoi,Kepulauan Riau,1.177295,104.372604,Buatan,Nasional,1
+DTW-248,BCS Mall,Kepulauan Riau,1.132023,104.01041,Buatan,Nasional,1
+DTW-249,Nirwana Beach Club,Kepulauan Riau,1.179208,104.31346,Buatan,Nasional,1
+DTW-250,Trikora Beach,Kepulauan Riau,1.142252,104.58535,Alam,Nasional,1
+DTW-253,Taman Wisata Candi Prambanan,Jawa Tengah,-7.752021,110.491467,Buatan,DI Yogyakarta dan sekitarnya,1
+DTW-260,Desa Penglipuran,Bali,-8.4225039,115.3597531,Lainnya,Bali,1
+DTW-266,Kawah Ijen,Jawa Timur,-8.0583811,114.243299,Alam,Nasional,1
+DTW-292,Pantai Parangtritis,DI Yogyakarta,-8.0255,110.3337,Alam,DI Yogyakarta dan sekitarnya,1
+DTW-329,Ragunan Zoo,DKI Jakarta,-6.30669,106.81902,Buatan,Nasional,1
+DTW-330,Dufan Ancol,DKI Jakarta,-6.12531,106.83354,Buatan,Nasional,1
+DTW-331,Taman Fatahillah,DKI Jakarta,-6.13467,106.8132,Budaya,Nasional,1
+DTW-332,Melasti Beach Ungasan,Bali,-8.847742,115.16067,Alam,Bali,1
+DTW-333,The Amazing Taman Safari Bali,Bali,-8.5822,115.34726,Buatan,Bali,1
+DTW-334,Potato Head Beach Club,Bali,-8.67944,115.14993,Alam,Bali,1
+DTW-335,Umbul Ponggok,Jawa Tengah,-7.61376,110.63575,Alam,DI Yogyakarta dan sekitarnya,1
+DTW-336,Tirta Gangga,Bali,-8.412347,115.587292,Budaya,Bali,1
+DTW-337,Suropati Park,DKI Jakarta,-6.19939,106.83263,Buatan,Nasional,1
+DTW-338,Ubud Palace,Bali,-8.5066,115.26259,Budaya,Bali,1
+DTW-339,Besakih Great Temple,Bali,-8.373998,115.452557,Budaya,Bali,1
+DTW-340,Kebun Raya Eka Karya (Bali Botanical Garden),Bali,-8.276122,115.154203,Alam,Bali,1
+DTW-341,Kidul Plaza (Alun-alun Kidul),DI Yogyakarta,-7.81188,110.36321,Buatan,DI Yogyakarta dan sekitarnya,1
+DTW-342,Atlas Beach Club,Bali,-8.66553,115.13812,Alam,Bali,1
+DTW-343,Keraton Ratu Boko,DI Yogyakarta,-7.770568,110.486142,Budaya,DI Yogyakarta dan sekitarnya,1
+DTW-344,Bajra Sandhi Monument,Bali,-8.6716,115.2338,Buatan,Bali,1
+DTW-345,Gedhe Keraton Yogyakarta Mosque (Masjid Gedhe Kauman),DI Yogyakarta,-7.803917,110.362374,Budaya,DI Yogyakarta dan sekitarnya,1
+DTW-346,Puncak Sosok,DI Yogyakarta,-7.87279,110.42685,Alam,DI Yogyakarta dan sekitarnya,1
+DTW-347,Jatiluwih Rice Terraces,Bali,-8.3700942,115.1312269,Alam,Bali,1
+DTW-348,Monumen Yogya Kembali (Museum Monjali),DI Yogyakarta,-7.74961,110.36969,Budaya,DI Yogyakarta dan sekitarnya,1
+DTW-349,Bali Bird Park,Bali,-8.59964,115.25206,Buatan,Bali,1
+DTW-350,Penataran Agung Lempuyang Temple,Bali,-8.39179,115.63156,Alam,Bali,1
+DTW-351,Pasar Seni Sukawati,Bali,-8.596427,115.282425,Budaya,Bali,1
+DTW-352,Plaosan Lor Temple,Jawa Tengah,-7.740568,110.504624,Budaya,DI Yogyakarta dan sekitarnya,1
+DTW-353,National Gallery of Indonesia,DKI Jakarta,-6.1783,106.83257,Budaya,Nasional,1
+DTW-354,Goa Gajah,Bali,-8.522435,115.286312,Alam,Bali,1
+DTW-355,Indrayanti Beach,DI Yogyakarta,-8.15029,110.61212,Alam,DI Yogyakarta dan sekitarnya,1
+DTW-356,ATV Kaliurang,DI Yogyakarta,-7.59455,110.43024,Alam,DI Yogyakarta dan sekitarnya,1
+DTW-357,Taman Ujung (Ujung Water Palace),Bali,-8.46308,115.63067,Budaya,Bali,1
+DTW-358,Museum Sonobudoyo Unit I,DI Yogyakarta,-7.80226,110.36394,Buatan,DI Yogyakarta dan sekitarnya,1
+DTW-359,Nepal Van Java (Dusun Butuh),Jawa Tengah,-7.420698,110.077224,Alam,Nasional,1
+DTW-360,Taman Ayun Temple,Bali,-8.5416,115.1725,Budaya,Bali,1
+DTW-361,Gumuk Pasir Parangkusumo,DI Yogyakarta,-8.01835,110.31952,Alam,DI Yogyakarta dan sekitarnya,1
+DTW-362,Diamond Beach,Bali,-8.775135,115.620228,Alam,Bali,1
+DTW-363,Obelix Hills,DI Yogyakarta,-7.806897,110.521445,Alam,DI Yogyakarta dan sekitarnya,1
+DTW-364,Sangeh Monkey Forest,Bali,-8.48182,115.20646,Budaya,Bali,1
+DTW-365,Candi Sambisari,DI Yogyakarta,-7.76247,110.44704,Budaya,DI Yogyakarta dan sekitarnya,1
+DTW-366,Pantai Batu Bolong,Bali,-8.6595,115.13,Alam,Bali,1
+DTW-367,Mikie Funland,Sumatera Utara,3.2034,98.52575,Buatan,Nasional,1
+DTW-368,Bundaran HI,DKI Jakarta,-6.19499,106.82307,Buatan,Nasional,1
+DTW-369,Wisata Kalibiru,DI Yogyakarta,-7.807422,110.129268,Alam,DI Yogyakarta dan sekitarnya,1
+DTW-370,Broken Beach,Bali,-8.73279,115.45083,Alam,Bali,1
+DTW-371,Taman Proklamator,DKI Jakarta,-6.20325,106.84681,Budaya,Nasional,1
+DTW-372,Ancol Beach,DKI Jakarta,-6.11942,106.85024,Alam,Nasional,1
+DTW-373,Seribu Batu Songgo Langit,DI Yogyakarta,-7.93087,110.43086,Alam,DI Yogyakarta dan sekitarnya,1
+DTW-374,Pantai Kukup,DI Yogyakarta,-8.13371,110.55474,Alam,DI Yogyakarta dan sekitarnya,1
+DTW-375,Bukit Teletubbies (Bromo),Jawa Timur,-7.97433,112.9556,Alam,Nasional,1
+DTW-376,Goa Lawah Temple,Bali,-8.55155,115.46883,Budaya,Bali,1
+DTW-377,Pantai Ngandong,DI Yogyakarta,-8.14642,110.60614,Alam,DI Yogyakarta dan sekitarnya,1
+DTW-378,Lava Tour Merapi by Jeep Merapi,DI Yogyakarta,-7.612097,110.426457,Alam,DI Yogyakarta dan sekitarnya,1
+DTW-379,Angel's Billabong,Bali,-8.7335,115.44898,Alam,Bali,1
+DTW-380,Pantai Sadranan,DI Yogyakarta,-8.14567,110.60439,Alam,DI Yogyakarta dan sekitarnya,1
+DTW-381,Dreamland Beach,Bali,-8.79932,115.11777,Alam,Bali,1
+DTW-382,Sidebuk Debuk Thermal Baths Berastagi,Sumatera Utara,3.22382,98.51406,Alam,Nasional,1
+DTW-383,Batur Natural Hot Spring,Bali,-8.25131,115.40027,Alam,Bali,1
+DTW-384,Glagah Indah Beach,DI Yogyakarta,-7.91681,110.07682,Alam,DI Yogyakarta dan sekitarnya,1
+DTW-385,Blue Lagoon Beach,Bali,-8.529851,115.513103,Alam,Bali,1
+DTW-386,Umbul Sigedang-Kapilaler,Jawa Tengah,-7.606375,110.64499,Alam,DI Yogyakarta dan sekitarnya,1
+DTW-387,Pura Taman Kemuda Saraswati (Water Palace),Bali,-8.50608,115.26108,Budaya,Bali,1
+DTW-388,Hutan Pinus Asri,DI Yogyakarta,-7.92092,110.43557,Alam,DI Yogyakarta dan sekitarnya,1
+DTW-389,Mangrove Ecotourism Centre PIK,DKI Jakarta,-6.11972,106.75588,Alam,Nasional,1
+DTW-390,Pura Puseh Desa Batuan,Bali,-8.58226,115.27575,Budaya,Bali,1
+DTW-391,Banjar Hot Spring,Bali,-8.21061,114.96702,Alam,Bali,1
+DTW-392,Candi Sewu,Jawa Tengah,-7.743918,110.492934,Budaya,DI Yogyakarta dan sekitarnya,1
+DTW-393,Lapangan Puputan Badung (I Gusti Ngurah Made Agung),Bali,-8.65693,115.21765,Buatan,Bali,1
+DTW-394,Bukit Panguk Kediwung,DI Yogyakarta,-7.95837,110.44076,Alam,DI Yogyakarta dan sekitarnya,1
+DTW-395,The Kaldera,Sumatera Utara,2.606791,98.945937,Alam,Nasional,1
+DTW-396,Toko Merah,DKI Jakarta,-6.13593,106.81128,Budaya,Nasional,1
+DTW-397,Stasiun Jakarta Kota (Beos),DKI Jakarta,-6.13757,106.81463,Budaya,Nasional,1
+DTW-398,Desa Wisata Nglanggeran (Gunung Api Purba),DI Yogyakarta,-7.84296,110.53794,Alam,DI Yogyakarta dan sekitarnya,1
+DTW-399,Pantai Tanjung Benoa,Bali,-8.76084,115.22323,Alam,Bali,1
+DTW-400,Bukit Sibeabea,Sumatera Utara,2.55067,98.67359,Alam,Nasional,1
+DTW-401,Pantai Sepanjang,DI Yogyakarta,-8.136734,110.568552,Alam,DI Yogyakarta dan sekitarnya,1
+DTW-402,Bali Museum,Bali,-8.65757,115.21859,Buatan,Bali,1
+DTW-403,Panggung Krapyak,DI Yogyakarta,-7.82764,110.36061,Budaya,DI Yogyakarta dan sekitarnya,1
+DTW-404,Pantai Berawa,Bali,-8.663,115.136,Alam,Bali,1
+DTW-405,Kolam Renang Umbul Cokro (OMAC),Jawa Tengah,-7.60281,110.6442,Alam,DI Yogyakarta dan sekitarnya,1
+DTW-406,Museum Tekstil,DKI Jakarta,-6.18821,106.80974,Budaya,Nasional,1
+DTW-407,Depok Beach,DI Yogyakarta,-8.01373,110.29148,Alam,DI Yogyakarta dan sekitarnya,1
+DTW-408,Vihara Dharma Bhakti (Jin De Yuan),DKI Jakarta,-6.14446,106.81264,Budaya,Nasional,1
+DTW-409,Museum Puri Lukisan,Bali,-8.50524,115.2603,Budaya,Bali,1
+DTW-410,Gundaling Hill Top,Sumatera Utara,3.19202,98.50171,Alam,Nasional,1
+DTW-411,Tugu Kol,Sumatera Utara,3.18898,98.50894,Buatan,Nasional,1
+DTW-412,Siung Beach,DI Yogyakarta,-8.181786,110.68325,Alam,DI Yogyakarta dan sekitarnya,1
+DTW-413,Balangan Beach,Bali,-8.7911,115.12434,Alam,Bali,1
+DTW-414,Citra Elo Rafting,Jawa Tengah,-7.610396,110.228775,Alam,DI Yogyakarta dan sekitarnya,1
+DTW-415,The Blanco Renaissance Museum,Bali,-8.50487,115.2541,Budaya,Bali,1
+DTW-416,Banyunibo Temple,DI Yogyakarta,-7.77797,110.49404,Budaya,DI Yogyakarta dan sekitarnya,1
+DTW-417,Pantai Parangkusumo,DI Yogyakarta,-8.02305,110.32525,Alam,DI Yogyakarta dan sekitarnya,1
+DTW-418,Candi Ijo,DI Yogyakarta,-7.783773,110.512046,Budaya,DI Yogyakarta dan sekitarnya,1
+DTW-419,Graha Adventure Rafting,Bali,-8.46785,115.24903,Alam,Bali,1
+DTW-420,Tenganan Pegringsingan Village,Bali,-8.475547,115.56702,Budaya,Bali,1
+DTW-421,Lurik Pedan Prasojo,Jawa Tengah,-7.697312,110.698313,Budaya,DI Yogyakarta dan sekitarnya,1
+DTW-422,Rafting Ubud Bali Ayung River,Bali,-8.46757,115.249,Lainnya,Bali,1
+DTW-423,Batik Giriloyo,DI Yogyakarta,-7.916013,110.398398,Budaya,DI Yogyakarta dan sekitarnya,1
+DTW-424,Pantai Legian Bali,Bali,-8.70913,115.16667,Alam,Bali,1
+DTW-425,MJLC (Merapi Jeep Land Cruiser),DI Yogyakarta,-7.60887,110.43553,Alam,DI Yogyakarta dan sekitarnya,1
+DTW-426,Bingin Beach,Bali,-8.80537,115.11314,Alam,Bali,1
+DTW-427,Mertasari Beach,Bali,-8.7125,115.262,Alam,Bali,1
+DTW-428,Agung Rai Museum of Art,Bali,-8.52281,115.26386,Budaya,Bali,1
+DTW-429,Desa Wisata Pentingsari,DI Yogyakarta,-7.64286,110.429575,Budaya,DI Yogyakarta dan sekitarnya,1
+DTW-430,Museum Bung Karno,Bali,-8.67239,115.22548,Buatan,Bali,1
+DTW-431,Keramas Beach,Bali,-8.59764,115.33908,Alam,Bali,1
+DTW-432,Jomblang Cave,DI Yogyakarta,-8.02869,110.63834,Alam,DI Yogyakarta dan sekitarnya,1
+DTW-433,Paon Bali Cooking Class,Bali,-8.50525,115.27868,Lainnya,Bali,1
+DTW-434,Grand General Dr. A. H. Nasution Memorial Museum,DKI Jakarta,-6.19296,106.83266,Budaya,Nasional,1
+DTW-435,Kajeng Rice Field,Bali,-8.50062,115.26183,Alam,Bali,1
+DTW-436,GPIB Immanuel Jakarta,DKI Jakarta,-6.17658,106.83261,Budaya,Nasional,1
+DTW-437,Gerabah Kasongan Tourist Village Yogyakarta,DI Yogyakarta,-7.84567,110.33811,Budaya,DI Yogyakarta dan sekitarnya,1
+DTW-438,Klingking Island,Bali,-8.75125,115.47423,Alam,Bali,1
+DTW-439,MuseumKu Gerabah Timbul Raharjo Kasongan,DI Yogyakarta,-7.84342,110.33685,Budaya,DI Yogyakarta dan sekitarnya,1
+DTW-440,Gedhe Mataram Kotagede Mosque,DI Yogyakarta,-7.829378,110.398178,Budaya,DI Yogyakarta dan sekitarnya,1
+DTW-441,Sasmita Loka Ahmad Yani Museum,DKI Jakarta,-6.20458,106.83661,Budaya,Nasional,1
+DTW-442,Celuk Bali Silver Class,Bali,-8.603724,115.256684,Budaya,Bali,1
+DTW-443,Red Paddle Bali Adventures,Bali,-8.49209,115.24499,Alam,Bali,1
+DTW-444,Gedung Candra Naya,DKI Jakarta,-6.14738,106.81513,Budaya,Nasional,1
+DTW-445,Pantai Jungwok,DI Yogyakarta,-8.19698,110.71304,Alam,DI Yogyakarta dan sekitarnya,1
+DTW-446,Pantai Indah Ancol,DKI Jakarta,-6.12174,106.8343,Alam,Nasional,1
+DTW-447,Bali Manggang Cooking Class,Bali,-8.50298,115.2786,Lainnya,Bali,1
+DTW-448,Ubud Rafting,Bali,-8.49018,115.2461,Lainnya,Bali,1
+DTW-449,Bukit Senyum,Sumatera Utara,2.63577,98.92106,Alam,Nasional,1
+DTW-450,Timbis Beach Paragliding Bali,Bali,-8.842329,115.190564,Alam,Bali,1
+DTW-451,Merapi Trip Experience,DI Yogyakarta,-7.60292,110.42878,Alam,DI Yogyakarta dan sekitarnya,1
+DTW-452,Pulau Padar,Nusa Tenggara Timur,-8.68102,119.55713,Alam,Nasional,1
+DTW-453,Paintball Jupiter Jogja,DI Yogyakarta,-7.798218,110.42007,Alam,DI Yogyakarta dan sekitarnya,1
+DTW-454,ARUNG JERAM ELO DAN PROGO,Jawa Tengah,-7.484427,110.206665,Alam,Nasional,1
+DTW-455,Poyotomo Fishing Park,Kepulauan Riau,1.09902,104.45795,Buatan,Nasional,1
+DTW-456,Telaga Waja River Rafting Bali,Bali,-8.42426,115.43813,Alam,Bali,1
+DTW-457,Wisata Bromo Tengger Semeru,Jawa Timur,-8.02702,112.76734,Lainnya,Nasional,1
+DTW-458,Wisata Kreatif Jakarta (Jakarta Tours and Food Tours Specialist),DKI Jakarta,-6.18647,106.82379,Lainnya,Nasional,1
+DTW-459,Sweet Orange Walk Trail,Bali,-8.50448,115.26039,Alam,Bali,1
+DTW-460,Paket Wisata Tour Belitung Murah - Belitung Cantik Tour & Travel,Kepulauan Bangka Belitung,-2.72217,107.67031,Lainnya,Nasional,1
+DTW-461,Paket Tour Belitung Wisata Murah - Berkah Belitung Tour & Travel,Kepulauan Bangka Belitung,-2.74753,107.64997,Lainnya,Nasional,1
+DTW-462,SMART ADVENTURE Jeep Lavatour Merapi,DI Yogyakarta,-7.60701,110.43608,Alam,DI Yogyakarta dan sekitarnya,1
+DTW-463,Payung Rafting Bali,Bali,-8.44337,115.24331,Alam,Bali,1
+DTW-464,Museum Betawi,DKI Jakarta,-6.33842,106.82506,Budaya,Nasional,1
+DTW-465,Batam Adventure Park,Kepulauan Riau,1.10392,104.0373,Buatan,Nasional,1
+DTW-466,Jeep Wisata Merapi,DI Yogyakarta,-7.59769,110.43952,Alam,DI Yogyakarta dan sekitarnya,1
+DTW-467,Wediombo Beach,DI Yogyakarta,-8.18966,110.71037,Alam,DI Yogyakarta dan sekitarnya,1
+DTW-468,Desa Wisata Brayut,DI Yogyakarta,-7.701492,110.373906,Alam,DI Yogyakarta dan sekitarnya,1
+DTW-469,Peliatan Royal Palace,Bali,-8.51785,115.26933,Budaya,Bali,1
+DTW-470,Wild Current Rafting Ubud Bali Ayung River,Bali,-8.4855,115.24612,Lainnya,Bali,1
+DTW-471,"Batik Seno Painting, Cloth & Course",DI Yogyakarta,-7.819219,110.365191,Budaya,DI Yogyakarta dan sekitarnya,1
+DTW-472,Perahu wisata citra 8,DKI Jakarta,-6.12237,106.69369,Lainnya,Nasional,1
+DTW-473,Kawasan Arboretum Mangrove,DKI Jakarta,-6.11158,106.73267,Alam,Nasional,1
+DTW-474,Start Point Sobek Ayung Rafting,Bali,-8.44639,115.2338,Alam,Bali,1
+DTW-475,Air Terjun Golden Valley,Bali,-8.2519,115.0786,Alam,Bali,1
+DTW-476,Ubud Bali White Water Rafting,Bali,-8.52235,115.24218,Alam,Bali,1
+DTW-477,Desa Wisata Candirejo,Jawa Tengah,-7.62474,110.22879,Alam,DI Yogyakarta dan sekitarnya,1
+DTW-478,Bukit Seger Sirkuit Mandalika,Nusa Tenggara Barat,-8.90963,116.32884,Alam,Nasional,1
+DTW-479,SUNSHINE DIVE,Nusa Tenggara Barat,-8.35782,116.04107,Lainnya,Nasional,1
+DTW-480,Ansor's Silver,DI Yogyakarta,-7.82667,110.39265,Budaya,DI Yogyakarta dan sekitarnya,1
+DTW-481,Sahabatbelitung527,Kepulauan Bangka Belitung,-2.55887,107.66947,Lainnya,Nasional,1
+DTW-482,Desa Wisata Plosokuning,DI Yogyakarta,-7.62712,110.36347,Alam,DI Yogyakarta dan sekitarnya,1
+DTW-483,Merapi Lava Tour Adventure,DI Yogyakarta,-7.60458,110.43788,Alam,DI Yogyakarta dan sekitarnya,1
+DTW-484,Azul Komodo Dive Center,Nusa Tenggara Timur,-8.49317,119.87764,Lainnya,Nasional,1
+DTW-485,Air Terjun Bintan,Kepulauan Riau,1.06631,104.45149,Alam,Nasional,1
+DTW-486,Safari Lagoi Bintan,Kepulauan Riau,1.13918,104.35712,Buatan,Nasional,1
+DTW-487,Rafting Sungai Elo Magelang,Jawa Tengah,-7.544591,110.241497,Alam,DI Yogyakarta dan sekitarnya,1
+DTW-488,"Belantara Adventure Merapi Jeep, Trail dan Peralatan Camping",DI Yogyakarta,-7.60566,110.43664,Alam,DI Yogyakarta dan sekitarnya,1
+DTW-489,Pantai Pok Tunggal,DI Yogyakarta,-8.15497,110.6215,Alam,DI Yogyakarta dan sekitarnya,1
+DTW-490,Sion Church,DKI Jakarta,-6.13813,106.81779,Budaya,Nasional,1
+DTW-491,Bromo jeep tour (Wonotoro),Jawa Timur,-7.9163,112.98351,Lainnya,Nasional,1
+DTW-492,Desa Wisata Cibuk Kidul,DI Yogyakarta,-7.75387,110.31344,Alam,DI Yogyakarta dan sekitarnya,1
+DTW-493,Rice Fields Walk (Penestanan),Bali,-8.49494,115.2475,Alam,Bali,1
+DTW-494,Bintan Blue Coral,Kepulauan Riau,1.07278,104.64369,Alam,Nasional,1
+DTW-495,GILI SNORKELING CENTER,Nusa Tenggara Barat,-8.35474,116.04302,Lainnya,Nasional,1
+DTW-496,GILINESIA PRIVATE SNORKELING BOAT,Nusa Tenggara Barat,-8.35773,116.04152,Lainnya,Nasional,1
+DTW-497,Batik Winotosastro,DI Yogyakarta,-7.81904,110.36745,Budaya,DI Yogyakarta dan sekitarnya,1
+DTW-498,Desa Wisata Wanurejo,Jawa Tengah,-7.6118,110.21792,Budaya,DI Yogyakarta dan sekitarnya,1
+DTW-499,Oya River Rafting,DI Yogyakarta,-7.933848,110.652149,Alam,DI Yogyakarta dan sekitarnya,1
+DTW-500,JOYFUL TRIPS Gili trawangan,Nusa Tenggara Barat,-8.3392,116.03673,Lainnya,Nasional,1
+DTW-501,Pantai Biaung,Bali,-8.65284,115.27026,Alam,Bali,1
+DTW-502,"Bamboo Tour & Travel : Borobudur, Merapi, Prambanan, Jomblang, Pindul, Timang, Cycling, Bromo, Tumpak Sewu, Ijen Crater Tours",DI Yogyakarta,-7.81994,110.36884,Lainnya,DI Yogyakarta dan sekitarnya,1
+DTW-503,Kribo Jeep - Sewa Jeep Bromo Semeru,Jawa Timur,-7.98172,112.75124,Lainnya,Nasional,1
+DTW-504,Pantai Antap,Bali,-8.53822,115.0012,Alam,Bali,1
+DTW-505,Visit Belitong Tour & Travel,Kepulauan Bangka Belitung,-2.72567,107.63008,Lainnya,Nasional,1
+DTW-506,Red Whale Dive Komodo,Nusa Tenggara Timur,-8.49218,119.87717,Lainnya,Nasional,1
+DTW-507,Museum Batik Indonesia,DKI Jakarta,-6.30568,106.8958,Budaya,Nasional,1
+DTW-508,Kotagede Silver,DI Yogyakarta,-7.82117,110.40097,Budaya,DI Yogyakarta dan sekitarnya,1
+DTW-509,Bukit Cilli Rafting (BCR) Start Point,Bali,-8.42372,115.43774,Alam,Bali,1
+DTW-510,Sari Organic Walk,Bali,-8.50131,115.25822,Alam,Bali,1
+DTW-511,Rice Terraces Munduk,Bali,-8.27134,115.05722,Alam,Bali,1
+DTW-512,Scuba Republic - Raja Ampat,Papua Barat Daya,-0.44188,130.7533,Lainnya,Nasional,1
+DTW-513,"Heart of Bromo - Sunrise, Jeep Adventure & Spot Instagramable",Jawa Timur,-7.94275,112.95342,Lainnya,Nasional,1
+DTW-514,Asahan River Rafting,Sumatera Utara,2.56109,99.344192,Alam,Nasional,1
+DTW-515,THE OMAHNEKA WARUNG COOKING CLASS,Bali,-8.50346,115.24456,Lainnya,Bali,1
+DTW-516,Threads of Life Store,Bali,-8.50359,115.262733,Budaya,Bali,1
+DTW-517,Museum Batam Raja Ali Haji,Kepulauan Riau,1.12951,104.05367,Budaya,Nasional,1
+DTW-518,Laguna Wediombo,DI Yogyakarta,-8.19316,110.70789,Alam,DI Yogyakarta dan sekitarnya,1
+DTW-519,Rafting Sungai Elo dan Progo,Jawa Tengah,-7.605929,110.237967,Alam,DI Yogyakarta dan sekitarnya,1
+DTW-520,Bintan Mangrove Tour,Kepulauan Riau,1.14701,104.33029,Lainnya,Nasional,1
+DTW-521,Mangrove Baros,DI Yogyakarta,-8.002424,110.284242,Alam,DI Yogyakarta dan sekitarnya,1
+DTW-522,Gong Bali Paintball,Bali,-8.632948,115.258013,Alam,Bali,1
+DTW-523,"Bintan Taxi, Trip, Travel and Tour Mangrove, Snorkeling, Sand Dunes and Blue Lake",Kepulauan Riau,1.17611,104.37096,Lainnya,Nasional,1
+DTW-524,Bali Reef Divers Tulamben,Bali,-8.27818,115.59301,Alam,Bali,1
+DTW-525,Dream Wave Surf Lesson,Bali,-8.79865,115.11785,Alam,Bali,1
+DTW-526,Subak Juwuk Manis Rice fields walk,Bali,-8.50244,115.26042,Alam,Bali,1
+DTW-527,Desa Wisata Kulit Manding,DI Yogyakarta,-7.89528,110.350733,Budaya,DI Yogyakarta dan sekitarnya,1
+DTW-528,Kampung Ulos Hutaraja,Sumatera Utara,2.66396,98.68903,Budaya,Nasional,1
+DTW-529,Wisata Desa Watu Ledhek,DI Yogyakarta,-7.71627,110.38982,Alam,DI Yogyakarta dan sekitarnya,1
+DTW-530,Desa Wisata Kebonagung Imogiri,DI Yogyakarta,-7.93249,110.36846,Alam,DI Yogyakarta dan sekitarnya,1
+DTW-531,Desa Wisata Tlatar Kandangan,DI Yogyakarta,-7.61076,110.378808,Alam,DI Yogyakarta dan sekitarnya,1
+DTW-532,Pantai Bangsal,Bali,-8.67357,115.2633,Alam,Bali,1
+DTW-533,Rumah Batik Palbatu - Kelas Membatik dan Galeri Batik,DKI Jakarta,-6.226048,106.845945,Budaya,Nasional,1
+DTW-534,GORYDIVE INDO,Bali,-8.27403,115.59065,Alam,Bali,1
+DTW-535,Desa Wisata Guliang Kangin,Bali,-8.51981,115.35461,Budaya,Bali,1
+DTW-536,Belitung Tour,Kepulauan Bangka Belitung,-2.73972,107.63317,Lainnya,Nasional,1
+DTW-537,Bukit Clara (Clara Hill),Kepulauan Riau,1.1222,104.05414,Buatan,Nasional,1
+DTW-538,"GoDiving Gili T - Open Water, Try Scuba & Private Snorkeling",Nusa Tenggara Barat,-8.35531,116.0427,Lainnya,Nasional,1
+DTW-539,Belitung Vacations,Kepulauan Bangka Belitung,-2.7234,107.63751,Lainnya,Nasional,1
+DTW-540,Jakarta City Tour Bus Stop,DKI Jakarta,-6.18807,106.82345,Lainnya,Nasional,1
+DTW-541,Waerebo Komodo Tours,Nusa Tenggara Timur,-8.49438,119.87861,Lainnya,Nasional,1
+DTW-542,GOMO DIVE,Maluku Utara,2.01614,128.28204,Lainnya,Nasional,1
+DTW-543,"BOROBUDUR SUNRISE, PRIVATE AND CUSTOMIZED TOUR by SESAWI TOUR",DI Yogyakarta,-7.79426,110.37531,Lainnya,DI Yogyakarta dan sekitarnya,1
+DTW-544,Jakarta Walking Tour,DKI Jakarta,-6.19722,106.79851,Lainnya,Nasional,1
+DTW-545,Jakarta Good Guide,DKI Jakarta,-6.20085,106.73835,Lainnya,Nasional,1
+DTW-546,"Taxi service,snorkeling, mangrove, fireflies, sand dune, tour activities in Bintan|bintan taxi centre",Kepulauan Riau,1.13171,104.31814,Lainnya,Nasional,1
+DTW-547,Travalcore Tour,DKI Jakarta,-6.22402,106.83367,Lainnya,Nasional,1
+DTW-548,Bintan Travelling Taxi Service,Kepulauan Riau,1.11013,104.35613,Lainnya,Nasional,1
+DTW-549,Boat Komodo Tour - PT Indo Flores Trip,Nusa Tenggara Timur,-8.49748,119.90778,Lainnya,Nasional,1
+DTW-550,Manado Adventure,Sulawesi Utara,1.467,124.84583,Lainnya,Nasional,1
+DTW-551,Paket Tour Wisata Belitung Terbaik - Hopping Belitung Tour & Travel,Kepulauan Bangka Belitung,-2.7307,107.64591,Lainnya,Nasional,1
+DTW-552,Bromo Jeep Tour (Ngepung),Jawa Timur,-7.87118,113.06351,Lainnya,Nasional,1
+DTW-553,Wakatobi Dolphin,Sulawesi Tenggara,-5.33724,123.53953,Lainnya,Nasional,1
+DTW-554,Wawan Silver Store,DI Yogyakarta,-7.82441,110.40098,Budaya,DI Yogyakarta dan sekitarnya,1
+DTW-555,Bintan Resorts Tour,Kepulauan Riau,1.16011,104.32028,Lainnya,Nasional,1
+DTW-556,"Sewa Jeep Bromo, Trail Bromo dan Paket Liburan Bromo",Jawa Timur,-7.87087,113.06368,Lainnya,Nasional,1
+DTW-557,Raja Ampat Dive Experience,Papua Barat Daya,-0.43058,130.80336,Lainnya,Nasional,1
+DTW-558,Dolan Malang Basecamp Jeep,Jawa Timur,-8.03254,112.80593,Lainnya,Nasional,1
+DTW-768,Mt Batur,Bali,-8.2401299,115.3774944,Alam,Bali,1

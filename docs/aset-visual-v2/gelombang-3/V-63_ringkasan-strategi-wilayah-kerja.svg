@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1129" width="1600" height="1129"><defs></defs><metadata>{&quot;containers&quot;: [{&quot;box&quot;: [56, 108, 150, 54], &quot;text&quot;: [1, 2]}, {&quot;box&quot;: [206, 108, 310, 54], &quot;text&quot;: [2, 3]}, {&quot;box&quot;: [516, 108, 270, 54], &quot;text&quot;: [3, 4]}, {&quot;box&quot;: [786, 108, 470, 54], &quot;text&quot;: [4, 5]}, {&quot;box&quot;: [1256, 108, 288, 54], &quot;text&quot;: [5, 6]}, {&quot;box&quot;: [56, 162, 150, 89.12], &quot;text&quot;: [6, 7]}, {&quot;box&quot;: [206, 162, 310, 89.12], &quot;text&quot;: [7, 9]}, {&quot;box&quot;: [516, 162, 270, 89.12], &quot;text&quot;: [9, 10]}, {&quot;box&quot;: [786, 162, 470, 89.12], &quot;text&quot;: [10, 13]}, {&quot;box&quot;: [1256, 162, 288, 89.12], &quot;text&quot;: [13, 16]}, {&quot;box&quot;: [56, 251.12, 150, 89.12], &quot;text&quot;: [16, 17]}, {&quot;box&quot;: [206, 251.12, 310, 89.12], &quot;text&quot;: [17, 18]}, {&quot;box&quot;: [516, 251.12, 270, 89.12], &quot;text&quot;: [18, 19]}, {&quot;box&quot;: [786, 251.12, 470, 89.12], &quot;text&quot;: [19, 21]}, {&quot;box&quot;: [1256, 251.12, 288, 89.12], &quot;text&quot;: [21, 24]}, {&quot;box&quot;: [56, 340.24, 150, 89.12], &quot;text&quot;: [24, 25]}, {&quot;box&quot;: [206, 340.24, 310, 89.12], &quot;text&quot;: [25, 27]}, {&quot;box&quot;: [516, 340.24, 270, 89.12], &quot;text&quot;: [27, 28]}, {&quot;box&quot;: [786, 340.24, 470, 89.12], &quot;text&quot;: [28, 31]}, {&quot;box&quot;: [1256, 340.24, 288, 89.12], &quot;text&quot;: [31, 34]}, {&quot;box&quot;: [56, 429.36, 150, 80], &quot;text&quot;: [34, 35]}, {&quot;box&quot;: [206, 429.36, 310, 80], &quot;text&quot;: [35, 36]}, {&quot;box&quot;: [516, 429.36, 270, 80], &quot;text&quot;: [36, 37]}, {&quot;box&quot;: [786, 429.36, 470, 80], &quot;text&quot;: [37, 39]}, {&quot;box&quot;: [1256, 429.36, 288, 80], &quot;text&quot;: [39, 41]}, {&quot;box&quot;: [56, 509.36, 150, 89.12], &quot;text&quot;: [41, 42]}, {&quot;box&quot;: [206, 509.36, 310, 89.12], &quot;text&quot;: [42, 43]}, {&quot;box&quot;: [516, 509.36, 270, 89.12], &quot;text&quot;: [43, 44]}, {&quot;box&quot;: [786, 509.36, 470, 89.12], &quot;text&quot;: [44, 46]}, {&quot;box&quot;: [1256, 509.36, 288, 89.12], &quot;text&quot;: [46, 49]}, {&quot;box&quot;: [56, 598.48, 150, 112.16], &quot;text&quot;: [49, 50]}, {&quot;box&quot;: [206, 598.48, 310, 112.16], &quot;text&quot;: [50, 52]}, {&quot;box&quot;: [516, 598.48, 270, 112.16], &quot;text&quot;: [52, 56]}, {&quot;box&quot;: [786, 598.48, 470, 112.16], &quot;text&quot;: [56, 59]}, {&quot;box&quot;: [1256, 598.48, 288, 112.16], &quot;text&quot;: [59, 63]}, {&quot;box&quot;: [56, 710.64, 150, 89.12], &quot;text&quot;: [63, 64]}, {&quot;box&quot;: [206, 710.64, 310, 89.12], &quot;text&quot;: [64, 66]}, {&quot;box&quot;: [516, 710.64, 270, 89.12], &quot;text&quot;: [66, 67]}, {&quot;box&quot;: [786, 710.64, 470, 89.12], &quot;text&quot;: [67, 70]}, {&quot;box&quot;: [1256, 710.64, 288, 89.12], &quot;text&quot;: [70, 73]}, {&quot;box&quot;: [56, 799.76, 150, 89.12], &quot;text&quot;: [73, 74]}, {&quot;box&quot;: [206, 799.76, 310, 89.12], &quot;text&quot;: [74, 77]}, {&quot;box&quot;: [516, 799.76, 270, 89.12], &quot;text&quot;: [77, 80]}, {&quot;box&quot;: [786, 799.76, 470, 89.12], &quot;text&quot;: [80, 83]}, {&quot;box&quot;: [1256, 799.76, 288, 89.12], &quot;text&quot;: [83, 86]}, {&quot;box&quot;: [56, 888.88, 150, 112.16], &quot;text&quot;: [86, 87]}, {&quot;box&quot;: [206, 888.88, 310, 112.16], &quot;text&quot;: [87, 90]}, {&quot;box&quot;: [516, 888.88, 270, 112.16], &quot;text&quot;: [90, 93]}, {&quot;box&quot;: [786, 888.88, 470, 112.16], &quot;text&quot;: [93, 95]}, {&quot;box&quot;: [1256, 888.88, 288, 112.16], &quot;text&quot;: [95, 99]}]}</metadata><rect width="1600" height="1129" fill="#FFFFFF"/><text x="56.0" y="58.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="30" font-weight="700" fill="#000000" text-anchor="start">Ringkasan Strategi per Wilayah Kerja dan Kelompok Pasar</text>
+<line x1="56.00" y1="80.00" x2="1544.00" y2="80.00" stroke="#0F172A" stroke-width="1.2" />
+<rect x="56.00" y="108.00" width="1488.00" height="54.00" fill="#EEF2F6" stroke="none" stroke-width="1" />
+<text x="68.0" y="140.8" font-family="IBM Plex Sans, Arial, sans-serif" font-size="18" font-weight="700" fill="#0F172A" text-anchor="start">Wilayah Kerja</text>
+<text x="218.0" y="140.8" font-family="IBM Plex Sans, Arial, sans-serif" font-size="18" font-weight="700" fill="#0F172A" text-anchor="start">Kelompok Pasar</text>
+<text x="528.0" y="140.8" font-family="IBM Plex Sans, Arial, sans-serif" font-size="18" font-weight="700" fill="#0F172A" text-anchor="start">Tahap <tspan font-style="italic">Funnel</tspan></text>
+<text x="798.0" y="140.8" font-family="IBM Plex Sans, Arial, sans-serif" font-size="18" font-weight="700" fill="#0F172A" text-anchor="start">Produk dan Destinasi</text>
+<text x="1268.0" y="140.8" font-family="IBM Plex Sans, Arial, sans-serif" font-size="18" font-weight="700" fill="#0F172A" text-anchor="start">Opsi Kanal</text>
+<rect x="57.00" y="163.00" width="148.00" height="87.12" fill="#DCEBFA" stroke="none" stroke-width="1" />
+<text x="68.0" y="212.3" font-family="IBM Plex Sans, Arial, sans-serif" font-size="18" font-weight="600" fill="#0F172A" text-anchor="start">Manca 1</text>
+<text x="218.0" y="200.8" font-family="IBM Plex Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#0F172A" text-anchor="start">Pasar Utama: Malaysia, Singapura,</text>
+<text x="218.0" y="223.8" font-family="IBM Plex Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#0F172A" text-anchor="start">India</text>
+<text x="528.0" y="212.3" font-family="IBM Plex Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#0F172A" text-anchor="start">Konversi &amp; Advokasi</text>
+<text x="798.0" y="189.3" font-family="IBM Plex Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#0F172A" text-anchor="start">Kuliner, keluarga, akhir pekan, bulan madu, dan</text>
+<text x="798.0" y="212.3" font-family="IBM Plex Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#0F172A" text-anchor="start">pertemuan di Bali, Jakarta–Bandung, Kepulauan Riau,</text>
+<text x="798.0" y="235.4" font-family="IBM Plex Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#0F172A" text-anchor="start">dan DI Yogyakarta</text>
+<text x="1268.0" y="189.3" font-family="IBM Plex Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#0F172A" text-anchor="start">Digital terukur, kemitraan agen</text>
+<text x="1268.0" y="212.3" font-family="IBM Plex Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#0F172A" text-anchor="start">perjalanan daring dan maskapai,</text>
+<text x="1268.0" y="235.4" font-family="IBM Plex Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#0F172A" text-anchor="start">kreator, WhatsApp, dan surel</text>
+<line x1="56.00" y1="251.12" x2="1544.00" y2="251.12" stroke="#E2E8F0" stroke-width="1" />
+<rect x="57.00" y="252.12" width="148.00" height="87.12" fill="#D5F2E8" stroke="none" stroke-width="1" />
+<text x="68.0" y="301.4" font-family="IBM Plex Sans, Arial, sans-serif" font-size="18" font-weight="600" fill="#0F172A" text-anchor="start">Manca 2</text>
+<text x="218.0" y="301.4" font-family="IBM Plex Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#0F172A" text-anchor="start">Pasar Utama: Australia</text>
+<text x="528.0" y="301.4" font-family="IBM Plex Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#0F172A" text-anchor="start">Konversi &amp; Advokasi</text>
+<text x="798.0" y="289.9" font-family="IBM Plex Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#0F172A" text-anchor="start">Bahari, selancar, keluarga, dan kebugaran di Bali,</text>
+<text x="798.0" y="313.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#0F172A" text-anchor="start">Lombok–Gili, Labuan Bajo, Mentawai, dan Sumba</text>
+<text x="1268.0" y="278.4" font-family="IBM Plex Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#0F172A" text-anchor="start">Digital terukur, aplikasi selancar</text>
+<text x="1268.0" y="301.4" font-family="IBM Plex Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#0F172A" text-anchor="start">dan selam, Messenger,</text>
+<text x="1268.0" y="324.5" font-family="IBM Plex Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#0F172A" text-anchor="start">WhatsApp, dan surel</text>
+<line x1="56.00" y1="340.24" x2="1544.00" y2="340.24" stroke="#E2E8F0" stroke-width="1" />
+<rect x="57.00" y="341.24" width="148.00" height="87.12" fill="#D5F2E8" stroke="none" stroke-width="1" />
+<text x="68.0" y="390.6" font-family="IBM Plex Sans, Arial, sans-serif" font-size="18" font-weight="600" fill="#0F172A" text-anchor="start">Manca 2</text>
+<text x="218.0" y="379.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#0F172A" text-anchor="start">Pasar Utama: Tiongkok, Korea</text>
+<text x="218.0" y="402.1" font-family="IBM Plex Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#0F172A" text-anchor="start">Selatan</text>
+<text x="528.0" y="390.6" font-family="IBM Plex Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#0F172A" text-anchor="start">Inspirasi &amp; Pertimbangan</text>
+<text x="798.0" y="367.5" font-family="IBM Plex Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#0F172A" text-anchor="start">Bahari, alam, budaya, kuliner, dan belanja di Bali,</text>
+<text x="798.0" y="390.6" font-family="IBM Plex Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#0F172A" text-anchor="start">Jakarta–Bandung, Manado–Likupang, Labuan Bajo,</text>
+<text x="798.0" y="413.6" font-family="IBM Plex Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#0F172A" text-anchor="start">dan DI Yogyakarta</text>
+<text x="1268.0" y="367.5" font-family="IBM Plex Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#0F172A" text-anchor="start">Xiaohongshu, Douyin, WeChat,</text>
+<text x="1268.0" y="390.6" font-family="IBM Plex Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#0F172A" text-anchor="start">Naver, KakaoTalk, kreator, dan</text>
+<text x="1268.0" y="413.6" font-family="IBM Plex Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#0F172A" text-anchor="start">agen perjalanan daring</text>
+<line x1="56.00" y1="429.36" x2="1544.00" y2="429.36" stroke="#E2E8F0" stroke-width="1" />
+<rect x="57.00" y="430.36" width="148.00" height="78.00" fill="#D5F2E8" stroke="none" stroke-width="1" />
+<text x="68.0" y="475.1" font-family="IBM Plex Sans, Arial, sans-serif" font-size="18" font-weight="600" fill="#0F172A" text-anchor="start">Manca 2</text>
+<text x="218.0" y="475.1" font-family="IBM Plex Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#0F172A" text-anchor="start">Pasar Potensial: Jepang</text>
+<text x="528.0" y="475.1" font-family="IBM Plex Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#0F172A" text-anchor="start">Pertimbangan &amp; Konversi</text>
+<text x="798.0" y="463.6" font-family="IBM Plex Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#0F172A" text-anchor="start">Budaya, kebugaran, bahari, dan kuliner di Bali, DI</text>
+<text x="798.0" y="486.6" font-family="IBM Plex Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#0F172A" text-anchor="start">Yogyakarta, Jakarta, Labuan Bajo, dan Manado</text>
+<text x="1268.0" y="463.6" font-family="IBM Plex Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#0F172A" text-anchor="start">Kunjungan pengenalan agen</text>
+<text x="1268.0" y="486.6" font-family="IBM Plex Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#0F172A" text-anchor="start">perjalanan, LINE, dan surel</text>
+<line x1="56.00" y1="509.36" x2="1544.00" y2="509.36" stroke="#E2E8F0" stroke-width="1" />
+<rect x="57.00" y="510.36" width="148.00" height="87.12" fill="#FDECC8" stroke="none" stroke-width="1" />
+<text x="68.0" y="559.7" font-family="IBM Plex Sans, Arial, sans-serif" font-size="18" font-weight="600" fill="#0F172A" text-anchor="start">Manca 3</text>
+<text x="218.0" y="559.7" font-family="IBM Plex Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#0F172A" text-anchor="start">Pasar Utama: Amerika Serikat</text>
+<text x="528.0" y="559.7" font-family="IBM Plex Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#0F172A" text-anchor="start">Inspirasi &amp; Pertimbangan</text>
+<text x="798.0" y="548.2" font-family="IBM Plex Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#0F172A" text-anchor="start">Alam ikonik, budaya, kebugaran, dan bahari di Bali,</text>
+<text x="798.0" y="571.2" font-family="IBM Plex Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#0F172A" text-anchor="start">Labuan Bajo, DI Yogyakarta, Raja Ampat, dan Sumba</text>
+<text x="1268.0" y="536.6" font-family="IBM Plex Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#0F172A" text-anchor="start">Media luar ruang selektif,</text>
+<text x="1268.0" y="559.7" font-family="IBM Plex Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#0F172A" text-anchor="start">perjalanan media dan kreator,</text>
+<text x="1268.0" y="582.7" font-family="IBM Plex Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#0F172A" text-anchor="start">surel, SMS, dan Messenger</text>
+<line x1="56.00" y1="598.48" x2="1544.00" y2="598.48" stroke="#E2E8F0" stroke-width="1" />
+<rect x="57.00" y="599.48" width="148.00" height="110.16" fill="#FDECC8" stroke="none" stroke-width="1" />
+<text x="68.0" y="660.3" font-family="IBM Plex Sans, Arial, sans-serif" font-size="18" font-weight="600" fill="#0F172A" text-anchor="start">Manca 3</text>
+<text x="218.0" y="648.8" font-family="IBM Plex Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#0F172A" text-anchor="start">Pasar Potensial: Inggris, Jerman,</text>
+<text x="218.0" y="671.8" font-family="IBM Plex Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#0F172A" text-anchor="start">Belanda, Prancis, Rusia</text>
+<text x="528.0" y="625.8" font-family="IBM Plex Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#0F172A" text-anchor="start">Inspirasi &amp; Pertimbangan;</text>
+<text x="528.0" y="648.8" font-family="IBM Plex Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#0F172A" text-anchor="start">petualang Jerman dan</text>
+<text x="528.0" y="671.8" font-family="IBM Plex Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#0F172A" text-anchor="start">Prancis: Pertimbangan &amp;</text>
+<text x="528.0" y="694.9" font-family="IBM Plex Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#0F172A" text-anchor="start">Konversi</text>
+<text x="798.0" y="637.3" font-family="IBM Plex Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#0F172A" text-anchor="start">Alam, budaya, sejarah, petualangan, dan perjalanan</text>
+<text x="798.0" y="660.3" font-family="IBM Plex Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#0F172A" text-anchor="start">lintas pulau di Bali, DI Yogyakarta, Lombok–Gili,</text>
+<text x="798.0" y="683.4" font-family="IBM Plex Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#0F172A" text-anchor="start">Labuan Bajo, Sumatera, dan Raja Ampat</text>
+<text x="1268.0" y="625.8" font-family="IBM Plex Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#0F172A" text-anchor="start">Media luar ruang selektif,</text>
+<text x="1268.0" y="648.8" font-family="IBM Plex Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#0F172A" text-anchor="start">kunjungan pengenalan agen</text>
+<text x="1268.0" y="671.8" font-family="IBM Plex Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#0F172A" text-anchor="start">perjalanan, video digital,</text>
+<text x="1268.0" y="694.9" font-family="IBM Plex Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#0F172A" text-anchor="start">platform pesan, dan surel</text>
+<line x1="56.00" y1="710.64" x2="1544.00" y2="710.64" stroke="#E2E8F0" stroke-width="1" />
+<rect x="57.00" y="711.64" width="148.00" height="87.12" fill="#FDECC8" stroke="none" stroke-width="1" />
+<text x="68.0" y="761.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="18" font-weight="600" fill="#0F172A" text-anchor="start">Manca 3</text>
+<text x="218.0" y="749.4" font-family="IBM Plex Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#0F172A" text-anchor="start">Pasar Potensial: Arab Saudi, Uni</text>
+<text x="218.0" y="772.5" font-family="IBM Plex Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#0F172A" text-anchor="start">Emirat Arab</text>
+<text x="528.0" y="761.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#0F172A" text-anchor="start">Pertimbangan &amp; Konversi</text>
+<text x="798.0" y="737.9" font-family="IBM Plex Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#0F172A" text-anchor="start">Keluarga, resor, alam, belanja, dan wisata ramah</text>
+<text x="798.0" y="761.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#0F172A" text-anchor="start">muslim di Bali, Jakarta–Bandung, Puncak, Lombok,</text>
+<text x="798.0" y="784.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#0F172A" text-anchor="start">dan Labuan Bajo</text>
+<text x="1268.0" y="737.9" font-family="IBM Plex Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#0F172A" text-anchor="start">Kunjungan pengenalan agen</text>
+<text x="1268.0" y="761.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#0F172A" text-anchor="start">perjalanan, kemitraan maskapai,</text>
+<text x="1268.0" y="784.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#0F172A" text-anchor="start">WhatsApp, Telegram, dan surel</text>
+<line x1="56.00" y1="799.76" x2="1544.00" y2="799.76" stroke="#E2E8F0" stroke-width="1" />
+<rect x="57.00" y="800.76" width="148.00" height="87.12" fill="#F9DFE9" stroke="none" stroke-width="1" />
+<text x="68.0" y="850.1" font-family="IBM Plex Sans, Arial, sans-serif" font-size="18" font-weight="600" fill="#0F172A" text-anchor="start">Nusantara</text>
+<text x="218.0" y="827.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#0F172A" text-anchor="start">Pasar Utama: Jawa Barat, Jawa</text>
+<text x="218.0" y="850.1" font-family="IBM Plex Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#0F172A" text-anchor="start">Timur, Jawa Tengah, DKI Jakarta,</text>
+<text x="218.0" y="873.1" font-family="IBM Plex Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#0F172A" text-anchor="start">Banten</text>
+<text x="528.0" y="827.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#0F172A" text-anchor="start">Jalur A: Pertimbangan &amp;</text>
+<text x="528.0" y="850.1" font-family="IBM Plex Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#0F172A" text-anchor="start">Konversi; Jalur B: Inspirasi &amp;</text>
+<text x="528.0" y="873.1" font-family="IBM Plex Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#0F172A" text-anchor="start">Pertimbangan</text>
+<text x="798.0" y="827.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#0F172A" text-anchor="start">Jalur A ke koridor Jawa–Bali; Jalur B ke destinasi luar</text>
+<text x="798.0" y="850.1" font-family="IBM Plex Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#0F172A" text-anchor="start">Jawa dengan penerbangan langsung atau satu kali</text>
+<text x="798.0" y="873.1" font-family="IBM Plex Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#0F172A" text-anchor="start">transit</text>
+<text x="1268.0" y="827.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#0F172A" text-anchor="start">Agen perjalanan daring, kereta</text>
+<text x="1268.0" y="850.1" font-family="IBM Plex Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#0F172A" text-anchor="start">api, maskapai, video digital, dan</text>
+<text x="1268.0" y="873.1" font-family="IBM Plex Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#0F172A" text-anchor="start">WhatsApp</text>
+<line x1="56.00" y1="888.88" x2="1544.00" y2="888.88" stroke="#E2E8F0" stroke-width="1" />
+<rect x="57.00" y="889.88" width="148.00" height="110.16" fill="#F9DFE9" stroke="none" stroke-width="1" />
+<text x="68.0" y="950.7" font-family="IBM Plex Sans, Arial, sans-serif" font-size="18" font-weight="600" fill="#0F172A" text-anchor="start">Nusantara</text>
+<text x="218.0" y="927.7" font-family="IBM Plex Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#0F172A" text-anchor="start">Pasar Potensial: 10 provinsi</text>
+<text x="218.0" y="950.7" font-family="IBM Plex Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#0F172A" text-anchor="start">penopang dan 23 provinsi</text>
+<text x="218.0" y="973.8" font-family="IBM Plex Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#0F172A" text-anchor="start">berkembang</text>
+<text x="528.0" y="927.7" font-family="IBM Plex Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#0F172A" text-anchor="start">Penopang: Pertimbangan &amp;</text>
+<text x="528.0" y="950.7" font-family="IBM Plex Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#0F172A" text-anchor="start">Konversi; berkembang:</text>
+<text x="528.0" y="973.8" font-family="IBM Plex Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#0F172A" text-anchor="start">Inspirasi &amp; Pertimbangan</text>
+<text x="798.0" y="939.2" font-family="IBM Plex Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#0F172A" text-anchor="start">Destinasi prioritas, provinsi tetangga, dan daya tarik</text>
+<text x="798.0" y="962.2" font-family="IBM Plex Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#0F172A" text-anchor="start">wilayah sendiri; advokasi di DI Yogyakarta dan Bali</text>
+<text x="1268.0" y="916.2" font-family="IBM Plex Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#0F172A" text-anchor="start">Maskapai regional, acara</text>
+<text x="1268.0" y="939.2" font-family="IBM Plex Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#0F172A" text-anchor="start">daerah, kreator lokal, media</text>
+<text x="1268.0" y="962.2" font-family="IBM Plex Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#0F172A" text-anchor="start">sosial, dan promosi bersama</text>
+<text x="1268.0" y="985.3" font-family="IBM Plex Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#0F172A" text-anchor="start">pemerintah daerah</text>
+<line x1="56.00" y1="1001.04" x2="1544.00" y2="1001.04" stroke="#E2E8F0" stroke-width="1" />
+<line x1="56.00" y1="1032.00" x2="1544.00" y2="1032.00" stroke="#CBD5E1" stroke-width="1" />
+<text x="56.0" y="1057.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="14.5" font-weight="400" fill="#334155" text-anchor="start">Catatan: Manca 1: ASEAN, Asia Tengah, dan Asia Selatan; Manca 2: Asia Timur, Australia, dan Oseania; Manca 3: Eropa, Timur Tengah, Amerika, dan Afrika. Rusia mencakup wisatawan liburan murni.</text>
+<text x="56.0" y="1078.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="14.5" font-weight="400" fill="#334155" text-anchor="start">Sumber: Renstra Deputi Bidang Pemasaran 2025–2029; Kementerian Pariwisata, Pedoman Strategi Pemasaran Pariwisata 2025; BPS, Statistik Kunjungan Wisatawan Mancanegara 2025; BPS, Statistik Wisatawan Nusantara 2025,</text>
+<text x="56.0" y="1099.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="14.5" font-weight="400" fill="#334155" text-anchor="start">diolah.</text></svg>

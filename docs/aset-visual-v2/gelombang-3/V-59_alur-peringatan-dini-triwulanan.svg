@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900"><defs></defs><metadata>{&quot;containers&quot;: [{&quot;box&quot;: [56.0, 112, 453.3333333333333, 142], &quot;text&quot;: [1, 4]}, {&quot;box&quot;: [573.3333333333333, 112, 453.3333333333333, 142], &quot;text&quot;: [4, 8]}, {&quot;box&quot;: [1090.6666666666665, 112, 453.3333333333333, 142], &quot;text&quot;: [8, 11]}, {&quot;box&quot;: [56, 282, 230, 52], &quot;text&quot;: [11, 12]}, {&quot;box&quot;: [286, 282, 558, 52], &quot;text&quot;: [12, 13]}, {&quot;box&quot;: [844, 282, 700, 52], &quot;text&quot;: [13, 14]}, {&quot;box&quot;: [56, 334, 230, 88], &quot;text&quot;: [14, 15]}, {&quot;box&quot;: [286, 334, 558, 88], &quot;text&quot;: [15, 16]}, {&quot;box&quot;: [844, 334, 700, 88], &quot;text&quot;: [16, 17]}, {&quot;box&quot;: [56, 422, 230, 88], &quot;text&quot;: [17, 18]}, {&quot;box&quot;: [286, 422, 558, 88], &quot;text&quot;: [18, 19]}, {&quot;box&quot;: [844, 422, 700, 88], &quot;text&quot;: [19, 20]}, {&quot;box&quot;: [56, 510, 230, 88], &quot;text&quot;: [20, 21]}, {&quot;box&quot;: [286, 510, 558, 88], &quot;text&quot;: [21, 22]}, {&quot;box&quot;: [844, 510, 700, 88], &quot;text&quot;: [22, 23]}, {&quot;box&quot;: [56, 598, 230, 88], &quot;text&quot;: [23, 24]}, {&quot;box&quot;: [286, 598, 558, 88], &quot;text&quot;: [24, 25]}, {&quot;box&quot;: [844, 598, 700, 88], &quot;text&quot;: [25, 26]}, {&quot;box&quot;: [56, 710, 1488, 70], &quot;text&quot;: [26, 27]}]}</metadata><rect width="1600" height="900" fill="#FFFFFF"/><text x="56.0" y="58.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="30" font-weight="700" fill="#000000" text-anchor="start">Opsi Alur Peringatan Dini Evaluasi Triwulanan</text>
+<line x1="56.00" y1="80.00" x2="1544.00" y2="80.00" stroke="#0F172A" stroke-width="1.2" />
+<rect x="56.00" y="112.00" width="453.33" height="142.00" fill="#DCEBFA" stroke="none" stroke-width="1" />
+<text x="282.7" y="159.8" font-family="IBM Plex Sans, Arial, sans-serif" font-size="23" font-weight="700" fill="#0F172A" text-anchor="middle">1. Pengumpulan Data</text>
+<text x="282.7" y="194.8" font-family="IBM Plex Sans, Arial, sans-serif" font-size="19" font-weight="400" fill="#1E293B" text-anchor="middle">Data BPS dan Pusdatin, laporan unit pelaksana,</text>
+<text x="282.7" y="220.4" font-family="IBM Plex Sans, Arial, sans-serif" font-size="19" font-weight="400" fill="#1E293B" text-anchor="middle">mitra penjualan, serta badan pengelola otorita</text>
+<line x1="521.33" y1="183.00" x2="561.33" y2="183.00" stroke="#334155" stroke-width="1.6" />
+<path d="M561.33,183.00 L553.23,186.91 L553.23,179.09 Z" fill="#334155" stroke="none" stroke-width="1" />
+<rect x="573.33" y="112.00" width="453.33" height="142.00" fill="#DCEBFA" stroke="none" stroke-width="1" />
+<text x="800.0" y="147.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="23" font-weight="700" fill="#0F172A" text-anchor="middle">2. Analisis Indikator</text>
+<text x="800.0" y="182.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="19" font-weight="400" fill="#1E293B" text-anchor="middle">Kunjungan kumulatif, pengeluaran, lama</text>
+<text x="800.0" y="207.6" font-family="IBM Plex Sans, Arial, sans-serif" font-size="19" font-weight="400" fill="#1E293B" text-anchor="middle">tinggal, sentimen, dan kapasitas kursi</text>
+<text x="800.0" y="233.3" font-family="IBM Plex Sans, Arial, sans-serif" font-size="19" font-weight="400" fill="#1E293B" text-anchor="middle">penerbangan</text>
+<line x1="1038.67" y1="183.00" x2="1078.67" y2="183.00" stroke="#334155" stroke-width="1.6" />
+<path d="M1078.67,183.00 L1070.56,186.91 L1070.56,179.09 Z" fill="#334155" stroke="none" stroke-width="1" />
+<rect x="1090.67" y="112.00" width="453.33" height="142.00" fill="#DCEBFA" stroke="none" stroke-width="1" />
+<text x="1317.3" y="159.8" font-family="IBM Plex Sans, Arial, sans-serif" font-size="23" font-weight="700" fill="#0F172A" text-anchor="middle">3. Penilaian Kondisi</text>
+<text x="1317.3" y="194.8" font-family="IBM Plex Sans, Arial, sans-serif" font-size="19" font-weight="400" fill="#1E293B" text-anchor="middle">Perbandingan dengan nilai dasar, target yang</text>
+<text x="1317.3" y="220.4" font-family="IBM Plex Sans, Arial, sans-serif" font-size="19" font-weight="400" fill="#1E293B" text-anchor="middle">disepakati, pola musiman, dan rencana promosi</text>
+<rect x="56.00" y="282.00" width="1488.00" height="52.00" fill="#EEF2F6" stroke="none" stroke-width="1" />
+<text x="68.0" y="314.1" font-family="IBM Plex Sans, Arial, sans-serif" font-size="19" font-weight="700" fill="#0F172A" text-anchor="start">Kondisi</text>
+<text x="298.0" y="314.1" font-family="IBM Plex Sans, Arial, sans-serif" font-size="19" font-weight="700" fill="#0F172A" text-anchor="start">Indikator</text>
+<text x="856.0" y="314.1" font-family="IBM Plex Sans, Arial, sans-serif" font-size="19" font-weight="700" fill="#0F172A" text-anchor="start">Opsi Tindak Lanjut</text>
+<rect x="57.00" y="335.00" width="228.00" height="86.00" fill="#D5F2E8" stroke="none" stroke-width="1" />
+<text x="68.0" y="384.1" font-family="IBM Plex Sans, Arial, sans-serif" font-size="19" font-weight="600" fill="#0F172A" text-anchor="start">Sesuai jalur</text>
+<text x="298.0" y="384.1" font-family="IBM Plex Sans, Arial, sans-serif" font-size="19" font-weight="400" fill="#0F172A" text-anchor="start">Capaian sesuai target dan pola musiman</text>
+<text x="856.0" y="384.1" font-family="IBM Plex Sans, Arial, sans-serif" font-size="19" font-weight="400" fill="#0F172A" text-anchor="start">Pemeliharaan bauran aktivitas dan kanal; pencatatan dalam laporan triwulanan</text>
+<line x1="56.00" y1="422.00" x2="1544.00" y2="422.00" stroke="#E2E8F0" stroke-width="1" />
+<rect x="57.00" y="423.00" width="228.00" height="86.00" fill="#FDECC8" stroke="none" stroke-width="1" />
+<text x="68.0" y="472.1" font-family="IBM Plex Sans, Arial, sans-serif" font-size="19" font-weight="600" fill="#0F172A" text-anchor="start">Tertinggal</text>
+<text x="298.0" y="472.1" font-family="IBM Plex Sans, Arial, sans-serif" font-size="19" font-weight="400" fill="#0F172A" text-anchor="start">Capaian di bawah target pada dua triwulan berturut-turut</text>
+<text x="856.0" y="472.1" font-family="IBM Plex Sans, Arial, sans-serif" font-size="19" font-weight="400" fill="#0F172A" text-anchor="start">Peninjauan bauran aktivitas dan kanal promosi pada pasar terkait</text>
+<line x1="56.00" y1="510.00" x2="1544.00" y2="510.00" stroke="#E2E8F0" stroke-width="1" />
+<rect x="57.00" y="511.00" width="228.00" height="86.00" fill="#DCEBFA" stroke="none" stroke-width="1" />
+<text x="68.0" y="560.1" font-family="IBM Plex Sans, Arial, sans-serif" font-size="19" font-weight="600" fill="#0F172A" text-anchor="start">Peluang</text>
+<text x="298.0" y="560.1" font-family="IBM Plex Sans, Arial, sans-serif" font-size="19" font-weight="400" fill="#0F172A" text-anchor="start">Permintaan wisatawan dan kursi penerbangan meningkat</text>
+<text x="856.0" y="560.1" font-family="IBM Plex Sans, Arial, sans-serif" font-size="19" font-weight="400" fill="#0F172A" text-anchor="start">Penambahan promosi dari anggaran cadangan sesuai ketersediaan</text>
+<line x1="56.00" y1="598.00" x2="1544.00" y2="598.00" stroke="#E2E8F0" stroke-width="1" />
+<rect x="57.00" y="599.00" width="228.00" height="86.00" fill="#F9DFE9" stroke="none" stroke-width="1" />
+<text x="68.0" y="648.1" font-family="IBM Plex Sans, Arial, sans-serif" font-size="19" font-weight="600" fill="#0F172A" text-anchor="start">Krisis</text>
+<text x="298.0" y="648.1" font-family="IBM Plex Sans, Arial, sans-serif" font-size="19" font-weight="400" fill="#0F172A" text-anchor="start">Penutupan wilayah udara, peringatan perjalanan, bencana</text>
+<text x="856.0" y="648.1" font-family="IBM Plex Sans, Arial, sans-serif" font-size="19" font-weight="400" fill="#0F172A" text-anchor="start">Evaluasi khusus tanpa menunggu jadwal triwulanan, bersama pihak terkait</text>
+<line x1="56.00" y1="686.00" x2="1544.00" y2="686.00" stroke="#E2E8F0" stroke-width="1" />
+<rect x="56.00" y="710.00" width="1488.00" height="70.00" fill="#EEF2F6" stroke="none" stroke-width="1" />
+<text x="800.0" y="750.5" font-family="IBM Plex Sans, Arial, sans-serif" font-size="20" font-weight="400" fill="#1E293B" text-anchor="middle">Keputusan Deputi Bidang Pemasaran dan pencatatan dalam Laporan Monitoring Triwulanan</text>
+<line x1="56.00" y1="824.00" x2="1544.00" y2="824.00" stroke="#CBD5E1" stroke-width="1" />
+<text x="56.0" y="849.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="14.5" font-weight="400" fill="#334155" text-anchor="start">Catatan: Ambang capaian dan porsi anggaran cadangan dapat ditetapkan bersama Deputi Bidang Pemasaran sesuai anggaran yang tersedia.</text>
+<text x="56.0" y="870.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="14.5" font-weight="400" fill="#334155" text-anchor="start">Sumber: Kementerian Pariwisata, Pedoman Strategi Pemasaran Pariwisata 2025; BPS, Statistik Kunjungan Wisatawan Mancanegara 2025, diolah.</text></svg>

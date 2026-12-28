@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1007" width="1600" height="1007"><defs></defs><rect width="1600" height="1007" fill="#FFFFFF"/><text x="56.0" y="58.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="30" font-weight="700" fill="#000000" text-anchor="start">Minat Wisatawan Mancanegara, 2025</text>
+<line x1="56.00" y1="80.00" x2="1544.00" y2="80.00" stroke="#0F172A" stroke-width="1.2" />
+<rect x="56.00" y="104.00" width="20.00" height="15.00" fill="#7DAEDB" stroke="none" stroke-width="1" />
+<text x="85.0" y="116.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#334155" text-anchor="start">Minat Utama (5 minat)</text>
+<rect x="275.63" y="104.00" width="20.00" height="15.00" fill="#D9A94C" stroke="none" stroke-width="1" />
+<text x="304.6" y="116.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#334155" text-anchor="start">Minat Potensial (9 minat)</text>
+<line x1="514.20" y1="111.00" x2="540.20" y2="111.00" stroke="#334155" stroke-width="2" stroke-dasharray="6 4" />
+<text x="548.2" y="116.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#334155" text-anchor="start">Ambang 30%</text>
+<line x1="330.00" y1="161.00" x2="330.00" y2="824.00" stroke="#64748B" stroke-width="1" />
+<text x="330.0" y="852.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#334155" text-anchor="middle">0%</text>
+<line x1="498.57" y1="161.00" x2="498.57" y2="824.00" stroke="#E2E8F0" stroke-width="1" />
+<text x="498.6" y="852.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#334155" text-anchor="middle">10%</text>
+<line x1="667.14" y1="161.00" x2="667.14" y2="824.00" stroke="#E2E8F0" stroke-width="1" />
+<text x="667.1" y="852.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#334155" text-anchor="middle">20%</text>
+<line x1="835.71" y1="161.00" x2="835.71" y2="824.00" stroke="#E2E8F0" stroke-width="1" />
+<text x="835.7" y="852.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#334155" text-anchor="middle">30%</text>
+<line x1="1004.29" y1="161.00" x2="1004.29" y2="824.00" stroke="#E2E8F0" stroke-width="1" />
+<text x="1004.3" y="852.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#334155" text-anchor="middle">40%</text>
+<line x1="1172.86" y1="161.00" x2="1172.86" y2="824.00" stroke="#E2E8F0" stroke-width="1" />
+<text x="1172.9" y="852.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#334155" text-anchor="middle">50%</text>
+<line x1="1341.43" y1="161.00" x2="1341.43" y2="824.00" stroke="#E2E8F0" stroke-width="1" />
+<text x="1341.4" y="852.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#334155" text-anchor="middle">60%</text>
+<line x1="1510.00" y1="161.00" x2="1510.00" y2="824.00" stroke="#E2E8F0" stroke-width="1" />
+<text x="1510.0" y="852.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#334155" text-anchor="middle">70%</text>
+<line x1="835.71" y1="158.00" x2="835.71" y2="824.00" stroke="#334155" stroke-width="1.6" stroke-dasharray="7 5" />
+<text x="835.7" y="150.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="600" fill="#0F172A" text-anchor="middle">Ambang 30%</text>
+<text x="312.0" y="196.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17" font-weight="500" fill="#0F172A" text-anchor="end">Perkotaan</text>
+<rect x="330.00" y="174.00" width="1009.41" height="31.00" fill="#7DAEDB" stroke="none" stroke-width="1" />
+<text stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="1349.4" y="196.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="600" fill="#0F172A" text-anchor="start">59,88%</text>
+<text x="312.0" y="243.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17" font-weight="500" fill="#0F172A" text-anchor="end">Kuliner (pendamping)</text>
+<rect x="330.00" y="221.00" width="983.45" height="31.00" fill="#7DAEDB" stroke="none" stroke-width="1" />
+<text stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="1323.4" y="243.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="600" fill="#0F172A" text-anchor="start">58,34%</text>
+<text x="312.0" y="290.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17" font-weight="500" fill="#0F172A" text-anchor="end">Bahari</text>
+<rect x="330.00" y="268.00" width="886.69" height="31.00" fill="#7DAEDB" stroke="none" stroke-width="1" />
+<text stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="1226.7" y="290.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="600" fill="#0F172A" text-anchor="start">52,60%</text>
+<text x="312.0" y="337.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17" font-weight="500" fill="#0F172A" text-anchor="end">Budaya berwujud (situs)</text>
+<rect x="330.00" y="315.00" width="630.29" height="31.00" fill="#7DAEDB" stroke="none" stroke-width="1" />
+<text stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="970.3" y="337.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="600" fill="#0F172A" text-anchor="start">37,39%</text>
+<text x="312.0" y="384.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17" font-weight="500" fill="#0F172A" text-anchor="end">Petualangan</text>
+<rect x="330.00" y="362.00" width="570.61" height="31.00" fill="#7DAEDB" stroke="none" stroke-width="1" />
+<text stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="910.6" y="384.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="600" fill="#0F172A" text-anchor="start">33,85%</text>
+<text x="312.0" y="431.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17" font-weight="500" fill="#0F172A" text-anchor="end">Ekowisata/lingkungan</text>
+<rect x="330.00" y="409.00" width="483.80" height="31.00" fill="#D9A94C" stroke="none" stroke-width="1" />
+<text stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="845.7" y="431.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="600" fill="#0F172A" text-anchor="start">28,70%</text>
+<text x="312.0" y="478.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17" font-weight="500" fill="#0F172A" text-anchor="end">Pedesaan</text>
+<rect x="330.00" y="456.00" width="455.48" height="31.00" fill="#D9A94C" stroke="none" stroke-width="1" />
+<text stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="845.7" y="478.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="600" fill="#0F172A" text-anchor="start">27,02%</text>
+<text x="312.0" y="525.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17" font-weight="500" fill="#0F172A" text-anchor="end">Kebugaran/wellness</text>
+<rect x="330.00" y="503.00" width="417.21" height="31.00" fill="#D9A94C" stroke="none" stroke-width="1" />
+<text stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="757.2" y="525.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="600" fill="#0F172A" text-anchor="start">24,75%</text>
+<text x="312.0" y="572.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17" font-weight="500" fill="#0F172A" text-anchor="end">Religi</text>
+<rect x="330.00" y="550.00" width="230.94" height="31.00" fill="#D9A94C" stroke="none" stroke-width="1" />
+<text stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="570.9" y="572.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="600" fill="#0F172A" text-anchor="start">13,70%</text>
+<text x="312.0" y="619.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17" font-weight="500" fill="#0F172A" text-anchor="end">Budaya tak benda</text>
+<rect x="330.00" y="597.00" width="190.82" height="31.00" fill="#D9A94C" stroke="none" stroke-width="1" />
+<text stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="530.8" y="619.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="600" fill="#0F172A" text-anchor="start">11,32%</text>
+<text x="312.0" y="666.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17" font-weight="500" fill="#0F172A" text-anchor="end">Geopark</text>
+<rect x="330.00" y="644.00" width="177.17" height="31.00" fill="#D9A94C" stroke="none" stroke-width="1" />
+<text stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="517.2" y="666.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="600" fill="#0F172A" text-anchor="start">10,51%</text>
+<text x="312.0" y="713.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17" font-weight="500" fill="#0F172A" text-anchor="end">MICE</text>
+<rect x="330.00" y="691.00" width="167.90" height="31.00" fill="#D9A94C" stroke="none" stroke-width="1" />
+<text stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="507.9" y="713.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="600" fill="#0F172A" text-anchor="start">9,96%</text>
+<text x="312.0" y="760.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17" font-weight="500" fill="#0F172A" text-anchor="end">Olahraga</text>
+<rect x="330.00" y="738.00" width="146.49" height="31.00" fill="#D9A94C" stroke="none" stroke-width="1" />
+<text stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="486.5" y="760.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="600" fill="#0F172A" text-anchor="start">8,69%</text>
+<text x="312.0" y="807.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17" font-weight="500" fill="#0F172A" text-anchor="end">Medis</text>
+<rect x="330.00" y="785.00" width="38.43" height="31.00" fill="#D9A94C" stroke="none" stroke-width="1" />
+<text stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="378.4" y="807.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="600" fill="#0F172A" text-anchor="start">2,28%</text>
+<text x="920.0" y="880.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="600" fill="#0F172A" text-anchor="middle">Persentase wisatawan mancanegara yang melakukan kegiatan wisata</text>
+<line x1="56.00" y1="910.00" x2="1544.00" y2="910.00" stroke="#CBD5E1" stroke-width="1" />
+<text x="56.0" y="935.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="14.5" font-weight="400" fill="#334155" text-anchor="start">Catatan: Minat Utama adalah kegiatan dengan proporsi di atas 30%. Responden dapat memilih lebih dari satu kegiatan. Kuliner (58,34%) juga berperan sebagai minat pendamping. Lima ceruk Pariwisata Naik Kelas Kementerian</text>
+<text x="56.0" y="956.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="14.5" font-weight="400" fill="#334155" text-anchor="start">Pariwisata: kuliner mewah dan eksklusif, bahari, kebugaran (wellness), wastra, serta seni dan desain.</text>
+<text x="56.0" y="977.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="14.5" font-weight="400" fill="#334155" text-anchor="start">Sumber: BPS, Statistik Pengeluaran Wisatawan Mancanegara 2025, Lampiran 7; Kementerian Pariwisata, Pedoman Strategi Pemasaran Pariwisata 2025, diolah.</text></svg>

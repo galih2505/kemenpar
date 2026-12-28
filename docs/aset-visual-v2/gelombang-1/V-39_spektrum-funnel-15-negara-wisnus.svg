@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1660 972" width="1660" height="972"><rect width="1660" height="972" fill="#FFFFFF" /><text x="56.0" y="54.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="28" font-weight="700" fill="#000000" text-anchor="start">Spektrum Funnel 15 Negara Wisman dan Pasar Nusantara</text><line x1="56" y1="78" x2="1604" y2="78" stroke="#0F172A" stroke-width="1.2" /><g transform="translate(0 -40)"><circle cx="62" cy="142" r="5.5" fill="#DCEBFA" stroke="#7DAEDB" stroke-width="0.5" />
+<text x="74.0" y="147.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#0F172A" text-anchor="start">Pasar Utama Wisman (7 negara)</text>
+<circle cx="297.8984375" cy="142" r="5.5" fill="#FDECC8" stroke="#D9A94C" stroke-width="0.5" />
+<text x="309.9" y="147.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#0F172A" text-anchor="start">Pasar Potensial Wisman (8 negara)</text>
+<rect x="544.46875" y="137" width="10" height="10" rx="1.5" transform="rotate(45 549.46875 142)" fill="#D5F2E8" stroke="#6BB99F" stroke-width="1" />
+<text x="561.5" y="147.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#0F172A" text-anchor="start">Jalur Pasar Nusantara (38 provinsi)</text>
+<text x="1604.0" y="147.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="end" font-style="italic">Jerman &amp; Prancis terpisah antara segmen non-petualang dan petualang</text>
+<polygon points="60.0,180.0 550.0,180.0 518.4,332.0 91.6,332.0" fill="#F9DFE9" stroke="#D38FA9" stroke-width="2" />
+<text x="305.0" y="244.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#0F172A" text-anchor="middle" letter-spacing="1.4">TAHAP 1</text>
+<text x="305.0" y="272.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="22" font-weight="700" fill="#0F172A" text-anchor="middle">INSPIRASI</text>
+<polygon points="94.5,346.0 515.5,346.0 484.0,498.0 126.0,498.0" fill="#FDECC8" stroke="#D9A94C" stroke-width="2" />
+<text x="305.0" y="410.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#0F172A" text-anchor="middle" letter-spacing="1.4">TAHAP 2</text>
+<text x="305.0" y="438.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="22" font-weight="700" fill="#0F172A" text-anchor="middle">PERTIMBANGAN</text>
+<polygon points="129.0,512.0 481.0,512.0 449.5,664.0 160.5,664.0" fill="#D5F2E8" stroke="#6BB99F" stroke-width="2" />
+<text x="305.0" y="576.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#0F172A" text-anchor="middle" letter-spacing="1.4">TAHAP 3</text>
+<text x="305.0" y="604.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="22" font-weight="700" fill="#0F172A" text-anchor="middle">KONVERSI</text>
+<polygon points="163.4,678.0 446.6,678.0 415.0,830.0 195.0,830.0" fill="#DCEBFA" stroke="#7DAEDB" stroke-width="2" />
+<text x="305.0" y="742.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#0F172A" text-anchor="middle" letter-spacing="1.4">TAHAP 4</text>
+<text x="305.0" y="770.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="22" font-weight="700" fill="#0F172A" text-anchor="middle">ADVOKASI</text>
+<path d="M 550.9 214.0 L 596 214.0 L 596 464.0 L 499.0 464.0" fill="none" stroke="#CBD5E1" stroke-width="1.6" />
+<circle cx="550.9" cy="214.0" r="3.5" fill="#D38FA9" />
+<circle cx="499.0" cy="464.0" r="3.5" fill="#D9A94C" />
+<line x1="596" y1="299.0" x2="640" y2="299.0" stroke="#CBD5E1" stroke-width="1.2" />
+<rect x="640" y="180" width="964" height="238" fill="#FFFFFF" />
+<line x1="640" y1="180" x2="1122.0" y2="180" stroke="#D38FA9" stroke-width="1.2" />
+<line x1="1122.0" y1="180" x2="1604" y2="180" stroke="#D9A94C" stroke-width="1.2" />
+<line x1="640" y1="418" x2="1604" y2="418" stroke="#CBD5E1" stroke-width="1.2" />
+<text x="644.0" y="208.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16.5" font-weight="700" fill="#0F172A" text-anchor="start">Inspirasi &amp; Pertimbangan</text>
+<text x="1600.0" y="208.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="12" font-weight="500" fill="#334155" text-anchor="end">10 entitas / segmen</text>
+<line x1="640" y1="220" x2="1604" y2="220" stroke="#E2E8F0" stroke-width="1" />
+<circle cx="650" cy="257.7" r="4.5" fill="#DCEBFA" stroke="#7DAEDB" stroke-width="0.5" />
+<text x="662.0" y="262.2" font-family="IBM Plex Sans, Arial, sans-serif" font-size="11" font-weight="700" fill="#0F172A" text-anchor="start" letter-spacing="0.5">PASAR UTAMA WISMAN</text>
+<text x="855.0" y="262.7" font-family="IBM Plex Sans, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#0F172A" text-anchor="start"><tspan x="855.0" dy="0">4. Tiongkok · 7. Korea Selatan · 12. Amerika Serikat</tspan></text>
+<line x1="640" y1="289.3" x2="1604" y2="289.3" stroke="#E2E8F0" stroke-width="0.9" />
+<circle cx="650" cy="319.0" r="4.5" fill="#FDECC8" stroke="#D9A94C" stroke-width="0.5" />
+<text x="662.0" y="323.5" font-family="IBM Plex Sans, Arial, sans-serif" font-size="11" font-weight="700" fill="#0F172A" text-anchor="start" letter-spacing="0.5">PASAR POTENSIAL WISMAN</text>
+<text x="855.0" y="324.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#0F172A" text-anchor="start"><tspan x="855.0" dy="0">8. Inggris · 10. Belanda · 15. Rusia (liburan murni) · 9. Jerman (non-petualang) · 11. Prancis (non-petualang)</tspan></text>
+<line x1="640" y1="350.7" x2="1604" y2="350.7" stroke="#E2E8F0" stroke-width="0.9" />
+<rect x="646" y="376.3" width="8" height="8" rx="1" transform="rotate(45 650 380.3)" fill="#D5F2E8" stroke="#6BB99F" stroke-width="1" />
+<text x="662.0" y="384.8" font-family="IBM Plex Sans, Arial, sans-serif" font-size="11" font-weight="700" fill="#0F172A" text-anchor="start" letter-spacing="0.5">JALUR PASAR NUSANTARA</text>
+<text x="855.0" y="385.3" font-family="IBM Plex Sans, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#0F172A" text-anchor="start"><tspan x="855.0" dy="0">5 Utama Jalur B — Luar Jawa · 23 Potensial Berkembang</tspan></text>
+<path d="M 516.5 380.0 L 596 380.0 L 596 630.0 L 464.5 630.0" fill="none" stroke="#CBD5E1" stroke-width="1.6" />
+<circle cx="516.5" cy="380.0" r="3.5" fill="#D9A94C" />
+<circle cx="464.5" cy="630.0" r="3.5" fill="#6BB99F" />
+<line x1="596" y1="545.0" x2="640" y2="545.0" stroke="#CBD5E1" stroke-width="1.2" />
+<rect x="640" y="444" width="964" height="202" fill="#FFFFFF" />
+<line x1="640" y1="444" x2="1122.0" y2="444" stroke="#D9A94C" stroke-width="1.2" />
+<line x1="1122.0" y1="444" x2="1604" y2="444" stroke="#6BB99F" stroke-width="1.2" />
+<line x1="640" y1="646" x2="1604" y2="646" stroke="#CBD5E1" stroke-width="1.2" />
+<text x="644.0" y="472.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16.5" font-weight="700" fill="#0F172A" text-anchor="start">Pertimbangan &amp; Konversi</text>
+<text x="1600.0" y="472.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="12" font-weight="500" fill="#334155" text-anchor="end">7 entitas / segmen</text>
+<line x1="640" y1="484" x2="1604" y2="484" stroke="#E2E8F0" stroke-width="1" />
+<circle cx="650" cy="528.0" r="4.5" fill="#FDECC8" stroke="#D9A94C" stroke-width="0.5" />
+<text x="662.0" y="532.5" font-family="IBM Plex Sans, Arial, sans-serif" font-size="11" font-weight="700" fill="#0F172A" text-anchor="start" letter-spacing="0.5">PASAR POTENSIAL WISMAN</text>
+<text x="855.0" y="533.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#0F172A" text-anchor="start"><tspan x="855.0" dy="0">6. Jepang · 13. Arab Saudi · 14. Uni Emirat Arab · 9. Jerman (segmen petualang) · 11. Prancis (segmen petualang)</tspan></text>
+<line x1="640" y1="566.0" x2="1604" y2="566.0" stroke="#E2E8F0" stroke-width="0.9" />
+<rect x="646" y="598.0" width="8" height="8" rx="1" transform="rotate(45 650 602.0)" fill="#D5F2E8" stroke="#6BB99F" stroke-width="1" />
+<text x="662.0" y="606.5" font-family="IBM Plex Sans, Arial, sans-serif" font-size="11" font-weight="700" fill="#0F172A" text-anchor="start" letter-spacing="0.5">JALUR PASAR NUSANTARA</text>
+<text x="855.0" y="607.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#0F172A" text-anchor="start"><tspan x="855.0" dy="0">5 Utama Jalur A — Jawa–Bali · 10 Potensial Penopang (#6–#15, + Advokasi DIY &amp; Bali)</tspan></text>
+<path d="M 482.0 546.0 L 596 546.0 L 596 796.0 L 430.1 796.0" fill="none" stroke="#CBD5E1" stroke-width="1.6" />
+<circle cx="482.0" cy="546.0" r="3.5" fill="#6BB99F" />
+<circle cx="430.1" cy="796.0" r="3.5" fill="#7DAEDB" />
+<line x1="596" y1="745.0" x2="640" y2="745.0" stroke="#CBD5E1" stroke-width="1.2" />
+<rect x="640" y="672" width="964" height="146" fill="#FFFFFF" />
+<line x1="640" y1="672" x2="1122.0" y2="672" stroke="#6BB99F" stroke-width="1.2" />
+<line x1="1122.0" y1="672" x2="1604" y2="672" stroke="#7DAEDB" stroke-width="1.2" />
+<line x1="640" y1="818" x2="1604" y2="818" stroke="#CBD5E1" stroke-width="1.2" />
+<text x="644.0" y="700.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16.5" font-weight="700" fill="#0F172A" text-anchor="start">Konversi &amp; Advokasi</text>
+<text x="1600.0" y="700.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="12" font-weight="500" fill="#334155" text-anchor="end">4 entitas / segmen</text>
+<line x1="640" y1="712" x2="1604" y2="712" stroke="#E2E8F0" stroke-width="1" />
+<circle cx="650" cy="765.0" r="4.5" fill="#DCEBFA" stroke="#7DAEDB" stroke-width="0.5" />
+<text x="662.0" y="769.5" font-family="IBM Plex Sans, Arial, sans-serif" font-size="11" font-weight="700" fill="#0F172A" text-anchor="start" letter-spacing="0.5">PASAR UTAMA WISMAN</text>
+<text x="855.0" y="770.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#0F172A" text-anchor="start"><tspan x="855.0" dy="0">1. Malaysia · 2. Singapura (fokus utama) · 3. Australia · 5. India</tspan></text>
+<rect x="56" y="852" width="1548" height="64" fill="#F8FAFC" />
+<line x1="56" y1="852" x2="1604" y2="852" stroke="#CBD5E1" stroke-width="1" />
+<line x1="56" y1="916" x2="1604" y2="916" stroke="#CBD5E1" stroke-width="1" />
+<text x="72.0" y="877.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="11" font-weight="700" fill="#0F172A" text-anchor="start" letter-spacing="0.8">JALUR TAMBAHAN KHUSUS PASAR NUSANTARA</text>
+<text x="72.0" y="900.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#334155" text-anchor="start">5 Utama Jalur B (Luar Jawa): + Konversi terarah rute 0 transit   |   23 Potensial Berkembang: + Konversi kantong daya beli tinggi   |   10 Potensial Penopang: + Advokasi di DIY &amp; Bali</text>
+  </g><line x1="56" y1="896" x2="1604" y2="896" stroke="#CBD5E1" stroke-width="1" /><text x="56.0" y="919.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#334155" text-anchor="start">Catatan: Empat tahap funnel mencakup Pasar Utama Wisman, Pasar Potensial Wisman, dan Jalur Pasar Nusantara.</text><text x="56.0" y="941.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#334155" text-anchor="start">Sumber: Renstra Kemenpar 2025-2029; Kemenpar, Pedoman Strategi Pemasaran Pariwisata 2025; BPS 2025, diolah.</text></svg>

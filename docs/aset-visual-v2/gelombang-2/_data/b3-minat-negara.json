@@ -1,0 +1,857 @@
+[
+ {
+  "nama_negara": "Amerika Serikat",
+  "label_minat_draf": "Bahari",
+  "kategori_pes_2025": "Wisata Bahari Marine Tourism",
+  "peran_minat": "terpilih",
+  "urutan": 1,
+  "persen_wisman_pes_2025": 62.21,
+  "bobot_minat": 73.5757
+ },
+ {
+  "nama_negara": "Amerika Serikat",
+  "label_minat_draf": "Perkotaan",
+  "kategori_pes_2025": "Wisata Perkotaan Urban Tourism",
+  "peran_minat": "pendukung",
+  "urutan": 1,
+  "persen_wisman_pes_2025": 56.43,
+  "bobot_minat": 53.1788
+ },
+ {
+  "nama_negara": "Amerika Serikat",
+  "label_minat_draf": "Gastronomi",
+  "kategori_pes_2025": "Wisata Gastronomi Culinary Tourism",
+  "peran_minat": "terpilih",
+  "urutan": 2,
+  "persen_wisman_pes_2025": 57.57,
+  "bobot_minat": 56.8102
+ },
+ {
+  "nama_negara": "Amerika Serikat",
+  "label_minat_draf": "Petualangan",
+  "kategori_pes_2025": "Wisata Petualangan Adventure Tourism",
+  "peran_minat": "terpilih",
+  "urutan": 3,
+  "persen_wisman_pes_2025": 43.72,
+  "bobot_minat": 56.4679
+ },
+ {
+  "nama_negara": "Amerika Serikat",
+  "label_minat_draf": "Budaya",
+  "kategori_pes_2025": "Wisata Budaya Tangible Cultural Tourism",
+  "peran_minat": "terpilih",
+  "urutan": 4,
+  "persen_wisman_pes_2025": 42.79,
+  "bobot_minat": 48.9699
+ },
+ {
+  "nama_negara": "Amerika Serikat",
+  "label_minat_draf": "Ekowisata",
+  "kategori_pes_2025": "Wisata Lingkungan Eco Tourism",
+  "peran_minat": "terpilih",
+  "urutan": 5,
+  "persen_wisman_pes_2025": 37.81,
+  "bobot_minat": 49.8117
+ },
+ {
+  "nama_negara": "Arab Saudi",
+  "label_minat_draf": "Perkotaan",
+  "kategori_pes_2025": "Wisata Perkotaan Urban Tourism",
+  "peran_minat": "pendukung",
+  "urutan": 1,
+  "persen_wisman_pes_2025": 57.01,
+  "bobot_minat": 54.2776
+ },
+ {
+  "nama_negara": "Arab Saudi",
+  "label_minat_draf": "Gastronomi",
+  "kategori_pes_2025": "Wisata Gastronomi Culinary Tourism",
+  "peran_minat": "terpilih",
+  "urutan": 1,
+  "persen_wisman_pes_2025": 61.92,
+  "bobot_minat": 65.7197
+ },
+ {
+  "nama_negara": "Arab Saudi",
+  "label_minat_draf": "bahari",
+  "kategori_pes_2025": "Wisata Bahari Marine Tourism",
+  "peran_minat": "pendukung",
+  "urutan": 2,
+  "persen_wisman_pes_2025": 48.98,
+  "bobot_minat": 45.6091
+ },
+ {
+  "nama_negara": "Arab Saudi",
+  "label_minat_draf": "Budaya",
+  "kategori_pes_2025": "Wisata Budaya Tangible Cultural Tourism",
+  "peran_minat": "terpilih",
+  "urutan": 2,
+  "persen_wisman_pes_2025": 41.51,
+  "bobot_minat": 46.084
+ },
+ {
+  "nama_negara": "Arab Saudi",
+  "label_minat_draf": "Ekowisata/alam sejuk",
+  "kategori_pes_2025": "Wisata Lingkungan Eco Tourism",
+  "peran_minat": "terpilih",
+  "urutan": 3,
+  "persen_wisman_pes_2025": 36.35,
+  "bobot_minat": 46.0391
+ },
+ {
+  "nama_negara": "Arab Saudi",
+  "label_minat_draf": "Wellness",
+  "kategori_pes_2025": "Wisata Kebugaran Wellness Tourism",
+  "peran_minat": "terpilih",
+  "urutan": 4,
+  "persen_wisman_pes_2025": 25.35,
+  "bobot_minat": 25.9645
+ },
+ {
+  "nama_negara": "Arab Saudi",
+  "label_minat_draf": "Budaya tak benda",
+  "kategori_pes_2025": "Wisata Budaya Tak Terlihat Intangible Cultural Tourism",
+  "peran_minat": "terpilih",
+  "urutan": 5,
+  "persen_wisman_pes_2025": 20.14,
+  "bobot_minat": 35.8321
+ },
+ {
+  "nama_negara": "Arab Saudi",
+  "label_minat_draf": "Ramah Muslim",
+  "kategori_pes_2025": "Wisata Religi Religious Tourism",
+  "peran_minat": "terpilih",
+  "urutan": 6,
+  "persen_wisman_pes_2025": 12.28,
+  "bobot_minat": 11.0072
+ },
+ {
+  "nama_negara": "Australia",
+  "label_minat_draf": "Bahari",
+  "kategori_pes_2025": "Wisata Bahari Marine Tourism",
+  "peran_minat": "terpilih",
+  "urutan": 1,
+  "persen_wisman_pes_2025": 69.48,
+  "bobot_minat": 91.777
+ },
+ {
+  "nama_negara": "Australia",
+  "label_minat_draf": "Perkotaan",
+  "kategori_pes_2025": "Wisata Perkotaan Urban Tourism",
+  "peran_minat": "pendukung",
+  "urutan": 1,
+  "persen_wisman_pes_2025": 56.64,
+  "bobot_minat": 53.5753
+ },
+ {
+  "nama_negara": "Australia",
+  "label_minat_draf": "gastronomi",
+  "kategori_pes_2025": "Wisata Gastronomi Culinary Tourism",
+  "peran_minat": "pendukung",
+  "urutan": 2,
+  "persen_wisman_pes_2025": 53.64,
+  "bobot_minat": 49.3186
+ },
+ {
+  "nama_negara": "Australia",
+  "label_minat_draf": "Budaya",
+  "kategori_pes_2025": "Wisata Budaya Tangible Cultural Tourism",
+  "peran_minat": "terpilih",
+  "urutan": 2,
+  "persen_wisman_pes_2025": 39.27,
+  "bobot_minat": 41.2445
+ },
+ {
+  "nama_negara": "Australia",
+  "label_minat_draf": "ekowisata",
+  "kategori_pes_2025": "Wisata Lingkungan Eco Tourism",
+  "peran_minat": "pendukung",
+  "urutan": 3,
+  "persen_wisman_pes_2025": 34.69,
+  "bobot_minat": 41.9302
+ },
+ {
+  "nama_negara": "Australia",
+  "label_minat_draf": "Petualangan",
+  "kategori_pes_2025": "Wisata Petualangan Adventure Tourism",
+  "peran_minat": "terpilih",
+  "urutan": 3,
+  "persen_wisman_pes_2025": 38.57,
+  "bobot_minat": 43.9482
+ },
+ {
+  "nama_negara": "Australia",
+  "label_minat_draf": "Wellness",
+  "kategori_pes_2025": "Wisata Kebugaran Wellness Tourism",
+  "peran_minat": "terpilih",
+  "urutan": 4,
+  "persen_wisman_pes_2025": 33.38,
+  "bobot_minat": 45.0192
+ },
+ {
+  "nama_negara": "Belanda",
+  "label_minat_draf": "Gastronomi",
+  "kategori_pes_2025": "Wisata Gastronomi Culinary Tourism",
+  "peran_minat": "terpilih",
+  "urutan": 1,
+  "persen_wisman_pes_2025": 63.02,
+  "bobot_minat": 68.0754
+ },
+ {
+  "nama_negara": "Belanda",
+  "label_minat_draf": "Perkotaan",
+  "kategori_pes_2025": "Wisata Perkotaan Urban Tourism",
+  "peran_minat": "pendukung",
+  "urutan": 1,
+  "persen_wisman_pes_2025": 55.55,
+  "bobot_minat": 51.5331
+ },
+ {
+  "nama_negara": "Belanda",
+  "label_minat_draf": "Bahari",
+  "kategori_pes_2025": "Wisata Bahari Marine Tourism",
+  "peran_minat": "terpilih",
+  "urutan": 2,
+  "persen_wisman_pes_2025": 61.44,
+  "bobot_minat": 71.7657
+ },
+ {
+  "nama_negara": "Belanda",
+  "label_minat_draf": "Petualangan",
+  "kategori_pes_2025": "Wisata Petualangan Adventure Tourism",
+  "peran_minat": "terpilih",
+  "urutan": 3,
+  "persen_wisman_pes_2025": 52,
+  "bobot_minat": 79.8818
+ },
+ {
+  "nama_negara": "Belanda",
+  "label_minat_draf": "Budaya",
+  "kategori_pes_2025": "Wisata Budaya Tangible Cultural Tourism",
+  "peran_minat": "terpilih",
+  "urutan": 4,
+  "persen_wisman_pes_2025": 50.02,
+  "bobot_minat": 66.9163
+ },
+ {
+  "nama_negara": "Belanda",
+  "label_minat_draf": "Ekowisata",
+  "kategori_pes_2025": "Wisata Lingkungan Eco Tourism",
+  "peran_minat": "terpilih",
+  "urutan": 5,
+  "persen_wisman_pes_2025": 42.31,
+  "bobot_minat": 62.3741
+ },
+ {
+  "nama_negara": "Belanda",
+  "label_minat_draf": "Pedesaan",
+  "kategori_pes_2025": "Wisata Pedesaan Rural Tourism",
+  "peran_minat": "terpilih",
+  "urutan": 6,
+  "persen_wisman_pes_2025": 35.73,
+  "bobot_minat": 47.2477
+ },
+ {
+  "nama_negara": "Belanda",
+  "label_minat_draf": "Geopark",
+  "kategori_pes_2025": "Wisata Taman Bumi Geopark Tourism",
+  "peran_minat": "terpilih",
+  "urutan": 7,
+  "persen_wisman_pes_2025": 21,
+  "bobot_minat": 41.96
+ },
+ {
+  "nama_negara": "India",
+  "label_minat_draf": "Perkotaan",
+  "kategori_pes_2025": "Wisata Perkotaan Urban Tourism",
+  "peran_minat": "terpilih",
+  "urutan": 1,
+  "persen_wisman_pes_2025": 58.17,
+  "bobot_minat": 56.5088
+ },
+ {
+  "nama_negara": "India",
+  "label_minat_draf": "Bahari",
+  "kategori_pes_2025": "Wisata Bahari Marine Tourism",
+  "peran_minat": "pendukung",
+  "urutan": 1,
+  "persen_wisman_pes_2025": 49.39,
+  "bobot_minat": 46.3759
+ },
+ {
+  "nama_negara": "India",
+  "label_minat_draf": "Gastronomi",
+  "kategori_pes_2025": "Wisata Gastronomi Culinary Tourism",
+  "peran_minat": "terpilih",
+  "urutan": 2,
+  "persen_wisman_pes_2025": 56.24,
+  "bobot_minat": 54.2156
+ },
+ {
+  "nama_negara": "India",
+  "label_minat_draf": "petualangan",
+  "kategori_pes_2025": "Wisata Petualangan Adventure Tourism",
+  "peran_minat": "pendukung",
+  "urutan": 2,
+  "persen_wisman_pes_2025": 32.8,
+  "bobot_minat": 31.7826
+ },
+ {
+  "nama_negara": "India",
+  "label_minat_draf": "Budaya",
+  "kategori_pes_2025": "Wisata Budaya Tangible Cultural Tourism",
+  "peran_minat": "terpilih",
+  "urutan": 3,
+  "persen_wisman_pes_2025": 43.18,
+  "bobot_minat": 49.8666
+ },
+ {
+  "nama_negara": "India",
+  "label_minat_draf": "Religi",
+  "kategori_pes_2025": "Wisata Religi Religious Tourism",
+  "peran_minat": "terpilih",
+  "urutan": 4,
+  "persen_wisman_pes_2025": 18.81,
+  "bobot_minat": 25.826
+ },
+ {
+  "nama_negara": "India",
+  "label_minat_draf": "MICE",
+  "kategori_pes_2025": "Wisata Pertemuan, Insentif, Konferensi, dan Pameran MICE",
+  "peran_minat": "terpilih",
+  "urutan": 5,
+  "persen_wisman_pes_2025": 14.36,
+  "bobot_minat": 20.7038
+ },
+ {
+  "nama_negara": "Inggris Raya",
+  "label_minat_draf": "Bahari",
+  "kategori_pes_2025": "Wisata Bahari Marine Tourism",
+  "peran_minat": "terpilih",
+  "urutan": 1,
+  "persen_wisman_pes_2025": 63.57,
+  "bobot_minat": 76.8278
+ },
+ {
+  "nama_negara": "Inggris Raya",
+  "label_minat_draf": "Perkotaan",
+  "kategori_pes_2025": "Wisata Perkotaan Urban Tourism",
+  "peran_minat": "pendukung",
+  "urutan": 1,
+  "persen_wisman_pes_2025": 55.87,
+  "bobot_minat": 52.1285
+ },
+ {
+  "nama_negara": "Inggris Raya",
+  "label_minat_draf": "wellness",
+  "kategori_pes_2025": "Wisata Kebugaran Wellness Tourism",
+  "peran_minat": "pendukung",
+  "urutan": 2,
+  "persen_wisman_pes_2025": 28.21,
+  "bobot_minat": 32.1537
+ },
+ {
+  "nama_negara": "Inggris Raya",
+  "label_minat_draf": "Gastronomi",
+  "kategori_pes_2025": "Wisata Gastronomi Culinary Tourism",
+  "peran_minat": "terpilih",
+  "urutan": 2,
+  "persen_wisman_pes_2025": 54.35,
+  "bobot_minat": 50.6329
+ },
+ {
+  "nama_negara": "Inggris Raya",
+  "label_minat_draf": "Petualangan",
+  "kategori_pes_2025": "Wisata Petualangan Adventure Tourism",
+  "peran_minat": "terpilih",
+  "urutan": 3,
+  "persen_wisman_pes_2025": 48.23,
+  "bobot_minat": 68.7188
+ },
+ {
+  "nama_negara": "Inggris Raya",
+  "label_minat_draf": "Budaya",
+  "kategori_pes_2025": "Wisata Budaya Tangible Cultural Tourism",
+  "peran_minat": "terpilih",
+  "urutan": 4,
+  "persen_wisman_pes_2025": 43.98,
+  "bobot_minat": 51.7315
+ },
+ {
+  "nama_negara": "Inggris Raya",
+  "label_minat_draf": "Ekowisata",
+  "kategori_pes_2025": "Wisata Lingkungan Eco Tourism",
+  "peran_minat": "terpilih",
+  "urutan": 5,
+  "persen_wisman_pes_2025": 38.38,
+  "bobot_minat": 51.3249
+ },
+ {
+  "nama_negara": "Jepang",
+  "label_minat_draf": "Perkotaan",
+  "kategori_pes_2025": "Wisata Perkotaan Urban Tourism",
+  "peran_minat": "pendukung",
+  "urutan": 1,
+  "persen_wisman_pes_2025": 58.52,
+  "bobot_minat": 57.1909
+ },
+ {
+  "nama_negara": "Jepang",
+  "label_minat_draf": "Gastronomi",
+  "kategori_pes_2025": "Wisata Gastronomi Culinary Tourism",
+  "peran_minat": "terpilih",
+  "urutan": 1,
+  "persen_wisman_pes_2025": 58.58,
+  "bobot_minat": 58.821
+ },
+ {
+  "nama_negara": "Jepang",
+  "label_minat_draf": "Budaya",
+  "kategori_pes_2025": "Wisata Budaya Tangible Cultural Tourism",
+  "peran_minat": "terpilih",
+  "urutan": 2,
+  "persen_wisman_pes_2025": 40.95,
+  "bobot_minat": 44.849
+ },
+ {
+  "nama_negara": "Jepang",
+  "label_minat_draf": "bahari",
+  "kategori_pes_2025": "Wisata Bahari Marine Tourism",
+  "peran_minat": "pendukung",
+  "urutan": 2,
+  "persen_wisman_pes_2025": 47.8,
+  "bobot_minat": 43.438
+ },
+ {
+  "nama_negara": "Jepang",
+  "label_minat_draf": "MICE",
+  "kategori_pes_2025": "Wisata Pertemuan, Insentif, Konferensi, dan Pameran MICE",
+  "peran_minat": "terpilih",
+  "urutan": 3,
+  "persen_wisman_pes_2025": 25.14,
+  "bobot_minat": 63.4558
+ },
+ {
+  "nama_negara": "Jepang",
+  "label_minat_draf": "Wellness",
+  "kategori_pes_2025": "Wisata Kebugaran Wellness Tourism",
+  "peran_minat": "terpilih",
+  "urutan": 4,
+  "persen_wisman_pes_2025": 20.71,
+  "bobot_minat": 17.3295
+ },
+ {
+  "nama_negara": "Jerman",
+  "label_minat_draf": "Gastronomi",
+  "kategori_pes_2025": "Wisata Gastronomi Culinary Tourism",
+  "peran_minat": "pendukung",
+  "urutan": 1,
+  "persen_wisman_pes_2025": 54.39,
+  "bobot_minat": 50.7074
+ },
+ {
+  "nama_negara": "Jerman",
+  "label_minat_draf": "Bahari",
+  "kategori_pes_2025": "Wisata Bahari Marine Tourism",
+  "peran_minat": "terpilih",
+  "urutan": 1,
+  "persen_wisman_pes_2025": 65.72,
+  "bobot_minat": 82.1125
+ },
+ {
+  "nama_negara": "Jerman",
+  "label_minat_draf": "Petualangan",
+  "kategori_pes_2025": "Wisata Petualangan Adventure Tourism",
+  "peran_minat": "terpilih",
+  "urutan": 2,
+  "persen_wisman_pes_2025": 51.11,
+  "bobot_minat": 77.1708
+ },
+ {
+  "nama_negara": "Jerman",
+  "label_minat_draf": "perkotaan",
+  "kategori_pes_2025": "Wisata Perkotaan Urban Tourism",
+  "peran_minat": "pendukung",
+  "urutan": 2,
+  "persen_wisman_pes_2025": 51.89,
+  "bobot_minat": 44.9661
+ },
+ {
+  "nama_negara": "Jerman",
+  "label_minat_draf": "Budaya",
+  "kategori_pes_2025": "Wisata Budaya Tangible Cultural Tourism",
+  "peran_minat": "terpilih",
+  "urutan": 3,
+  "persen_wisman_pes_2025": 42.6,
+  "bobot_minat": 48.536
+ },
+ {
+  "nama_negara": "Jerman",
+  "label_minat_draf": "Ekowisata",
+  "kategori_pes_2025": "Wisata Lingkungan Eco Tourism",
+  "peran_minat": "terpilih",
+  "urutan": 4,
+  "persen_wisman_pes_2025": 40.46,
+  "bobot_minat": 57.0387
+ },
+ {
+  "nama_negara": "Jerman",
+  "label_minat_draf": "Geopark",
+  "kategori_pes_2025": "Wisata Taman Bumi Geopark Tourism",
+  "peran_minat": "terpilih",
+  "urutan": 5,
+  "persen_wisman_pes_2025": 18.99,
+  "bobot_minat": 34.3121
+ },
+ {
+  "nama_negara": "Korea Selatan",
+  "label_minat_draf": "Wellness",
+  "kategori_pes_2025": "Wisata Kebugaran Wellness Tourism",
+  "peran_minat": "pendukung",
+  "urutan": 1,
+  "persen_wisman_pes_2025": 29.55,
+  "bobot_minat": 35.2809
+ },
+ {
+  "nama_negara": "Korea Selatan",
+  "label_minat_draf": "Perkotaan",
+  "kategori_pes_2025": "Wisata Perkotaan Urban Tourism",
+  "peran_minat": "terpilih",
+  "urutan": 1,
+  "persen_wisman_pes_2025": 61.33,
+  "bobot_minat": 62.8151
+ },
+ {
+  "nama_negara": "Korea Selatan",
+  "label_minat_draf": "MICE",
+  "kategori_pes_2025": "Wisata Pertemuan, Insentif, Konferensi, dan Pameran MICE",
+  "peran_minat": "pendukung",
+  "urutan": 2,
+  "persen_wisman_pes_2025": 17.45,
+  "bobot_minat": 30.5725
+ },
+ {
+  "nama_negara": "Korea Selatan",
+  "label_minat_draf": "Gastronomi",
+  "kategori_pes_2025": "Wisata Gastronomi Culinary Tourism",
+  "peran_minat": "terpilih",
+  "urutan": 2,
+  "persen_wisman_pes_2025": 60.35,
+  "bobot_minat": 62.4293
+ },
+ {
+  "nama_negara": "Korea Selatan",
+  "label_minat_draf": "Bahari",
+  "kategori_pes_2025": "Wisata Bahari Marine Tourism",
+  "peran_minat": "terpilih",
+  "urutan": 3,
+  "persen_wisman_pes_2025": 55.21,
+  "bobot_minat": 57.9495
+ },
+ {
+  "nama_negara": "Korea Selatan",
+  "label_minat_draf": "Budaya",
+  "kategori_pes_2025": "Wisata Budaya Tangible Cultural Tourism",
+  "peran_minat": "terpilih",
+  "urutan": 4,
+  "persen_wisman_pes_2025": 42.6,
+  "bobot_minat": 48.536
+ },
+ {
+  "nama_negara": "Korea Selatan",
+  "label_minat_draf": "Petualangan",
+  "kategori_pes_2025": "Wisata Petualangan Adventure Tourism",
+  "peran_minat": "terpilih",
+  "urutan": 5,
+  "persen_wisman_pes_2025": 34.15,
+  "bobot_minat": 34.4527
+ },
+ {
+  "nama_negara": "Malaysia",
+  "label_minat_draf": "Gastronomi",
+  "kategori_pes_2025": "Wisata Gastronomi Culinary Tourism",
+  "peran_minat": "terpilih",
+  "urutan": 1,
+  "persen_wisman_pes_2025": 67.74,
+  "bobot_minat": 78.6546
+ },
+ {
+  "nama_negara": "Malaysia",
+  "label_minat_draf": "Bahari",
+  "kategori_pes_2025": "Wisata Bahari Marine Tourism",
+  "peran_minat": "pendukung",
+  "urutan": 1,
+  "persen_wisman_pes_2025": 38.48,
+  "bobot_minat": 28.1504
+ },
+ {
+  "nama_negara": "Malaysia",
+  "label_minat_draf": "pedesaan",
+  "kategori_pes_2025": "Wisata Pedesaan Rural Tourism",
+  "peran_minat": "pendukung",
+  "urutan": 2,
+  "persen_wisman_pes_2025": 26.36,
+  "bobot_minat": 25.7161
+ },
+ {
+  "nama_negara": "Malaysia",
+  "label_minat_draf": "Perkotaan/belanja",
+  "kategori_pes_2025": "Wisata Perkotaan Urban Tourism",
+  "peran_minat": "terpilih",
+  "urutan": 2,
+  "persen_wisman_pes_2025": 58.48,
+  "bobot_minat": 57.1127
+ },
+ {
+  "nama_negara": "Malaysia",
+  "label_minat_draf": "Budaya",
+  "kategori_pes_2025": "Wisata Budaya Tangible Cultural Tourism",
+  "peran_minat": "terpilih",
+  "urutan": 3,
+  "persen_wisman_pes_2025": 37.52,
+  "bobot_minat": 37.6505
+ },
+ {
+  "nama_negara": "Malaysia",
+  "label_minat_draf": "Religi",
+  "kategori_pes_2025": "Wisata Religi Religious Tourism",
+  "peran_minat": "terpilih",
+  "urutan": 4,
+  "persen_wisman_pes_2025": 29.02,
+  "bobot_minat": 61.4716
+ },
+ {
+  "nama_negara": "Prancis",
+  "label_minat_draf": "Bahari",
+  "kategori_pes_2025": "Wisata Bahari Marine Tourism",
+  "peran_minat": "terpilih",
+  "urutan": 1,
+  "persen_wisman_pes_2025": 70.14,
+  "bobot_minat": 93.5289
+ },
+ {
+  "nama_negara": "Prancis",
+  "label_minat_draf": "Perkotaan",
+  "kategori_pes_2025": "Wisata Perkotaan Urban Tourism",
+  "peran_minat": "pendukung",
+  "urutan": 1,
+  "persen_wisman_pes_2025": 56.66,
+  "bobot_minat": 53.6132
+ },
+ {
+  "nama_negara": "Prancis",
+  "label_minat_draf": "Gastronomi",
+  "kategori_pes_2025": "Wisata Gastronomi Culinary Tourism",
+  "peran_minat": "terpilih",
+  "urutan": 2,
+  "persen_wisman_pes_2025": 59.06,
+  "bobot_minat": 59.7889
+ },
+ {
+  "nama_negara": "Prancis",
+  "label_minat_draf": "Petualangan",
+  "kategori_pes_2025": "Wisata Petualangan Adventure Tourism",
+  "peran_minat": "terpilih",
+  "urutan": 3,
+  "persen_wisman_pes_2025": 54.99,
+  "bobot_minat": 89.3324
+ },
+ {
+  "nama_negara": "Prancis",
+  "label_minat_draf": "Budaya",
+  "kategori_pes_2025": "Wisata Budaya Tangible Cultural Tourism",
+  "peran_minat": "terpilih",
+  "urutan": 4,
+  "persen_wisman_pes_2025": 49.55,
+  "bobot_minat": 65.6647
+ },
+ {
+  "nama_negara": "Singapura",
+  "label_minat_draf": "Bahari",
+  "kategori_pes_2025": "Wisata Bahari Marine Tourism",
+  "peran_minat": "pendukung",
+  "urutan": 1,
+  "persen_wisman_pes_2025": 25.71,
+  "bobot_minat": 12.5666
+ },
+ {
+  "nama_negara": "Singapura",
+  "label_minat_draf": "Perkotaan/belanja",
+  "kategori_pes_2025": "Wisata Perkotaan Urban Tourism",
+  "peran_minat": "terpilih",
+  "urutan": 1,
+  "persen_wisman_pes_2025": 62.48,
+  "bobot_minat": 65.1929
+ },
+ {
+  "nama_negara": "Singapura",
+  "label_minat_draf": "Gastronomi",
+  "kategori_pes_2025": "Wisata Gastronomi Culinary Tourism",
+  "peran_minat": "terpilih",
+  "urutan": 2,
+  "persen_wisman_pes_2025": 50.71,
+  "bobot_minat": 44.0779
+ },
+ {
+  "nama_negara": "Singapura",
+  "label_minat_draf": "pedesaan",
+  "kategori_pes_2025": "Wisata Pedesaan Rural Tourism",
+  "peran_minat": "pendukung",
+  "urutan": 2,
+  "persen_wisman_pes_2025": 20.99,
+  "bobot_minat": 16.3057
+ },
+ {
+  "nama_negara": "Singapura",
+  "label_minat_draf": "Wellness",
+  "kategori_pes_2025": "Wisata Kebugaran Wellness Tourism",
+  "peran_minat": "terpilih",
+  "urutan": 3,
+  "persen_wisman_pes_2025": 30.48,
+  "bobot_minat": 37.5366
+ },
+ {
+  "nama_negara": "Tiongkok",
+  "label_minat_draf": "Perkotaan",
+  "kategori_pes_2025": "Wisata Perkotaan Urban Tourism",
+  "peran_minat": "terpilih",
+  "urutan": 1,
+  "persen_wisman_pes_2025": 63.23,
+  "bobot_minat": 66.7674
+ },
+ {
+  "nama_negara": "Tiongkok",
+  "label_minat_draf": "Wellness",
+  "kategori_pes_2025": "Wisata Kebugaran Wellness Tourism",
+  "peran_minat": "pendukung",
+  "urutan": 1,
+  "persen_wisman_pes_2025": 23.38,
+  "bobot_minat": 22.0858
+ },
+ {
+  "nama_negara": "Tiongkok",
+  "label_minat_draf": "MICE",
+  "kategori_pes_2025": "Wisata Pertemuan, Insentif, Konferensi, dan Pameran MICE",
+  "peran_minat": "pendukung",
+  "urutan": 2,
+  "persen_wisman_pes_2025": 14.82,
+  "bobot_minat": 22.0514
+ },
+ {
+  "nama_negara": "Tiongkok",
+  "label_minat_draf": "Gastronomi",
+  "kategori_pes_2025": "Wisata Gastronomi Culinary Tourism",
+  "peran_minat": "terpilih",
+  "urutan": 2,
+  "persen_wisman_pes_2025": 60.7,
+  "bobot_minat": 63.1555
+ },
+ {
+  "nama_negara": "Tiongkok",
+  "label_minat_draf": "Bahari",
+  "kategori_pes_2025": "Wisata Bahari Marine Tourism",
+  "peran_minat": "terpilih",
+  "urutan": 3,
+  "persen_wisman_pes_2025": 55.08,
+  "bobot_minat": 57.6769
+ },
+ {
+  "nama_negara": "Tiongkok",
+  "label_minat_draf": "Budaya",
+  "kategori_pes_2025": "Wisata Budaya Tangible Cultural Tourism",
+  "peran_minat": "terpilih",
+  "urutan": 4,
+  "persen_wisman_pes_2025": 40.19,
+  "bobot_minat": 43.1997
+ },
+ {
+  "nama_negara": "Tiongkok",
+  "label_minat_draf": "Petualangan",
+  "kategori_pes_2025": "Wisata Petualangan Adventure Tourism",
+  "peran_minat": "terpilih",
+  "urutan": 5,
+  "persen_wisman_pes_2025": 39.12,
+  "bobot_minat": 45.2105
+ },
+ {
+  "nama_negara": "Uni Emirat Arab",
+  "label_minat_draf": "Perkotaan",
+  "kategori_pes_2025": "Wisata Perkotaan Urban Tourism",
+  "peran_minat": "pendukung",
+  "urutan": 1,
+  "persen_wisman_pes_2025": 57.66,
+  "bobot_minat": 55.5223
+ },
+ {
+  "nama_negara": "Uni Emirat Arab",
+  "label_minat_draf": "Gastronomi",
+  "kategori_pes_2025": "Wisata Gastronomi Culinary Tourism",
+  "peran_minat": "terpilih",
+  "urutan": 1,
+  "persen_wisman_pes_2025": 59.96,
+  "bobot_minat": 61.625
+ },
+ {
+  "nama_negara": "Uni Emirat Arab",
+  "label_minat_draf": "Bahari",
+  "kategori_pes_2025": "Wisata Bahari Marine Tourism",
+  "peran_minat": "terpilih",
+  "urutan": 2,
+  "persen_wisman_pes_2025": 53.38,
+  "bobot_minat": 54.1716
+ },
+ {
+  "nama_negara": "Uni Emirat Arab",
+  "label_minat_draf": "Budaya",
+  "kategori_pes_2025": "Wisata Budaya Tangible Cultural Tourism",
+  "peran_minat": "terpilih",
+  "urutan": 3,
+  "persen_wisman_pes_2025": 45.93,
+  "bobot_minat": 56.4206
+ },
+ {
+  "nama_negara": "Uni Emirat Arab",
+  "label_minat_draf": "Ekowisata",
+  "kategori_pes_2025": "Wisata Lingkungan Eco Tourism",
+  "peran_minat": "terpilih",
+  "urutan": 4,
+  "persen_wisman_pes_2025": 34.9,
+  "bobot_minat": 42.4394
+ },
+ {
+  "nama_negara": "Uni Emirat Arab",
+  "label_minat_draf": "Wellness",
+  "kategori_pes_2025": "Wisata Kebugaran Wellness Tourism",
+  "peran_minat": "terpilih",
+  "urutan": 5,
+  "persen_wisman_pes_2025": 28.26,
+  "bobot_minat": 32.2678
+ },
+ {
+  "nama_negara": "Uni Emirat Arab",
+  "label_minat_draf": "Budaya tak benda",
+  "kategori_pes_2025": "Wisata Budaya Tak Terlihat Intangible Cultural Tourism",
+  "peran_minat": "terpilih",
+  "urutan": 6,
+  "persen_wisman_pes_2025": 20.59,
+  "bobot_minat": 37.4512
+ },
+ {
+  "nama_negara": "Uni Emirat Arab",
+  "label_minat_draf": "MICE",
+  "kategori_pes_2025": "Wisata Pertemuan, Insentif, Konferensi, dan Pameran MICE",
+  "peran_minat": "terpilih",
+  "urutan": 7,
+  "persen_wisman_pes_2025": 17.78,
+  "bobot_minat": 31.7398
+ },
+ {
+  "nama_negara": "Uni Emirat Arab",
+  "label_minat_draf": "Ramah Muslim",
+  "kategori_pes_2025": "Wisata Religi Religious Tourism",
+  "peran_minat": "terpilih",
+  "urutan": 8,
+  "persen_wisman_pes_2025": 16.41,
+  "bobot_minat": 19.6561
+ }
+]

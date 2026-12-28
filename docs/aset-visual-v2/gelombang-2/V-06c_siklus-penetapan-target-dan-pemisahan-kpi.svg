@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 863" width="1600" height="863"><defs></defs><rect width="1600" height="863" fill="#FFFFFF"/><text x="56.0" y="58.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="30" font-weight="700" fill="#000000" text-anchor="start">Siklus Penetapan Target dan Pemisahan KPI Pemasaran</text>
+<line x1="56.00" y1="80.00" x2="1544.00" y2="80.00" stroke="#0F172A" stroke-width="1.2" />
+<text x="56.0" y="122.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="22" font-weight="700" fill="#000000" text-anchor="start">Siklus Tahunan</text>
+<rect x="56.00" y="151.00" width="267.20" height="250.00" fill="#DCEBFA" stroke="#A9C8E5" stroke-width="1" rx="4"/>
+<circle cx="86.00" cy="183.00" r="16.00" fill="#FFFFFF" stroke="#7DAEDB" stroke-width="1" />
+<text x="86.0" y="189.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="700" fill="#000000" text-anchor="middle">1</text>
+<text x="74.0" y="229.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="21" font-weight="700" fill="#000000" text-anchor="start">Proyeksi Dasar</text>
+<line x1="74.00" y1="272.00" x2="305.20" y2="272.00" stroke="#B6D0E8" stroke-width="1" />
+<circle cx="79.00" cy="291.00" r="2.60" fill="#334155" stroke="#334155" stroke-width="0" />
+<text x="90.0" y="296.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16.5" font-weight="400" fill="#0F172A" text-anchor="start">Deret waktu</text>
+<circle cx="79.00" cy="316.00" r="2.60" fill="#334155" stroke="#334155" stroke-width="0" />
+<text x="90.0" y="321.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16.5" font-weight="400" fill="#0F172A" text-anchor="start">Ekonometrika</text>
+<circle cx="79.00" cy="341.00" r="2.60" fill="#334155" stroke="#334155" stroke-width="0" />
+<text x="90.0" y="346.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16.5" font-weight="400" fill="#0F172A" text-anchor="start">Penggabungan model</text>
+<text x="74.0" y="384.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="14" font-weight="400" fill="#334155" text-anchor="start">Song &amp; Li (2008)</text>
+<line x1="330.20" y1="276.00" x2="354.20" y2="276.00" stroke="#334155" stroke-width="1.5" />
+<path d="M354.20,276.00 L346.10,279.91 L346.10,272.09 Z" fill="#334155" stroke="none" stroke-width="1" />
+<rect x="361.20" y="151.00" width="267.20" height="250.00" fill="#DCEBFA" stroke="#A9C8E5" stroke-width="1" rx="4"/>
+<circle cx="391.20" cy="183.00" r="16.00" fill="#FFFFFF" stroke="#7DAEDB" stroke-width="1" />
+<text x="391.2" y="189.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="700" fill="#000000" text-anchor="middle">2</text>
+<text x="379.2" y="229.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="21" font-weight="700" fill="#000000" text-anchor="start">Portofolio Pasar</text>
+<line x1="379.20" y1="272.00" x2="610.40" y2="272.00" stroke="#B6D0E8" stroke-width="1" />
+<circle cx="384.20" cy="291.00" r="2.60" fill="#334155" stroke="#334155" stroke-width="0" />
+<text x="395.2" y="296.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16.5" font-weight="400" fill="#0F172A" text-anchor="start">Daya saing destinasi</text>
+<circle cx="384.20" cy="316.00" r="2.60" fill="#334155" stroke="#334155" stroke-width="0" />
+<text x="395.2" y="321.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16.5" font-weight="400" fill="#0F172A" text-anchor="start">Pangsa pasar</text>
+<circle cx="384.20" cy="341.00" r="2.60" fill="#334155" stroke="#334155" stroke-width="0" />
+<text x="395.2" y="346.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16.5" font-weight="400" fill="#0F172A" text-anchor="start">Kunjungan × belanja</text>
+<text x="379.2" y="384.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="14" font-weight="400" fill="#334155" text-anchor="start">Dwyer &amp; Kim (2003)</text>
+<line x1="635.40" y1="276.00" x2="659.40" y2="276.00" stroke="#334155" stroke-width="1.5" />
+<path d="M659.40,276.00 L651.30,279.91 L651.30,272.09 Z" fill="#334155" stroke="none" stroke-width="1" />
+<rect x="666.40" y="151.00" width="267.20" height="250.00" fill="#DCEBFA" stroke="#A9C8E5" stroke-width="1" rx="4"/>
+<circle cx="696.40" cy="183.00" r="16.00" fill="#FFFFFF" stroke="#7DAEDB" stroke-width="1" />
+<text x="696.4" y="189.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="700" fill="#000000" text-anchor="middle">3</text>
+<text x="684.4" y="229.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="21" font-weight="700" fill="#000000" text-anchor="start">Uji Kapasitas</text>
+<text x="684.4" y="255.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="21" font-weight="700" fill="#000000" text-anchor="start">dan Anggaran</text>
+<line x1="684.40" y1="272.00" x2="915.60" y2="272.00" stroke="#B6D0E8" stroke-width="1" />
+<circle cx="689.40" cy="291.00" r="2.60" fill="#334155" stroke="#334155" stroke-width="0" />
+<text x="700.4" y="296.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16.5" font-weight="400" fill="#0F172A" text-anchor="start">Anggaran pemasaran</text>
+<circle cx="689.40" cy="316.00" r="2.60" fill="#334155" stroke="#334155" stroke-width="0" />
+<text x="700.4" y="321.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16.5" font-weight="400" fill="#0F172A" text-anchor="start">Transportasi &amp; akomodasi</text>
+<circle cx="689.40" cy="341.00" r="2.60" fill="#334155" stroke="#334155" stroke-width="0" />
+<text x="700.4" y="346.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16.5" font-weight="400" fill="#0F172A" text-anchor="start">Daya dukung destinasi</text>
+<text x="684.4" y="384.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="14" font-weight="400" fill="#334155" text-anchor="start">UNWTO (2004)</text>
+<line x1="940.60" y1="276.00" x2="964.60" y2="276.00" stroke="#334155" stroke-width="1.5" />
+<path d="M964.60,276.00 L956.50,279.91 L956.50,272.09 Z" fill="#334155" stroke="none" stroke-width="1" />
+<rect x="971.60" y="151.00" width="267.20" height="250.00" fill="#DCEBFA" stroke="#A9C8E5" stroke-width="1" rx="4"/>
+<circle cx="1001.60" cy="183.00" r="16.00" fill="#FFFFFF" stroke="#7DAEDB" stroke-width="1" />
+<text x="1001.6" y="189.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="700" fill="#000000" text-anchor="middle">4</text>
+<text x="989.6" y="229.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="21" font-weight="700" fill="#000000" text-anchor="start">Rentang Target</text>
+<text x="989.6" y="255.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="21" font-weight="700" fill="#000000" text-anchor="start">Berlapis</text>
+<line x1="989.60" y1="272.00" x2="1220.80" y2="272.00" stroke="#B6D0E8" stroke-width="1" />
+<rect x="989.60" y="284.00" width="12.00" height="12.00" fill="#FFFFFF" stroke="#64748B" stroke-width="0.8" />
+<text x="1010.6" y="296.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16.5" font-weight="500" fill="#0F172A" text-anchor="start">Minimum</text>
+<rect x="989.60" y="309.00" width="12.00" height="12.00" fill="#D9A94C" stroke="#64748B" stroke-width="0.8" />
+<text x="1010.6" y="321.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16.5" font-weight="500" fill="#0F172A" text-anchor="start">Kerja</text>
+<rect x="989.60" y="334.00" width="12.00" height="12.00" fill="#D38FA9" stroke="#64748B" stroke-width="0.8" />
+<text x="1010.6" y="346.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16.5" font-weight="500" fill="#0F172A" text-anchor="start">Aspiratif</text>
+<text x="989.6" y="384.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="14" font-weight="400" fill="#334155" text-anchor="start">Locke &amp; Latham (2002)</text>
+<line x1="1245.80" y1="276.00" x2="1269.80" y2="276.00" stroke="#334155" stroke-width="1.5" />
+<path d="M1269.80,276.00 L1261.70,279.91 L1261.70,272.09 Z" fill="#334155" stroke="none" stroke-width="1" />
+<rect x="1276.80" y="151.00" width="267.20" height="250.00" fill="#DCEBFA" stroke="#A9C8E5" stroke-width="1" rx="4"/>
+<circle cx="1306.80" cy="183.00" r="16.00" fill="#FFFFFF" stroke="#7DAEDB" stroke-width="1" />
+<text x="1306.8" y="189.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="700" fill="#000000" text-anchor="middle">5</text>
+<text x="1294.8" y="229.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="21" font-weight="700" fill="#000000" text-anchor="start">Tinjauan Berkala</text>
+<line x1="1294.80" y1="272.00" x2="1526.00" y2="272.00" stroke="#B6D0E8" stroke-width="1" />
+<circle cx="1299.80" cy="291.00" r="2.60" fill="#334155" stroke="#334155" stroke-width="0" />
+<text x="1310.8" y="296.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16.5" font-weight="400" fill="#0F172A" text-anchor="start">Pemantauan triwulanan</text>
+<circle cx="1299.80" cy="316.00" r="2.60" fill="#334155" stroke="#334155" stroke-width="0" />
+<text x="1310.8" y="321.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16.5" font-weight="400" fill="#0F172A" text-anchor="start">Evaluasi kesenjangan</text>
+<circle cx="1299.80" cy="341.00" r="2.60" fill="#334155" stroke="#334155" stroke-width="0" />
+<text x="1310.8" y="346.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16.5" font-weight="400" fill="#0F172A" text-anchor="start">Penyesuaian tahunan</text>
+<text x="1294.8" y="384.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="14" font-weight="400" fill="#334155" text-anchor="start">UNWTO (2007)</text>
+<path d="M1410.40,401.00 L1410.40,444.00 L189.60,444.00 L189.60,403.00" fill="none" stroke="#334155" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M189.60,402.00 L193.51,410.10 L185.69,410.10 Z" fill="#334155" stroke="none" stroke-width="1" />
+<rect x="702.97" y="431.00" width="194.06" height="25.00" fill="#FFFFFF" stroke="none" stroke-width="1" />
+<text x="800.0" y="449.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="600" fill="#0F172A" text-anchor="middle">Umpan Balik Tahunan</text>
+<text x="56.0" y="509.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="22" font-weight="700" fill="#000000" text-anchor="start">Pemisahan Indikator</text>
+<rect x="56.00" y="534.00" width="730.00" height="244.00" fill="#D5F2E8" stroke="#8FCDB8" stroke-width="1" rx="4"/>
+<text x="80.0" y="573.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="22" font-weight="700" fill="#000000" text-anchor="start">Indikator Pemasaran</text>
+<text x="762.0" y="572.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16.5" font-weight="500" fill="#0F172A" text-anchor="end">Kendali Deputi Pemasaran</text>
+<rect x="80.00" y="598.00" width="334.00" height="68.00" fill="#FFFFFF" stroke="none" stroke-width="0" rx="3"/>
+<text x="100.0" y="639.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="19" font-weight="600" fill="#0F172A" text-anchor="start">Kesadaran Merek</text>
+<rect x="428.00" y="598.00" width="334.00" height="68.00" fill="#FFFFFF" stroke="none" stroke-width="0" rx="3"/>
+<text x="448.0" y="639.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="19" font-weight="600" fill="#0F172A" text-anchor="start">Konversi Kampanye</text>
+<rect x="80.00" y="680.00" width="334.00" height="68.00" fill="#FFFFFF" stroke="none" stroke-width="0" rx="3"/>
+<text x="100.0" y="721.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="19" font-weight="600" fill="#0F172A" text-anchor="start">Kunjungan Tambahan</text>
+<rect x="428.00" y="680.00" width="334.00" height="68.00" fill="#FFFFFF" stroke="none" stroke-width="0" rx="3"/>
+<text x="448.0" y="721.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="19" font-weight="600" fill="#0F172A" text-anchor="start">Nilai Belanja Teratribusi</text>
+<rect x="814.00" y="534.00" width="730.00" height="244.00" fill="#FDECC8" stroke="#E2C78F" stroke-width="1" rx="4"/>
+<text x="838.0" y="573.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="22" font-weight="700" fill="#000000" text-anchor="start">Indikator Makro Nasional</text>
+<text x="1520.0" y="572.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16.5" font-weight="500" fill="#0F172A" text-anchor="end">Lintas Kementerian</text>
+<rect x="838.00" y="598.00" width="334.00" height="68.00" fill="#FFFFFF" stroke="none" stroke-width="0" rx="3"/>
+<text x="858.0" y="639.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="19" font-weight="600" fill="#0F172A" text-anchor="start">Jumlah Wisman</text>
+<rect x="1186.00" y="598.00" width="334.00" height="68.00" fill="#FFFFFF" stroke="none" stroke-width="0" rx="3"/>
+<text x="1206.0" y="639.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="19" font-weight="600" fill="#0F172A" text-anchor="start">Jumlah Wisnus</text>
+<rect x="838.00" y="680.00" width="334.00" height="68.00" fill="#FFFFFF" stroke="none" stroke-width="0" rx="3"/>
+<text x="858.0" y="721.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="19" font-weight="600" fill="#0F172A" text-anchor="start">Devisa Pariwisata</text>
+<rect x="1186.00" y="680.00" width="334.00" height="68.00" fill="#FFFFFF" stroke="none" stroke-width="0" rx="3"/>
+<text x="1206.0" y="721.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="19" font-weight="600" fill="#0F172A" text-anchor="start">Kontribusi PDB</text>
+<line x1="56.00" y1="808.00" x2="1544.00" y2="808.00" stroke="#CBD5E1" stroke-width="1" />
+<text x="56.0" y="833.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="14.5" font-weight="400" fill="#334155" text-anchor="start">Sumber: Song &amp; Li (2008); Dwyer &amp; Kim (2003); Mazanec (1986); UNWTO (2004, 2007); Locke &amp; Latham (2002); Pratt dkk. (2010); Pike &amp; Page (2014); Pásková dkk. (2021); OECD (2024); Perpres 12/2025.</text></svg>

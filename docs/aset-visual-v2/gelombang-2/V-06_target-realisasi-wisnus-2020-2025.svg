@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900"><defs></defs><rect width="1600" height="900" fill="#FFFFFF"/><text x="56.0" y="58.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="30" font-weight="700" fill="#000000" text-anchor="start">Target dan Realisasi Perjalanan Wisatawan Nusantara, 2020–2025</text>
+<line x1="56.00" y1="80.00" x2="1544.00" y2="80.00" stroke="#0F172A" stroke-width="1.2" />
+<rect x="56.00" y="104.00" width="20.00" height="15.00" fill="#7DAEDB" stroke="none" stroke-width="1" />
+<text x="85.0" y="116.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#334155" text-anchor="start">Realisasi perjalanan wisnus</text>
+<line x1="312.52" y1="111.00" x2="338.52" y2="111.00" stroke="#D38FA9" stroke-width="3" />
+<circle cx="325.52" cy="111.00" r="5.00" fill="#D38FA9" stroke="#D38FA9" stroke-width="1" />
+<text x="346.5" y="116.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#334155" text-anchor="start">Target perjalanan wisnus</text>
+<line x1="130.00" y1="700.00" x2="1530.00" y2="700.00" stroke="#64748B" stroke-width="1" />
+<text x="114.0" y="705.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#334155" text-anchor="end">0</text>
+<line x1="130.00" y1="594.00" x2="1530.00" y2="594.00" stroke="#E2E8F0" stroke-width="1" />
+<text x="114.0" y="599.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#334155" text-anchor="end">300</text>
+<line x1="130.00" y1="488.00" x2="1530.00" y2="488.00" stroke="#E2E8F0" stroke-width="1" />
+<text x="114.0" y="493.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#334155" text-anchor="end">600</text>
+<line x1="130.00" y1="382.00" x2="1530.00" y2="382.00" stroke="#E2E8F0" stroke-width="1" />
+<text x="114.0" y="387.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#334155" text-anchor="end">900</text>
+<line x1="130.00" y1="276.00" x2="1530.00" y2="276.00" stroke="#E2E8F0" stroke-width="1" />
+<text x="114.0" y="281.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#334155" text-anchor="end">1.200</text>
+<line x1="130.00" y1="170.00" x2="1530.00" y2="170.00" stroke="#E2E8F0" stroke-width="1" />
+<text x="114.0" y="175.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#334155" text-anchor="end">1.500</text>
+<text x="130.0" y="155.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="600" fill="#0F172A" text-anchor="start">Juta perjalanan</text>
+<rect x="184.67" y="514.65" width="124.00" height="185.35" fill="#DCEBFA" stroke="#7DAEDB" stroke-width="1" />
+<text x="246.7" y="732.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17" font-weight="400" fill="#0F172A" text-anchor="middle">2020</text>
+<rect x="418.00" y="483.30" width="124.00" height="216.70" fill="#DCEBFA" stroke="#7DAEDB" stroke-width="1" />
+<text x="480.0" y="732.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17" font-weight="400" fill="#0F172A" text-anchor="middle">2021</text>
+<rect x="651.33" y="440.35" width="124.00" height="259.65" fill="#DCEBFA" stroke="#7DAEDB" stroke-width="1" />
+<text x="713.3" y="732.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17" font-weight="400" fill="#0F172A" text-anchor="middle">2022</text>
+<rect x="884.67" y="403.32" width="124.00" height="296.68" fill="#DCEBFA" stroke="#7DAEDB" stroke-width="1" />
+<text x="946.7" y="732.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17" font-weight="400" fill="#0F172A" text-anchor="middle">2023</text>
+<rect x="1118.00" y="339.22" width="124.00" height="360.78" fill="#DCEBFA" stroke="#7DAEDB" stroke-width="1" />
+<text x="1180.0" y="732.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17" font-weight="600" fill="#0F172A" text-anchor="middle">2024</text>
+<rect x="1351.33" y="275.88" width="124.00" height="424.12" fill="#DCEBFA" stroke="#7DAEDB" stroke-width="1" />
+<text x="1413.3" y="732.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17" font-weight="600" fill="#0F172A" text-anchor="middle">2025</text>
+<polyline points="246.7,657.6 480.0,630.0 713.3,476.3 946.7,276.0 1180.0,258.3 1413.3,317.0" fill="none" stroke="#D38FA9" stroke-width="3.5"/>
+<rect x="239.67" y="650.60" width="14.00" height="14.00" fill="#D38FA9" stroke="#9D5874" stroke-width="1.5" />
+<text stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="246.7" y="500.7" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17" font-weight="600" fill="#0F172A" text-anchor="middle">524,57</text>
+<text stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="246.7" y="686.6" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="500" fill="#0F172A" text-anchor="middle">Target 120</text>
+<text x="246.7" y="760.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#334155" text-anchor="middle">Capaian 437,1%</text>
+<rect x="473.00" y="623.04" width="14.00" height="14.00" fill="#D38FA9" stroke="#9D5874" stroke-width="1.5" />
+<text stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="480.0" y="469.3" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17" font-weight="600" fill="#0F172A" text-anchor="middle">613,30</text>
+<text stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="480.0" y="659.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="500" fill="#0F172A" text-anchor="middle">Target 198</text>
+<text x="480.0" y="760.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#334155" text-anchor="middle">Capaian 309,7%</text>
+<rect x="706.33" y="469.34" width="14.00" height="14.00" fill="#D38FA9" stroke="#9D5874" stroke-width="1.5" />
+<text stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="713.3" y="426.3" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17" font-weight="600" fill="#0F172A" text-anchor="middle">734,86</text>
+<text x="728.3" y="481.3" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#0F172A" text-anchor="start"></text>
+<text stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="713.3" y="519.3" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="500" fill="#0F172A" text-anchor="middle">Target 633</text>
+<text x="713.3" y="760.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#334155" text-anchor="middle">Capaian 116,1%</text>
+<rect x="939.67" y="269.00" width="14.00" height="14.00" fill="#D38FA9" stroke="#9D5874" stroke-width="1.5" />
+<text stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="946.7" y="259.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="500" fill="#0F172A" text-anchor="middle">Target 1.200</text>
+<text stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="946.7" y="432.3" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17" font-weight="600" fill="#0F172A" text-anchor="middle">839,67</text>
+<text x="946.7" y="760.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#334155" text-anchor="middle">Capaian 70,0%</text>
+<rect x="1173.00" y="251.33" width="14.00" height="14.00" fill="#D38FA9" stroke="#9D5874" stroke-width="1.5" />
+<text stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="1180.0" y="241.3" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="500" fill="#0F172A" text-anchor="middle">Target 1.250</text>
+<text stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="1180.0" y="368.2" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17" font-weight="600" fill="#0F172A" text-anchor="middle">1.021,08</text>
+<text x="1180.0" y="760.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#334155" text-anchor="middle">Capaian 81,7%</text>
+<rect x="1406.33" y="309.99" width="14.00" height="14.00" fill="#D38FA9" stroke="#9D5874" stroke-width="1.5" />
+<text stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="1413.3" y="261.9" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17" font-weight="600" fill="#0F172A" text-anchor="middle">1.200,33</text>
+<text x="1428.3" y="322.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#0F172A" text-anchor="start"></text>
+<text stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="1413.3" y="346.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="500" fill="#0F172A" text-anchor="middle">Target 1.084</text>
+<text x="1413.3" y="760.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#334155" text-anchor="middle">Capaian 110,7%</text>
+<line x1="56.00" y1="824.00" x2="1544.00" y2="824.00" stroke="#CBD5E1" stroke-width="1" />
+<text x="56.0" y="849.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="14.5" font-weight="400" fill="#334155" text-anchor="start">Catatan: Capaian adalah realisasi dibagi target pada tahun yang sama. Target 2020–2024 mengacu pada Renstra periode sebelumnya, sedangkan target 2025 mengacu pada Renstra Kementerian Pariwisata 2025–2029.</text>
+<text x="56.0" y="870.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="14.5" font-weight="400" fill="#334155" text-anchor="start">Sumber: BPS, Statistik Wisatawan Nusantara 2020–2025; Renstra Kementerian Pariwisata 2020–2024 dan 2025–2029, diolah.</text></svg>

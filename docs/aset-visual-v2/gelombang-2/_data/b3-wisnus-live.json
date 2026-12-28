@@ -1,0 +1,466 @@
+[
+ {
+  "wilayah": "Kalimantan Selatan",
+  "kategori": "Provinsi tujuan: Kalimantan Selatan | Wisata Pegunungan Mountain Tourism",
+  "nilai": 14.11,
+  "variabel": "Persentase perjalanan wisnus"
+ },
+ {
+  "wilayah": "Kepulauan Riau",
+  "kategori": "Provinsi tujuan: Kepulauan Riau | Wisata Pegunungan Mountain Tourism",
+  "nilai": 3.65,
+  "variabel": "Persentase perjalanan wisnus"
+ },
+ {
+  "wilayah": "Sulawesi Tengah",
+  "kategori": "Provinsi tujuan: Sulawesi Tengah | Wisata Pegunungan Mountain Tourism",
+  "nilai": 10.45,
+  "variabel": "Persentase perjalanan wisnus"
+ },
+ {
+  "wilayah": "Kalimantan Selatan",
+  "kategori": "Provinsi asal: Kalimantan Selatan | Wisata Pegunungan Mountain Tourism",
+  "nilai": 14.48,
+  "variabel": "Persentase perjalanan wisnus"
+ },
+ {
+  "wilayah": "Sulawesi Barat",
+  "kategori": "Provinsi tujuan: Sulawesi Barat | Wisata Pegunungan Mountain Tourism",
+  "nilai": 11.27,
+  "variabel": "Persentase perjalanan wisnus"
+ },
+ {
+  "wilayah": "Sulawesi Barat",
+  "kategori": "Provinsi asal: Sulawesi Barat | Wisata Pegunungan Mountain Tourism",
+  "nilai": 9.01,
+  "variabel": "Persentase perjalanan wisnus"
+ },
+ {
+  "wilayah": "Kepulauan Riau",
+  "kategori": "Provinsi asal: Kepulauan Riau | Wisata Pegunungan Mountain Tourism",
+  "nilai": 7.61,
+  "variabel": "Persentase perjalanan wisnus"
+ },
+ {
+  "wilayah": "Kepulauan Bangka Belitung",
+  "kategori": "Provinsi asal: Kepulauan Bangka Belitung | Wisata Pegunungan Mountain Tourism",
+  "nilai": 4.95,
+  "variabel": "Persentase perjalanan wisnus"
+ },
+ {
+  "wilayah": "Sumatera Barat",
+  "kategori": "Provinsi asal: Sumatera Barat | Wisata Pegunungan Mountain Tourism",
+  "nilai": 11.43,
+  "variabel": "Persentase perjalanan wisnus"
+ },
+ {
+  "wilayah": "Bengkulu",
+  "kategori": "Provinsi asal: Bengkulu | Wisata Pegunungan Mountain Tourism",
+  "nilai": 12.45,
+  "variabel": "Persentase perjalanan wisnus"
+ },
+ {
+  "wilayah": "Jawa Barat",
+  "kategori": "Provinsi asal: Jawa Barat | Wisata Pegunungan Mountain Tourism",
+  "nilai": 17.05,
+  "variabel": "Persentase perjalanan wisnus"
+ },
+ {
+  "wilayah": "DI Yogyakarta",
+  "kategori": "Provinsi asal: DI Yogyakarta | Wisata Pegunungan Mountain Tourism",
+  "nilai": 20.55,
+  "variabel": "Persentase perjalanan wisnus"
+ },
+ {
+  "wilayah": "Nusa Tenggara Barat",
+  "kategori": "Provinsi asal: Nusa Tenggara Barat | Wisata Pegunungan Mountain Tourism",
+  "nilai": 16.45,
+  "variabel": "Persentase perjalanan wisnus"
+ },
+ {
+  "wilayah": "Kalimantan Timur",
+  "kategori": "Provinsi asal: Kalimantan Timur | Wisata Pegunungan Mountain Tourism",
+  "nilai": 6.56,
+  "variabel": "Persentase perjalanan wisnus"
+ },
+ {
+  "wilayah": "Sulawesi Tengah",
+  "kategori": "Provinsi asal: Sulawesi Tengah | Wisata Pegunungan Mountain Tourism",
+  "nilai": 11.86,
+  "variabel": "Persentase perjalanan wisnus"
+ },
+ {
+  "wilayah": "Gorontalo",
+  "kategori": "Provinsi asal: Gorontalo | Wisata Pegunungan Mountain Tourism",
+  "nilai": 8.43,
+  "variabel": "Persentase perjalanan wisnus"
+ },
+ {
+  "wilayah": "Maluku Utara",
+  "kategori": "Provinsi asal: Maluku Utara | Wisata Pegunungan Mountain Tourism",
+  "nilai": 9.24,
+  "variabel": "Persentase perjalanan wisnus"
+ },
+ {
+  "wilayah": "Maluku",
+  "kategori": "Provinsi asal: Maluku | Wisata Pegunungan Mountain Tourism",
+  "nilai": 6.77,
+  "variabel": "Persentase perjalanan wisnus"
+ },
+ {
+  "wilayah": "Papua Barat",
+  "kategori": "Provinsi asal: Papua Barat | Wisata Pegunungan Mountain Tourism",
+  "nilai": 9.91,
+  "variabel": "Persentase perjalanan wisnus"
+ },
+ {
+  "wilayah": "Sumatera Utara",
+  "kategori": "Provinsi tujuan: Sumatera Utara | Wisata Pegunungan Mountain Tourism",
+  "nilai": 21.2,
+  "variabel": "Persentase perjalanan wisnus"
+ },
+ {
+  "wilayah": "Kepulauan Bangka Belitung",
+  "kategori": "Provinsi tujuan: Kepulauan Bangka Belitung | Wisata Pegunungan Mountain Tourism",
+  "nilai": 3.79,
+  "variabel": "Persentase perjalanan wisnus"
+ },
+ {
+  "wilayah": "Sumatera Barat",
+  "kategori": "Provinsi tujuan: Sumatera Barat | Wisata Pegunungan Mountain Tourism",
+  "nilai": 16.44,
+  "variabel": "Persentase perjalanan wisnus"
+ },
+ {
+  "wilayah": "Jawa Barat",
+  "kategori": "Provinsi tujuan: Jawa Barat | Wisata Pegunungan Mountain Tourism",
+  "nilai": 23.42,
+  "variabel": "Persentase perjalanan wisnus"
+ },
+ {
+  "wilayah": "DI Yogyakarta",
+  "kategori": "Provinsi tujuan: DI Yogyakarta | Wisata Pegunungan Mountain Tourism",
+  "nilai": 18.69,
+  "variabel": "Persentase perjalanan wisnus"
+ },
+ {
+  "wilayah": "Kalimantan Tengah",
+  "kategori": "Provinsi tujuan: Kalimantan Tengah | Wisata Pegunungan Mountain Tourism",
+  "nilai": 3.02,
+  "variabel": "Persentase perjalanan wisnus"
+ },
+ {
+  "wilayah": "Kalimantan Timur",
+  "kategori": "Provinsi tujuan: Kalimantan Timur | Wisata Pegunungan Mountain Tourism",
+  "nilai": 3.17,
+  "variabel": "Persentase perjalanan wisnus"
+ },
+ {
+  "wilayah": "Maluku",
+  "kategori": "Provinsi tujuan: Maluku | Wisata Pegunungan Mountain Tourism",
+  "nilai": 7.51,
+  "variabel": "Persentase perjalanan wisnus"
+ },
+ {
+  "wilayah": "Gorontalo",
+  "kategori": "Provinsi tujuan: Gorontalo | Wisata Pegunungan Mountain Tourism",
+  "nilai": 6.52,
+  "variabel": "Persentase perjalanan wisnus"
+ },
+ {
+  "wilayah": "Papua Barat",
+  "kategori": "Provinsi tujuan: Papua Barat | Wisata Pegunungan Mountain Tourism",
+  "nilai": 5.5,
+  "variabel": "Persentase perjalanan wisnus"
+ },
+ {
+  "wilayah": "Sumatera Utara",
+  "kategori": "Provinsi asal: Sumatera Utara | Wisata Pegunungan Mountain Tourism",
+  "nilai": 20.04,
+  "variabel": "Persentase perjalanan wisnus"
+ },
+ {
+  "wilayah": "Sulawesi Tenggara",
+  "kategori": "Provinsi tujuan: Sulawesi Tenggara | Wisata Pegunungan Mountain Tourism",
+  "nilai": 6.73,
+  "variabel": "Persentase perjalanan wisnus"
+ },
+ {
+  "wilayah": "Papua Tengah",
+  "kategori": "Provinsi tujuan: Papua Tengah | Wisata Pegunungan Mountain Tourism",
+  "variabel": "Persentase perjalanan wisnus"
+ },
+ {
+  "wilayah": "Papua Tengah",
+  "kategori": "Provinsi asal: Papua Tengah | Wisata Pegunungan Mountain Tourism",
+  "nilai": 11.02,
+  "variabel": "Persentase perjalanan wisnus"
+ },
+ {
+  "wilayah": "Jambi",
+  "kategori": "Provinsi asal: Jambi | Wisata Pegunungan Mountain Tourism",
+  "nilai": 10.74,
+  "variabel": "Persentase perjalanan wisnus"
+ },
+ {
+  "wilayah": "Sulawesi Tenggara",
+  "kategori": "Provinsi asal: Sulawesi Tenggara | Wisata Pegunungan Mountain Tourism",
+  "nilai": 7.84,
+  "variabel": "Persentase perjalanan wisnus"
+ },
+ {
+  "wilayah": "DKI Jakarta",
+  "kategori": "Provinsi asal: DKI Jakarta | Wisata Pegunungan Mountain Tourism",
+  "nilai": 14.98,
+  "variabel": "Persentase perjalanan wisnus"
+ },
+ {
+  "wilayah": "DKI Jakarta",
+  "kategori": "Provinsi tujuan: DKI Jakarta | Wisata Pegunungan Mountain Tourism",
+  "nilai": 0.54,
+  "variabel": "Persentase perjalanan wisnus"
+ },
+ {
+  "wilayah": "Jambi",
+  "kategori": "Provinsi tujuan: Jambi | Wisata Pegunungan Mountain Tourism",
+  "nilai": 10.18,
+  "variabel": "Persentase perjalanan wisnus"
+ },
+ {
+  "wilayah": "Papua Pegunungan",
+  "kategori": "Provinsi tujuan: Papua Pegunungan | Wisata Pegunungan Mountain Tourism",
+  "variabel": "Persentase perjalanan wisnus"
+ },
+ {
+  "wilayah": "Papua Pegunungan",
+  "kategori": "Provinsi asal: Papua Pegunungan | Wisata Pegunungan Mountain Tourism",
+  "nilai": 21.44,
+  "variabel": "Persentase perjalanan wisnus"
+ },
+ {
+  "wilayah": "Bali",
+  "kategori": "Provinsi asal: Bali | Wisata Pegunungan Mountain Tourism",
+  "nilai": 16.94,
+  "variabel": "Persentase perjalanan wisnus"
+ },
+ {
+  "wilayah": "Papua Selatan",
+  "kategori": "Provinsi asal: Papua Selatan | Wisata Pegunungan Mountain Tourism",
+  "nilai": 19.52,
+  "variabel": "Persentase perjalanan wisnus"
+ },
+ {
+  "wilayah": "Papua Selatan",
+  "kategori": "Provinsi tujuan: Papua Selatan | Wisata Pegunungan Mountain Tourism",
+  "variabel": "Persentase perjalanan wisnus"
+ },
+ {
+  "wilayah": "Bengkulu",
+  "kategori": "Provinsi tujuan: Bengkulu | Wisata Pegunungan Mountain Tourism",
+  "nilai": 11.16,
+  "variabel": "Persentase perjalanan wisnus"
+ },
+ {
+  "wilayah": "Papua Barat Daya",
+  "kategori": "Provinsi tujuan: Papua Barat Daya | Wisata Pegunungan Mountain Tourism",
+  "variabel": "Persentase perjalanan wisnus"
+ },
+ {
+  "wilayah": "Papua Barat Daya",
+  "kategori": "Provinsi asal: Papua Barat Daya | Wisata Pegunungan Mountain Tourism",
+  "nilai": 5.69,
+  "variabel": "Persentase perjalanan wisnus"
+ },
+ {
+  "wilayah": "Bali",
+  "kategori": "Provinsi tujuan: Bali | Wisata Pegunungan Mountain Tourism",
+  "nilai": 17.07,
+  "variabel": "Persentase perjalanan wisnus"
+ },
+ {
+  "wilayah": "Jawa Tengah",
+  "kategori": "Provinsi tujuan: Jawa Tengah | Wisata Pegunungan Mountain Tourism",
+  "nilai": 23.78,
+  "variabel": "Persentase perjalanan wisnus"
+ },
+ {
+  "wilayah": "Jawa Tengah",
+  "kategori": "Provinsi asal: Jawa Tengah | Wisata Pegunungan Mountain Tourism",
+  "nilai": 19.81,
+  "variabel": "Persentase perjalanan wisnus"
+ },
+ {
+  "wilayah": "Sulawesi Selatan",
+  "kategori": "Provinsi asal: Sulawesi Selatan | Wisata Pegunungan Mountain Tourism",
+  "nilai": 15,
+  "variabel": "Persentase perjalanan wisnus"
+ },
+ {
+  "wilayah": "Banten",
+  "kategori": "Provinsi asal: Banten | Wisata Pegunungan Mountain Tourism",
+  "nilai": 15.5,
+  "variabel": "Persentase perjalanan wisnus"
+ },
+ {
+  "wilayah": "Papua",
+  "kategori": "Provinsi tujuan: Papua | Wisata Pegunungan Mountain Tourism",
+  "nilai": 8.19,
+  "variabel": "Persentase perjalanan wisnus"
+ },
+ {
+  "wilayah": "Banten",
+  "kategori": "Provinsi tujuan: Banten | Wisata Pegunungan Mountain Tourism",
+  "nilai": 6.93,
+  "variabel": "Persentase perjalanan wisnus"
+ },
+ {
+  "wilayah": "Sumatera Selatan",
+  "kategori": "Provinsi tujuan: Sumatera Selatan | Wisata Pegunungan Mountain Tourism",
+  "nilai": 9.22,
+  "variabel": "Persentase perjalanan wisnus"
+ },
+ {
+  "wilayah": "Sumatera Selatan",
+  "kategori": "Provinsi asal: Sumatera Selatan | Wisata Pegunungan Mountain Tourism",
+  "nilai": 11.09,
+  "variabel": "Persentase perjalanan wisnus"
+ },
+ {
+  "wilayah": "Riau",
+  "kategori": "Provinsi asal: Riau | Wisata Pegunungan Mountain Tourism",
+  "nilai": 8.38,
+  "variabel": "Persentase perjalanan wisnus"
+ },
+ {
+  "wilayah": "Riau",
+  "kategori": "Provinsi tujuan: Riau | Wisata Pegunungan Mountain Tourism",
+  "nilai": 0.91,
+  "variabel": "Persentase perjalanan wisnus"
+ },
+ {
+  "wilayah": "Kalimantan Barat",
+  "kategori": "Provinsi tujuan: Kalimantan Barat | Wisata Pegunungan Mountain Tourism",
+  "nilai": 7.39,
+  "variabel": "Persentase perjalanan wisnus"
+ },
+ {
+  "wilayah": "Kalimantan Barat",
+  "kategori": "Provinsi asal: Kalimantan Barat | Wisata Pegunungan Mountain Tourism",
+  "nilai": 8.17,
+  "variabel": "Persentase perjalanan wisnus"
+ },
+ {
+  "wilayah": "Aceh",
+  "kategori": "Provinsi asal: Aceh | Wisata Pegunungan Mountain Tourism",
+  "nilai": 17.64,
+  "variabel": "Persentase perjalanan wisnus"
+ },
+ {
+  "wilayah": "Aceh",
+  "kategori": "Provinsi tujuan: Aceh | Wisata Pegunungan Mountain Tourism",
+  "nilai": 17.85,
+  "variabel": "Persentase perjalanan wisnus"
+ },
+ {
+  "wilayah": "Sulawesi Selatan",
+  "kategori": "Provinsi tujuan: Sulawesi Selatan | Wisata Pegunungan Mountain Tourism",
+  "nilai": 15.72,
+  "variabel": "Persentase perjalanan wisnus"
+ },
+ {
+  "wilayah": "Papua",
+  "kategori": "Provinsi asal: Papua | Wisata Pegunungan Mountain Tourism",
+  "nilai": 6.35,
+  "variabel": "Persentase perjalanan wisnus"
+ },
+ {
+  "wilayah": "Kalimantan Tengah",
+  "kategori": "Provinsi asal: Kalimantan Tengah | Wisata Pegunungan Mountain Tourism",
+  "nilai": 8.35,
+  "variabel": "Persentase perjalanan wisnus"
+ },
+ {
+  "wilayah": "Maluku Utara",
+  "kategori": "Provinsi tujuan: Maluku Utara | Wisata Pegunungan Mountain Tourism",
+  "nilai": 10.81,
+  "variabel": "Persentase perjalanan wisnus"
+ },
+ {
+  "wilayah": "Lampung",
+  "kategori": "Provinsi tujuan: Lampung | Wisata Pegunungan Mountain Tourism",
+  "nilai": 8.98,
+  "variabel": "Persentase perjalanan wisnus"
+ },
+ {
+  "wilayah": "Lampung",
+  "kategori": "Provinsi asal: Lampung | Wisata Pegunungan Mountain Tourism",
+  "nilai": 9.31,
+  "variabel": "Persentase perjalanan wisnus"
+ },
+ {
+  "wilayah": "Kalimantan Utara",
+  "kategori": "Provinsi asal: Kalimantan Utara | Wisata Pegunungan Mountain Tourism",
+  "nilai": 6.61,
+  "variabel": "Persentase perjalanan wisnus"
+ },
+ {
+  "wilayah": "Kalimantan Utara",
+  "kategori": "Provinsi tujuan: Kalimantan Utara | Wisata Pegunungan Mountain Tourism",
+  "nilai": 4.31,
+  "variabel": "Persentase perjalanan wisnus"
+ },
+ {
+  "wilayah": "Nusa Tenggara Barat",
+  "kategori": "Provinsi tujuan: Nusa Tenggara Barat | Wisata Pegunungan Mountain Tourism",
+  "nilai": 17.84,
+  "variabel": "Persentase perjalanan wisnus"
+ },
+ {
+  "wilayah": "Nusa Tenggara Timur",
+  "kategori": "Provinsi tujuan: Nusa Tenggara Timur | Wisata Pegunungan Mountain Tourism",
+  "nilai": 17.2,
+  "variabel": "Persentase perjalanan wisnus"
+ },
+ {
+  "wilayah": "Nusa Tenggara Timur",
+  "kategori": "Provinsi asal: Nusa Tenggara Timur | Wisata Pegunungan Mountain Tourism",
+  "nilai": 15.23,
+  "variabel": "Persentase perjalanan wisnus"
+ },
+ {
+  "wilayah": "Sulawesi Utara",
+  "kategori": "Provinsi asal: Sulawesi Utara | Wisata Pegunungan Mountain Tourism",
+  "nilai": 12.29,
+  "variabel": "Persentase perjalanan wisnus"
+ },
+ {
+  "wilayah": "Sulawesi Utara",
+  "kategori": "Provinsi tujuan: Sulawesi Utara | Wisata Pegunungan Mountain Tourism",
+  "nilai": 13.05,
+  "variabel": "Persentase perjalanan wisnus"
+ },
+ {
+  "wilayah": "Jawa Timur",
+  "kategori": "Provinsi asal: Jawa Timur | Wisata Pegunungan Mountain Tourism",
+  "nilai": 19.83,
+  "variabel": "Persentase perjalanan wisnus"
+ },
+ {
+  "wilayah": "Indonesia",
+  "kategori": "Provinsi tujuan: INDONESIA | Wisata Pegunungan Mountain Tourism",
+  "nilai": 16.2,
+  "variabel": "Persentase perjalanan wisnus"
+ },
+ {
+  "wilayah": "Indonesia",
+  "kategori": "Provinsi asal: INDONESIA | Wisata Pegunungan Mountain Tourism",
+  "nilai": 16.2,
+  "variabel": "Persentase perjalanan wisnus"
+ },
+ {
+  "wilayah": "Jawa Timur",
+  "kategori": "Provinsi tujuan: Jawa Timur | Wisata Pegunungan Mountain Tourism",
+  "nilai": 20.53,
+  "variabel": "Persentase perjalanan wisnus"
+ }
+]

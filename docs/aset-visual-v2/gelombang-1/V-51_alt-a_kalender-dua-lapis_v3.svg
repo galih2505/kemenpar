@@ -1,0 +1,467 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2300 2464" width="2300" height="2464">
+<rect width="2300" height="2464" fill="#FFFFFF"/>
+<text x="48.0" y="62.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="30" font-weight="700" fill="#000000" text-anchor="start">Kalender Musim Liburan dan Waktu Promosi</text>
+<line x1="48" y1="84" x2="2252" y2="84" stroke="#0F172A" stroke-width="1.6"/>
+<rect x="48" y="103" width="46" height="18" rx="4" fill="#DCEBFA" stroke="#7DAEDB" stroke-width="1.1"/>
+<circle cx="50" cy="112" r="7" fill="#2F6FA8" stroke="#FFFFFF" stroke-width="1.6"/>
+<text x="104.0" y="117.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="13" font-weight="500" fill="#0F172A" text-anchor="start">Lapis atas: jendela promosi; lingkaran = bulan mulai promosi</text>
+<line x1="498.53515625" y1="112" x2="532.53515625" y2="112" stroke="#5E7F9E" stroke-width="1.6"/>
+<path d="M532.53515625,112 l-7,-4 l0,8 z" fill="#5E7F9E"/>
+<text x="540.5" y="117.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="13" font-weight="500" fill="#0F172A" text-anchor="start">Panah: menuju musim liburan yang dituju</text>
+<rect x="820.80859375" y="103" width="34" height="18" rx="4" fill="#FDECC8" stroke="#D9A94C" stroke-width="1.2"/>
+<text x="862.8" y="117.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="13" font-weight="500" fill="#0F172A" text-anchor="start">Lapis bawah: musim liburan</text>
+<rect x="1063.359375" y="103" width="34" height="18" rx="4" fill="#EEF2F6" stroke="#94A3B8" stroke-width="1.2" stroke-dasharray="4,2.5"/>
+<text x="1105.4" y="117.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="13" font-weight="500" fill="#0F172A" text-anchor="start">Bulan Sepi wisnus</text>
+<line x1="48" y1="138" x2="2252" y2="138" stroke="#0F172A" stroke-width="1.2"/>
+<text x="52.0" y="164.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="14" font-weight="700" fill="#0F172A" text-anchor="start">Pasar</text>
+<text x="331.9" y="164.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="14" font-weight="700" fill="#0F172A" text-anchor="middle">Jan</text>
+<text x="479.8" y="164.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="14" font-weight="700" fill="#0F172A" text-anchor="middle">Feb</text>
+<text x="627.6" y="164.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="14" font-weight="700" fill="#0F172A" text-anchor="middle">Mar</text>
+<text x="775.4" y="164.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="14" font-weight="700" fill="#0F172A" text-anchor="middle">Apr</text>
+<text x="923.2" y="164.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="14" font-weight="700" fill="#0F172A" text-anchor="middle">Mei</text>
+<text x="1071.1" y="164.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="14" font-weight="700" fill="#0F172A" text-anchor="middle">Jun</text>
+<text x="1218.9" y="164.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="14" font-weight="700" fill="#0F172A" text-anchor="middle">Jul</text>
+<text x="1366.8" y="164.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="14" font-weight="700" fill="#0F172A" text-anchor="middle">Agu</text>
+<text x="1514.6" y="164.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="14" font-weight="700" fill="#0F172A" text-anchor="middle">Sep</text>
+<text x="1662.4" y="164.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="14" font-weight="700" fill="#0F172A" text-anchor="middle">Okt</text>
+<text x="1810.3" y="164.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="14" font-weight="700" fill="#0F172A" text-anchor="middle">Nov</text>
+<text x="1958.1" y="164.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="14" font-weight="700" fill="#0F172A" text-anchor="middle">Des</text>
+<text x="2050.0" y="164.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="14" font-weight="700" fill="#0F172A" text-anchor="start">Bulan mulai promosi</text>
+<line x1="48" y1="178" x2="2252" y2="178" stroke="#0F172A" stroke-width="1.2"/>
+<line x1="258.0" y1="178" x2="258.0" y2="2342" stroke="#E2E8F0" stroke-width="0.9"/>
+<line x1="405.8" y1="178" x2="405.8" y2="2342" stroke="#E2E8F0" stroke-width="0.9"/>
+<line x1="553.7" y1="178" x2="553.7" y2="2342" stroke="#E2E8F0" stroke-width="0.9"/>
+<line x1="701.5" y1="178" x2="701.5" y2="2342" stroke="#E2E8F0" stroke-width="0.9"/>
+<line x1="849.3" y1="178" x2="849.3" y2="2342" stroke="#E2E8F0" stroke-width="0.9"/>
+<line x1="997.2" y1="178" x2="997.2" y2="2342" stroke="#E2E8F0" stroke-width="0.9"/>
+<line x1="1145.0" y1="178" x2="1145.0" y2="2342" stroke="#E2E8F0" stroke-width="0.9"/>
+<line x1="1292.8" y1="178" x2="1292.8" y2="2342" stroke="#E2E8F0" stroke-width="0.9"/>
+<line x1="1440.7" y1="178" x2="1440.7" y2="2342" stroke="#E2E8F0" stroke-width="0.9"/>
+<line x1="1588.5" y1="178" x2="1588.5" y2="2342" stroke="#E2E8F0" stroke-width="0.9"/>
+<line x1="1736.3" y1="178" x2="1736.3" y2="2342" stroke="#E2E8F0" stroke-width="0.9"/>
+<line x1="1884.2" y1="178" x2="1884.2" y2="2342" stroke="#E2E8F0" stroke-width="0.9"/>
+<line x1="2032.0" y1="178" x2="2032.0" y2="2342" stroke="#E2E8F0" stroke-width="0.9"/>
+<line x1="2032.0" y1="178" x2="2032.0" y2="2342" stroke="#CBD5E1" stroke-width="0.9"/>
+<line x1="258.0" y1="178" x2="258.0" y2="2342" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="48" y="178" width="2204" height="32" fill="#F1F5F9"/>
+<text x="52.0" y="199.5" font-family="IBM Plex Sans, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#0F172A" text-anchor="start" letter-spacing="0.6">PASAR UTAMA</text>
+<line x1="48" y1="210" x2="2252" y2="210" stroke="#CBD5E1" stroke-width="0.8"/>
+<line x1="48" y1="318" x2="2252" y2="318" stroke="#E2E8F0" stroke-width="0.9"/>
+<text x="52.0" y="268.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17" font-weight="600" fill="#0F172A" text-anchor="start">Australia</text>
+<rect x="997.2" y="278" width="443.5" height="30" rx="5" fill="#FDECC8" stroke="#D9A94C" stroke-width="1.2"/>
+<rect x="1884.2" y="278" width="147.8" height="30" rx="5" fill="#FDECC8" stroke="#D9A94C" stroke-width="1.2"/>
+<rect x="258.0" y="278" width="118.3" height="30" rx="5" fill="#FDECC8" stroke="#D9A94C" stroke-width="1.2"/>
+<text x="1218.9" y="298.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#0F172A" text-anchor="middle">Musim Dingin Australia</text>
+<text x="1732.0" y="298.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#0F172A" text-anchor="start">Natal &amp; Libur Sekolah</text>
+<text x="383.3" y="298.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#0F172A" text-anchor="start">Natal &amp; Libur Sekolah</text>
+<rect x="405.8" y="220.0" width="443.5" height="44.0" rx="4" fill="#DCEBFA" stroke="#7DAEDB" stroke-width="1.1"/>
+<rect x="1292.8" y="220.0" width="443.5" height="44.0" rx="4" fill="#DCEBFA" stroke="#7DAEDB" stroke-width="1.1"/>
+<circle cx="405.8" cy="242.0" r="7.5" fill="#2F6FA8" stroke="#FFFFFF" stroke-width="2"/>
+<text x="417.8" y="247.1" font-family="IBM Plex Sans, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#0F172A" text-anchor="start">Promosi untuk Musim Dingin Australia</text>
+<circle cx="1292.8" cy="242.0" r="7.5" fill="#2F6FA8" stroke="#FFFFFF" stroke-width="2"/>
+<text x="1304.8" y="247.1" font-family="IBM Plex Sans, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#0F172A" text-anchor="start">Promosi untuk Natal &amp; Libur Sekolah</text>
+<path d="M849.3,264.0 L849.3,271.0 L1009.2,271.0 L1009.2,277.0" fill="none" stroke="#5E7F9E" stroke-width="1.7"/>
+<path d="M1009.2,282.5 l-4.2,-6.5 l8.4,0 z" fill="#5E7F9E"/>
+<path d="M1736.3,264.0 L1736.3,271.0 L1896.2,271.0 L1896.2,277.0" fill="none" stroke="#5E7F9E" stroke-width="1.7"/>
+<path d="M1896.2,282.5 l-4.2,-6.5 l8.4,0 z" fill="#5E7F9E"/>
+<text x="2052.0" y="259.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="700" fill="#0F172A" text-anchor="start">Feb &amp; Agu</text>
+<text x="2052.0" y="280.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#334155" text-anchor="start">2–4 bln sebelum libur</text>
+<rect x="48" y="318" width="2204" height="124" fill="#FBFCFD"/>
+<line x1="48" y1="442" x2="2252" y2="442" stroke="#E2E8F0" stroke-width="0.9"/>
+<text x="52.0" y="376.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17" font-weight="600" fill="#0F172A" text-anchor="start">Tiongkok</text>
+<rect x="331.9" y="386" width="162.6" height="30" rx="5" fill="#FDECC8" stroke="#D9A94C" stroke-width="1.2"/>
+<rect x="849.3" y="386" width="59.1" height="30" rx="5" fill="#FDECC8" stroke="#D9A94C" stroke-width="1.2"/>
+<rect x="1145.0" y="386" width="295.7" height="30" rx="5" fill="#FDECC8" stroke="#D9A94C" stroke-width="1.2"/>
+<rect x="1588.5" y="386" width="73.9" height="30" rx="5" fill="#FDECC8" stroke="#D9A94C" stroke-width="1.2"/>
+<text x="413.2" y="406.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#0F172A" text-anchor="middle">Imlek</text>
+<text x="915.5" y="406.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#0F172A" text-anchor="start">May Day</text>
+<text x="1292.8" y="406.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#0F172A" text-anchor="middle">Musim Panas</text>
+<text x="1669.4" y="406.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#0F172A" text-anchor="start">Golden Week</text>
+<rect x="1810.2" y="328.0" width="221.8" height="44.0" rx="4" fill="#DCEBFA" stroke="#7DAEDB" stroke-width="1.1"/>
+<rect x="553.7" y="328.0" width="266.1" height="44.0" rx="4" fill="#DCEBFA" stroke="#7DAEDB" stroke-width="1.1"/>
+<rect x="923.2" y="328.0" width="207.0" height="44.0" rx="4" fill="#DCEBFA" stroke="#7DAEDB" stroke-width="1.1"/>
+<rect x="1292.8" y="328.0" width="266.1" height="44.0" rx="4" fill="#DCEBFA" stroke="#7DAEDB" stroke-width="1.1"/>
+<circle cx="1810.2" cy="350.0" r="7.5" fill="#2F6FA8" stroke="#FFFFFF" stroke-width="2"/>
+<text x="1822.2" y="355.1" font-family="IBM Plex Sans, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#0F172A" text-anchor="start">Promosi untuk Imlek</text>
+<circle cx="553.7" cy="350.0" r="7.5" fill="#2F6FA8" stroke="#FFFFFF" stroke-width="2"/>
+<text x="565.7" y="355.1" font-family="IBM Plex Sans, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#0F172A" text-anchor="start">Promosi untuk May Day</text>
+<circle cx="923.2" cy="350.0" r="7.5" fill="#2F6FA8" stroke="#FFFFFF" stroke-width="2"/>
+<text x="935.2" y="346.6" font-family="IBM Plex Sans, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#0F172A" text-anchor="start">Promosi untuk</text>
+<text x="935.2" y="363.6" font-family="IBM Plex Sans, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#0F172A" text-anchor="start">Musim Panas</text>
+<circle cx="1292.8" cy="350.0" r="7.5" fill="#2F6FA8" stroke="#FFFFFF" stroke-width="2"/>
+<text x="1304.8" y="355.1" font-family="IBM Plex Sans, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#0F172A" text-anchor="start">Promosi untuk Golden Week</text>
+<path d="M1921.1,372.0 L1921.1,428.0 L413.2,428.0 L413.2,420.0" fill="none" stroke="#5E7F9E" stroke-width="1.4" stroke-dasharray="5,3"/>
+<path d="M413.2,415.0 l-4.2,6.5 l8.4,0 z" fill="#5E7F9E"/>
+<path d="M819.8,372.0 L819.8,379.0 L861.3,379.0 L861.3,385.0" fill="none" stroke="#5E7F9E" stroke-width="1.7"/>
+<path d="M861.3,390.5 l-4.2,-6.5 l8.4,0 z" fill="#5E7F9E"/>
+<path d="M1130.2,372.0 L1130.2,379.0 L1157.0,379.0 L1157.0,385.0" fill="none" stroke="#5E7F9E" stroke-width="1.7"/>
+<path d="M1157.0,390.5 l-4.2,-6.5 l8.4,0 z" fill="#5E7F9E"/>
+<path d="M1558.9,372.0 L1558.9,379.0 L1600.5,379.0 L1600.5,385.0" fill="none" stroke="#5E7F9E" stroke-width="1.7"/>
+<path d="M1600.5,390.5 l-4.2,-6.5 l8.4,0 z" fill="#5E7F9E"/>
+<text x="2052.0" y="367.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="700" fill="#0F172A" text-anchor="start">Mar, Mei, Agu &amp; Nov</text>
+<text x="2052.0" y="388.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#334155" text-anchor="start">2–3 bln / 3–6 mgg sebelum libur</text>
+<line x1="48" y1="550" x2="2252" y2="550" stroke="#E2E8F0" stroke-width="0.9"/>
+<text x="52.0" y="500.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17" font-weight="600" fill="#0F172A" text-anchor="start">Malaysia</text>
+<rect x="627.6" y="510" width="118.3" height="30" rx="5" fill="#FDECC8" stroke="#D9A94C" stroke-width="1.2"/>
+<rect x="997.2" y="510" width="118.3" height="30" rx="5" fill="#FDECC8" stroke="#D9A94C" stroke-width="1.2"/>
+<rect x="1411.1" y="510" width="88.7" height="30" rx="5" fill="#FDECC8" stroke="#D9A94C" stroke-width="1.2"/>
+<rect x="1884.2" y="510" width="147.8" height="30" rx="5" fill="#FDECC8" stroke="#D9A94C" stroke-width="1.2"/>
+<text x="686.7" y="530.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#0F172A" text-anchor="middle">Hari Raya</text>
+<text x="1056.3" y="530.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#0F172A" text-anchor="middle">Libur Sekolah</text>
+<text x="1506.8" y="530.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#0F172A" text-anchor="start">Libur Sekolah</text>
+<text x="1958.1" y="530.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#0F172A" text-anchor="middle">Akhir Tahun</text>
+<rect x="435.4" y="452.0" width="177.4" height="44.0" rx="4" fill="#DCEBFA" stroke="#7DAEDB" stroke-width="1.1"/>
+<rect x="819.8" y="452.0" width="162.6" height="44.0" rx="4" fill="#DCEBFA" stroke="#7DAEDB" stroke-width="1.1"/>
+<rect x="1662.4" y="452.0" width="207.0" height="44.0" rx="4" fill="#DCEBFA" stroke="#7DAEDB" stroke-width="1.1"/>
+<circle cx="435.4" cy="474.0" r="7.5" fill="#2F6FA8" stroke="#FFFFFF" stroke-width="2"/>
+<text x="447.4" y="470.6" font-family="IBM Plex Sans, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#0F172A" text-anchor="start">Promosi untuk</text>
+<text x="447.4" y="487.6" font-family="IBM Plex Sans, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#0F172A" text-anchor="start">Hari Raya</text>
+<circle cx="819.8" cy="474.0" r="7.5" fill="#2F6FA8" stroke="#FFFFFF" stroke-width="2"/>
+<text x="831.8" y="470.6" font-family="IBM Plex Sans, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#0F172A" text-anchor="start">Promosi untuk</text>
+<text x="831.8" y="487.6" font-family="IBM Plex Sans, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#0F172A" text-anchor="start">Libur Sekolah</text>
+<circle cx="1662.4" cy="474.0" r="7.5" fill="#2F6FA8" stroke="#FFFFFF" stroke-width="2"/>
+<text x="1674.4" y="479.1" font-family="IBM Plex Sans, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#0F172A" text-anchor="start">Promosi untuk Akhir Tahun</text>
+<path d="M612.8,496.0 L612.8,503.0 L639.6,503.0 L639.6,509.0" fill="none" stroke="#5E7F9E" stroke-width="1.7"/>
+<path d="M639.6,514.5 l-4.2,-6.5 l8.4,0 z" fill="#5E7F9E"/>
+<path d="M982.4,496.0 L982.4,503.0 L1009.2,503.0 L1009.2,509.0" fill="none" stroke="#5E7F9E" stroke-width="1.7"/>
+<path d="M1009.2,514.5 l-4.2,-6.5 l8.4,0 z" fill="#5E7F9E"/>
+<path d="M1869.4,496.0 L1869.4,503.0 L1896.2,503.0 L1896.2,509.0" fill="none" stroke="#5E7F9E" stroke-width="1.7"/>
+<path d="M1896.2,514.5 l-4.2,-6.5 l8.4,0 z" fill="#5E7F9E"/>
+<text x="2052.0" y="491.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="700" fill="#0F172A" text-anchor="start">Feb, Apr &amp; Okt</text>
+<text x="2052.0" y="512.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#334155" text-anchor="start">3–8 mgg sebelum libur</text>
+<rect x="48" y="550" width="2204" height="108" fill="#FBFCFD"/>
+<line x1="48" y1="658" x2="2252" y2="658" stroke="#E2E8F0" stroke-width="0.9"/>
+<text x="52.0" y="608.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17" font-weight="600" fill="#0F172A" text-anchor="start">Singapura</text>
+<rect x="598.0" y="618" width="73.9" height="30" rx="5" fill="#FDECC8" stroke="#D9A94C" stroke-width="1.2"/>
+<rect x="997.2" y="618" width="147.8" height="30" rx="5" fill="#FDECC8" stroke="#D9A94C" stroke-width="1.2"/>
+<rect x="1440.7" y="618" width="73.9" height="30" rx="5" fill="#FDECC8" stroke="#D9A94C" stroke-width="1.2"/>
+<rect x="1839.8" y="618" width="192.2" height="30" rx="5" fill="#FDECC8" stroke="#D9A94C" stroke-width="1.2"/>
+<text x="678.9" y="638.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#0F172A" text-anchor="start">Libur Sekolah</text>
+<text x="1071.1" y="638.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#0F172A" text-anchor="middle">Libur Sekolah</text>
+<text x="1521.6" y="638.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#0F172A" text-anchor="start">Libur Sekolah</text>
+<text x="1935.9" y="638.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#0F172A" text-anchor="middle">Libur Sekolah</text>
+<rect x="450.2" y="560.0" width="133.1" height="44.0" rx="4" fill="#DCEBFA" stroke="#7DAEDB" stroke-width="1.1"/>
+<rect x="819.8" y="560.0" width="162.6" height="44.0" rx="4" fill="#DCEBFA" stroke="#7DAEDB" stroke-width="1.1"/>
+<rect x="1647.6" y="560.0" width="177.4" height="44.0" rx="4" fill="#DCEBFA" stroke="#7DAEDB" stroke-width="1.1"/>
+<circle cx="450.2" cy="582.0" r="7.5" fill="#2F6FA8" stroke="#FFFFFF" stroke-width="2"/>
+<text x="462.2" y="578.6" font-family="IBM Plex Sans, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#0F172A" text-anchor="start">Promosi untuk</text>
+<text x="462.2" y="595.6" font-family="IBM Plex Sans, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#0F172A" text-anchor="start">Libur Sekolah</text>
+<circle cx="819.8" cy="582.0" r="7.5" fill="#2F6FA8" stroke="#FFFFFF" stroke-width="2"/>
+<text x="831.8" y="578.6" font-family="IBM Plex Sans, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#0F172A" text-anchor="start">Promosi untuk</text>
+<text x="831.8" y="595.6" font-family="IBM Plex Sans, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#0F172A" text-anchor="start">Libur Sekolah</text>
+<circle cx="1647.6" cy="582.0" r="7.5" fill="#2F6FA8" stroke="#FFFFFF" stroke-width="2"/>
+<text x="1659.6" y="578.6" font-family="IBM Plex Sans, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#0F172A" text-anchor="start">Promosi untuk</text>
+<text x="1659.6" y="595.6" font-family="IBM Plex Sans, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#0F172A" text-anchor="start">Libur Sekolah</text>
+<path d="M583.2,604.0 L583.2,611.0 L610.0,611.0 L610.0,617.0" fill="none" stroke="#5E7F9E" stroke-width="1.7"/>
+<path d="M610.0,622.5 l-4.2,-6.5 l8.4,0 z" fill="#5E7F9E"/>
+<path d="M982.4,604.0 L982.4,611.0 L1009.2,611.0 L1009.2,617.0" fill="none" stroke="#5E7F9E" stroke-width="1.7"/>
+<path d="M1009.2,622.5 l-4.2,-6.5 l8.4,0 z" fill="#5E7F9E"/>
+<path d="M1825.0,604.0 L1825.0,611.0 L1851.8,611.0 L1851.8,617.0" fill="none" stroke="#5E7F9E" stroke-width="1.7"/>
+<path d="M1851.8,622.5 l-4.2,-6.5 l8.4,0 z" fill="#5E7F9E"/>
+<text x="2052.0" y="599.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="700" fill="#0F172A" text-anchor="start">Feb, Apr &amp; Okt</text>
+<text x="2052.0" y="620.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#334155" text-anchor="start">3–6 mgg sebelum libur</text>
+<line x1="48" y1="766" x2="2252" y2="766" stroke="#E2E8F0" stroke-width="0.9"/>
+<text x="52.0" y="716.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17" font-weight="600" fill="#0F172A" text-anchor="start">India</text>
+<rect x="701.5" y="726" width="443.5" height="30" rx="5" fill="#FDECC8" stroke="#D9A94C" stroke-width="1.2"/>
+<rect x="1588.5" y="726" width="443.5" height="30" rx="5" fill="#FDECC8" stroke="#D9A94C" stroke-width="1.2"/>
+<text x="923.2" y="746.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#0F172A" text-anchor="middle">Libur Musim Panas</text>
+<text x="1810.2" y="746.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#0F172A" text-anchor="middle">Diwali &amp; Akhir Tahun</text>
+<rect x="258.0" y="668.0" width="443.5" height="44.0" rx="4" fill="#DCEBFA" stroke="#7DAEDB" stroke-width="1.1"/>
+<rect x="1145.0" y="668.0" width="443.5" height="44.0" rx="4" fill="#DCEBFA" stroke="#7DAEDB" stroke-width="1.1"/>
+<circle cx="258.0" cy="690.0" r="7.5" fill="#2F6FA8" stroke="#FFFFFF" stroke-width="2"/>
+<text x="270.0" y="695.1" font-family="IBM Plex Sans, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#0F172A" text-anchor="start">Promosi untuk Libur Musim Panas</text>
+<circle cx="1145.0" cy="690.0" r="7.5" fill="#2F6FA8" stroke="#FFFFFF" stroke-width="2"/>
+<text x="1157.0" y="695.1" font-family="IBM Plex Sans, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#0F172A" text-anchor="start">Promosi untuk Diwali &amp; Akhir Tahun</text>
+<path d="M701.5,712.0 L701.5,719.0 L713.5,719.0 L713.5,725.0" fill="none" stroke="#5E7F9E" stroke-width="1.7"/>
+<path d="M713.5,730.5 l-4.2,-6.5 l8.4,0 z" fill="#5E7F9E"/>
+<path d="M1588.5,712.0 L1588.5,719.0 L1600.5,719.0 L1600.5,725.0" fill="none" stroke="#5E7F9E" stroke-width="1.7"/>
+<path d="M1600.5,730.5 l-4.2,-6.5 l8.4,0 z" fill="#5E7F9E"/>
+<text x="2052.0" y="707.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="700" fill="#0F172A" text-anchor="start">Jan &amp; Jul</text>
+<text x="2052.0" y="728.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#334155" text-anchor="start">2–3 bln sebelum libur</text>
+<rect x="48" y="766" width="2204" height="108" fill="#FBFCFD"/>
+<line x1="48" y1="874" x2="2252" y2="874" stroke="#E2E8F0" stroke-width="0.9"/>
+<text x="52.0" y="824.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17" font-weight="600" fill="#0F172A" text-anchor="start">Korea Selatan</text>
+<rect x="1145.0" y="834" width="295.7" height="30" rx="5" fill="#FDECC8" stroke="#D9A94C" stroke-width="1.2"/>
+<rect x="1514.6" y="834" width="118.3" height="30" rx="5" fill="#FDECC8" stroke="#D9A94C" stroke-width="1.2"/>
+<rect x="1884.2" y="834" width="147.8" height="30" rx="5" fill="#FDECC8" stroke="#D9A94C" stroke-width="1.2"/>
+<rect x="258.0" y="834" width="266.1" height="30" rx="5" fill="#FDECC8" stroke="#D9A94C" stroke-width="1.2"/>
+<text x="1292.8" y="854.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#0F172A" text-anchor="middle">Musim Panas</text>
+<text x="1573.7" y="854.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#0F172A" text-anchor="middle">Chuseok</text>
+<text x="1958.1" y="854.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#0F172A" text-anchor="middle">Libur Musim Dingin</text>
+<text x="391.0" y="854.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#0F172A" text-anchor="middle">Libur Musim Dingin</text>
+<rect x="553.7" y="776.0" width="443.5" height="44.0" rx="4" fill="#DCEBFA" stroke="#7DAEDB" stroke-width="1.1"/>
+<rect x="1292.8" y="776.0" width="443.5" height="44.0" rx="4" fill="#DCEBFA" stroke="#7DAEDB" stroke-width="1.1"/>
+<circle cx="553.7" cy="798.0" r="7.5" fill="#2F6FA8" stroke="#FFFFFF" stroke-width="2"/>
+<text x="565.7" y="803.1" font-family="IBM Plex Sans, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#0F172A" text-anchor="start">Promosi untuk Musim Panas</text>
+<circle cx="1292.8" cy="798.0" r="7.5" fill="#2F6FA8" stroke="#FFFFFF" stroke-width="2"/>
+<text x="1304.8" y="803.1" font-family="IBM Plex Sans, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#0F172A" text-anchor="start">Promosi untuk Libur Musim Dingin</text>
+<path d="M997.2,820.0 L997.2,827.0 L1157.0,827.0 L1157.0,833.0" fill="none" stroke="#5E7F9E" stroke-width="1.7"/>
+<path d="M1157.0,838.5 l-4.2,-6.5 l8.4,0 z" fill="#5E7F9E"/>
+<path d="M1736.3,820.0 L1736.3,827.0 L1896.2,827.0 L1896.2,833.0" fill="none" stroke="#5E7F9E" stroke-width="1.7"/>
+<path d="M1896.2,838.5 l-4.2,-6.5 l8.4,0 z" fill="#5E7F9E"/>
+<text x="2052.0" y="815.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="700" fill="#0F172A" text-anchor="start">Mar &amp; Agu</text>
+<text x="2052.0" y="836.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#334155" text-anchor="start">2–4 bln sebelum libur</text>
+<line x1="48" y1="982" x2="2252" y2="982" stroke="#E2E8F0" stroke-width="0.9"/>
+<text x="52.0" y="932.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17" font-weight="600" fill="#0F172A" text-anchor="start">Amerika Serikat</text>
+<rect x="997.2" y="942" width="443.5" height="30" rx="5" fill="#FDECC8" stroke="#D9A94C" stroke-width="1.2"/>
+<rect x="1810.2" y="942" width="221.8" height="30" rx="5" fill="#FDECC8" stroke="#D9A94C" stroke-width="1.2"/>
+<rect x="258.0" y="942" width="73.9" height="30" rx="5" fill="#FDECC8" stroke="#D9A94C" stroke-width="1.2"/>
+<text x="1218.9" y="962.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#0F172A" text-anchor="middle">Musim Panas</text>
+<text x="1921.1" y="962.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#0F172A" text-anchor="middle">Thanksgiving – Tahun Baru</text>
+<text x="338.9" y="962.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#0F172A" text-anchor="start">Thanksgiving – Tahun Baru</text>
+<rect x="1884.2" y="884.0" width="147.8" height="44.0" rx="4" fill="#DCEBFA" stroke="#7DAEDB" stroke-width="1.1"/>
+<rect x="258.0" y="884.0" width="295.7" height="44.0" rx="4" fill="#DCEBFA" stroke="#7DAEDB" stroke-width="1.1" stroke-dasharray="5,3"/>
+<rect x="849.3" y="884.0" width="443.5" height="44.0" rx="4" fill="#DCEBFA" stroke="#7DAEDB" stroke-width="1.1"/>
+<circle cx="1884.2" cy="906.0" r="7.5" fill="#2F6FA8" stroke="#FFFFFF" stroke-width="2"/>
+<text x="1896.2" y="902.6" font-family="IBM Plex Sans, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#0F172A" text-anchor="start">Promosi untuk</text>
+<text x="1896.2" y="919.6" font-family="IBM Plex Sans, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#0F172A" text-anchor="start">Musim Panas</text>
+<text x="265.0" y="911.1" font-family="IBM Plex Sans, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#0F172A" text-anchor="start">Promosi untuk Musim Panas</text>
+<circle cx="849.3" cy="906.0" r="7.5" fill="#2F6FA8" stroke="#FFFFFF" stroke-width="2"/>
+<text x="861.3" y="911.1" font-family="IBM Plex Sans, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#0F172A" text-anchor="start">Promosi untuk Thanksgiving – Tahun Baru</text>
+<path d="M553.7,928.0 L553.7,935.0 L1009.2,935.0 L1009.2,941.0" fill="none" stroke="#5E7F9E" stroke-width="1.7"/>
+<path d="M1009.2,946.5 l-4.2,-6.5 l8.4,0 z" fill="#5E7F9E"/>
+<path d="M1292.8,928.0 L1292.8,935.0 L1822.2,935.0 L1822.2,941.0" fill="none" stroke="#5E7F9E" stroke-width="1.7"/>
+<path d="M1822.2,946.5 l-4.2,-6.5 l8.4,0 z" fill="#5E7F9E"/>
+<text x="2052.0" y="923.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="700" fill="#0F172A" text-anchor="start">Mei &amp; Des</text>
+<text x="2052.0" y="944.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#334155" text-anchor="start">4–6 bln sebelum libur</text>
+<rect x="48" y="982" width="2204" height="32" fill="#F1F5F9"/>
+<text x="52.0" y="1003.5" font-family="IBM Plex Sans, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#0F172A" text-anchor="start" letter-spacing="0.6">PASAR POTENSIAL</text>
+<line x1="48" y1="1014" x2="2252" y2="1014" stroke="#CBD5E1" stroke-width="0.8"/>
+<line x1="48" y1="1122" x2="2252" y2="1122" stroke="#E2E8F0" stroke-width="0.9"/>
+<text x="52.0" y="1072.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17" font-weight="600" fill="#0F172A" text-anchor="start">Inggris</text>
+<rect x="1145.0" y="1082" width="295.7" height="30" rx="5" fill="#FDECC8" stroke="#D9A94C" stroke-width="1.2"/>
+<rect x="1884.2" y="1082" width="147.8" height="30" rx="5" fill="#FDECC8" stroke="#D9A94C" stroke-width="1.2"/>
+<rect x="258.0" y="1082" width="487.9" height="30" rx="5" fill="#FDECC8" stroke="#D9A94C" stroke-width="1.2"/>
+<text x="1292.8" y="1102.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#0F172A" text-anchor="middle">Musim Panas</text>
+<text x="1724.0" y="1102.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#0F172A" text-anchor="start">Musim Dingin / Paskah</text>
+<text x="501.9" y="1102.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#0F172A" text-anchor="middle">Musim Dingin / Paskah</text>
+<rect x="258.0" y="1024.0" width="443.5" height="44.0" rx="4" fill="#DCEBFA" stroke="#7DAEDB" stroke-width="1.1"/>
+<rect x="997.2" y="1024.0" width="591.3" height="44.0" rx="4" fill="#DCEBFA" stroke="#7DAEDB" stroke-width="1.1"/>
+<circle cx="258.0" cy="1046.0" r="7.5" fill="#2F6FA8" stroke="#FFFFFF" stroke-width="2"/>
+<text x="270.0" y="1051.1" font-family="IBM Plex Sans, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#0F172A" text-anchor="start">Promosi untuk Musim Panas</text>
+<circle cx="997.2" cy="1046.0" r="7.5" fill="#2F6FA8" stroke="#FFFFFF" stroke-width="2"/>
+<text x="1009.2" y="1051.1" font-family="IBM Plex Sans, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#0F172A" text-anchor="start">Promosi untuk Musim Dingin / Paskah</text>
+<path d="M701.5,1068.0 L701.5,1075.0 L1157.0,1075.0 L1157.0,1081.0" fill="none" stroke="#5E7F9E" stroke-width="1.7"/>
+<path d="M1157.0,1086.5 l-4.2,-6.5 l8.4,0 z" fill="#5E7F9E"/>
+<path d="M1588.5,1068.0 L1588.5,1075.0 L1896.2,1075.0 L1896.2,1081.0" fill="none" stroke="#5E7F9E" stroke-width="1.7"/>
+<path d="M1896.2,1086.5 l-4.2,-6.5 l8.4,0 z" fill="#5E7F9E"/>
+<text x="2052.0" y="1063.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="700" fill="#0F172A" text-anchor="start">Jan &amp; Jun</text>
+<text x="2052.0" y="1084.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#334155" text-anchor="start">4–6 bln sebelum libur</text>
+<rect x="48" y="1122" width="2204" height="108" fill="#FBFCFD"/>
+<line x1="48" y1="1230" x2="2252" y2="1230" stroke="#E2E8F0" stroke-width="0.9"/>
+<text x="52.0" y="1180.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17" font-weight="600" fill="#0F172A" text-anchor="start">Prancis</text>
+<rect x="745.9" y="1190" width="147.8" height="30" rx="5" fill="#FDECC8" stroke="#D9A94C" stroke-width="1.2"/>
+<rect x="1145.0" y="1190" width="295.7" height="30" rx="5" fill="#FDECC8" stroke="#D9A94C" stroke-width="1.2"/>
+<rect x="1884.2" y="1190" width="147.8" height="30" rx="5" fill="#FDECC8" stroke="#D9A94C" stroke-width="1.2"/>
+<text x="819.8" y="1210.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#0F172A" text-anchor="middle">Libur Musim Semi</text>
+<text x="1292.8" y="1210.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#0F172A" text-anchor="middle">Musim Panas</text>
+<text x="1958.1" y="1210.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#0F172A" text-anchor="middle">Akhir Tahun</text>
+<rect x="258.0" y="1132.0" width="443.5" height="44.0" rx="4" fill="#DCEBFA" stroke="#7DAEDB" stroke-width="1.1"/>
+<rect x="997.2" y="1132.0" width="591.3" height="44.0" rx="4" fill="#DCEBFA" stroke="#7DAEDB" stroke-width="1.1"/>
+<circle cx="258.0" cy="1154.0" r="7.5" fill="#2F6FA8" stroke="#FFFFFF" stroke-width="2"/>
+<text x="270.0" y="1159.1" font-family="IBM Plex Sans, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#0F172A" text-anchor="start">Promosi untuk Libur Musim Semi</text>
+<circle cx="997.2" cy="1154.0" r="7.5" fill="#2F6FA8" stroke="#FFFFFF" stroke-width="2"/>
+<text x="1009.2" y="1159.1" font-family="IBM Plex Sans, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#0F172A" text-anchor="start">Promosi untuk Akhir Tahun</text>
+<path d="M701.5,1176.0 L701.5,1183.0 L757.9,1183.0 L757.9,1189.0" fill="none" stroke="#5E7F9E" stroke-width="1.7"/>
+<path d="M757.9,1194.5 l-4.2,-6.5 l8.4,0 z" fill="#5E7F9E"/>
+<path d="M1588.5,1176.0 L1588.5,1183.0 L1896.2,1183.0 L1896.2,1189.0" fill="none" stroke="#5E7F9E" stroke-width="1.7"/>
+<path d="M1896.2,1194.5 l-4.2,-6.5 l8.4,0 z" fill="#5E7F9E"/>
+<text x="2052.0" y="1171.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="700" fill="#0F172A" text-anchor="start">Jan &amp; Jun</text>
+<text x="2052.0" y="1192.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#334155" text-anchor="start">4–6 bln sebelum libur</text>
+<line x1="48" y1="1338" x2="2252" y2="1338" stroke="#E2E8F0" stroke-width="0.9"/>
+<text x="52.0" y="1288.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17" font-weight="600" fill="#0F172A" text-anchor="start">Jerman</text>
+<rect x="1145.0" y="1298" width="295.7" height="30" rx="5" fill="#FDECC8" stroke="#D9A94C" stroke-width="1.2"/>
+<rect x="1588.5" y="1298" width="443.5" height="30" rx="5" fill="#FDECC8" stroke="#D9A94C" stroke-width="1.2"/>
+<rect x="258.0" y="1298" width="369.6" height="30" rx="5" fill="#FDECC8" stroke="#D9A94C" stroke-width="1.2"/>
+<text x="1292.8" y="1318.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#0F172A" text-anchor="middle">Libur Musim Panas</text>
+<text x="1810.2" y="1318.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#0F172A" text-anchor="middle">Musim Gugur / Dingin</text>
+<text x="442.8" y="1318.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#0F172A" text-anchor="middle">Musim Gugur / Dingin</text>
+<rect x="258.0" y="1240.0" width="443.5" height="44.0" rx="4" fill="#DCEBFA" stroke="#7DAEDB" stroke-width="1.1"/>
+<rect x="701.5" y="1240.0" width="443.5" height="44.0" rx="4" fill="#DCEBFA" stroke="#7DAEDB" stroke-width="1.1"/>
+<circle cx="258.0" cy="1262.0" r="7.5" fill="#2F6FA8" stroke="#FFFFFF" stroke-width="2"/>
+<text x="270.0" y="1267.1" font-family="IBM Plex Sans, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#0F172A" text-anchor="start">Promosi untuk Libur Musim Panas</text>
+<circle cx="701.5" cy="1262.0" r="7.5" fill="#2F6FA8" stroke="#FFFFFF" stroke-width="2"/>
+<text x="713.5" y="1267.1" font-family="IBM Plex Sans, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#0F172A" text-anchor="start">Promosi untuk Musim Gugur / Dingin</text>
+<path d="M701.5,1284.0 L701.5,1291.0 L1157.0,1291.0 L1157.0,1297.0" fill="none" stroke="#5E7F9E" stroke-width="1.7"/>
+<path d="M1157.0,1302.5 l-4.2,-6.5 l8.4,0 z" fill="#5E7F9E"/>
+<path d="M1145.0,1284.0 L1145.0,1291.0 L1600.5,1291.0 L1600.5,1297.0" fill="none" stroke="#5E7F9E" stroke-width="1.7"/>
+<path d="M1600.5,1302.5 l-4.2,-6.5 l8.4,0 z" fill="#5E7F9E"/>
+<text x="2052.0" y="1279.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="700" fill="#0F172A" text-anchor="start">Jan &amp; Apr</text>
+<text x="2052.0" y="1300.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#334155" text-anchor="start">4–6 bln sebelum libur</text>
+<rect x="48" y="1338" width="2204" height="108" fill="#FBFCFD"/>
+<line x1="48" y1="1446" x2="2252" y2="1446" stroke="#E2E8F0" stroke-width="0.9"/>
+<text x="52.0" y="1396.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17" font-weight="600" fill="#0F172A" text-anchor="start">Jepang</text>
+<rect x="819.8" y="1406" width="88.7" height="30" rx="5" fill="#FDECC8" stroke="#D9A94C" stroke-width="1.2"/>
+<rect x="1322.4" y="1406" width="73.9" height="30" rx="5" fill="#FDECC8" stroke="#D9A94C" stroke-width="1.2"/>
+<rect x="1514.6" y="1406" width="59.1" height="30" rx="5" fill="#FDECC8" stroke="#D9A94C" stroke-width="1.2"/>
+<rect x="1958.1" y="1406" width="73.9" height="30" rx="5" fill="#FDECC8" stroke="#D9A94C" stroke-width="1.2"/>
+<rect x="258.0" y="1406" width="59.1" height="30" rx="5" fill="#FDECC8" stroke="#D9A94C" stroke-width="1.2"/>
+<text x="915.5" y="1426.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#0F172A" text-anchor="start">Golden Week</text>
+<text x="1359.4" y="1426.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#0F172A" text-anchor="middle">Obon</text>
+<text x="1580.7" y="1426.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#0F172A" text-anchor="start">Silver Week</text>
+<text x="1874.6" y="1426.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#0F172A" text-anchor="start">Tahun Baru</text>
+<text x="324.1" y="1426.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#0F172A" text-anchor="start">Tahun Baru</text>
+<rect x="258.0" y="1348.0" width="369.6" height="44.0" rx="4" fill="#DCEBFA" stroke="#7DAEDB" stroke-width="1.1"/>
+<rect x="775.4" y="1348.0" width="295.7" height="44.0" rx="4" fill="#DCEBFA" stroke="#7DAEDB" stroke-width="1.1"/>
+<rect x="1366.8" y="1348.0" width="295.7" height="44.0" rx="4" fill="#DCEBFA" stroke="#7DAEDB" stroke-width="1.1"/>
+<circle cx="258.0" cy="1370.0" r="7.5" fill="#2F6FA8" stroke="#FFFFFF" stroke-width="2"/>
+<text x="270.0" y="1375.1" font-family="IBM Plex Sans, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#0F172A" text-anchor="start">Promosi untuk Golden Week</text>
+<circle cx="775.4" cy="1370.0" r="7.5" fill="#2F6FA8" stroke="#FFFFFF" stroke-width="2"/>
+<text x="787.4" y="1375.1" font-family="IBM Plex Sans, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#0F172A" text-anchor="start">Promosi untuk Obon</text>
+<circle cx="1366.8" cy="1370.0" r="7.5" fill="#2F6FA8" stroke="#FFFFFF" stroke-width="2"/>
+<text x="1378.8" y="1375.1" font-family="IBM Plex Sans, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#0F172A" text-anchor="start">Promosi untuk Tahun Baru</text>
+<path d="M627.6,1392.0 L627.6,1399.0 L831.8,1399.0 L831.8,1405.0" fill="none" stroke="#5E7F9E" stroke-width="1.7"/>
+<path d="M831.8,1410.5 l-4.2,-6.5 l8.4,0 z" fill="#5E7F9E"/>
+<path d="M1071.1,1392.0 L1071.1,1399.0 L1334.4,1399.0 L1334.4,1405.0" fill="none" stroke="#5E7F9E" stroke-width="1.7"/>
+<path d="M1334.4,1410.5 l-4.2,-6.5 l8.4,0 z" fill="#5E7F9E"/>
+<path d="M1662.4,1392.0 L1662.4,1399.0 L1970.1,1399.0 L1970.1,1405.0" fill="none" stroke="#5E7F9E" stroke-width="1.7"/>
+<path d="M1970.1,1410.5 l-4.2,-6.5 l8.4,0 z" fill="#5E7F9E"/>
+<text x="2052.0" y="1387.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="700" fill="#0F172A" text-anchor="start">Jan, Apr &amp; Agu</text>
+<text x="2052.0" y="1408.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#334155" text-anchor="start">3–4 bln sebelum libur</text>
+<line x1="48" y1="1554" x2="2252" y2="1554" stroke="#E2E8F0" stroke-width="0.9"/>
+<text x="52.0" y="1504.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17" font-weight="600" fill="#0F172A" text-anchor="start">Belanda</text>
+<rect x="775.4" y="1514" width="147.8" height="30" rx="5" fill="#FDECC8" stroke="#D9A94C" stroke-width="1.2"/>
+<rect x="1145.0" y="1514" width="295.7" height="30" rx="5" fill="#FDECC8" stroke="#D9A94C" stroke-width="1.2"/>
+<rect x="1588.5" y="1514" width="118.3" height="30" rx="5" fill="#FDECC8" stroke="#D9A94C" stroke-width="1.2"/>
+<text x="849.3" y="1534.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#0F172A" text-anchor="middle">Musim Semi</text>
+<text x="1292.8" y="1534.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#0F172A" text-anchor="middle">Libur Musim Panas</text>
+<text x="1647.6" y="1534.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#0F172A" text-anchor="middle">Musim Gugur</text>
+<rect x="258.0" y="1456.0" width="443.5" height="44.0" rx="4" fill="#DCEBFA" stroke="#7DAEDB" stroke-width="1.1"/>
+<rect x="701.5" y="1456.0" width="443.5" height="44.0" rx="4" fill="#DCEBFA" stroke="#7DAEDB" stroke-width="1.1"/>
+<circle cx="258.0" cy="1478.0" r="7.5" fill="#2F6FA8" stroke="#FFFFFF" stroke-width="2"/>
+<text x="270.0" y="1483.1" font-family="IBM Plex Sans, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#0F172A" text-anchor="start">Promosi untuk Musim Semi</text>
+<circle cx="701.5" cy="1478.0" r="7.5" fill="#2F6FA8" stroke="#FFFFFF" stroke-width="2"/>
+<text x="713.5" y="1483.1" font-family="IBM Plex Sans, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#0F172A" text-anchor="start">Promosi untuk Libur Musim Panas</text>
+<path d="M701.5,1500.0 L701.5,1507.0 L787.4,1507.0 L787.4,1513.0" fill="none" stroke="#5E7F9E" stroke-width="1.7"/>
+<path d="M787.4,1518.5 l-4.2,-6.5 l8.4,0 z" fill="#5E7F9E"/>
+<path d="M1145.0,1500.0 L1145.0,1507.0 L1157.0,1507.0 L1157.0,1513.0" fill="none" stroke="#5E7F9E" stroke-width="1.7"/>
+<path d="M1157.0,1518.5 l-4.2,-6.5 l8.4,0 z" fill="#5E7F9E"/>
+<text x="2052.0" y="1495.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="700" fill="#0F172A" text-anchor="start">Jan &amp; Apr</text>
+<text x="2052.0" y="1516.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#334155" text-anchor="start">4–6 bln sebelum libur</text>
+<rect x="48" y="1554" width="2204" height="108" fill="#FBFCFD"/>
+<line x1="48" y1="1662" x2="2252" y2="1662" stroke="#E2E8F0" stroke-width="0.9"/>
+<text x="52.0" y="1612.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17" font-weight="600" fill="#0F172A" text-anchor="start">Rusia (liburan)</text>
+<rect x="1884.2" y="1622" width="147.8" height="30" rx="5" fill="#FDECC8" stroke="#D9A94C" stroke-width="1.2"/>
+<rect x="258.0" y="1622" width="295.7" height="30" rx="5" fill="#FDECC8" stroke="#D9A94C" stroke-width="1.2"/>
+<rect x="849.3" y="1622" width="73.9" height="30" rx="5" fill="#FDECC8" stroke="#D9A94C" stroke-width="1.2"/>
+<text x="1692.7" y="1642.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#0F172A" text-anchor="start">Musim Dingin &amp; Tahun Baru</text>
+<text x="405.8" y="1642.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#0F172A" text-anchor="middle">Musim Dingin &amp; Tahun Baru</text>
+<text x="930.2" y="1642.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#0F172A" text-anchor="start">May Holidays</text>
+<rect x="1145.0" y="1564.0" width="443.5" height="44.0" rx="4" fill="#DCEBFA" stroke="#7DAEDB" stroke-width="1.1"/>
+<rect x="258.0" y="1564.0" width="295.7" height="44.0" rx="4" fill="#DCEBFA" stroke="#7DAEDB" stroke-width="1.1"/>
+<circle cx="1145.0" cy="1586.0" r="7.5" fill="#2F6FA8" stroke="#FFFFFF" stroke-width="2"/>
+<text x="1157.0" y="1591.1" font-family="IBM Plex Sans, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#0F172A" text-anchor="start">Promosi untuk Musim Dingin &amp; Tahun Baru</text>
+<circle cx="258.0" cy="1586.0" r="7.5" fill="#2F6FA8" stroke="#FFFFFF" stroke-width="2"/>
+<text x="270.0" y="1591.1" font-family="IBM Plex Sans, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#0F172A" text-anchor="start">Promosi untuk May Holidays</text>
+<path d="M1588.5,1608.0 L1588.5,1615.0 L1896.2,1615.0 L1896.2,1621.0" fill="none" stroke="#5E7F9E" stroke-width="1.7"/>
+<path d="M1896.2,1626.5 l-4.2,-6.5 l8.4,0 z" fill="#5E7F9E"/>
+<path d="M553.7,1608.0 L553.7,1615.0 L861.3,1615.0 L861.3,1621.0" fill="none" stroke="#5E7F9E" stroke-width="1.7"/>
+<path d="M861.3,1626.5 l-4.2,-6.5 l8.4,0 z" fill="#5E7F9E"/>
+<text x="2052.0" y="1603.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="700" fill="#0F172A" text-anchor="start">Jan &amp; Jul</text>
+<text x="2052.0" y="1624.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#334155" text-anchor="start">4–6 bln / 3–4 bln sebelum libur</text>
+<line x1="48" y1="1770" x2="2252" y2="1770" stroke="#E2E8F0" stroke-width="0.9"/>
+<text x="52.0" y="1720.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17" font-weight="600" fill="#0F172A" text-anchor="start">Arab Saudi</text>
+<rect x="627.6" y="1730" width="103.5" height="30" rx="5" fill="#FDECC8" stroke="#D9A94C" stroke-width="1.2"/>
+<rect x="997.2" y="1730" width="443.5" height="30" rx="5" fill="#FDECC8" stroke="#D9A94C" stroke-width="1.2"/>
+<text x="679.3" y="1750.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#0F172A" text-anchor="middle">Idulfitri</text>
+<text x="1218.9" y="1750.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#0F172A" text-anchor="middle">Musim Panas Teluk</text>
+<rect x="258.0" y="1696.0" width="221.8" height="20.0" rx="4" fill="#DCEBFA" stroke="#7DAEDB" stroke-width="1.1"/>
+<rect x="405.8" y="1672.0" width="443.5" height="20.0" rx="4" fill="#DCEBFA" stroke="#7DAEDB" stroke-width="1.1"/>
+<circle cx="258.0" cy="1706.0" r="5.5" fill="#2F6FA8" stroke="#FFFFFF" stroke-width="2"/>
+<text x="269.0" y="1711.1" font-family="IBM Plex Sans, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#0F172A" text-anchor="start">Promosi untuk Idulfitri</text>
+<circle cx="405.8" cy="1682.0" r="5.5" fill="#2F6FA8" stroke="#FFFFFF" stroke-width="2"/>
+<text x="416.8" y="1687.1" font-family="IBM Plex Sans, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#0F172A" text-anchor="start">Promosi untuk Musim Panas Teluk</text>
+<path d="M479.8,1716.0 L479.8,1723.0 L639.6,1723.0 L639.6,1729.0" fill="none" stroke="#5E7F9E" stroke-width="1.7"/>
+<path d="M639.6,1734.5 l-4.2,-6.5 l8.4,0 z" fill="#5E7F9E"/>
+<path d="M849.3,1692.0 L849.3,1723.0 L1009.2,1723.0 L1009.2,1729.0" fill="none" stroke="#5E7F9E" stroke-width="1.7"/>
+<path d="M1009.2,1734.5 l-4.2,-6.5 l8.4,0 z" fill="#5E7F9E"/>
+<text x="2052.0" y="1711.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="700" fill="#0F172A" text-anchor="start">Jan &amp; Feb</text>
+<text x="2052.0" y="1732.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#334155" text-anchor="start">2–4 bln sebelum libur</text>
+<rect x="48" y="1770" width="2204" height="108" fill="#FBFCFD"/>
+<line x1="48" y1="1878" x2="2252" y2="1878" stroke="#E2E8F0" stroke-width="0.9"/>
+<text x="52.0" y="1828.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17" font-weight="600" fill="#0F172A" text-anchor="start">Uni Emirat Arab</text>
+<rect x="627.6" y="1838" width="103.5" height="30" rx="5" fill="#FDECC8" stroke="#D9A94C" stroke-width="1.2"/>
+<rect x="997.2" y="1838" width="443.5" height="30" rx="5" fill="#FDECC8" stroke="#D9A94C" stroke-width="1.2"/>
+<rect x="1884.2" y="1838" width="147.8" height="30" rx="5" fill="#FDECC8" stroke="#D9A94C" stroke-width="1.2"/>
+<text x="679.3" y="1858.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#0F172A" text-anchor="middle">Idulfitri</text>
+<text x="1218.9" y="1858.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#0F172A" text-anchor="middle">Musim Panas Teluk</text>
+<text x="1958.1" y="1858.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#0F172A" text-anchor="middle">Akhir Tahun</text>
+<rect x="405.8" y="1780.0" width="443.5" height="44.0" rx="4" fill="#DCEBFA" stroke="#7DAEDB" stroke-width="1.1"/>
+<rect x="1292.8" y="1780.0" width="443.5" height="44.0" rx="4" fill="#DCEBFA" stroke="#7DAEDB" stroke-width="1.1"/>
+<circle cx="405.8" cy="1802.0" r="7.5" fill="#2F6FA8" stroke="#FFFFFF" stroke-width="2"/>
+<text x="417.8" y="1807.1" font-family="IBM Plex Sans, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#0F172A" text-anchor="start">Promosi untuk Idulfitri</text>
+<circle cx="1292.8" cy="1802.0" r="7.5" fill="#2F6FA8" stroke="#FFFFFF" stroke-width="2"/>
+<text x="1304.8" y="1807.1" font-family="IBM Plex Sans, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#0F172A" text-anchor="start">Promosi untuk Akhir Tahun</text>
+<path d="M639.6,1824.0 L639.6,1837.0" fill="none" stroke="#5E7F9E" stroke-width="1.7"/>
+<path d="M639.6,1842.5 l-4.2,-6.5 l8.4,0 z" fill="#5E7F9E"/>
+<path d="M1736.3,1824.0 L1736.3,1831.0 L1896.2,1831.0 L1896.2,1837.0" fill="none" stroke="#5E7F9E" stroke-width="1.7"/>
+<path d="M1896.2,1842.5 l-4.2,-6.5 l8.4,0 z" fill="#5E7F9E"/>
+<text x="2052.0" y="1819.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="700" fill="#0F172A" text-anchor="start">Feb &amp; Agu</text>
+<text x="2052.0" y="1840.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#334155" text-anchor="start">2–4 bln sebelum libur</text>
+<rect x="48" y="1878" width="2204" height="32" fill="#F1F5F9"/>
+<text x="52.0" y="1899.5" font-family="IBM Plex Sans, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#0F172A" text-anchor="start" letter-spacing="0.6">PASAR NUSANTARA</text>
+<line x1="48" y1="1910" x2="2252" y2="1910" stroke="#CBD5E1" stroke-width="0.8"/>
+<line x1="48" y1="2018" x2="2252" y2="2018" stroke="#E2E8F0" stroke-width="0.9"/>
+<text x="52.0" y="1968.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17" font-weight="600" fill="#0F172A" text-anchor="start">Idulfitri (2026–2027)</text>
+<rect x="598.0" y="1978" width="118.3" height="30" rx="5" fill="#FDECC8" stroke="#D9A94C" stroke-width="1.2"/>
+<text x="657.1" y="1998.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#0F172A" text-anchor="middle">Idulfitri</text>
+<rect x="258.0" y="1920.0" width="325.2" height="44.0" rx="4" fill="#DCEBFA" stroke="#7DAEDB" stroke-width="1.1"/>
+<circle cx="258.0" cy="1942.0" r="7.5" fill="#2F6FA8" stroke="#FFFFFF" stroke-width="2"/>
+<text x="270.0" y="1947.1" font-family="IBM Plex Sans, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#0F172A" text-anchor="start">Promosi untuk Idulfitri</text>
+<path d="M583.2,1964.0 L583.2,1971.0 L610.0,1971.0 L610.0,1977.0" fill="none" stroke="#5E7F9E" stroke-width="1.7"/>
+<path d="M610.0,1982.5 l-4.2,-6.5 l8.4,0 z" fill="#5E7F9E"/>
+<text x="2052.0" y="1959.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="700" fill="#0F172A" text-anchor="start">Jan</text>
+<text x="2052.0" y="1980.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#334155" text-anchor="start">Mitra 2–3 bln · 6–7 mgg</text>
+<rect x="48" y="2018" width="2204" height="108" fill="#FBFCFD"/>
+<line x1="48" y1="2126" x2="2252" y2="2126" stroke="#E2E8F0" stroke-width="0.9"/>
+<text x="52.0" y="2076.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17" font-weight="600" fill="#0F172A" text-anchor="start">Libur Sekolah</text>
+<rect x="1085.9" y="2086" width="118.3" height="30" rx="5" fill="#FDECC8" stroke="#D9A94C" stroke-width="1.2"/>
+<text x="1145.0" y="2106.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#0F172A" text-anchor="middle">Libur Sekolah</text>
+<rect x="878.9" y="2028.0" width="192.2" height="44.0" rx="4" fill="#DCEBFA" stroke="#7DAEDB" stroke-width="1.1"/>
+<circle cx="878.9" cy="2050.0" r="7.5" fill="#2F6FA8" stroke="#FFFFFF" stroke-width="2"/>
+<text x="890.9" y="2046.6" font-family="IBM Plex Sans, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#0F172A" text-anchor="start">Promosi untuk</text>
+<text x="890.9" y="2063.6" font-family="IBM Plex Sans, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#0F172A" text-anchor="start">Libur Sekolah</text>
+<path d="M1071.1,2072.0 L1071.1,2079.0 L1097.9,2079.0 L1097.9,2085.0" fill="none" stroke="#5E7F9E" stroke-width="1.7"/>
+<path d="M1097.9,2090.5 l-4.2,-6.5 l8.4,0 z" fill="#5E7F9E"/>
+<text x="2052.0" y="2067.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="700" fill="#0F172A" text-anchor="start">Mei</text>
+<text x="2052.0" y="2088.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#334155" text-anchor="start">4–6 mgg sebelum</text>
+<line x1="48" y1="2234" x2="2252" y2="2234" stroke="#E2E8F0" stroke-width="0.9"/>
+<text x="52.0" y="2184.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17" font-weight="600" fill="#0F172A" text-anchor="start">Nataru</text>
+<rect x="1958.1" y="2194" width="73.9" height="30" rx="5" fill="#FDECC8" stroke="#D9A94C" stroke-width="1.2"/>
+<rect x="258.0" y="2194" width="44.4" height="30" rx="5" fill="#FDECC8" stroke="#D9A94C" stroke-width="1.2"/>
+<text x="1995.0" y="2214.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#0F172A" text-anchor="middle">Nataru</text>
+<text x="309.4" y="2214.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#0F172A" text-anchor="start">Nataru</text>
+<rect x="1736.3" y="2136.0" width="207.0" height="44.0" rx="4" fill="#DCEBFA" stroke="#7DAEDB" stroke-width="1.1"/>
+<circle cx="1736.3" cy="2158.0" r="7.5" fill="#2F6FA8" stroke="#FFFFFF" stroke-width="2"/>
+<text x="1748.3" y="2163.1" font-family="IBM Plex Sans, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#0F172A" text-anchor="start">Promosi untuk Nataru</text>
+<path d="M1943.3,2180.0 L1943.3,2187.0 L1970.1,2187.0 L1970.1,2193.0" fill="none" stroke="#5E7F9E" stroke-width="1.7"/>
+<path d="M1970.1,2198.5 l-4.2,-6.5 l8.4,0 z" fill="#5E7F9E"/>
+<text x="2052.0" y="2175.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="700" fill="#0F172A" text-anchor="start">Nov</text>
+<text x="2052.0" y="2196.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#334155" text-anchor="start">4–6 mgg sebelum</text>
+<rect x="48" y="2234" width="2204" height="108" fill="#FBFCFD"/>
+<line x1="48" y1="2342" x2="2252" y2="2342" stroke="#E2E8F0" stroke-width="0.9"/>
+<text x="52.0" y="2292.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17" font-weight="600" fill="#0F172A" text-anchor="start">Bulan Sepi</text>
+<rect x="405.8" y="2302" width="147.8" height="30" rx="5" fill="#EEF2F6" stroke="#94A3B8" stroke-width="1.2" stroke-dasharray="4,2.5"/>
+<rect x="1292.8" y="2302" width="221.8" height="30" rx="5" fill="#EEF2F6" stroke="#94A3B8" stroke-width="1.2" stroke-dasharray="4,2.5"/>
+<text x="479.8" y="2322.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#0F172A" text-anchor="middle">Bulan Sepi</text>
+<text x="1403.7" y="2322.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#0F172A" text-anchor="middle">Bulan Sepi</text>
+<rect x="287.6" y="2244.0" width="118.3" height="44.0" rx="4" fill="#DCEBFA" stroke="#7DAEDB" stroke-width="1.1"/>
+<rect x="1174.6" y="2244.0" width="118.3" height="44.0" rx="4" fill="#DCEBFA" stroke="#7DAEDB" stroke-width="1.1"/>
+<circle cx="287.6" cy="2266.0" r="7.5" fill="#2F6FA8" stroke="#FFFFFF" stroke-width="2"/>
+<text x="299.6" y="2262.6" font-family="IBM Plex Sans, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#0F172A" text-anchor="start">Promosi untuk</text>
+<text x="299.6" y="2279.6" font-family="IBM Plex Sans, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#0F172A" text-anchor="start">Bulan Sepi</text>
+<circle cx="1174.6" cy="2266.0" r="7.5" fill="#2F6FA8" stroke="#FFFFFF" stroke-width="2"/>
+<text x="1186.6" y="2262.6" font-family="IBM Plex Sans, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#0F172A" text-anchor="start">Promosi untuk</text>
+<text x="1186.6" y="2279.6" font-family="IBM Plex Sans, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#0F172A" text-anchor="start">Bulan Sepi</text>
+<path d="M405.8,2288.0 L405.8,2295.0 L417.8,2295.0 L417.8,2301.0" fill="none" stroke="#5E7F9E" stroke-width="1.7"/>
+<path d="M417.8,2306.5 l-4.2,-6.5 l8.4,0 z" fill="#5E7F9E"/>
+<path d="M1292.8,2288.0 L1292.8,2295.0 L1304.8,2295.0 L1304.8,2301.0" fill="none" stroke="#5E7F9E" stroke-width="1.7"/>
+<path d="M1304.8,2306.5 l-4.2,-6.5 l8.4,0 z" fill="#5E7F9E"/>
+<text x="2052.0" y="2283.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="700" fill="#0F172A" text-anchor="start">Jan &amp; Jul</text>
+<text x="2052.0" y="2304.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#334155" text-anchor="start">3–4 mgg sebelum</text>
+<line x1="48" y1="2356" x2="2252" y2="2356" stroke="#CBD5E1" stroke-width="1"/>
+<text x="48.0" y="2374.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="13" font-weight="400" fill="#334155" text-anchor="start">Catatan: Lapis atas (biru) menunjukkan jendela promosi dan musim liburan yang dituju; lingkaran menandai awal promosi. Lapis bawah (kuning) menunjukkan musim liburan, sedangkan batang abu-abu putus-putus menandai Bulan Sepi wisnus.</text>
+<text x="48.0" y="2393.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="13" font-weight="400" fill="#334155" text-anchor="start">Panah putus-putus menunjukkan promosi Tiongkok pada November–Desember bagi Imlek tahun berikutnya. Batang biru putus-putus pada Amerika Serikat merupakan lanjutan promosi Desember untuk Musim Panas tahun berikutnya.</text>
+<text x="48.0" y="2412.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="13" font-weight="400" fill="#334155" text-anchor="start">Idulfitri mengacu pada 21 Maret 2026 dan 10–11 Maret 2027. Jadwal Pasar Nusantara merupakan opsi untuk 2026–2027. Rusia khusus segmen wisatawan liburan.</text>
+<text x="48.0" y="2431.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="13" font-weight="400" fill="#334155" text-anchor="start">Sumber: BPS, Statistik Kunjungan Wisatawan Mancanegara 2025; BPS, Statistik Wisatawan Nusantara 2025; SKB 3 Menteri tentang Hari Libur Nasional dan Cuti Bersama 2026–2027, diolah.</text>
+</svg>

@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900"><defs></defs><metadata>{&quot;containers&quot;: [{&quot;box&quot;: [56, 112, 1488, 66], &quot;text&quot;: [1, 2]}, {&quot;box&quot;: [66.0, 369, 316.0, 58], &quot;text&quot;: [4, 5]}, {&quot;box&quot;: [66.0, 438, 316.0, 58], &quot;text&quot;: [5, 6]}, {&quot;box&quot;: [66.0, 507, 316.0, 58], &quot;text&quot;: [6, 7]}, {&quot;box&quot;: [66.0, 576, 316.0, 58], &quot;text&quot;: [7, 8]}, {&quot;box&quot;: [450.0, 369, 316.0, 58], &quot;text&quot;: [10, 11]}, {&quot;box&quot;: [450.0, 438, 316.0, 58], &quot;text&quot;: [11, 12]}, {&quot;box&quot;: [450.0, 507, 316.0, 58], &quot;text&quot;: [12, 13]}, {&quot;box&quot;: [450.0, 576, 316.0, 58], &quot;text&quot;: [13, 14]}, {&quot;box&quot;: [834.0, 369, 316.0, 58], &quot;text&quot;: [16, 17]}, {&quot;box&quot;: [834.0, 438, 316.0, 58], &quot;text&quot;: [17, 18]}, {&quot;box&quot;: [834.0, 507, 316.0, 58], &quot;text&quot;: [18, 19]}, {&quot;box&quot;: [834.0, 576, 316.0, 58], &quot;text&quot;: [19, 20]}, {&quot;box&quot;: [1218.0, 369, 316.0, 58], &quot;text&quot;: [22, 23]}, {&quot;box&quot;: [1218.0, 438, 316.0, 58], &quot;text&quot;: [23, 24]}, {&quot;box&quot;: [1218.0, 507, 316.0, 58], &quot;text&quot;: [24, 25]}, {&quot;box&quot;: [56, 690, 1488, 92], &quot;text&quot;: [25, 27]}]}</metadata><rect width="1600" height="900" fill="#FFFFFF"/><text x="56.0" y="58.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="30" font-weight="700" fill="#000000" text-anchor="start">Kerangka Penyusunan Laporan</text>
+<line x1="56.00" y1="80.00" x2="1544.00" y2="80.00" stroke="#0F172A" stroke-width="1.2" />
+<rect x="56.00" y="112.00" width="1488.00" height="66.00" fill="#EEF2F6" stroke="none" stroke-width="1" />
+<text x="800.0" y="150.5" font-family="IBM Plex Sans, Arial, sans-serif" font-size="20" font-weight="400" fill="#1E293B" text-anchor="middle">Bab I — Pendahuluan: latar belakang, ruang lingkup, dokumen acuan, dan metode</text>
+<rect x="56.00" y="218.00" width="336.00" height="440.00" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1" />
+<rect x="56.00" y="218.00" width="336.00" height="132.00" fill="#DCEBFA" stroke="none" stroke-width="1" />
+<rect x="56.00" y="218.00" width="336.00" height="7.00" fill="#7DAEDB" stroke="none" stroke-width="1" />
+<text x="80.0" y="266.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="19" font-weight="600" fill="#1E293B" text-anchor="start">Bab II</text>
+<text x="80.0" y="312.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="24" font-weight="700" fill="#0F172A" text-anchor="start">Analisis Situasi</text>
+<text x="80.0" y="404.4" font-family="IBM Plex Sans, Arial, sans-serif" font-size="20" font-weight="400" fill="#0F172A" text-anchor="start">Dokumen strategis</text>
+<line x1="80.00" y1="432.00" x2="368.00" y2="432.00" stroke="#E2E8F0" stroke-width="1" />
+<text x="80.0" y="473.4" font-family="IBM Plex Sans, Arial, sans-serif" font-size="20" font-weight="400" fill="#0F172A" text-anchor="start">Evaluasi kinerja pemasaran</text>
+<line x1="80.00" y1="501.00" x2="368.00" y2="501.00" stroke="#E2E8F0" stroke-width="1" />
+<text x="80.0" y="542.4" font-family="IBM Plex Sans, Arial, sans-serif" font-size="20" font-weight="400" fill="#0F172A" text-anchor="start">Pasar wisatawan</text>
+<line x1="80.00" y1="570.00" x2="368.00" y2="570.00" stroke="#E2E8F0" stroke-width="1" />
+<text x="80.0" y="611.4" font-family="IBM Plex Sans, Arial, sans-serif" font-size="20" font-weight="400" fill="#0F172A" text-anchor="start">Produk pariwisata</text>
+<line x1="401.00" y1="286.00" x2="431.00" y2="286.00" stroke="#334155" stroke-width="1.6" />
+<path d="M431.00,286.00 L422.90,289.91 L422.90,282.09 Z" fill="#334155" stroke="none" stroke-width="1" />
+<rect x="440.00" y="218.00" width="336.00" height="440.00" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1" />
+<rect x="440.00" y="218.00" width="336.00" height="132.00" fill="#D5F2E8" stroke="none" stroke-width="1" />
+<rect x="440.00" y="218.00" width="336.00" height="7.00" fill="#6BB99F" stroke="none" stroke-width="1" />
+<text x="464.0" y="266.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="19" font-weight="600" fill="#1E293B" text-anchor="start">Bab III</text>
+<text x="464.0" y="312.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="24" font-weight="700" fill="#0F172A" text-anchor="start">Formulasi Strategi</text>
+<text x="464.0" y="404.4" font-family="IBM Plex Sans, Arial, sans-serif" font-size="20" font-weight="400" fill="#0F172A" text-anchor="start">Fokus pasar dan minat</text>
+<line x1="464.00" y1="432.00" x2="752.00" y2="432.00" stroke="#E2E8F0" stroke-width="1" />
+<text x="464.0" y="473.4" font-family="IBM Plex Sans, Arial, sans-serif" font-size="20" font-weight="400" fill="#0F172A" text-anchor="start">Fokus produk dan destinasi</text>
+<line x1="464.00" y1="501.00" x2="752.00" y2="501.00" stroke="#E2E8F0" stroke-width="1" />
+<text x="464.0" y="542.4" font-family="IBM Plex Sans, Arial, sans-serif" font-size="20" font-weight="400" fill="#0F172A" text-anchor="start">Pencocokan produk–pasar</text>
+<line x1="464.00" y1="570.00" x2="752.00" y2="570.00" stroke="#E2E8F0" stroke-width="1" />
+<text x="464.0" y="611.4" font-family="IBM Plex Sans, Arial, sans-serif" font-size="20" font-weight="400" fill="#0F172A" text-anchor="start"><tspan font-style="italic">Funnel</tspan> dan kanal pemasaran</text>
+<line x1="785.00" y1="286.00" x2="815.00" y2="286.00" stroke="#334155" stroke-width="1.6" />
+<path d="M815.00,286.00 L806.90,289.91 L806.90,282.09 Z" fill="#334155" stroke="none" stroke-width="1" />
+<rect x="824.00" y="218.00" width="336.00" height="440.00" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1" />
+<rect x="824.00" y="218.00" width="336.00" height="132.00" fill="#FDECC8" stroke="none" stroke-width="1" />
+<rect x="824.00" y="218.00" width="336.00" height="7.00" fill="#D9A94C" stroke="none" stroke-width="1" />
+<text x="848.0" y="266.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="19" font-weight="600" fill="#1E293B" text-anchor="start">Bab IV</text>
+<text x="848.0" y="312.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="24" font-weight="700" fill="#0F172A" text-anchor="start">Monitoring dan Evaluasi</text>
+<text x="848.0" y="404.4" font-family="IBM Plex Sans, Arial, sans-serif" font-size="20" font-weight="400" fill="#0F172A" text-anchor="start">Kerangka <tspan font-style="italic">V-Model</tspan></text>
+<line x1="848.00" y1="432.00" x2="1136.00" y2="432.00" stroke="#E2E8F0" stroke-width="1" />
+<text x="848.0" y="473.4" font-family="IBM Plex Sans, Arial, sans-serif" font-size="20" font-weight="400" fill="#0F172A" text-anchor="start">Evaluasi triwulanan</text>
+<line x1="848.00" y1="501.00" x2="1136.00" y2="501.00" stroke="#E2E8F0" stroke-width="1" />
+<text x="848.0" y="542.4" font-family="IBM Plex Sans, Arial, sans-serif" font-size="20" font-weight="400" fill="#0F172A" text-anchor="start">Evaluasi tahunan</text>
+<line x1="848.00" y1="570.00" x2="1136.00" y2="570.00" stroke="#E2E8F0" stroke-width="1" />
+<text x="848.0" y="611.4" font-family="IBM Plex Sans, Arial, sans-serif" font-size="20" font-weight="400" fill="#0F172A" text-anchor="start">Indikator dan kalender 2027</text>
+<line x1="1169.00" y1="286.00" x2="1199.00" y2="286.00" stroke="#334155" stroke-width="1.6" />
+<path d="M1199.00,286.00 L1190.90,289.91 L1190.90,282.09 Z" fill="#334155" stroke="none" stroke-width="1" />
+<rect x="1208.00" y="218.00" width="336.00" height="440.00" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1" />
+<rect x="1208.00" y="218.00" width="336.00" height="132.00" fill="#F9DFE9" stroke="none" stroke-width="1" />
+<rect x="1208.00" y="218.00" width="336.00" height="7.00" fill="#D38FA9" stroke="none" stroke-width="1" />
+<text x="1232.0" y="266.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="19" font-weight="600" fill="#1E293B" text-anchor="start">Bab V–VI</text>
+<text x="1232.0" y="312.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="24" font-weight="700" fill="#0F172A" text-anchor="start">Ringkasan dan Penutup</text>
+<text x="1232.0" y="404.4" font-family="IBM Plex Sans, Arial, sans-serif" font-size="20" font-weight="400" fill="#0F172A" text-anchor="start">Bab V — Ringkasan Eksekutif</text>
+<line x1="1232.00" y1="432.00" x2="1520.00" y2="432.00" stroke="#E2E8F0" stroke-width="1" />
+<text x="1232.0" y="473.4" font-family="IBM Plex Sans, Arial, sans-serif" font-size="20" font-weight="400" fill="#0F172A" text-anchor="start">Bab V — Ajudikasi strategi</text>
+<line x1="1232.00" y1="501.00" x2="1520.00" y2="501.00" stroke="#E2E8F0" stroke-width="1" />
+<text x="1232.0" y="542.4" font-family="IBM Plex Sans, Arial, sans-serif" font-size="20" font-weight="400" fill="#0F172A" text-anchor="start">Bab VI — Penutup</text>
+<rect x="56.00" y="690.00" width="1488.00" height="92.00" fill="#EEF2F6" stroke="none" stroke-width="1" />
+<text x="800.0" y="725.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="21" font-weight="700" fill="#0F172A" text-anchor="middle">Penetapan Strategi</text>
+<text x="800.0" y="759.3" font-family="IBM Plex Sans, Arial, sans-serif" font-size="19" font-weight="400" fill="#1E293B" text-anchor="middle">Koordinasi dan penetapan melalui Keputusan Deputi Bidang Pemasaran setelah penyusunan laporan</text>
+<line x1="56.00" y1="824.00" x2="1544.00" y2="824.00" stroke="#CBD5E1" stroke-width="1" />
+<text x="56.0" y="849.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="14.5" font-weight="400" fill="#334155" text-anchor="start">Catatan: Bab V–VI merangkum dan menutup laporan; penetapan strategi merupakan tindak lanjut setelah laporan disusun.</text>
+<text x="56.0" y="870.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="14.5" font-weight="400" fill="#334155" text-anchor="start">Sumber: Kementerian Pariwisata, Pedoman Strategi Pemasaran Pariwisata 2025, diolah.</text></svg>

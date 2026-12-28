@@ -1,0 +1,16 @@
+﻿negara,kelompok_pasar,tahun,jumlah_rute_langsung,kursi_pulang_pergi,faktor_muat_persen,konteks,hub_transit
+Malaysia,Pasar Utama,2025,28,12545730,79.2,Rute langsung memadai,Sekaligus hub melalui Kuala Lumpur
+Singapura,Pasar Utama,2025,15,9656294,80.4,Rute langsung memadai,Sekaligus hub melalui Singapura
+Australia,Pasar Utama,2025,14,5541951,83.5,Rute langsung tipis,–
+Tiongkok,Pasar Utama,2025,21,2872663,83.6,Rute langsung tipis,"Singapura, Kuala Lumpur"
+India,Pasar Utama,2025,4,468292,85.4,Terutama via hub (rute langsung tidak ada/sangat sedikit),"Singapura, Kuala Lumpur, Bangkok"
+Jepang,Pasar Potensial,2025,3,1187572,83.4,Rute langsung tipis,Jepang juga menjadi hub bagi Amerika Serikat
+Korea Selatan,Pasar Utama,2025,5,1484153,79.4,Rute langsung tipis,–
+Inggris,Pasar Potensial,2025,0,0,,Terutama via hub (rute langsung tidak ada/sangat sedikit),"Singapura, Timur Tengah, Kuala Lumpur"
+Jerman,Pasar Potensial,2025,0,0,,Terutama via hub (rute langsung tidak ada/sangat sedikit),Hub di Asia
+Belanda,Pasar Potensial,2025,1,88379,80.8,Terutama via hub (rute langsung tidak ada/sangat sedikit),Singapura (penerbangan ke Bali)
+Prancis,Pasar Potensial,2025,0,0,,Terutama via hub (rute langsung tidak ada/sangat sedikit),Melalui hub transit; lokasi tidak dirinci
+Amerika Serikat,Pasar Utama,2025,0,0,,Terutama via hub (rute langsung tidak ada/sangat sedikit),"Singapura, Jepang, dan hub lain"
+Arab Saudi,Pasar Potensial,2025,11,2089134,85.1,Rute langsung memadai,–
+Uni Emirat Arab,Pasar Potensial,2025,6,1905427,88.2,Rute langsung memadai,Sekaligus hub Dubai / Abu Dhabi
+Rusia,Pasar Potensial,2025,1,99224,92.6,Terutama via hub (rute langsung tidak ada/sangat sedikit),"Maskapai Timur Tengah, Tiongkok, Asia Tenggara"

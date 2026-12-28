@@ -1,0 +1,762 @@
+[
+  {
+    "nama_entitas": "Malaysia",
+    "jenis_klasifikasi": "Negara",
+    "segmen_pasar": "Wisman",
+    "status_klasifikasi": "Utama",
+    "alasan_tim": "Termasuk 15 negara fokus yang menjadi Fokus Pasar menurut Laporan Kinerja Deputi Bidang Pemasaran 2025 dan Renstra Deputi Bidang Pemasaran 2025–2029; status Fokus Pasar dicatat terpisah dari pembagian Utama dan Potensial. Ditempatkan sebagai Pasar Utama karena pangsa nilai pengeluaran wisman 2025 sebesar 9,87%, yaitu sekurang-kurangnya 5%, mengikuti Draf Bab 3 v3 Tim Prisma, Tabel 3.1, sesuai keputusan Galih 26 Desember 2026 (AN-B3-06, AN-B3-07, AN-B3-38).",
+    "elemen_pedoman": "B3-14, B3-15, B3-16, B3-17",
+    "sumber_resmi": "Kementerian Pariwisata, Asisten Deputi Strategi dan Komunikasi Pemasaran Pariwisata. Pedoman Strategi Pemasaran Pariwisata. Desember 2025, hlm. 32–33. Kementerian Pariwisata, Deputi Bidang Pemasaran. Laporan Kinerja Deputi Bidang Pemasaran 2025 dan Renstra Deputi Bidang Pemasaran 2025–2029 (15 negara fokus sebagai Fokus Pasar). Tim Prisma (tim penyusun sebelumnya). Draf Bab 3 Formulasi Strategi Pemasaran Pariwisata v3, 7 Desember 2026, Subbab 3.1.1, Tabel 3.1. Teable analisis_tim_peneliti_v1: AN-B3-06, AN-B3-07, AN-B3-08, AN-B3-38. Keputusan Galih 26 Desember 2026.",
+    "tautan_sumber": "https://drive.google.com/file/d/12_i0SbLXy8RB0ddTlOnUOKIAAL3b4FNS/view https://drive.google.com/file/d/1zPgaxzVZlb3Cz8PZAMFQkr4BWYA1AUMY/view https://api.kemenpar.go.id/storage/app/uploads/public/6a1/411/4a9/6a14114a9cf1f325354100.pdf"
+  },
+  {
+    "nama_entitas": "Singapura",
+    "jenis_klasifikasi": "Negara",
+    "segmen_pasar": "Wisman",
+    "status_klasifikasi": "Utama",
+    "alasan_tim": "Termasuk 15 negara fokus yang menjadi Fokus Pasar menurut Laporan Kinerja Deputi Bidang Pemasaran 2025 dan Renstra Deputi Bidang Pemasaran 2025–2029; status Fokus Pasar dicatat terpisah dari pembagian Utama dan Potensial. Ditempatkan sebagai Pasar Utama karena pangsa nilai pengeluaran wisman 2025 sebesar 5,99%, yaitu sekurang-kurangnya 5%, mengikuti Draf Bab 3 v3 Tim Prisma, Tabel 3.1, sesuai keputusan Galih 26 Desember 2026 (AN-B3-06, AN-B3-07, AN-B3-38).",
+    "elemen_pedoman": "B3-14, B3-15, B3-16, B3-17",
+    "sumber_resmi": "Kementerian Pariwisata, Asisten Deputi Strategi dan Komunikasi Pemasaran Pariwisata. Pedoman Strategi Pemasaran Pariwisata. Desember 2025, hlm. 32–33. Kementerian Pariwisata, Deputi Bidang Pemasaran. Laporan Kinerja Deputi Bidang Pemasaran 2025 dan Renstra Deputi Bidang Pemasaran 2025–2029 (15 negara fokus sebagai Fokus Pasar). Tim Prisma (tim penyusun sebelumnya). Draf Bab 3 Formulasi Strategi Pemasaran Pariwisata v3, 7 Desember 2026, Subbab 3.1.1, Tabel 3.1. Teable analisis_tim_peneliti_v1: AN-B3-06, AN-B3-07, AN-B3-08, AN-B3-38. Keputusan Galih 26 Desember 2026.",
+    "tautan_sumber": "https://drive.google.com/file/d/12_i0SbLXy8RB0ddTlOnUOKIAAL3b4FNS/view https://drive.google.com/file/d/1zPgaxzVZlb3Cz8PZAMFQkr4BWYA1AUMY/view https://api.kemenpar.go.id/storage/app/uploads/public/6a1/411/4a9/6a14114a9cf1f325354100.pdf"
+  },
+  {
+    "nama_entitas": "Australia",
+    "jenis_klasifikasi": "Negara",
+    "segmen_pasar": "Wisman",
+    "status_klasifikasi": "Utama",
+    "alasan_tim": "Termasuk 15 negara fokus yang menjadi Fokus Pasar menurut Laporan Kinerja Deputi Bidang Pemasaran 2025 dan Renstra Deputi Bidang Pemasaran 2025–2029; status Fokus Pasar dicatat terpisah dari pembagian Utama dan Potensial. Ditempatkan sebagai Pasar Utama karena pangsa nilai pengeluaran wisman 2025 sebesar 15,87%, yaitu sekurang-kurangnya 5%, mengikuti Draf Bab 3 v3 Tim Prisma, Tabel 3.1, sesuai keputusan Galih 26 Desember 2026 (AN-B3-06, AN-B3-07, AN-B3-38).",
+    "elemen_pedoman": "B3-14, B3-15, B3-16, B3-17",
+    "sumber_resmi": "Kementerian Pariwisata, Asisten Deputi Strategi dan Komunikasi Pemasaran Pariwisata. Pedoman Strategi Pemasaran Pariwisata. Desember 2025, hlm. 32–33. Kementerian Pariwisata, Deputi Bidang Pemasaran. Laporan Kinerja Deputi Bidang Pemasaran 2025 dan Renstra Deputi Bidang Pemasaran 2025–2029 (15 negara fokus sebagai Fokus Pasar). Tim Prisma (tim penyusun sebelumnya). Draf Bab 3 Formulasi Strategi Pemasaran Pariwisata v3, 7 Desember 2026, Subbab 3.1.1, Tabel 3.1. Teable analisis_tim_peneliti_v1: AN-B3-06, AN-B3-07, AN-B3-08, AN-B3-38. Keputusan Galih 26 Desember 2026.",
+    "tautan_sumber": "https://drive.google.com/file/d/12_i0SbLXy8RB0ddTlOnUOKIAAL3b4FNS/view https://drive.google.com/file/d/1zPgaxzVZlb3Cz8PZAMFQkr4BWYA1AUMY/view https://api.kemenpar.go.id/storage/app/uploads/public/6a1/411/4a9/6a14114a9cf1f325354100.pdf"
+  },
+  {
+    "nama_entitas": "Tiongkok",
+    "jenis_klasifikasi": "Negara",
+    "segmen_pasar": "Wisman",
+    "status_klasifikasi": "Utama",
+    "alasan_tim": "Termasuk 15 negara fokus yang menjadi Fokus Pasar menurut Laporan Kinerja Deputi Bidang Pemasaran 2025 dan Renstra Deputi Bidang Pemasaran 2025–2029; status Fokus Pasar dicatat terpisah dari pembagian Utama dan Potensial. Ditempatkan sebagai Pasar Utama karena pangsa nilai pengeluaran wisman 2025 sebesar 10,26%, yaitu sekurang-kurangnya 5%, mengikuti Draf Bab 3 v3 Tim Prisma, Tabel 3.1, sesuai keputusan Galih 26 Desember 2026 (AN-B3-06, AN-B3-07, AN-B3-38).",
+    "elemen_pedoman": "B3-14, B3-15, B3-16, B3-17",
+    "sumber_resmi": "Kementerian Pariwisata, Asisten Deputi Strategi dan Komunikasi Pemasaran Pariwisata. Pedoman Strategi Pemasaran Pariwisata. Desember 2025, hlm. 32–33. Kementerian Pariwisata, Deputi Bidang Pemasaran. Laporan Kinerja Deputi Bidang Pemasaran 2025 dan Renstra Deputi Bidang Pemasaran 2025–2029 (15 negara fokus sebagai Fokus Pasar). Tim Prisma (tim penyusun sebelumnya). Draf Bab 3 Formulasi Strategi Pemasaran Pariwisata v3, 7 Desember 2026, Subbab 3.1.1, Tabel 3.1. Teable analisis_tim_peneliti_v1: AN-B3-06, AN-B3-07, AN-B3-08, AN-B3-38. Keputusan Galih 26 Desember 2026.",
+    "tautan_sumber": "https://drive.google.com/file/d/12_i0SbLXy8RB0ddTlOnUOKIAAL3b4FNS/view https://drive.google.com/file/d/1zPgaxzVZlb3Cz8PZAMFQkr4BWYA1AUMY/view https://api.kemenpar.go.id/storage/app/uploads/public/6a1/411/4a9/6a14114a9cf1f325354100.pdf"
+  },
+  {
+    "nama_entitas": "India",
+    "jenis_klasifikasi": "Negara",
+    "segmen_pasar": "Wisman",
+    "status_klasifikasi": "Utama",
+    "alasan_tim": "Termasuk 15 negara fokus yang menjadi Fokus Pasar menurut Laporan Kinerja Deputi Bidang Pemasaran 2025 dan Renstra Deputi Bidang Pemasaran 2025–2029; status Fokus Pasar dicatat terpisah dari pembagian Utama dan Potensial. Ditempatkan sebagai Pasar Utama karena pangsa nilai pengeluaran wisman 2025 sebesar 5,10%, yaitu sekurang-kurangnya 5%, mengikuti Draf Bab 3 v3 Tim Prisma, Tabel 3.1, sesuai keputusan Galih 26 Desember 2026 (AN-B3-06, AN-B3-07, AN-B3-38).",
+    "elemen_pedoman": "B3-14, B3-15, B3-16, B3-17",
+    "sumber_resmi": "Kementerian Pariwisata, Asisten Deputi Strategi dan Komunikasi Pemasaran Pariwisata. Pedoman Strategi Pemasaran Pariwisata. Desember 2025, hlm. 32–33. Kementerian Pariwisata, Deputi Bidang Pemasaran. Laporan Kinerja Deputi Bidang Pemasaran 2025 dan Renstra Deputi Bidang Pemasaran 2025–2029 (15 negara fokus sebagai Fokus Pasar). Tim Prisma (tim penyusun sebelumnya). Draf Bab 3 Formulasi Strategi Pemasaran Pariwisata v3, 7 Desember 2026, Subbab 3.1.1, Tabel 3.1. Teable analisis_tim_peneliti_v1: AN-B3-06, AN-B3-07, AN-B3-08, AN-B3-38. Keputusan Galih 26 Desember 2026.",
+    "tautan_sumber": "https://drive.google.com/file/d/12_i0SbLXy8RB0ddTlOnUOKIAAL3b4FNS/view https://drive.google.com/file/d/1zPgaxzVZlb3Cz8PZAMFQkr4BWYA1AUMY/view https://api.kemenpar.go.id/storage/app/uploads/public/6a1/411/4a9/6a14114a9cf1f325354100.pdf"
+  },
+  {
+    "nama_entitas": "Jepang",
+    "jenis_klasifikasi": "Negara",
+    "segmen_pasar": "Wisman",
+    "status_klasifikasi": "Potensial",
+    "alasan_tim": "Termasuk 15 negara fokus yang menjadi Fokus Pasar menurut Laporan Kinerja Deputi Bidang Pemasaran 2025 dan Renstra Deputi Bidang Pemasaran 2025–2029; status Fokus Pasar dicatat terpisah dari pembagian Utama dan Potensial. Ditempatkan sebagai Pasar Potensial karena pangsa nilai pengeluaran wisman 2025 di bawah 5%, tetapi pertumbuhan kunjungan atau belanja per kunjungan berada di atas rata-rata nasional, mengikuti Draf Bab 3 v3 Tim Prisma, Tabel 3.1, sesuai keputusan Galih 26 Desember 2026 (AN-B3-06, AN-B3-08, AN-B3-38).",
+    "elemen_pedoman": "B3-14, B3-15, B3-16, B3-17",
+    "sumber_resmi": "Kementerian Pariwisata, Asisten Deputi Strategi dan Komunikasi Pemasaran Pariwisata. Pedoman Strategi Pemasaran Pariwisata. Desember 2025, hlm. 32–33. Kementerian Pariwisata, Deputi Bidang Pemasaran. Laporan Kinerja Deputi Bidang Pemasaran 2025 dan Renstra Deputi Bidang Pemasaran 2025–2029 (15 negara fokus sebagai Fokus Pasar). Tim Prisma (tim penyusun sebelumnya). Draf Bab 3 Formulasi Strategi Pemasaran Pariwisata v3, 7 Desember 2026, Subbab 3.1.1, Tabel 3.1. Teable analisis_tim_peneliti_v1: AN-B3-06, AN-B3-07, AN-B3-08, AN-B3-38. Keputusan Galih 26 Desember 2026.",
+    "tautan_sumber": "https://drive.google.com/file/d/12_i0SbLXy8RB0ddTlOnUOKIAAL3b4FNS/view https://drive.google.com/file/d/1zPgaxzVZlb3Cz8PZAMFQkr4BWYA1AUMY/view https://api.kemenpar.go.id/storage/app/uploads/public/6a1/411/4a9/6a14114a9cf1f325354100.pdf"
+  },
+  {
+    "nama_entitas": "Korea Selatan",
+    "jenis_klasifikasi": "Negara",
+    "segmen_pasar": "Wisman",
+    "status_klasifikasi": "Utama",
+    "alasan_tim": "Termasuk 15 negara fokus yang menjadi Fokus Pasar menurut Laporan Kinerja Deputi Bidang Pemasaran 2025 dan Renstra Deputi Bidang Pemasaran 2025–2029; status Fokus Pasar dicatat terpisah dari pembagian Utama dan Potensial. Ditempatkan sebagai Pasar Utama karena pangsa nilai pengeluaran wisman 2025 sebesar 5,03%, yaitu sekurang-kurangnya 5%, mengikuti Draf Bab 3 v3 Tim Prisma, Tabel 3.1, sesuai keputusan Galih 26 Desember 2026 (AN-B3-06, AN-B3-07, AN-B3-38).",
+    "elemen_pedoman": "B3-14, B3-15, B3-16, B3-17",
+    "sumber_resmi": "Kementerian Pariwisata, Asisten Deputi Strategi dan Komunikasi Pemasaran Pariwisata. Pedoman Strategi Pemasaran Pariwisata. Desember 2025, hlm. 32–33. Kementerian Pariwisata, Deputi Bidang Pemasaran. Laporan Kinerja Deputi Bidang Pemasaran 2025 dan Renstra Deputi Bidang Pemasaran 2025–2029 (15 negara fokus sebagai Fokus Pasar). Tim Prisma (tim penyusun sebelumnya). Draf Bab 3 Formulasi Strategi Pemasaran Pariwisata v3, 7 Desember 2026, Subbab 3.1.1, Tabel 3.1. Teable analisis_tim_peneliti_v1: AN-B3-06, AN-B3-07, AN-B3-08, AN-B3-38. Keputusan Galih 26 Desember 2026.",
+    "tautan_sumber": "https://drive.google.com/file/d/12_i0SbLXy8RB0ddTlOnUOKIAAL3b4FNS/view https://drive.google.com/file/d/1zPgaxzVZlb3Cz8PZAMFQkr4BWYA1AUMY/view https://api.kemenpar.go.id/storage/app/uploads/public/6a1/411/4a9/6a14114a9cf1f325354100.pdf"
+  },
+  {
+    "nama_entitas": "Inggris",
+    "jenis_klasifikasi": "Negara",
+    "segmen_pasar": "Wisman",
+    "status_klasifikasi": "Potensial",
+    "alasan_tim": "Termasuk 15 negara fokus yang menjadi Fokus Pasar menurut Laporan Kinerja Deputi Bidang Pemasaran 2025 dan Renstra Deputi Bidang Pemasaran 2025–2029; status Fokus Pasar dicatat terpisah dari pembagian Utama dan Potensial. Ditempatkan sebagai Pasar Potensial karena pangsa nilai pengeluaran wisman 2025 di bawah 5% (pangsa nilai 4,74%), tetapi pertumbuhan kunjungan atau belanja per kunjungan berada di atas rata-rata nasional, mengikuti Draf Bab 3 v3 Tim Prisma, Tabel 3.1, sesuai keputusan Galih 26 Desember 2026 (AN-B3-06, AN-B3-08, AN-B3-38).",
+    "elemen_pedoman": "B3-14, B3-15, B3-16, B3-17",
+    "sumber_resmi": "Kementerian Pariwisata, Asisten Deputi Strategi dan Komunikasi Pemasaran Pariwisata. Pedoman Strategi Pemasaran Pariwisata. Desember 2025, hlm. 32–33. Kementerian Pariwisata, Deputi Bidang Pemasaran. Laporan Kinerja Deputi Bidang Pemasaran 2025 dan Renstra Deputi Bidang Pemasaran 2025–2029 (15 negara fokus sebagai Fokus Pasar). Tim Prisma (tim penyusun sebelumnya). Draf Bab 3 Formulasi Strategi Pemasaran Pariwisata v3, 7 Desember 2026, Subbab 3.1.1, Tabel 3.1. Teable analisis_tim_peneliti_v1: AN-B3-06, AN-B3-07, AN-B3-08, AN-B3-38. Keputusan Galih 26 Desember 2026.",
+    "tautan_sumber": "https://drive.google.com/file/d/12_i0SbLXy8RB0ddTlOnUOKIAAL3b4FNS/view https://drive.google.com/file/d/1zPgaxzVZlb3Cz8PZAMFQkr4BWYA1AUMY/view https://api.kemenpar.go.id/storage/app/uploads/public/6a1/411/4a9/6a14114a9cf1f325354100.pdf"
+  },
+  {
+    "nama_entitas": "Jerman",
+    "jenis_klasifikasi": "Negara",
+    "segmen_pasar": "Wisman",
+    "status_klasifikasi": "Potensial",
+    "alasan_tim": "Termasuk 15 negara fokus yang menjadi Fokus Pasar menurut Laporan Kinerja Deputi Bidang Pemasaran 2025 dan Renstra Deputi Bidang Pemasaran 2025–2029; status Fokus Pasar dicatat terpisah dari pembagian Utama dan Potensial. Ditempatkan sebagai Pasar Potensial karena pangsa nilai pengeluaran wisman 2025 di bawah 5%, tetapi pertumbuhan kunjungan atau belanja per kunjungan berada di atas rata-rata nasional, mengikuti Draf Bab 3 v3 Tim Prisma, Tabel 3.1, sesuai keputusan Galih 26 Desember 2026 (AN-B3-06, AN-B3-08, AN-B3-38).",
+    "elemen_pedoman": "B3-14, B3-15, B3-16, B3-17",
+    "sumber_resmi": "Kementerian Pariwisata, Asisten Deputi Strategi dan Komunikasi Pemasaran Pariwisata. Pedoman Strategi Pemasaran Pariwisata. Desember 2025, hlm. 32–33. Kementerian Pariwisata, Deputi Bidang Pemasaran. Laporan Kinerja Deputi Bidang Pemasaran 2025 dan Renstra Deputi Bidang Pemasaran 2025–2029 (15 negara fokus sebagai Fokus Pasar). Tim Prisma (tim penyusun sebelumnya). Draf Bab 3 Formulasi Strategi Pemasaran Pariwisata v3, 7 Desember 2026, Subbab 3.1.1, Tabel 3.1. Teable analisis_tim_peneliti_v1: AN-B3-06, AN-B3-07, AN-B3-08, AN-B3-38. Keputusan Galih 26 Desember 2026.",
+    "tautan_sumber": "https://drive.google.com/file/d/12_i0SbLXy8RB0ddTlOnUOKIAAL3b4FNS/view https://drive.google.com/file/d/1zPgaxzVZlb3Cz8PZAMFQkr4BWYA1AUMY/view https://api.kemenpar.go.id/storage/app/uploads/public/6a1/411/4a9/6a14114a9cf1f325354100.pdf"
+  },
+  {
+    "nama_entitas": "Belanda",
+    "jenis_klasifikasi": "Negara",
+    "segmen_pasar": "Wisman",
+    "status_klasifikasi": "Potensial",
+    "alasan_tim": "Termasuk 15 negara fokus yang menjadi Fokus Pasar menurut Laporan Kinerja Deputi Bidang Pemasaran 2025 dan Renstra Deputi Bidang Pemasaran 2025–2029; status Fokus Pasar dicatat terpisah dari pembagian Utama dan Potensial. Ditempatkan sebagai Pasar Potensial karena pangsa nilai pengeluaran wisman 2025 di bawah 5%, tetapi pertumbuhan kunjungan atau belanja per kunjungan berada di atas rata-rata nasional, mengikuti Draf Bab 3 v3 Tim Prisma, Tabel 3.1, sesuai keputusan Galih 26 Desember 2026 (AN-B3-06, AN-B3-08, AN-B3-38).",
+    "elemen_pedoman": "B3-14, B3-15, B3-16, B3-17",
+    "sumber_resmi": "Kementerian Pariwisata, Asisten Deputi Strategi dan Komunikasi Pemasaran Pariwisata. Pedoman Strategi Pemasaran Pariwisata. Desember 2025, hlm. 32–33. Kementerian Pariwisata, Deputi Bidang Pemasaran. Laporan Kinerja Deputi Bidang Pemasaran 2025 dan Renstra Deputi Bidang Pemasaran 2025–2029 (15 negara fokus sebagai Fokus Pasar). Tim Prisma (tim penyusun sebelumnya). Draf Bab 3 Formulasi Strategi Pemasaran Pariwisata v3, 7 Desember 2026, Subbab 3.1.1, Tabel 3.1. Teable analisis_tim_peneliti_v1: AN-B3-06, AN-B3-07, AN-B3-08, AN-B3-38. Keputusan Galih 26 Desember 2026.",
+    "tautan_sumber": "https://drive.google.com/file/d/12_i0SbLXy8RB0ddTlOnUOKIAAL3b4FNS/view https://drive.google.com/file/d/1zPgaxzVZlb3Cz8PZAMFQkr4BWYA1AUMY/view https://api.kemenpar.go.id/storage/app/uploads/public/6a1/411/4a9/6a14114a9cf1f325354100.pdf"
+  },
+  {
+    "nama_entitas": "Prancis",
+    "jenis_klasifikasi": "Negara",
+    "segmen_pasar": "Wisman",
+    "status_klasifikasi": "Potensial",
+    "alasan_tim": "Termasuk 15 negara fokus yang menjadi Fokus Pasar menurut Laporan Kinerja Deputi Bidang Pemasaran 2025 dan Renstra Deputi Bidang Pemasaran 2025–2029; status Fokus Pasar dicatat terpisah dari pembagian Utama dan Potensial. Ditempatkan sebagai Pasar Potensial karena pangsa nilai pengeluaran wisman 2025 di bawah 5% (pangsa nilai 4,46%), tetapi pertumbuhan kunjungan atau belanja per kunjungan berada di atas rata-rata nasional, mengikuti Draf Bab 3 v3 Tim Prisma, Tabel 3.1, sesuai keputusan Galih 26 Desember 2026 (AN-B3-06, AN-B3-08, AN-B3-38).",
+    "elemen_pedoman": "B3-14, B3-15, B3-16, B3-17",
+    "sumber_resmi": "Kementerian Pariwisata, Asisten Deputi Strategi dan Komunikasi Pemasaran Pariwisata. Pedoman Strategi Pemasaran Pariwisata. Desember 2025, hlm. 32–33. Kementerian Pariwisata, Deputi Bidang Pemasaran. Laporan Kinerja Deputi Bidang Pemasaran 2025 dan Renstra Deputi Bidang Pemasaran 2025–2029 (15 negara fokus sebagai Fokus Pasar). Tim Prisma (tim penyusun sebelumnya). Draf Bab 3 Formulasi Strategi Pemasaran Pariwisata v3, 7 Desember 2026, Subbab 3.1.1, Tabel 3.1. Teable analisis_tim_peneliti_v1: AN-B3-06, AN-B3-07, AN-B3-08, AN-B3-38. Keputusan Galih 26 Desember 2026.",
+    "tautan_sumber": "https://drive.google.com/file/d/12_i0SbLXy8RB0ddTlOnUOKIAAL3b4FNS/view https://drive.google.com/file/d/1zPgaxzVZlb3Cz8PZAMFQkr4BWYA1AUMY/view https://api.kemenpar.go.id/storage/app/uploads/public/6a1/411/4a9/6a14114a9cf1f325354100.pdf"
+  },
+  {
+    "nama_entitas": "Amerika Serikat",
+    "jenis_klasifikasi": "Negara",
+    "segmen_pasar": "Wisman",
+    "status_klasifikasi": "Utama",
+    "alasan_tim": "Termasuk 15 negara fokus yang menjadi Fokus Pasar menurut Laporan Kinerja Deputi Bidang Pemasaran 2025 dan Renstra Deputi Bidang Pemasaran 2025–2029; status Fokus Pasar dicatat terpisah dari pembagian Utama dan Potensial. Ditempatkan sebagai Pasar Utama karena pangsa nilai pengeluaran wisman 2025 sebesar 5,01%, yaitu sekurang-kurangnya 5%, mengikuti Draf Bab 3 v3 Tim Prisma, Tabel 3.1, sesuai keputusan Galih 26 Desember 2026 (AN-B3-06, AN-B3-07, AN-B3-38).",
+    "elemen_pedoman": "B3-14, B3-15, B3-16, B3-17",
+    "sumber_resmi": "Kementerian Pariwisata, Asisten Deputi Strategi dan Komunikasi Pemasaran Pariwisata. Pedoman Strategi Pemasaran Pariwisata. Desember 2025, hlm. 32–33. Kementerian Pariwisata, Deputi Bidang Pemasaran. Laporan Kinerja Deputi Bidang Pemasaran 2025 dan Renstra Deputi Bidang Pemasaran 2025–2029 (15 negara fokus sebagai Fokus Pasar). Tim Prisma (tim penyusun sebelumnya). Draf Bab 3 Formulasi Strategi Pemasaran Pariwisata v3, 7 Desember 2026, Subbab 3.1.1, Tabel 3.1. Teable analisis_tim_peneliti_v1: AN-B3-06, AN-B3-07, AN-B3-08, AN-B3-38. Keputusan Galih 26 Desember 2026.",
+    "tautan_sumber": "https://drive.google.com/file/d/12_i0SbLXy8RB0ddTlOnUOKIAAL3b4FNS/view https://drive.google.com/file/d/1zPgaxzVZlb3Cz8PZAMFQkr4BWYA1AUMY/view https://api.kemenpar.go.id/storage/app/uploads/public/6a1/411/4a9/6a14114a9cf1f325354100.pdf"
+  },
+  {
+    "nama_entitas": "Arab Saudi",
+    "jenis_klasifikasi": "Negara",
+    "segmen_pasar": "Wisman",
+    "status_klasifikasi": "Potensial",
+    "alasan_tim": "Termasuk 15 negara fokus yang menjadi Fokus Pasar menurut Laporan Kinerja Deputi Bidang Pemasaran 2025 dan Renstra Deputi Bidang Pemasaran 2025–2029; status Fokus Pasar dicatat terpisah dari pembagian Utama dan Potensial. Ditempatkan sebagai Pasar Potensial karena pangsa nilai pengeluaran wisman 2025 di bawah 5%, tetapi pertumbuhan kunjungan atau belanja per kunjungan berada di atas rata-rata nasional, mengikuti Draf Bab 3 v3 Tim Prisma, Tabel 3.1, sesuai keputusan Galih 26 Desember 2026 (AN-B3-06, AN-B3-08, AN-B3-38).",
+    "elemen_pedoman": "B3-14, B3-15, B3-16, B3-17",
+    "sumber_resmi": "Kementerian Pariwisata, Asisten Deputi Strategi dan Komunikasi Pemasaran Pariwisata. Pedoman Strategi Pemasaran Pariwisata. Desember 2025, hlm. 32–33. Kementerian Pariwisata, Deputi Bidang Pemasaran. Laporan Kinerja Deputi Bidang Pemasaran 2025 dan Renstra Deputi Bidang Pemasaran 2025–2029 (15 negara fokus sebagai Fokus Pasar). Tim Prisma (tim penyusun sebelumnya). Draf Bab 3 Formulasi Strategi Pemasaran Pariwisata v3, 7 Desember 2026, Subbab 3.1.1, Tabel 3.1. Teable analisis_tim_peneliti_v1: AN-B3-06, AN-B3-07, AN-B3-08, AN-B3-38. Keputusan Galih 26 Desember 2026.",
+    "tautan_sumber": "https://drive.google.com/file/d/12_i0SbLXy8RB0ddTlOnUOKIAAL3b4FNS/view https://drive.google.com/file/d/1zPgaxzVZlb3Cz8PZAMFQkr4BWYA1AUMY/view https://api.kemenpar.go.id/storage/app/uploads/public/6a1/411/4a9/6a14114a9cf1f325354100.pdf"
+  },
+  {
+    "nama_entitas": "Uni Emirat Arab",
+    "jenis_klasifikasi": "Negara",
+    "segmen_pasar": "Wisman",
+    "status_klasifikasi": "Potensial",
+    "alasan_tim": "Termasuk 15 negara fokus yang menjadi Fokus Pasar menurut Laporan Kinerja Deputi Bidang Pemasaran 2025 dan Renstra Deputi Bidang Pemasaran 2025–2029; status Fokus Pasar dicatat terpisah dari pembagian Utama dan Potensial. Ditempatkan sebagai Pasar Potensial karena pangsa nilai pengeluaran wisman 2025 di bawah 5%, tetapi pertumbuhan kunjungan atau belanja per kunjungan berada di atas rata-rata nasional, mengikuti Draf Bab 3 v3 Tim Prisma, Tabel 3.1, sesuai keputusan Galih 26 Desember 2026 (AN-B3-06, AN-B3-08, AN-B3-38).",
+    "elemen_pedoman": "B3-14, B3-15, B3-16, B3-17",
+    "sumber_resmi": "Kementerian Pariwisata, Asisten Deputi Strategi dan Komunikasi Pemasaran Pariwisata. Pedoman Strategi Pemasaran Pariwisata. Desember 2025, hlm. 32–33. Kementerian Pariwisata, Deputi Bidang Pemasaran. Laporan Kinerja Deputi Bidang Pemasaran 2025 dan Renstra Deputi Bidang Pemasaran 2025–2029 (15 negara fokus sebagai Fokus Pasar). Tim Prisma (tim penyusun sebelumnya). Draf Bab 3 Formulasi Strategi Pemasaran Pariwisata v3, 7 Desember 2026, Subbab 3.1.1, Tabel 3.1. Teable analisis_tim_peneliti_v1: AN-B3-06, AN-B3-07, AN-B3-08, AN-B3-38. Keputusan Galih 26 Desember 2026.",
+    "tautan_sumber": "https://drive.google.com/file/d/12_i0SbLXy8RB0ddTlOnUOKIAAL3b4FNS/view https://drive.google.com/file/d/1zPgaxzVZlb3Cz8PZAMFQkr4BWYA1AUMY/view https://api.kemenpar.go.id/storage/app/uploads/public/6a1/411/4a9/6a14114a9cf1f325354100.pdf"
+  },
+  {
+    "nama_entitas": "Rusia",
+    "jenis_klasifikasi": "Negara",
+    "segmen_pasar": "Wisman",
+    "status_klasifikasi": "Potensial",
+    "alasan_tim": "Termasuk 15 negara fokus yang menjadi Fokus Pasar menurut Laporan Kinerja Deputi Bidang Pemasaran 2025 dan Renstra Deputi Bidang Pemasaran 2025–2029; status Fokus Pasar dicatat terpisah dari pembagian Utama dan Potensial. Ditempatkan sebagai Pasar Potensial karena pangsa nilai pengeluaran wisman 2025 di bawah 5%, tetapi pertumbuhan kunjungan atau belanja per kunjungan berada di atas rata-rata nasional, mengikuti Draf Bab 3 v3 Tim Prisma, Tabel 3.1, sesuai keputusan Galih 26 Desember 2026 (AN-B3-06, AN-B3-08, AN-B3-38). Keputusan funnel Rusia yang sebelumnya tercatat belum ditetapkan kini ditetapkan pada tahap Inspirasi & Pertimbangan, khusus untuk wisatawan liburan murni (AN-B3-32, AN-B3-38).",
+    "elemen_pedoman": "B3-14, B3-15, B3-16, B3-17",
+    "sumber_resmi": "Kementerian Pariwisata, Asisten Deputi Strategi dan Komunikasi Pemasaran Pariwisata. Pedoman Strategi Pemasaran Pariwisata. Desember 2025, hlm. 32–33. Kementerian Pariwisata, Deputi Bidang Pemasaran. Laporan Kinerja Deputi Bidang Pemasaran 2025 dan Renstra Deputi Bidang Pemasaran 2025–2029 (15 negara fokus sebagai Fokus Pasar). Tim Prisma (tim penyusun sebelumnya). Draf Bab 3 Formulasi Strategi Pemasaran Pariwisata v3, 7 Desember 2026, Subbab 3.1.1, Tabel 3.1. Teable analisis_tim_peneliti_v1: AN-B3-06, AN-B3-07, AN-B3-08, AN-B3-38. Keputusan Galih 26 Desember 2026.",
+    "tautan_sumber": "https://drive.google.com/file/d/12_i0SbLXy8RB0ddTlOnUOKIAAL3b4FNS/view https://drive.google.com/file/d/1zPgaxzVZlb3Cz8PZAMFQkr4BWYA1AUMY/view https://api.kemenpar.go.id/storage/app/uploads/public/6a1/411/4a9/6a14114a9cf1f325354100.pdf"
+  },
+  {
+    "nama_entitas": "Jawa Barat",
+    "jenis_klasifikasi": "Provinsi asal",
+    "segmen_pasar": "Wisnus",
+    "status_klasifikasi": "Utama",
+    "alasan_tim": "Jawa Barat termasuk lima provinsi asal Pasar Utama wisnus yang bersama-sama menyumbang 61,80% perjalanan dan 55,34% nilai belanja wisnus 2025, sesuai keputusan Galih 26 Desember 2026 (AN-B3-14, AN-B3-15, AN-B3-40). Daftar ini dicatat sebagai usulan tim peneliti sampai ditetapkan resmi oleh kementerian.",
+    "elemen_pedoman": "B3-34",
+    "sumber_resmi": "Kementerian Pariwisata, Asisten Deputi Strategi dan Komunikasi Pemasaran Pariwisata. Pedoman Strategi Pemasaran Pariwisata. Desember 2025, hlm. 38–39. Badan Pusat Statistik. Statistik Wisatawan Nusantara 2025 (perjalanan wisnus menurut provinsi asal). Badan Pusat Statistik. Statistik Indonesia 2026, Tabel 3.1.1. Teable analisis_tim_peneliti_v1: AN-B3-13 s.d. AN-B3-16, AN-B3-40. Keputusan Galih 26 Desember 2026.",
+    "tautan_sumber": "https://drive.google.com/file/d/12_i0SbLXy8RB0ddTlOnUOKIAAL3b4FNS/view https://www.bps.go.id/id/publication/2026/02/27/a43f03f45543dc4e9942f44c/statistik-indonesia-2026.html"
+  },
+  {
+    "nama_entitas": "Jawa Timur",
+    "jenis_klasifikasi": "Provinsi asal",
+    "segmen_pasar": "Wisnus",
+    "status_klasifikasi": "Utama",
+    "alasan_tim": "Jawa Timur termasuk lima provinsi asal Pasar Utama wisnus yang bersama-sama menyumbang 61,80% perjalanan dan 55,34% nilai belanja wisnus 2025, sesuai keputusan Galih 26 Desember 2026 (AN-B3-14, AN-B3-15, AN-B3-40). Daftar ini dicatat sebagai usulan tim peneliti sampai ditetapkan resmi oleh kementerian.",
+    "elemen_pedoman": "B3-34",
+    "sumber_resmi": "Kementerian Pariwisata, Asisten Deputi Strategi dan Komunikasi Pemasaran Pariwisata. Pedoman Strategi Pemasaran Pariwisata. Desember 2025, hlm. 38–39. Badan Pusat Statistik. Statistik Wisatawan Nusantara 2025 (perjalanan wisnus menurut provinsi asal). Badan Pusat Statistik. Statistik Indonesia 2026, Tabel 3.1.1. Teable analisis_tim_peneliti_v1: AN-B3-13 s.d. AN-B3-16, AN-B3-40. Keputusan Galih 26 Desember 2026.",
+    "tautan_sumber": "https://drive.google.com/file/d/12_i0SbLXy8RB0ddTlOnUOKIAAL3b4FNS/view https://www.bps.go.id/id/publication/2026/02/27/a43f03f45543dc4e9942f44c/statistik-indonesia-2026.html"
+  },
+  {
+    "nama_entitas": "Jawa Tengah",
+    "jenis_klasifikasi": "Provinsi asal",
+    "segmen_pasar": "Wisnus",
+    "status_klasifikasi": "Utama",
+    "alasan_tim": "Jawa Tengah termasuk lima provinsi asal Pasar Utama wisnus yang bersama-sama menyumbang 61,80% perjalanan dan 55,34% nilai belanja wisnus 2025, sesuai keputusan Galih 26 Desember 2026 (AN-B3-14, AN-B3-15, AN-B3-40). Daftar ini dicatat sebagai usulan tim peneliti sampai ditetapkan resmi oleh kementerian.",
+    "elemen_pedoman": "B3-34",
+    "sumber_resmi": "Kementerian Pariwisata, Asisten Deputi Strategi dan Komunikasi Pemasaran Pariwisata. Pedoman Strategi Pemasaran Pariwisata. Desember 2025, hlm. 38–39. Badan Pusat Statistik. Statistik Wisatawan Nusantara 2025 (perjalanan wisnus menurut provinsi asal). Badan Pusat Statistik. Statistik Indonesia 2026, Tabel 3.1.1. Teable analisis_tim_peneliti_v1: AN-B3-13 s.d. AN-B3-16, AN-B3-40. Keputusan Galih 26 Desember 2026.",
+    "tautan_sumber": "https://drive.google.com/file/d/12_i0SbLXy8RB0ddTlOnUOKIAAL3b4FNS/view https://www.bps.go.id/id/publication/2026/02/27/a43f03f45543dc4e9942f44c/statistik-indonesia-2026.html"
+  },
+  {
+    "nama_entitas": "DKI Jakarta",
+    "jenis_klasifikasi": "Provinsi asal",
+    "segmen_pasar": "Wisnus",
+    "status_klasifikasi": "Utama",
+    "alasan_tim": "DKI Jakarta termasuk lima provinsi asal Pasar Utama wisnus yang bersama-sama menyumbang 61,80% perjalanan dan 55,34% nilai belanja wisnus 2025, sesuai keputusan Galih 26 Desember 2026 (AN-B3-14, AN-B3-15, AN-B3-40). Daftar ini dicatat sebagai usulan tim peneliti sampai ditetapkan resmi oleh kementerian.",
+    "elemen_pedoman": "B3-34",
+    "sumber_resmi": "Kementerian Pariwisata, Asisten Deputi Strategi dan Komunikasi Pemasaran Pariwisata. Pedoman Strategi Pemasaran Pariwisata. Desember 2025, hlm. 38–39. Badan Pusat Statistik. Statistik Wisatawan Nusantara 2025 (perjalanan wisnus menurut provinsi asal). Badan Pusat Statistik. Statistik Indonesia 2026, Tabel 3.1.1. Teable analisis_tim_peneliti_v1: AN-B3-13 s.d. AN-B3-16, AN-B3-40. Keputusan Galih 26 Desember 2026.",
+    "tautan_sumber": "https://drive.google.com/file/d/12_i0SbLXy8RB0ddTlOnUOKIAAL3b4FNS/view https://www.bps.go.id/id/publication/2026/02/27/a43f03f45543dc4e9942f44c/statistik-indonesia-2026.html"
+  },
+  {
+    "nama_entitas": "Banten",
+    "jenis_klasifikasi": "Provinsi asal",
+    "segmen_pasar": "Wisnus",
+    "status_klasifikasi": "Utama",
+    "alasan_tim": "Banten termasuk lima provinsi asal Pasar Utama wisnus yang bersama-sama menyumbang 61,80% perjalanan dan 55,34% nilai belanja wisnus 2025, sesuai keputusan Galih 26 Desember 2026 (AN-B3-14, AN-B3-15, AN-B3-40). Daftar ini dicatat sebagai usulan tim peneliti sampai ditetapkan resmi oleh kementerian.",
+    "elemen_pedoman": "B3-34",
+    "sumber_resmi": "Kementerian Pariwisata, Asisten Deputi Strategi dan Komunikasi Pemasaran Pariwisata. Pedoman Strategi Pemasaran Pariwisata. Desember 2025, hlm. 38–39. Badan Pusat Statistik. Statistik Wisatawan Nusantara 2025 (perjalanan wisnus menurut provinsi asal). Badan Pusat Statistik. Statistik Indonesia 2026, Tabel 3.1.1. Teable analisis_tim_peneliti_v1: AN-B3-13 s.d. AN-B3-16, AN-B3-40. Keputusan Galih 26 Desember 2026.",
+    "tautan_sumber": "https://drive.google.com/file/d/12_i0SbLXy8RB0ddTlOnUOKIAAL3b4FNS/view https://www.bps.go.id/id/publication/2026/02/27/a43f03f45543dc4e9942f44c/statistik-indonesia-2026.html"
+  },
+  {
+    "nama_entitas": "Sumatera Utara",
+    "jenis_klasifikasi": "Provinsi asal",
+    "segmen_pasar": "Wisnus",
+    "status_klasifikasi": "Potensial",
+    "alasan_tim": "Sumatera Utara termasuk 33 provinsi asal Pasar Potensial wisnus, yaitu provinsi di luar lima Pasar Utama; 33 provinsi ini menyumbang 38,20% perjalanan dan 44,66% nilai belanja wisnus 2025 serta tumbuh 30,46% pada 2024–2025 (AN-B3-14, AN-B3-16, AN-B3-40). Sumatera Utara dicatat sebagai kasus batas dan kandidat teratas kenaikan status menjadi Pasar Utama. Daftar ini dicatat sebagai usulan tim peneliti sampai ditetapkan resmi oleh kementerian.",
+    "elemen_pedoman": "B3-35",
+    "sumber_resmi": "Kementerian Pariwisata, Asisten Deputi Strategi dan Komunikasi Pemasaran Pariwisata. Pedoman Strategi Pemasaran Pariwisata. Desember 2025, hlm. 38–39. Badan Pusat Statistik. Statistik Wisatawan Nusantara 2025 (perjalanan wisnus menurut provinsi asal). Badan Pusat Statistik. Statistik Indonesia 2026, Tabel 3.1.1. Teable analisis_tim_peneliti_v1: AN-B3-13 s.d. AN-B3-16, AN-B3-40. Keputusan Galih 26 Desember 2026.",
+    "tautan_sumber": "https://drive.google.com/file/d/12_i0SbLXy8RB0ddTlOnUOKIAAL3b4FNS/view https://www.bps.go.id/id/publication/2026/02/27/a43f03f45543dc4e9942f44c/statistik-indonesia-2026.html"
+  },
+  {
+    "nama_entitas": "Sulawesi Selatan",
+    "jenis_klasifikasi": "Provinsi asal",
+    "segmen_pasar": "Wisnus",
+    "status_klasifikasi": "Potensial",
+    "alasan_tim": "Sulawesi Selatan termasuk 33 provinsi asal Pasar Potensial wisnus, yaitu provinsi di luar lima Pasar Utama; 33 provinsi ini menyumbang 38,20% perjalanan dan 44,66% nilai belanja wisnus 2025 serta tumbuh 30,46% pada 2024–2025 (AN-B3-14, AN-B3-16, AN-B3-40). Daftar ini dicatat sebagai usulan tim peneliti sampai ditetapkan resmi oleh kementerian.",
+    "elemen_pedoman": "B3-35",
+    "sumber_resmi": "Kementerian Pariwisata, Asisten Deputi Strategi dan Komunikasi Pemasaran Pariwisata. Pedoman Strategi Pemasaran Pariwisata. Desember 2025, hlm. 38–39. Badan Pusat Statistik. Statistik Wisatawan Nusantara 2025 (perjalanan wisnus menurut provinsi asal). Badan Pusat Statistik. Statistik Indonesia 2026, Tabel 3.1.1. Teable analisis_tim_peneliti_v1: AN-B3-13 s.d. AN-B3-16, AN-B3-40. Keputusan Galih 26 Desember 2026.",
+    "tautan_sumber": "https://drive.google.com/file/d/12_i0SbLXy8RB0ddTlOnUOKIAAL3b4FNS/view https://www.bps.go.id/id/publication/2026/02/27/a43f03f45543dc4e9942f44c/statistik-indonesia-2026.html"
+  },
+  {
+    "nama_entitas": "DI Yogyakarta",
+    "jenis_klasifikasi": "Provinsi asal",
+    "segmen_pasar": "Wisnus",
+    "status_klasifikasi": "Potensial",
+    "alasan_tim": "DI Yogyakarta termasuk 33 provinsi asal Pasar Potensial wisnus, yaitu provinsi di luar lima Pasar Utama; 33 provinsi ini menyumbang 38,20% perjalanan dan 44,66% nilai belanja wisnus 2025 serta tumbuh 30,46% pada 2024–2025 (AN-B3-14, AN-B3-16, AN-B3-40). Daftar ini dicatat sebagai usulan tim peneliti sampai ditetapkan resmi oleh kementerian.",
+    "elemen_pedoman": "B3-35",
+    "sumber_resmi": "Kementerian Pariwisata, Asisten Deputi Strategi dan Komunikasi Pemasaran Pariwisata. Pedoman Strategi Pemasaran Pariwisata. Desember 2025, hlm. 38–39. Badan Pusat Statistik. Statistik Wisatawan Nusantara 2025 (perjalanan wisnus menurut provinsi asal). Badan Pusat Statistik. Statistik Indonesia 2026, Tabel 3.1.1. Teable analisis_tim_peneliti_v1: AN-B3-13 s.d. AN-B3-16, AN-B3-40. Keputusan Galih 26 Desember 2026.",
+    "tautan_sumber": "https://drive.google.com/file/d/12_i0SbLXy8RB0ddTlOnUOKIAAL3b4FNS/view https://www.bps.go.id/id/publication/2026/02/27/a43f03f45543dc4e9942f44c/statistik-indonesia-2026.html"
+  },
+  {
+    "nama_entitas": "Lampung",
+    "jenis_klasifikasi": "Provinsi asal",
+    "segmen_pasar": "Wisnus",
+    "status_klasifikasi": "Potensial",
+    "alasan_tim": "Lampung termasuk 33 provinsi asal Pasar Potensial wisnus, yaitu provinsi di luar lima Pasar Utama; 33 provinsi ini menyumbang 38,20% perjalanan dan 44,66% nilai belanja wisnus 2025 serta tumbuh 30,46% pada 2024–2025 (AN-B3-14, AN-B3-16, AN-B3-40). Daftar ini dicatat sebagai usulan tim peneliti sampai ditetapkan resmi oleh kementerian.",
+    "elemen_pedoman": "B3-35",
+    "sumber_resmi": "Kementerian Pariwisata, Asisten Deputi Strategi dan Komunikasi Pemasaran Pariwisata. Pedoman Strategi Pemasaran Pariwisata. Desember 2025, hlm. 38–39. Badan Pusat Statistik. Statistik Wisatawan Nusantara 2025 (perjalanan wisnus menurut provinsi asal). Badan Pusat Statistik. Statistik Indonesia 2026, Tabel 3.1.1. Teable analisis_tim_peneliti_v1: AN-B3-13 s.d. AN-B3-16, AN-B3-40. Keputusan Galih 26 Desember 2026.",
+    "tautan_sumber": "https://drive.google.com/file/d/12_i0SbLXy8RB0ddTlOnUOKIAAL3b4FNS/view https://www.bps.go.id/id/publication/2026/02/27/a43f03f45543dc4e9942f44c/statistik-indonesia-2026.html"
+  },
+  {
+    "nama_entitas": "Bali",
+    "jenis_klasifikasi": "Provinsi asal",
+    "segmen_pasar": "Wisnus",
+    "status_klasifikasi": "Potensial",
+    "alasan_tim": "Bali termasuk 33 provinsi asal Pasar Potensial wisnus, yaitu provinsi di luar lima Pasar Utama; 33 provinsi ini menyumbang 38,20% perjalanan dan 44,66% nilai belanja wisnus 2025 serta tumbuh 30,46% pada 2024–2025 (AN-B3-14, AN-B3-16, AN-B3-40). Daftar ini dicatat sebagai usulan tim peneliti sampai ditetapkan resmi oleh kementerian.",
+    "elemen_pedoman": "B3-35",
+    "sumber_resmi": "Kementerian Pariwisata, Asisten Deputi Strategi dan Komunikasi Pemasaran Pariwisata. Pedoman Strategi Pemasaran Pariwisata. Desember 2025, hlm. 38–39. Badan Pusat Statistik. Statistik Wisatawan Nusantara 2025 (perjalanan wisnus menurut provinsi asal). Badan Pusat Statistik. Statistik Indonesia 2026, Tabel 3.1.1. Teable analisis_tim_peneliti_v1: AN-B3-13 s.d. AN-B3-16, AN-B3-40. Keputusan Galih 26 Desember 2026.",
+    "tautan_sumber": "https://drive.google.com/file/d/12_i0SbLXy8RB0ddTlOnUOKIAAL3b4FNS/view https://www.bps.go.id/id/publication/2026/02/27/a43f03f45543dc4e9942f44c/statistik-indonesia-2026.html"
+  },
+  {
+    "nama_entitas": "Sumatera Selatan",
+    "jenis_klasifikasi": "Provinsi asal",
+    "segmen_pasar": "Wisnus",
+    "status_klasifikasi": "Potensial",
+    "alasan_tim": "Sumatera Selatan termasuk 33 provinsi asal Pasar Potensial wisnus, yaitu provinsi di luar lima Pasar Utama; 33 provinsi ini menyumbang 38,20% perjalanan dan 44,66% nilai belanja wisnus 2025 serta tumbuh 30,46% pada 2024–2025 (AN-B3-14, AN-B3-16, AN-B3-40). Daftar ini dicatat sebagai usulan tim peneliti sampai ditetapkan resmi oleh kementerian.",
+    "elemen_pedoman": "B3-35",
+    "sumber_resmi": "Kementerian Pariwisata, Asisten Deputi Strategi dan Komunikasi Pemasaran Pariwisata. Pedoman Strategi Pemasaran Pariwisata. Desember 2025, hlm. 38–39. Badan Pusat Statistik. Statistik Wisatawan Nusantara 2025 (perjalanan wisnus menurut provinsi asal). Badan Pusat Statistik. Statistik Indonesia 2026, Tabel 3.1.1. Teable analisis_tim_peneliti_v1: AN-B3-13 s.d. AN-B3-16, AN-B3-40. Keputusan Galih 26 Desember 2026.",
+    "tautan_sumber": "https://drive.google.com/file/d/12_i0SbLXy8RB0ddTlOnUOKIAAL3b4FNS/view https://www.bps.go.id/id/publication/2026/02/27/a43f03f45543dc4e9942f44c/statistik-indonesia-2026.html"
+  },
+  {
+    "nama_entitas": "Riau",
+    "jenis_klasifikasi": "Provinsi asal",
+    "segmen_pasar": "Wisnus",
+    "status_klasifikasi": "Potensial",
+    "alasan_tim": "Riau termasuk 33 provinsi asal Pasar Potensial wisnus, yaitu provinsi di luar lima Pasar Utama; 33 provinsi ini menyumbang 38,20% perjalanan dan 44,66% nilai belanja wisnus 2025 serta tumbuh 30,46% pada 2024–2025 (AN-B3-14, AN-B3-16, AN-B3-40). Daftar ini dicatat sebagai usulan tim peneliti sampai ditetapkan resmi oleh kementerian.",
+    "elemen_pedoman": "B3-35",
+    "sumber_resmi": "Kementerian Pariwisata, Asisten Deputi Strategi dan Komunikasi Pemasaran Pariwisata. Pedoman Strategi Pemasaran Pariwisata. Desember 2025, hlm. 38–39. Badan Pusat Statistik. Statistik Wisatawan Nusantara 2025 (perjalanan wisnus menurut provinsi asal). Badan Pusat Statistik. Statistik Indonesia 2026, Tabel 3.1.1. Teable analisis_tim_peneliti_v1: AN-B3-13 s.d. AN-B3-16, AN-B3-40. Keputusan Galih 26 Desember 2026.",
+    "tautan_sumber": "https://drive.google.com/file/d/12_i0SbLXy8RB0ddTlOnUOKIAAL3b4FNS/view https://www.bps.go.id/id/publication/2026/02/27/a43f03f45543dc4e9942f44c/statistik-indonesia-2026.html"
+  },
+  {
+    "nama_entitas": "Sumatera Barat",
+    "jenis_klasifikasi": "Provinsi asal",
+    "segmen_pasar": "Wisnus",
+    "status_klasifikasi": "Potensial",
+    "alasan_tim": "Sumatera Barat termasuk 33 provinsi asal Pasar Potensial wisnus, yaitu provinsi di luar lima Pasar Utama; 33 provinsi ini menyumbang 38,20% perjalanan dan 44,66% nilai belanja wisnus 2025 serta tumbuh 30,46% pada 2024–2025 (AN-B3-14, AN-B3-16, AN-B3-40). Daftar ini dicatat sebagai usulan tim peneliti sampai ditetapkan resmi oleh kementerian.",
+    "elemen_pedoman": "B3-35",
+    "sumber_resmi": "Kementerian Pariwisata, Asisten Deputi Strategi dan Komunikasi Pemasaran Pariwisata. Pedoman Strategi Pemasaran Pariwisata. Desember 2025, hlm. 38–39. Badan Pusat Statistik. Statistik Wisatawan Nusantara 2025 (perjalanan wisnus menurut provinsi asal). Badan Pusat Statistik. Statistik Indonesia 2026, Tabel 3.1.1. Teable analisis_tim_peneliti_v1: AN-B3-13 s.d. AN-B3-16, AN-B3-40. Keputusan Galih 26 Desember 2026.",
+    "tautan_sumber": "https://drive.google.com/file/d/12_i0SbLXy8RB0ddTlOnUOKIAAL3b4FNS/view https://www.bps.go.id/id/publication/2026/02/27/a43f03f45543dc4e9942f44c/statistik-indonesia-2026.html"
+  },
+  {
+    "nama_entitas": "Kalimantan Selatan",
+    "jenis_klasifikasi": "Provinsi asal",
+    "segmen_pasar": "Wisnus",
+    "status_klasifikasi": "Potensial",
+    "alasan_tim": "Kalimantan Selatan termasuk 33 provinsi asal Pasar Potensial wisnus, yaitu provinsi di luar lima Pasar Utama; 33 provinsi ini menyumbang 38,20% perjalanan dan 44,66% nilai belanja wisnus 2025 serta tumbuh 30,46% pada 2024–2025 (AN-B3-14, AN-B3-16, AN-B3-40). Daftar ini dicatat sebagai usulan tim peneliti sampai ditetapkan resmi oleh kementerian.",
+    "elemen_pedoman": "B3-35",
+    "sumber_resmi": "Kementerian Pariwisata, Asisten Deputi Strategi dan Komunikasi Pemasaran Pariwisata. Pedoman Strategi Pemasaran Pariwisata. Desember 2025, hlm. 38–39. Badan Pusat Statistik. Statistik Wisatawan Nusantara 2025 (perjalanan wisnus menurut provinsi asal). Badan Pusat Statistik. Statistik Indonesia 2026, Tabel 3.1.1. Teable analisis_tim_peneliti_v1: AN-B3-13 s.d. AN-B3-16, AN-B3-40. Keputusan Galih 26 Desember 2026.",
+    "tautan_sumber": "https://drive.google.com/file/d/12_i0SbLXy8RB0ddTlOnUOKIAAL3b4FNS/view https://www.bps.go.id/id/publication/2026/02/27/a43f03f45543dc4e9942f44c/statistik-indonesia-2026.html"
+  },
+  {
+    "nama_entitas": "Aceh",
+    "jenis_klasifikasi": "Provinsi asal",
+    "segmen_pasar": "Wisnus",
+    "status_klasifikasi": "Potensial",
+    "alasan_tim": "Aceh termasuk 33 provinsi asal Pasar Potensial wisnus, yaitu provinsi di luar lima Pasar Utama; 33 provinsi ini menyumbang 38,20% perjalanan dan 44,66% nilai belanja wisnus 2025 serta tumbuh 30,46% pada 2024–2025 (AN-B3-14, AN-B3-16, AN-B3-40). Daftar ini dicatat sebagai usulan tim peneliti sampai ditetapkan resmi oleh kementerian.",
+    "elemen_pedoman": "B3-35",
+    "sumber_resmi": "Kementerian Pariwisata, Asisten Deputi Strategi dan Komunikasi Pemasaran Pariwisata. Pedoman Strategi Pemasaran Pariwisata. Desember 2025, hlm. 38–39. Badan Pusat Statistik. Statistik Wisatawan Nusantara 2025 (perjalanan wisnus menurut provinsi asal). Badan Pusat Statistik. Statistik Indonesia 2026, Tabel 3.1.1. Teable analisis_tim_peneliti_v1: AN-B3-13 s.d. AN-B3-16, AN-B3-40. Keputusan Galih 26 Desember 2026.",
+    "tautan_sumber": "https://drive.google.com/file/d/12_i0SbLXy8RB0ddTlOnUOKIAAL3b4FNS/view https://www.bps.go.id/id/publication/2026/02/27/a43f03f45543dc4e9942f44c/statistik-indonesia-2026.html"
+  },
+  {
+    "nama_entitas": "Nusa Tenggara Barat",
+    "jenis_klasifikasi": "Provinsi asal",
+    "segmen_pasar": "Wisnus",
+    "status_klasifikasi": "Potensial",
+    "alasan_tim": "Nusa Tenggara Barat termasuk 33 provinsi asal Pasar Potensial wisnus, yaitu provinsi di luar lima Pasar Utama; 33 provinsi ini menyumbang 38,20% perjalanan dan 44,66% nilai belanja wisnus 2025 serta tumbuh 30,46% pada 2024–2025 (AN-B3-14, AN-B3-16, AN-B3-40). Daftar ini dicatat sebagai usulan tim peneliti sampai ditetapkan resmi oleh kementerian.",
+    "elemen_pedoman": "B3-35",
+    "sumber_resmi": "Kementerian Pariwisata, Asisten Deputi Strategi dan Komunikasi Pemasaran Pariwisata. Pedoman Strategi Pemasaran Pariwisata. Desember 2025, hlm. 38–39. Badan Pusat Statistik. Statistik Wisatawan Nusantara 2025 (perjalanan wisnus menurut provinsi asal). Badan Pusat Statistik. Statistik Indonesia 2026, Tabel 3.1.1. Teable analisis_tim_peneliti_v1: AN-B3-13 s.d. AN-B3-16, AN-B3-40. Keputusan Galih 26 Desember 2026.",
+    "tautan_sumber": "https://drive.google.com/file/d/12_i0SbLXy8RB0ddTlOnUOKIAAL3b4FNS/view https://www.bps.go.id/id/publication/2026/02/27/a43f03f45543dc4e9942f44c/statistik-indonesia-2026.html"
+  },
+  {
+    "nama_entitas": "Kalimantan Timur",
+    "jenis_klasifikasi": "Provinsi asal",
+    "segmen_pasar": "Wisnus",
+    "status_klasifikasi": "Potensial",
+    "alasan_tim": "Kalimantan Timur termasuk 33 provinsi asal Pasar Potensial wisnus, yaitu provinsi di luar lima Pasar Utama; 33 provinsi ini menyumbang 38,20% perjalanan dan 44,66% nilai belanja wisnus 2025 serta tumbuh 30,46% pada 2024–2025 (AN-B3-14, AN-B3-16, AN-B3-40). Daftar ini dicatat sebagai usulan tim peneliti sampai ditetapkan resmi oleh kementerian.",
+    "elemen_pedoman": "B3-35",
+    "sumber_resmi": "Kementerian Pariwisata, Asisten Deputi Strategi dan Komunikasi Pemasaran Pariwisata. Pedoman Strategi Pemasaran Pariwisata. Desember 2025, hlm. 38–39. Badan Pusat Statistik. Statistik Wisatawan Nusantara 2025 (perjalanan wisnus menurut provinsi asal). Badan Pusat Statistik. Statistik Indonesia 2026, Tabel 3.1.1. Teable analisis_tim_peneliti_v1: AN-B3-13 s.d. AN-B3-16, AN-B3-40. Keputusan Galih 26 Desember 2026.",
+    "tautan_sumber": "https://drive.google.com/file/d/12_i0SbLXy8RB0ddTlOnUOKIAAL3b4FNS/view https://www.bps.go.id/id/publication/2026/02/27/a43f03f45543dc4e9942f44c/statistik-indonesia-2026.html"
+  },
+  {
+    "nama_entitas": "Sulawesi Utara",
+    "jenis_klasifikasi": "Provinsi asal",
+    "segmen_pasar": "Wisnus",
+    "status_klasifikasi": "Potensial",
+    "alasan_tim": "Sulawesi Utara termasuk 33 provinsi asal Pasar Potensial wisnus, yaitu provinsi di luar lima Pasar Utama; 33 provinsi ini menyumbang 38,20% perjalanan dan 44,66% nilai belanja wisnus 2025 serta tumbuh 30,46% pada 2024–2025 (AN-B3-14, AN-B3-16, AN-B3-40). Daftar ini dicatat sebagai usulan tim peneliti sampai ditetapkan resmi oleh kementerian.",
+    "elemen_pedoman": "B3-35",
+    "sumber_resmi": "Kementerian Pariwisata, Asisten Deputi Strategi dan Komunikasi Pemasaran Pariwisata. Pedoman Strategi Pemasaran Pariwisata. Desember 2025, hlm. 38–39. Badan Pusat Statistik. Statistik Wisatawan Nusantara 2025 (perjalanan wisnus menurut provinsi asal). Badan Pusat Statistik. Statistik Indonesia 2026, Tabel 3.1.1. Teable analisis_tim_peneliti_v1: AN-B3-13 s.d. AN-B3-16, AN-B3-40. Keputusan Galih 26 Desember 2026.",
+    "tautan_sumber": "https://drive.google.com/file/d/12_i0SbLXy8RB0ddTlOnUOKIAAL3b4FNS/view https://www.bps.go.id/id/publication/2026/02/27/a43f03f45543dc4e9942f44c/statistik-indonesia-2026.html"
+  },
+  {
+    "nama_entitas": "Kalimantan Barat",
+    "jenis_klasifikasi": "Provinsi asal",
+    "segmen_pasar": "Wisnus",
+    "status_klasifikasi": "Potensial",
+    "alasan_tim": "Kalimantan Barat termasuk 33 provinsi asal Pasar Potensial wisnus, yaitu provinsi di luar lima Pasar Utama; 33 provinsi ini menyumbang 38,20% perjalanan dan 44,66% nilai belanja wisnus 2025 serta tumbuh 30,46% pada 2024–2025 (AN-B3-14, AN-B3-16, AN-B3-40). Daftar ini dicatat sebagai usulan tim peneliti sampai ditetapkan resmi oleh kementerian.",
+    "elemen_pedoman": "B3-35",
+    "sumber_resmi": "Kementerian Pariwisata, Asisten Deputi Strategi dan Komunikasi Pemasaran Pariwisata. Pedoman Strategi Pemasaran Pariwisata. Desember 2025, hlm. 38–39. Badan Pusat Statistik. Statistik Wisatawan Nusantara 2025 (perjalanan wisnus menurut provinsi asal). Badan Pusat Statistik. Statistik Indonesia 2026, Tabel 3.1.1. Teable analisis_tim_peneliti_v1: AN-B3-13 s.d. AN-B3-16, AN-B3-40. Keputusan Galih 26 Desember 2026.",
+    "tautan_sumber": "https://drive.google.com/file/d/12_i0SbLXy8RB0ddTlOnUOKIAAL3b4FNS/view https://www.bps.go.id/id/publication/2026/02/27/a43f03f45543dc4e9942f44c/statistik-indonesia-2026.html"
+  },
+  {
+    "nama_entitas": "Sulawesi Tenggara",
+    "jenis_klasifikasi": "Provinsi asal",
+    "segmen_pasar": "Wisnus",
+    "status_klasifikasi": "Potensial",
+    "alasan_tim": "Sulawesi Tenggara termasuk 33 provinsi asal Pasar Potensial wisnus, yaitu provinsi di luar lima Pasar Utama; 33 provinsi ini menyumbang 38,20% perjalanan dan 44,66% nilai belanja wisnus 2025 serta tumbuh 30,46% pada 2024–2025 (AN-B3-14, AN-B3-16, AN-B3-40). Sulawesi Tenggara turun 0,4% pada 2024–2025, tetapi masih tumbuh 44,5% dibanding 2023, sehingga tetap ditempatkan sebagai Pasar Potensial dengan catatan. Daftar ini dicatat sebagai usulan tim peneliti sampai ditetapkan resmi oleh kementerian.",
+    "elemen_pedoman": "B3-35",
+    "sumber_resmi": "Kementerian Pariwisata, Asisten Deputi Strategi dan Komunikasi Pemasaran Pariwisata. Pedoman Strategi Pemasaran Pariwisata. Desember 2025, hlm. 38–39. Badan Pusat Statistik. Statistik Wisatawan Nusantara 2025 (perjalanan wisnus menurut provinsi asal). Badan Pusat Statistik. Statistik Indonesia 2026, Tabel 3.1.1. Teable analisis_tim_peneliti_v1: AN-B3-13 s.d. AN-B3-16, AN-B3-40. Keputusan Galih 26 Desember 2026.",
+    "tautan_sumber": "https://drive.google.com/file/d/12_i0SbLXy8RB0ddTlOnUOKIAAL3b4FNS/view https://www.bps.go.id/id/publication/2026/02/27/a43f03f45543dc4e9942f44c/statistik-indonesia-2026.html"
+  },
+  {
+    "nama_entitas": "Sulawesi Tengah",
+    "jenis_klasifikasi": "Provinsi asal",
+    "segmen_pasar": "Wisnus",
+    "status_klasifikasi": "Potensial",
+    "alasan_tim": "Sulawesi Tengah termasuk 33 provinsi asal Pasar Potensial wisnus, yaitu provinsi di luar lima Pasar Utama; 33 provinsi ini menyumbang 38,20% perjalanan dan 44,66% nilai belanja wisnus 2025 serta tumbuh 30,46% pada 2024–2025 (AN-B3-14, AN-B3-16, AN-B3-40). Daftar ini dicatat sebagai usulan tim peneliti sampai ditetapkan resmi oleh kementerian.",
+    "elemen_pedoman": "B3-35",
+    "sumber_resmi": "Kementerian Pariwisata, Asisten Deputi Strategi dan Komunikasi Pemasaran Pariwisata. Pedoman Strategi Pemasaran Pariwisata. Desember 2025, hlm. 38–39. Badan Pusat Statistik. Statistik Wisatawan Nusantara 2025 (perjalanan wisnus menurut provinsi asal). Badan Pusat Statistik. Statistik Indonesia 2026, Tabel 3.1.1. Teable analisis_tim_peneliti_v1: AN-B3-13 s.d. AN-B3-16, AN-B3-40. Keputusan Galih 26 Desember 2026.",
+    "tautan_sumber": "https://drive.google.com/file/d/12_i0SbLXy8RB0ddTlOnUOKIAAL3b4FNS/view https://www.bps.go.id/id/publication/2026/02/27/a43f03f45543dc4e9942f44c/statistik-indonesia-2026.html"
+  },
+  {
+    "nama_entitas": "Jambi",
+    "jenis_klasifikasi": "Provinsi asal",
+    "segmen_pasar": "Wisnus",
+    "status_klasifikasi": "Potensial",
+    "alasan_tim": "Jambi termasuk 33 provinsi asal Pasar Potensial wisnus, yaitu provinsi di luar lima Pasar Utama; 33 provinsi ini menyumbang 38,20% perjalanan dan 44,66% nilai belanja wisnus 2025 serta tumbuh 30,46% pada 2024–2025 (AN-B3-14, AN-B3-16, AN-B3-40). Daftar ini dicatat sebagai usulan tim peneliti sampai ditetapkan resmi oleh kementerian.",
+    "elemen_pedoman": "B3-35",
+    "sumber_resmi": "Kementerian Pariwisata, Asisten Deputi Strategi dan Komunikasi Pemasaran Pariwisata. Pedoman Strategi Pemasaran Pariwisata. Desember 2025, hlm. 38–39. Badan Pusat Statistik. Statistik Wisatawan Nusantara 2025 (perjalanan wisnus menurut provinsi asal). Badan Pusat Statistik. Statistik Indonesia 2026, Tabel 3.1.1. Teable analisis_tim_peneliti_v1: AN-B3-13 s.d. AN-B3-16, AN-B3-40. Keputusan Galih 26 Desember 2026.",
+    "tautan_sumber": "https://drive.google.com/file/d/12_i0SbLXy8RB0ddTlOnUOKIAAL3b4FNS/view https://www.bps.go.id/id/publication/2026/02/27/a43f03f45543dc4e9942f44c/statistik-indonesia-2026.html"
+  },
+  {
+    "nama_entitas": "Kalimantan Tengah",
+    "jenis_klasifikasi": "Provinsi asal",
+    "segmen_pasar": "Wisnus",
+    "status_klasifikasi": "Potensial",
+    "alasan_tim": "Kalimantan Tengah termasuk 33 provinsi asal Pasar Potensial wisnus, yaitu provinsi di luar lima Pasar Utama; 33 provinsi ini menyumbang 38,20% perjalanan dan 44,66% nilai belanja wisnus 2025 serta tumbuh 30,46% pada 2024–2025 (AN-B3-14, AN-B3-16, AN-B3-40). Daftar ini dicatat sebagai usulan tim peneliti sampai ditetapkan resmi oleh kementerian.",
+    "elemen_pedoman": "B3-35",
+    "sumber_resmi": "Kementerian Pariwisata, Asisten Deputi Strategi dan Komunikasi Pemasaran Pariwisata. Pedoman Strategi Pemasaran Pariwisata. Desember 2025, hlm. 38–39. Badan Pusat Statistik. Statistik Wisatawan Nusantara 2025 (perjalanan wisnus menurut provinsi asal). Badan Pusat Statistik. Statistik Indonesia 2026, Tabel 3.1.1. Teable analisis_tim_peneliti_v1: AN-B3-13 s.d. AN-B3-16, AN-B3-40. Keputusan Galih 26 Desember 2026.",
+    "tautan_sumber": "https://drive.google.com/file/d/12_i0SbLXy8RB0ddTlOnUOKIAAL3b4FNS/view https://www.bps.go.id/id/publication/2026/02/27/a43f03f45543dc4e9942f44c/statistik-indonesia-2026.html"
+  },
+  {
+    "nama_entitas": "Nusa Tenggara Timur",
+    "jenis_klasifikasi": "Provinsi asal",
+    "segmen_pasar": "Wisnus",
+    "status_klasifikasi": "Potensial",
+    "alasan_tim": "Nusa Tenggara Timur termasuk 33 provinsi asal Pasar Potensial wisnus, yaitu provinsi di luar lima Pasar Utama; 33 provinsi ini menyumbang 38,20% perjalanan dan 44,66% nilai belanja wisnus 2025 serta tumbuh 30,46% pada 2024–2025 (AN-B3-14, AN-B3-16, AN-B3-40). Daftar ini dicatat sebagai usulan tim peneliti sampai ditetapkan resmi oleh kementerian.",
+    "elemen_pedoman": "B3-35",
+    "sumber_resmi": "Kementerian Pariwisata, Asisten Deputi Strategi dan Komunikasi Pemasaran Pariwisata. Pedoman Strategi Pemasaran Pariwisata. Desember 2025, hlm. 38–39. Badan Pusat Statistik. Statistik Wisatawan Nusantara 2025 (perjalanan wisnus menurut provinsi asal). Badan Pusat Statistik. Statistik Indonesia 2026, Tabel 3.1.1. Teable analisis_tim_peneliti_v1: AN-B3-13 s.d. AN-B3-16, AN-B3-40. Keputusan Galih 26 Desember 2026.",
+    "tautan_sumber": "https://drive.google.com/file/d/12_i0SbLXy8RB0ddTlOnUOKIAAL3b4FNS/view https://www.bps.go.id/id/publication/2026/02/27/a43f03f45543dc4e9942f44c/statistik-indonesia-2026.html"
+  },
+  {
+    "nama_entitas": "Bengkulu",
+    "jenis_klasifikasi": "Provinsi asal",
+    "segmen_pasar": "Wisnus",
+    "status_klasifikasi": "Potensial",
+    "alasan_tim": "Bengkulu termasuk 33 provinsi asal Pasar Potensial wisnus, yaitu provinsi di luar lima Pasar Utama; 33 provinsi ini menyumbang 38,20% perjalanan dan 44,66% nilai belanja wisnus 2025 serta tumbuh 30,46% pada 2024–2025 (AN-B3-14, AN-B3-16, AN-B3-40). Daftar ini dicatat sebagai usulan tim peneliti sampai ditetapkan resmi oleh kementerian.",
+    "elemen_pedoman": "B3-35",
+    "sumber_resmi": "Kementerian Pariwisata, Asisten Deputi Strategi dan Komunikasi Pemasaran Pariwisata. Pedoman Strategi Pemasaran Pariwisata. Desember 2025, hlm. 38–39. Badan Pusat Statistik. Statistik Wisatawan Nusantara 2025 (perjalanan wisnus menurut provinsi asal). Badan Pusat Statistik. Statistik Indonesia 2026, Tabel 3.1.1. Teable analisis_tim_peneliti_v1: AN-B3-13 s.d. AN-B3-16, AN-B3-40. Keputusan Galih 26 Desember 2026.",
+    "tautan_sumber": "https://drive.google.com/file/d/12_i0SbLXy8RB0ddTlOnUOKIAAL3b4FNS/view https://www.bps.go.id/id/publication/2026/02/27/a43f03f45543dc4e9942f44c/statistik-indonesia-2026.html"
+  },
+  {
+    "nama_entitas": "Gorontalo",
+    "jenis_klasifikasi": "Provinsi asal",
+    "segmen_pasar": "Wisnus",
+    "status_klasifikasi": "Potensial",
+    "alasan_tim": "Gorontalo termasuk 33 provinsi asal Pasar Potensial wisnus, yaitu provinsi di luar lima Pasar Utama; 33 provinsi ini menyumbang 38,20% perjalanan dan 44,66% nilai belanja wisnus 2025 serta tumbuh 30,46% pada 2024–2025 (AN-B3-14, AN-B3-16, AN-B3-40). Daftar ini dicatat sebagai usulan tim peneliti sampai ditetapkan resmi oleh kementerian.",
+    "elemen_pedoman": "B3-35",
+    "sumber_resmi": "Kementerian Pariwisata, Asisten Deputi Strategi dan Komunikasi Pemasaran Pariwisata. Pedoman Strategi Pemasaran Pariwisata. Desember 2025, hlm. 38–39. Badan Pusat Statistik. Statistik Wisatawan Nusantara 2025 (perjalanan wisnus menurut provinsi asal). Badan Pusat Statistik. Statistik Indonesia 2026, Tabel 3.1.1. Teable analisis_tim_peneliti_v1: AN-B3-13 s.d. AN-B3-16, AN-B3-40. Keputusan Galih 26 Desember 2026.",
+    "tautan_sumber": "https://drive.google.com/file/d/12_i0SbLXy8RB0ddTlOnUOKIAAL3b4FNS/view https://www.bps.go.id/id/publication/2026/02/27/a43f03f45543dc4e9942f44c/statistik-indonesia-2026.html"
+  },
+  {
+    "nama_entitas": "Kepulauan Bangka Belitung",
+    "jenis_klasifikasi": "Provinsi asal",
+    "segmen_pasar": "Wisnus",
+    "status_klasifikasi": "Potensial",
+    "alasan_tim": "Kepulauan Bangka Belitung termasuk 33 provinsi asal Pasar Potensial wisnus, yaitu provinsi di luar lima Pasar Utama; 33 provinsi ini menyumbang 38,20% perjalanan dan 44,66% nilai belanja wisnus 2025 serta tumbuh 30,46% pada 2024–2025 (AN-B3-14, AN-B3-16, AN-B3-40). Daftar ini dicatat sebagai usulan tim peneliti sampai ditetapkan resmi oleh kementerian.",
+    "elemen_pedoman": "B3-35",
+    "sumber_resmi": "Kementerian Pariwisata, Asisten Deputi Strategi dan Komunikasi Pemasaran Pariwisata. Pedoman Strategi Pemasaran Pariwisata. Desember 2025, hlm. 38–39. Badan Pusat Statistik. Statistik Wisatawan Nusantara 2025 (perjalanan wisnus menurut provinsi asal). Badan Pusat Statistik. Statistik Indonesia 2026, Tabel 3.1.1. Teable analisis_tim_peneliti_v1: AN-B3-13 s.d. AN-B3-16, AN-B3-40. Keputusan Galih 26 Desember 2026.",
+    "tautan_sumber": "https://drive.google.com/file/d/12_i0SbLXy8RB0ddTlOnUOKIAAL3b4FNS/view https://www.bps.go.id/id/publication/2026/02/27/a43f03f45543dc4e9942f44c/statistik-indonesia-2026.html"
+  },
+  {
+    "nama_entitas": "Sulawesi Barat",
+    "jenis_klasifikasi": "Provinsi asal",
+    "segmen_pasar": "Wisnus",
+    "status_klasifikasi": "Potensial",
+    "alasan_tim": "Sulawesi Barat termasuk 33 provinsi asal Pasar Potensial wisnus, yaitu provinsi di luar lima Pasar Utama; 33 provinsi ini menyumbang 38,20% perjalanan dan 44,66% nilai belanja wisnus 2025 serta tumbuh 30,46% pada 2024–2025 (AN-B3-14, AN-B3-16, AN-B3-40). Daftar ini dicatat sebagai usulan tim peneliti sampai ditetapkan resmi oleh kementerian.",
+    "elemen_pedoman": "B3-35",
+    "sumber_resmi": "Kementerian Pariwisata, Asisten Deputi Strategi dan Komunikasi Pemasaran Pariwisata. Pedoman Strategi Pemasaran Pariwisata. Desember 2025, hlm. 38–39. Badan Pusat Statistik. Statistik Wisatawan Nusantara 2025 (perjalanan wisnus menurut provinsi asal). Badan Pusat Statistik. Statistik Indonesia 2026, Tabel 3.1.1. Teable analisis_tim_peneliti_v1: AN-B3-13 s.d. AN-B3-16, AN-B3-40. Keputusan Galih 26 Desember 2026.",
+    "tautan_sumber": "https://drive.google.com/file/d/12_i0SbLXy8RB0ddTlOnUOKIAAL3b4FNS/view https://www.bps.go.id/id/publication/2026/02/27/a43f03f45543dc4e9942f44c/statistik-indonesia-2026.html"
+  },
+  {
+    "nama_entitas": "Kepulauan Riau",
+    "jenis_klasifikasi": "Provinsi asal",
+    "segmen_pasar": "Wisnus",
+    "status_klasifikasi": "Potensial",
+    "alasan_tim": "Kepulauan Riau termasuk 33 provinsi asal Pasar Potensial wisnus, yaitu provinsi di luar lima Pasar Utama; 33 provinsi ini menyumbang 38,20% perjalanan dan 44,66% nilai belanja wisnus 2025 serta tumbuh 30,46% pada 2024–2025 (AN-B3-14, AN-B3-16, AN-B3-40). Daftar ini dicatat sebagai usulan tim peneliti sampai ditetapkan resmi oleh kementerian.",
+    "elemen_pedoman": "B3-35",
+    "sumber_resmi": "Kementerian Pariwisata, Asisten Deputi Strategi dan Komunikasi Pemasaran Pariwisata. Pedoman Strategi Pemasaran Pariwisata. Desember 2025, hlm. 38–39. Badan Pusat Statistik. Statistik Wisatawan Nusantara 2025 (perjalanan wisnus menurut provinsi asal). Badan Pusat Statistik. Statistik Indonesia 2026, Tabel 3.1.1. Teable analisis_tim_peneliti_v1: AN-B3-13 s.d. AN-B3-16, AN-B3-40. Keputusan Galih 26 Desember 2026.",
+    "tautan_sumber": "https://drive.google.com/file/d/12_i0SbLXy8RB0ddTlOnUOKIAAL3b4FNS/view https://www.bps.go.id/id/publication/2026/02/27/a43f03f45543dc4e9942f44c/statistik-indonesia-2026.html"
+  },
+  {
+    "nama_entitas": "Maluku Utara",
+    "jenis_klasifikasi": "Provinsi asal",
+    "segmen_pasar": "Wisnus",
+    "status_klasifikasi": "Potensial",
+    "alasan_tim": "Maluku Utara termasuk 33 provinsi asal Pasar Potensial wisnus, yaitu provinsi di luar lima Pasar Utama; 33 provinsi ini menyumbang 38,20% perjalanan dan 44,66% nilai belanja wisnus 2025 serta tumbuh 30,46% pada 2024–2025 (AN-B3-14, AN-B3-16, AN-B3-40). Daftar ini dicatat sebagai usulan tim peneliti sampai ditetapkan resmi oleh kementerian.",
+    "elemen_pedoman": "B3-35",
+    "sumber_resmi": "Kementerian Pariwisata, Asisten Deputi Strategi dan Komunikasi Pemasaran Pariwisata. Pedoman Strategi Pemasaran Pariwisata. Desember 2025, hlm. 38–39. Badan Pusat Statistik. Statistik Wisatawan Nusantara 2025 (perjalanan wisnus menurut provinsi asal). Badan Pusat Statistik. Statistik Indonesia 2026, Tabel 3.1.1. Teable analisis_tim_peneliti_v1: AN-B3-13 s.d. AN-B3-16, AN-B3-40. Keputusan Galih 26 Desember 2026.",
+    "tautan_sumber": "https://drive.google.com/file/d/12_i0SbLXy8RB0ddTlOnUOKIAAL3b4FNS/view https://www.bps.go.id/id/publication/2026/02/27/a43f03f45543dc4e9942f44c/statistik-indonesia-2026.html"
+  },
+  {
+    "nama_entitas": "Maluku",
+    "jenis_klasifikasi": "Provinsi asal",
+    "segmen_pasar": "Wisnus",
+    "status_klasifikasi": "Potensial",
+    "alasan_tim": "Maluku termasuk 33 provinsi asal Pasar Potensial wisnus, yaitu provinsi di luar lima Pasar Utama; 33 provinsi ini menyumbang 38,20% perjalanan dan 44,66% nilai belanja wisnus 2025 serta tumbuh 30,46% pada 2024–2025 (AN-B3-14, AN-B3-16, AN-B3-40). Daftar ini dicatat sebagai usulan tim peneliti sampai ditetapkan resmi oleh kementerian.",
+    "elemen_pedoman": "B3-35",
+    "sumber_resmi": "Kementerian Pariwisata, Asisten Deputi Strategi dan Komunikasi Pemasaran Pariwisata. Pedoman Strategi Pemasaran Pariwisata. Desember 2025, hlm. 38–39. Badan Pusat Statistik. Statistik Wisatawan Nusantara 2025 (perjalanan wisnus menurut provinsi asal). Badan Pusat Statistik. Statistik Indonesia 2026, Tabel 3.1.1. Teable analisis_tim_peneliti_v1: AN-B3-13 s.d. AN-B3-16, AN-B3-40. Keputusan Galih 26 Desember 2026.",
+    "tautan_sumber": "https://drive.google.com/file/d/12_i0SbLXy8RB0ddTlOnUOKIAAL3b4FNS/view https://www.bps.go.id/id/publication/2026/02/27/a43f03f45543dc4e9942f44c/statistik-indonesia-2026.html"
+  },
+  {
+    "nama_entitas": "Papua",
+    "jenis_klasifikasi": "Provinsi asal",
+    "segmen_pasar": "Wisnus",
+    "status_klasifikasi": "Potensial",
+    "alasan_tim": "Papua termasuk 33 provinsi asal Pasar Potensial wisnus, yaitu provinsi di luar lima Pasar Utama; 33 provinsi ini menyumbang 38,20% perjalanan dan 44,66% nilai belanja wisnus 2025 serta tumbuh 30,46% pada 2024–2025 (AN-B3-14, AN-B3-16, AN-B3-40). Daftar ini dicatat sebagai usulan tim peneliti sampai ditetapkan resmi oleh kementerian.",
+    "elemen_pedoman": "B3-35",
+    "sumber_resmi": "Kementerian Pariwisata, Asisten Deputi Strategi dan Komunikasi Pemasaran Pariwisata. Pedoman Strategi Pemasaran Pariwisata. Desember 2025, hlm. 38–39. Badan Pusat Statistik. Statistik Wisatawan Nusantara 2025 (perjalanan wisnus menurut provinsi asal). Badan Pusat Statistik. Statistik Indonesia 2026, Tabel 3.1.1. Teable analisis_tim_peneliti_v1: AN-B3-13 s.d. AN-B3-16, AN-B3-40. Keputusan Galih 26 Desember 2026.",
+    "tautan_sumber": "https://drive.google.com/file/d/12_i0SbLXy8RB0ddTlOnUOKIAAL3b4FNS/view https://www.bps.go.id/id/publication/2026/02/27/a43f03f45543dc4e9942f44c/statistik-indonesia-2026.html"
+  },
+  {
+    "nama_entitas": "Kalimantan Utara",
+    "jenis_klasifikasi": "Provinsi asal",
+    "segmen_pasar": "Wisnus",
+    "status_klasifikasi": "Potensial",
+    "alasan_tim": "Kalimantan Utara termasuk 33 provinsi asal Pasar Potensial wisnus, yaitu provinsi di luar lima Pasar Utama; 33 provinsi ini menyumbang 38,20% perjalanan dan 44,66% nilai belanja wisnus 2025 serta tumbuh 30,46% pada 2024–2025 (AN-B3-14, AN-B3-16, AN-B3-40). Daftar ini dicatat sebagai usulan tim peneliti sampai ditetapkan resmi oleh kementerian.",
+    "elemen_pedoman": "B3-35",
+    "sumber_resmi": "Kementerian Pariwisata, Asisten Deputi Strategi dan Komunikasi Pemasaran Pariwisata. Pedoman Strategi Pemasaran Pariwisata. Desember 2025, hlm. 38–39. Badan Pusat Statistik. Statistik Wisatawan Nusantara 2025 (perjalanan wisnus menurut provinsi asal). Badan Pusat Statistik. Statistik Indonesia 2026, Tabel 3.1.1. Teable analisis_tim_peneliti_v1: AN-B3-13 s.d. AN-B3-16, AN-B3-40. Keputusan Galih 26 Desember 2026.",
+    "tautan_sumber": "https://drive.google.com/file/d/12_i0SbLXy8RB0ddTlOnUOKIAAL3b4FNS/view https://www.bps.go.id/id/publication/2026/02/27/a43f03f45543dc4e9942f44c/statistik-indonesia-2026.html"
+  },
+  {
+    "nama_entitas": "Papua Barat Daya",
+    "jenis_klasifikasi": "Provinsi asal",
+    "segmen_pasar": "Wisnus",
+    "status_klasifikasi": "Potensial",
+    "alasan_tim": "Papua Barat Daya termasuk 33 provinsi asal Pasar Potensial wisnus, yaitu provinsi di luar lima Pasar Utama; 33 provinsi ini menyumbang 38,20% perjalanan dan 44,66% nilai belanja wisnus 2025 serta tumbuh 30,46% pada 2024–2025 (AN-B3-14, AN-B3-16, AN-B3-40). Daftar ini dicatat sebagai usulan tim peneliti sampai ditetapkan resmi oleh kementerian.",
+    "elemen_pedoman": "B3-35",
+    "sumber_resmi": "Kementerian Pariwisata, Asisten Deputi Strategi dan Komunikasi Pemasaran Pariwisata. Pedoman Strategi Pemasaran Pariwisata. Desember 2025, hlm. 38–39. Badan Pusat Statistik. Statistik Wisatawan Nusantara 2025 (perjalanan wisnus menurut provinsi asal). Badan Pusat Statistik. Statistik Indonesia 2026, Tabel 3.1.1. Teable analisis_tim_peneliti_v1: AN-B3-13 s.d. AN-B3-16, AN-B3-40. Keputusan Galih 26 Desember 2026.",
+    "tautan_sumber": "https://drive.google.com/file/d/12_i0SbLXy8RB0ddTlOnUOKIAAL3b4FNS/view https://www.bps.go.id/id/publication/2026/02/27/a43f03f45543dc4e9942f44c/statistik-indonesia-2026.html"
+  },
+  {
+    "nama_entitas": "Papua Tengah",
+    "jenis_klasifikasi": "Provinsi asal",
+    "segmen_pasar": "Wisnus",
+    "status_klasifikasi": "Potensial",
+    "alasan_tim": "Papua Tengah termasuk 33 provinsi asal Pasar Potensial wisnus, yaitu provinsi di luar lima Pasar Utama; 33 provinsi ini menyumbang 38,20% perjalanan dan 44,66% nilai belanja wisnus 2025 serta tumbuh 30,46% pada 2024–2025 (AN-B3-14, AN-B3-16, AN-B3-40). Daftar ini dicatat sebagai usulan tim peneliti sampai ditetapkan resmi oleh kementerian.",
+    "elemen_pedoman": "B3-35",
+    "sumber_resmi": "Kementerian Pariwisata, Asisten Deputi Strategi dan Komunikasi Pemasaran Pariwisata. Pedoman Strategi Pemasaran Pariwisata. Desember 2025, hlm. 38–39. Badan Pusat Statistik. Statistik Wisatawan Nusantara 2025 (perjalanan wisnus menurut provinsi asal). Badan Pusat Statistik. Statistik Indonesia 2026, Tabel 3.1.1. Teable analisis_tim_peneliti_v1: AN-B3-13 s.d. AN-B3-16, AN-B3-40. Keputusan Galih 26 Desember 2026.",
+    "tautan_sumber": "https://drive.google.com/file/d/12_i0SbLXy8RB0ddTlOnUOKIAAL3b4FNS/view https://www.bps.go.id/id/publication/2026/02/27/a43f03f45543dc4e9942f44c/statistik-indonesia-2026.html"
+  },
+  {
+    "nama_entitas": "Papua Pegunungan",
+    "jenis_klasifikasi": "Provinsi asal",
+    "segmen_pasar": "Wisnus",
+    "status_klasifikasi": "Potensial",
+    "alasan_tim": "Papua Pegunungan termasuk 33 provinsi asal Pasar Potensial wisnus, yaitu provinsi di luar lima Pasar Utama; 33 provinsi ini menyumbang 38,20% perjalanan dan 44,66% nilai belanja wisnus 2025 serta tumbuh 30,46% pada 2024–2025 (AN-B3-14, AN-B3-16, AN-B3-40). Daftar ini dicatat sebagai usulan tim peneliti sampai ditetapkan resmi oleh kementerian.",
+    "elemen_pedoman": "B3-35",
+    "sumber_resmi": "Kementerian Pariwisata, Asisten Deputi Strategi dan Komunikasi Pemasaran Pariwisata. Pedoman Strategi Pemasaran Pariwisata. Desember 2025, hlm. 38–39. Badan Pusat Statistik. Statistik Wisatawan Nusantara 2025 (perjalanan wisnus menurut provinsi asal). Badan Pusat Statistik. Statistik Indonesia 2026, Tabel 3.1.1. Teable analisis_tim_peneliti_v1: AN-B3-13 s.d. AN-B3-16, AN-B3-40. Keputusan Galih 26 Desember 2026.",
+    "tautan_sumber": "https://drive.google.com/file/d/12_i0SbLXy8RB0ddTlOnUOKIAAL3b4FNS/view https://www.bps.go.id/id/publication/2026/02/27/a43f03f45543dc4e9942f44c/statistik-indonesia-2026.html"
+  },
+  {
+    "nama_entitas": "Papua Barat",
+    "jenis_klasifikasi": "Provinsi asal",
+    "segmen_pasar": "Wisnus",
+    "status_klasifikasi": "Potensial",
+    "alasan_tim": "Papua Barat termasuk 33 provinsi asal Pasar Potensial wisnus, yaitu provinsi di luar lima Pasar Utama; 33 provinsi ini menyumbang 38,20% perjalanan dan 44,66% nilai belanja wisnus 2025 serta tumbuh 30,46% pada 2024–2025 (AN-B3-14, AN-B3-16, AN-B3-40). Daftar ini dicatat sebagai usulan tim peneliti sampai ditetapkan resmi oleh kementerian.",
+    "elemen_pedoman": "B3-35",
+    "sumber_resmi": "Kementerian Pariwisata, Asisten Deputi Strategi dan Komunikasi Pemasaran Pariwisata. Pedoman Strategi Pemasaran Pariwisata. Desember 2025, hlm. 38–39. Badan Pusat Statistik. Statistik Wisatawan Nusantara 2025 (perjalanan wisnus menurut provinsi asal). Badan Pusat Statistik. Statistik Indonesia 2026, Tabel 3.1.1. Teable analisis_tim_peneliti_v1: AN-B3-13 s.d. AN-B3-16, AN-B3-40. Keputusan Galih 26 Desember 2026.",
+    "tautan_sumber": "https://drive.google.com/file/d/12_i0SbLXy8RB0ddTlOnUOKIAAL3b4FNS/view https://www.bps.go.id/id/publication/2026/02/27/a43f03f45543dc4e9942f44c/statistik-indonesia-2026.html"
+  },
+  {
+    "nama_entitas": "Papua Selatan",
+    "jenis_klasifikasi": "Provinsi asal",
+    "segmen_pasar": "Wisnus",
+    "status_klasifikasi": "Potensial",
+    "alasan_tim": "Papua Selatan termasuk 33 provinsi asal Pasar Potensial wisnus, yaitu provinsi di luar lima Pasar Utama; 33 provinsi ini menyumbang 38,20% perjalanan dan 44,66% nilai belanja wisnus 2025 serta tumbuh 30,46% pada 2024–2025 (AN-B3-14, AN-B3-16, AN-B3-40). Daftar ini dicatat sebagai usulan tim peneliti sampai ditetapkan resmi oleh kementerian.",
+    "elemen_pedoman": "B3-35",
+    "sumber_resmi": "Kementerian Pariwisata, Asisten Deputi Strategi dan Komunikasi Pemasaran Pariwisata. Pedoman Strategi Pemasaran Pariwisata. Desember 2025, hlm. 38–39. Badan Pusat Statistik. Statistik Wisatawan Nusantara 2025 (perjalanan wisnus menurut provinsi asal). Badan Pusat Statistik. Statistik Indonesia 2026, Tabel 3.1.1. Teable analisis_tim_peneliti_v1: AN-B3-13 s.d. AN-B3-16, AN-B3-40. Keputusan Galih 26 Desember 2026.",
+    "tautan_sumber": "https://drive.google.com/file/d/12_i0SbLXy8RB0ddTlOnUOKIAAL3b4FNS/view https://www.bps.go.id/id/publication/2026/02/27/a43f03f45543dc4e9942f44c/statistik-indonesia-2026.html"
+  },
+  {
+    "nama_entitas": "Perkotaan",
+    "jenis_klasifikasi": "Minat",
+    "segmen_pasar": "Wisman",
+    "status_klasifikasi": "Utama",
+    "alasan_tim": "Perkotaan termasuk lima Minat Utama wisman karena proporsinya di atas 30% pada PES 2025 (59,88%), selaras dengan lima Minat Utama pada Draf Bab 3 v3 Tim Prisma (AN-B3-10, AN-B3-11). Pembagian ini dicatat sebagai hasil analisis tim peneliti.",
+    "elemen_pedoman": "B3-24",
+    "sumber_resmi": "Kementerian Pariwisata, Asisten Deputi Strategi dan Komunikasi Pemasaran Pariwisata. Pedoman Strategi Pemasaran Pariwisata. Desember 2025, hlm. 35–36. Badan Pusat Statistik. Statistik Pengeluaran Wisatawan Mancanegara (PES) 2025, proporsi minat wisman. Kementerian Pariwisata, Deputi Bidang Pemasaran. Laporan Kinerja Deputi Bidang Pemasaran 2025. Tim Prisma (tim penyusun sebelumnya). Draf Bab 3 Formulasi Strategi Pemasaran Pariwisata v3, 7 Desember 2026, Subbab 3.1.3. Teable analisis_tim_peneliti_v1: AN-B3-09 s.d. AN-B3-12. Keputusan Galih 26 Desember 2026.",
+    "tautan_sumber": "https://drive.google.com/file/d/12_i0SbLXy8RB0ddTlOnUOKIAAL3b4FNS/view https://drive.google.com/file/d/1zPgaxzVZlb3Cz8PZAMFQkr4BWYA1AUMY/view"
+  },
+  {
+    "nama_entitas": "Gastronomi",
+    "jenis_klasifikasi": "Minat",
+    "segmen_pasar": "Wisman",
+    "status_klasifikasi": "Utama",
+    "alasan_tim": "Gastronomi termasuk lima Minat Utama wisman karena proporsinya di atas 30% pada PES 2025 (58,34%), selaras dengan lima Minat Utama pada Draf Bab 3 v3 Tim Prisma (AN-B3-10, AN-B3-11). Pembagian ini dicatat sebagai hasil analisis tim peneliti. Minat ini juga termasuk lima ceruk pasar Pariwisata Naik Kelas (gastronomi, bahari, kebugaran/wellness, wastra, serta seni dan desain) yang dicatat sebagai usulan Kementerian Pariwisata dan Fokus Minat; kelima ceruk usulan tersebut tetap dikejar. Karena sudah sejalan kuat dengan minat pasar saat ini, upaya pemasarannya relatif lebih efisien.",
+    "elemen_pedoman": "B3-24",
+    "sumber_resmi": "Kementerian Pariwisata, Asisten Deputi Strategi dan Komunikasi Pemasaran Pariwisata. Pedoman Strategi Pemasaran Pariwisata. Desember 2025, hlm. 35–36. Badan Pusat Statistik. Statistik Pengeluaran Wisatawan Mancanegara (PES) 2025, proporsi minat wisman. Kementerian Pariwisata, Deputi Bidang Pemasaran. Laporan Kinerja Deputi Bidang Pemasaran 2025. Tim Prisma (tim penyusun sebelumnya). Draf Bab 3 Formulasi Strategi Pemasaran Pariwisata v3, 7 Desember 2026, Subbab 3.1.3. Teable analisis_tim_peneliti_v1: AN-B3-09 s.d. AN-B3-12. Keputusan Galih 26 Desember 2026.",
+    "tautan_sumber": "https://drive.google.com/file/d/12_i0SbLXy8RB0ddTlOnUOKIAAL3b4FNS/view https://drive.google.com/file/d/1zPgaxzVZlb3Cz8PZAMFQkr4BWYA1AUMY/view"
+  },
+  {
+    "nama_entitas": "Bahari",
+    "jenis_klasifikasi": "Minat",
+    "segmen_pasar": "Wisman",
+    "status_klasifikasi": "Utama",
+    "alasan_tim": "Bahari termasuk lima Minat Utama wisman karena proporsinya di atas 30% pada PES 2025 (52,60%), selaras dengan lima Minat Utama pada Draf Bab 3 v3 Tim Prisma (AN-B3-10, AN-B3-11). Pembagian ini dicatat sebagai hasil analisis tim peneliti. Minat ini juga termasuk lima ceruk pasar Pariwisata Naik Kelas (gastronomi, bahari, kebugaran/wellness, wastra, serta seni dan desain) yang dicatat sebagai usulan Kementerian Pariwisata dan Fokus Minat; kelima ceruk usulan tersebut tetap dikejar. Karena sudah sejalan kuat dengan minat pasar saat ini, upaya pemasarannya relatif lebih efisien.",
+    "elemen_pedoman": "B3-24",
+    "sumber_resmi": "Kementerian Pariwisata, Asisten Deputi Strategi dan Komunikasi Pemasaran Pariwisata. Pedoman Strategi Pemasaran Pariwisata. Desember 2025, hlm. 35–36. Badan Pusat Statistik. Statistik Pengeluaran Wisatawan Mancanegara (PES) 2025, proporsi minat wisman. Kementerian Pariwisata, Deputi Bidang Pemasaran. Laporan Kinerja Deputi Bidang Pemasaran 2025. Tim Prisma (tim penyusun sebelumnya). Draf Bab 3 Formulasi Strategi Pemasaran Pariwisata v3, 7 Desember 2026, Subbab 3.1.3. Teable analisis_tim_peneliti_v1: AN-B3-09 s.d. AN-B3-12. Keputusan Galih 26 Desember 2026.",
+    "tautan_sumber": "https://drive.google.com/file/d/12_i0SbLXy8RB0ddTlOnUOKIAAL3b4FNS/view https://drive.google.com/file/d/1zPgaxzVZlb3Cz8PZAMFQkr4BWYA1AUMY/view"
+  },
+  {
+    "nama_entitas": "Budaya berwujud (situs)",
+    "jenis_klasifikasi": "Minat",
+    "segmen_pasar": "Wisman",
+    "status_klasifikasi": "Utama",
+    "alasan_tim": "Budaya berwujud (situs) termasuk lima Minat Utama wisman karena proporsinya di atas 30% pada PES 2025 (37,39%), selaras dengan lima Minat Utama pada Draf Bab 3 v3 Tim Prisma (AN-B3-10, AN-B3-11). Pembagian ini dicatat sebagai hasil analisis tim peneliti.",
+    "elemen_pedoman": "B3-24",
+    "sumber_resmi": "Kementerian Pariwisata, Asisten Deputi Strategi dan Komunikasi Pemasaran Pariwisata. Pedoman Strategi Pemasaran Pariwisata. Desember 2025, hlm. 35–36. Badan Pusat Statistik. Statistik Pengeluaran Wisatawan Mancanegara (PES) 2025, proporsi minat wisman. Kementerian Pariwisata, Deputi Bidang Pemasaran. Laporan Kinerja Deputi Bidang Pemasaran 2025. Tim Prisma (tim penyusun sebelumnya). Draf Bab 3 Formulasi Strategi Pemasaran Pariwisata v3, 7 Desember 2026, Subbab 3.1.3. Teable analisis_tim_peneliti_v1: AN-B3-09 s.d. AN-B3-12. Keputusan Galih 26 Desember 2026.",
+    "tautan_sumber": "https://drive.google.com/file/d/12_i0SbLXy8RB0ddTlOnUOKIAAL3b4FNS/view https://drive.google.com/file/d/1zPgaxzVZlb3Cz8PZAMFQkr4BWYA1AUMY/view"
+  },
+  {
+    "nama_entitas": "Petualangan",
+    "jenis_klasifikasi": "Minat",
+    "segmen_pasar": "Wisman",
+    "status_klasifikasi": "Utama",
+    "alasan_tim": "Petualangan termasuk lima Minat Utama wisman karena proporsinya di atas 30% pada PES 2025 (33,85%), selaras dengan lima Minat Utama pada Draf Bab 3 v3 Tim Prisma (AN-B3-10, AN-B3-11). Pembagian ini dicatat sebagai hasil analisis tim peneliti.",
+    "elemen_pedoman": "B3-24",
+    "sumber_resmi": "Kementerian Pariwisata, Asisten Deputi Strategi dan Komunikasi Pemasaran Pariwisata. Pedoman Strategi Pemasaran Pariwisata. Desember 2025, hlm. 35–36. Badan Pusat Statistik. Statistik Pengeluaran Wisatawan Mancanegara (PES) 2025, proporsi minat wisman. Kementerian Pariwisata, Deputi Bidang Pemasaran. Laporan Kinerja Deputi Bidang Pemasaran 2025. Tim Prisma (tim penyusun sebelumnya). Draf Bab 3 Formulasi Strategi Pemasaran Pariwisata v3, 7 Desember 2026, Subbab 3.1.3. Teable analisis_tim_peneliti_v1: AN-B3-09 s.d. AN-B3-12. Keputusan Galih 26 Desember 2026.",
+    "tautan_sumber": "https://drive.google.com/file/d/12_i0SbLXy8RB0ddTlOnUOKIAAL3b4FNS/view https://drive.google.com/file/d/1zPgaxzVZlb3Cz8PZAMFQkr4BWYA1AUMY/view"
+  },
+  {
+    "nama_entitas": "Ekowisata/lingkungan",
+    "jenis_klasifikasi": "Minat",
+    "segmen_pasar": "Wisman",
+    "status_klasifikasi": "Potensial",
+    "alasan_tim": "Ekowisata/lingkungan termasuk sembilan Minat Potensial wisman karena proporsinya di bawah 30% pada PES 2025 (28,70%) (AN-B3-10, AN-B3-12). Pembagian ini dicatat sebagai hasil analisis tim peneliti.",
+    "elemen_pedoman": "B3-25",
+    "sumber_resmi": "Kementerian Pariwisata, Asisten Deputi Strategi dan Komunikasi Pemasaran Pariwisata. Pedoman Strategi Pemasaran Pariwisata. Desember 2025, hlm. 35–36. Badan Pusat Statistik. Statistik Pengeluaran Wisatawan Mancanegara (PES) 2025, proporsi minat wisman. Kementerian Pariwisata, Deputi Bidang Pemasaran. Laporan Kinerja Deputi Bidang Pemasaran 2025. Tim Prisma (tim penyusun sebelumnya). Draf Bab 3 Formulasi Strategi Pemasaran Pariwisata v3, 7 Desember 2026, Subbab 3.1.3. Teable analisis_tim_peneliti_v1: AN-B3-09 s.d. AN-B3-12. Keputusan Galih 26 Desember 2026.",
+    "tautan_sumber": "https://drive.google.com/file/d/12_i0SbLXy8RB0ddTlOnUOKIAAL3b4FNS/view https://drive.google.com/file/d/1zPgaxzVZlb3Cz8PZAMFQkr4BWYA1AUMY/view"
+  },
+  {
+    "nama_entitas": "Pedesaan",
+    "jenis_klasifikasi": "Minat",
+    "segmen_pasar": "Wisman",
+    "status_klasifikasi": "Potensial",
+    "alasan_tim": "Pedesaan termasuk sembilan Minat Potensial wisman karena proporsinya di bawah 30% pada PES 2025 (27,02%) (AN-B3-10, AN-B3-12). Pembagian ini dicatat sebagai hasil analisis tim peneliti.",
+    "elemen_pedoman": "B3-25",
+    "sumber_resmi": "Kementerian Pariwisata, Asisten Deputi Strategi dan Komunikasi Pemasaran Pariwisata. Pedoman Strategi Pemasaran Pariwisata. Desember 2025, hlm. 35–36. Badan Pusat Statistik. Statistik Pengeluaran Wisatawan Mancanegara (PES) 2025, proporsi minat wisman. Kementerian Pariwisata, Deputi Bidang Pemasaran. Laporan Kinerja Deputi Bidang Pemasaran 2025. Tim Prisma (tim penyusun sebelumnya). Draf Bab 3 Formulasi Strategi Pemasaran Pariwisata v3, 7 Desember 2026, Subbab 3.1.3. Teable analisis_tim_peneliti_v1: AN-B3-09 s.d. AN-B3-12. Keputusan Galih 26 Desember 2026.",
+    "tautan_sumber": "https://drive.google.com/file/d/12_i0SbLXy8RB0ddTlOnUOKIAAL3b4FNS/view https://drive.google.com/file/d/1zPgaxzVZlb3Cz8PZAMFQkr4BWYA1AUMY/view"
+  },
+  {
+    "nama_entitas": "Kebugaran/wellness",
+    "jenis_klasifikasi": "Minat",
+    "segmen_pasar": "Wisman",
+    "status_klasifikasi": "Potensial",
+    "alasan_tim": "Kebugaran/wellness termasuk sembilan Minat Potensial wisman karena proporsinya di bawah 30% pada PES 2025 (24,75%) (AN-B3-10, AN-B3-12). Pembagian ini dicatat sebagai hasil analisis tim peneliti. Minat ini juga termasuk lima ceruk pasar Pariwisata Naik Kelas (gastronomi, bahari, kebugaran/wellness, wastra, serta seni dan desain) yang dicatat sebagai usulan Kementerian Pariwisata dan Fokus Minat; kelima ceruk usulan tersebut tetap dikejar. Pengembangannya membutuhkan upaya lebih besar dan penyasaran selektif pada segmen belanja tinggi atau pasar tertentu.",
+    "elemen_pedoman": "B3-25",
+    "sumber_resmi": "Kementerian Pariwisata, Asisten Deputi Strategi dan Komunikasi Pemasaran Pariwisata. Pedoman Strategi Pemasaran Pariwisata. Desember 2025, hlm. 35–36. Badan Pusat Statistik. Statistik Pengeluaran Wisatawan Mancanegara (PES) 2025, proporsi minat wisman. Kementerian Pariwisata, Deputi Bidang Pemasaran. Laporan Kinerja Deputi Bidang Pemasaran 2025. Tim Prisma (tim penyusun sebelumnya). Draf Bab 3 Formulasi Strategi Pemasaran Pariwisata v3, 7 Desember 2026, Subbab 3.1.3. Teable analisis_tim_peneliti_v1: AN-B3-09 s.d. AN-B3-12. Keputusan Galih 26 Desember 2026.",
+    "tautan_sumber": "https://drive.google.com/file/d/12_i0SbLXy8RB0ddTlOnUOKIAAL3b4FNS/view https://drive.google.com/file/d/1zPgaxzVZlb3Cz8PZAMFQkr4BWYA1AUMY/view"
+  },
+  {
+    "nama_entitas": "Religi",
+    "jenis_klasifikasi": "Minat",
+    "segmen_pasar": "Wisman",
+    "status_klasifikasi": "Potensial",
+    "alasan_tim": "Religi termasuk sembilan Minat Potensial wisman karena proporsinya di bawah 30% pada PES 2025 (13,70%) (AN-B3-10, AN-B3-12). Pembagian ini dicatat sebagai hasil analisis tim peneliti.",
+    "elemen_pedoman": "B3-25",
+    "sumber_resmi": "Kementerian Pariwisata, Asisten Deputi Strategi dan Komunikasi Pemasaran Pariwisata. Pedoman Strategi Pemasaran Pariwisata. Desember 2025, hlm. 35–36. Badan Pusat Statistik. Statistik Pengeluaran Wisatawan Mancanegara (PES) 2025, proporsi minat wisman. Kementerian Pariwisata, Deputi Bidang Pemasaran. Laporan Kinerja Deputi Bidang Pemasaran 2025. Tim Prisma (tim penyusun sebelumnya). Draf Bab 3 Formulasi Strategi Pemasaran Pariwisata v3, 7 Desember 2026, Subbab 3.1.3. Teable analisis_tim_peneliti_v1: AN-B3-09 s.d. AN-B3-12. Keputusan Galih 26 Desember 2026.",
+    "tautan_sumber": "https://drive.google.com/file/d/12_i0SbLXy8RB0ddTlOnUOKIAAL3b4FNS/view https://drive.google.com/file/d/1zPgaxzVZlb3Cz8PZAMFQkr4BWYA1AUMY/view"
+  },
+  {
+    "nama_entitas": "Budaya tak benda",
+    "jenis_klasifikasi": "Minat",
+    "segmen_pasar": "Wisman",
+    "status_klasifikasi": "Potensial",
+    "alasan_tim": "Budaya tak benda termasuk sembilan Minat Potensial wisman karena proporsinya di bawah 30% pada PES 2025 (11,32%) (AN-B3-10, AN-B3-12). Pembagian ini dicatat sebagai hasil analisis tim peneliti. Budaya tak benda menjadi ukuran terdekat bagi dua ceruk usulan Kementerian Pariwisata, yaitu wastra serta seni dan desain, yang belum menjadi kategori minat tersendiri; keduanya tetap dikejar sesuai usulan kementerian, dengan upaya, waktu, kurasi produk, dan edukasi pasar yang jauh lebih besar.",
+    "elemen_pedoman": "B3-25",
+    "sumber_resmi": "Kementerian Pariwisata, Asisten Deputi Strategi dan Komunikasi Pemasaran Pariwisata. Pedoman Strategi Pemasaran Pariwisata. Desember 2025, hlm. 35–36. Badan Pusat Statistik. Statistik Pengeluaran Wisatawan Mancanegara (PES) 2025, proporsi minat wisman. Kementerian Pariwisata, Deputi Bidang Pemasaran. Laporan Kinerja Deputi Bidang Pemasaran 2025. Tim Prisma (tim penyusun sebelumnya). Draf Bab 3 Formulasi Strategi Pemasaran Pariwisata v3, 7 Desember 2026, Subbab 3.1.3. Teable analisis_tim_peneliti_v1: AN-B3-09 s.d. AN-B3-12. Keputusan Galih 26 Desember 2026.",
+    "tautan_sumber": "https://drive.google.com/file/d/12_i0SbLXy8RB0ddTlOnUOKIAAL3b4FNS/view https://drive.google.com/file/d/1zPgaxzVZlb3Cz8PZAMFQkr4BWYA1AUMY/view"
+  },
+  {
+    "nama_entitas": "Geopark",
+    "jenis_klasifikasi": "Minat",
+    "segmen_pasar": "Wisman",
+    "status_klasifikasi": "Potensial",
+    "alasan_tim": "Geopark termasuk sembilan Minat Potensial wisman karena proporsinya di bawah 30% pada PES 2025 (10,51%) (AN-B3-10, AN-B3-12). Pembagian ini dicatat sebagai hasil analisis tim peneliti.",
+    "elemen_pedoman": "B3-25",
+    "sumber_resmi": "Kementerian Pariwisata, Asisten Deputi Strategi dan Komunikasi Pemasaran Pariwisata. Pedoman Strategi Pemasaran Pariwisata. Desember 2025, hlm. 35–36. Badan Pusat Statistik. Statistik Pengeluaran Wisatawan Mancanegara (PES) 2025, proporsi minat wisman. Kementerian Pariwisata, Deputi Bidang Pemasaran. Laporan Kinerja Deputi Bidang Pemasaran 2025. Tim Prisma (tim penyusun sebelumnya). Draf Bab 3 Formulasi Strategi Pemasaran Pariwisata v3, 7 Desember 2026, Subbab 3.1.3. Teable analisis_tim_peneliti_v1: AN-B3-09 s.d. AN-B3-12. Keputusan Galih 26 Desember 2026.",
+    "tautan_sumber": "https://drive.google.com/file/d/12_i0SbLXy8RB0ddTlOnUOKIAAL3b4FNS/view https://drive.google.com/file/d/1zPgaxzVZlb3Cz8PZAMFQkr4BWYA1AUMY/view"
+  },
+  {
+    "nama_entitas": "MICE",
+    "jenis_klasifikasi": "Minat",
+    "segmen_pasar": "Wisman",
+    "status_klasifikasi": "Potensial",
+    "alasan_tim": "MICE termasuk sembilan Minat Potensial wisman karena proporsinya di bawah 30% pada PES 2025 (9,96%) (AN-B3-10, AN-B3-12). Pembagian ini dicatat sebagai hasil analisis tim peneliti.",
+    "elemen_pedoman": "B3-25",
+    "sumber_resmi": "Kementerian Pariwisata, Asisten Deputi Strategi dan Komunikasi Pemasaran Pariwisata. Pedoman Strategi Pemasaran Pariwisata. Desember 2025, hlm. 35–36. Badan Pusat Statistik. Statistik Pengeluaran Wisatawan Mancanegara (PES) 2025, proporsi minat wisman. Kementerian Pariwisata, Deputi Bidang Pemasaran. Laporan Kinerja Deputi Bidang Pemasaran 2025. Tim Prisma (tim penyusun sebelumnya). Draf Bab 3 Formulasi Strategi Pemasaran Pariwisata v3, 7 Desember 2026, Subbab 3.1.3. Teable analisis_tim_peneliti_v1: AN-B3-09 s.d. AN-B3-12. Keputusan Galih 26 Desember 2026.",
+    "tautan_sumber": "https://drive.google.com/file/d/12_i0SbLXy8RB0ddTlOnUOKIAAL3b4FNS/view https://drive.google.com/file/d/1zPgaxzVZlb3Cz8PZAMFQkr4BWYA1AUMY/view"
+  },
+  {
+    "nama_entitas": "Olahraga",
+    "jenis_klasifikasi": "Minat",
+    "segmen_pasar": "Wisman",
+    "status_klasifikasi": "Potensial",
+    "alasan_tim": "Olahraga termasuk sembilan Minat Potensial wisman karena proporsinya di bawah 30% pada PES 2025 (8,69%) (AN-B3-10, AN-B3-12). Pembagian ini dicatat sebagai hasil analisis tim peneliti.",
+    "elemen_pedoman": "B3-25",
+    "sumber_resmi": "Kementerian Pariwisata, Asisten Deputi Strategi dan Komunikasi Pemasaran Pariwisata. Pedoman Strategi Pemasaran Pariwisata. Desember 2025, hlm. 35–36. Badan Pusat Statistik. Statistik Pengeluaran Wisatawan Mancanegara (PES) 2025, proporsi minat wisman. Kementerian Pariwisata, Deputi Bidang Pemasaran. Laporan Kinerja Deputi Bidang Pemasaran 2025. Tim Prisma (tim penyusun sebelumnya). Draf Bab 3 Formulasi Strategi Pemasaran Pariwisata v3, 7 Desember 2026, Subbab 3.1.3. Teable analisis_tim_peneliti_v1: AN-B3-09 s.d. AN-B3-12. Keputusan Galih 26 Desember 2026.",
+    "tautan_sumber": "https://drive.google.com/file/d/12_i0SbLXy8RB0ddTlOnUOKIAAL3b4FNS/view https://drive.google.com/file/d/1zPgaxzVZlb3Cz8PZAMFQkr4BWYA1AUMY/view"
+  },
+  {
+    "nama_entitas": "Medis",
+    "jenis_klasifikasi": "Minat",
+    "segmen_pasar": "Wisman",
+    "status_klasifikasi": "Potensial",
+    "alasan_tim": "Medis termasuk sembilan Minat Potensial wisman karena proporsinya di bawah 30% pada PES 2025 (2,28%) (AN-B3-10, AN-B3-12). Pembagian ini dicatat sebagai hasil analisis tim peneliti. Medis memiliki proporsi sangat kecil dan dicatat tanpa arahan pengembangan khusus.",
+    "elemen_pedoman": "B3-25",
+    "sumber_resmi": "Kementerian Pariwisata, Asisten Deputi Strategi dan Komunikasi Pemasaran Pariwisata. Pedoman Strategi Pemasaran Pariwisata. Desember 2025, hlm. 35–36. Badan Pusat Statistik. Statistik Pengeluaran Wisatawan Mancanegara (PES) 2025, proporsi minat wisman. Kementerian Pariwisata, Deputi Bidang Pemasaran. Laporan Kinerja Deputi Bidang Pemasaran 2025. Tim Prisma (tim penyusun sebelumnya). Draf Bab 3 Formulasi Strategi Pemasaran Pariwisata v3, 7 Desember 2026, Subbab 3.1.3. Teable analisis_tim_peneliti_v1: AN-B3-09 s.d. AN-B3-12. Keputusan Galih 26 Desember 2026.",
+    "tautan_sumber": "https://drive.google.com/file/d/12_i0SbLXy8RB0ddTlOnUOKIAAL3b4FNS/view https://drive.google.com/file/d/1zPgaxzVZlb3Cz8PZAMFQkr4BWYA1AUMY/view"
+  },
+  {
+    "nama_entitas": "Wisata Perkotaan",
+    "jenis_klasifikasi": "Minat",
+    "segmen_pasar": "Wisnus",
+    "status_klasifikasi": "Utama",
+    "alasan_tim": "Wisata Perkotaan (18,33%) termasuk empat Minat Utama wisnus sebagai penggerak kunjungan, yaitu empat kegiatan dengan proporsi terbesar setelah kuliner dikeluarkan sebagai minat pendamping (AN-B3-17, AN-B3-40). Daftar ini dicatat sebagai usulan tim peneliti sampai ditetapkan resmi oleh kementerian. Catatan minat terkait: Wisata Kuliner (43,60%) dicatat sebagai minat pendamping lintas minat, bukan Minat Utama, dan Wisata Edukasi (3,89%) dicatat sebagai minat bawaan/melekat pada destinasi budaya, seni, alam, dan petualangan; keduanya tidak dijadikan baris tersendiri agar tidak terjadi baris ganda (AN-B3-17, AN-B3-30, AN-B3-40).",
+    "elemen_pedoman": "B3-38",
+    "sumber_resmi": "Kementerian Pariwisata, Asisten Deputi Strategi dan Komunikasi Pemasaran Pariwisata. Pedoman Strategi Pemasaran Pariwisata. Desember 2025, hlm. 41. Badan Pusat Statistik. Statistik Wisatawan Nusantara 2025, jenis kegiatan wisata wisnus menurut provinsi asal. Teable analisis_tim_peneliti_v1: AN-B3-13, AN-B3-17, AN-B3-18, AN-B3-30, AN-B3-40. Keputusan Galih 26 Desember 2026.",
+    "tautan_sumber": "https://drive.google.com/file/d/12_i0SbLXy8RB0ddTlOnUOKIAAL3b4FNS/view"
+  },
+  {
+    "nama_entitas": "Wisata Pegunungan",
+    "jenis_klasifikasi": "Minat",
+    "segmen_pasar": "Wisnus",
+    "status_klasifikasi": "Utama",
+    "alasan_tim": "Wisata Pegunungan (16,20%) termasuk empat Minat Utama wisnus sebagai penggerak kunjungan, yaitu empat kegiatan dengan proporsi terbesar setelah kuliner dikeluarkan sebagai minat pendamping (AN-B3-17, AN-B3-40). Daftar ini dicatat sebagai usulan tim peneliti sampai ditetapkan resmi oleh kementerian. Catatan minat terkait: Wisata Kuliner (43,60%) dicatat sebagai minat pendamping lintas minat, bukan Minat Utama, dan Wisata Edukasi (3,89%) dicatat sebagai minat bawaan/melekat pada destinasi budaya, seni, alam, dan petualangan; keduanya tidak dijadikan baris tersendiri agar tidak terjadi baris ganda (AN-B3-17, AN-B3-30, AN-B3-40).",
+    "elemen_pedoman": "B3-38",
+    "sumber_resmi": "Kementerian Pariwisata, Asisten Deputi Strategi dan Komunikasi Pemasaran Pariwisata. Pedoman Strategi Pemasaran Pariwisata. Desember 2025, hlm. 41. Badan Pusat Statistik. Statistik Wisatawan Nusantara 2025, jenis kegiatan wisata wisnus menurut provinsi asal. Teable analisis_tim_peneliti_v1: AN-B3-13, AN-B3-17, AN-B3-18, AN-B3-30, AN-B3-40. Keputusan Galih 26 Desember 2026.",
+    "tautan_sumber": "https://drive.google.com/file/d/12_i0SbLXy8RB0ddTlOnUOKIAAL3b4FNS/view"
+  },
+  {
+    "nama_entitas": "Wisata Olahraga dan Kesenian",
+    "jenis_klasifikasi": "Minat",
+    "segmen_pasar": "Wisnus",
+    "status_klasifikasi": "Utama",
+    "alasan_tim": "Wisata Olahraga dan Kesenian (14,76%) termasuk empat Minat Utama wisnus sebagai penggerak kunjungan, yaitu empat kegiatan dengan proporsi terbesar setelah kuliner dikeluarkan sebagai minat pendamping (AN-B3-17, AN-B3-40). Daftar ini dicatat sebagai usulan tim peneliti sampai ditetapkan resmi oleh kementerian. Catatan minat terkait: Wisata Kuliner (43,60%) dicatat sebagai minat pendamping lintas minat, bukan Minat Utama, dan Wisata Edukasi (3,89%) dicatat sebagai minat bawaan/melekat pada destinasi budaya, seni, alam, dan petualangan; keduanya tidak dijadikan baris tersendiri agar tidak terjadi baris ganda (AN-B3-17, AN-B3-30, AN-B3-40).",
+    "elemen_pedoman": "B3-38",
+    "sumber_resmi": "Kementerian Pariwisata, Asisten Deputi Strategi dan Komunikasi Pemasaran Pariwisata. Pedoman Strategi Pemasaran Pariwisata. Desember 2025, hlm. 41. Badan Pusat Statistik. Statistik Wisatawan Nusantara 2025, jenis kegiatan wisata wisnus menurut provinsi asal. Teable analisis_tim_peneliti_v1: AN-B3-13, AN-B3-17, AN-B3-18, AN-B3-30, AN-B3-40. Keputusan Galih 26 Desember 2026.",
+    "tautan_sumber": "https://drive.google.com/file/d/12_i0SbLXy8RB0ddTlOnUOKIAAL3b4FNS/view"
+  },
+  {
+    "nama_entitas": "Wisata Pedesaan",
+    "jenis_klasifikasi": "Minat",
+    "segmen_pasar": "Wisnus",
+    "status_klasifikasi": "Utama",
+    "alasan_tim": "Wisata Pedesaan (14,36%) termasuk empat Minat Utama wisnus sebagai penggerak kunjungan, yaitu empat kegiatan dengan proporsi terbesar setelah kuliner dikeluarkan sebagai minat pendamping (AN-B3-17, AN-B3-40). Daftar ini dicatat sebagai usulan tim peneliti sampai ditetapkan resmi oleh kementerian. Catatan minat terkait: Wisata Kuliner (43,60%) dicatat sebagai minat pendamping lintas minat, bukan Minat Utama, dan Wisata Edukasi (3,89%) dicatat sebagai minat bawaan/melekat pada destinasi budaya, seni, alam, dan petualangan; keduanya tidak dijadikan baris tersendiri agar tidak terjadi baris ganda (AN-B3-17, AN-B3-30, AN-B3-40).",
+    "elemen_pedoman": "B3-38",
+    "sumber_resmi": "Kementerian Pariwisata, Asisten Deputi Strategi dan Komunikasi Pemasaran Pariwisata. Pedoman Strategi Pemasaran Pariwisata. Desember 2025, hlm. 41. Badan Pusat Statistik. Statistik Wisatawan Nusantara 2025, jenis kegiatan wisata wisnus menurut provinsi asal. Teable analisis_tim_peneliti_v1: AN-B3-13, AN-B3-17, AN-B3-18, AN-B3-30, AN-B3-40. Keputusan Galih 26 Desember 2026.",
+    "tautan_sumber": "https://drive.google.com/file/d/12_i0SbLXy8RB0ddTlOnUOKIAAL3b4FNS/view"
+  },
+  {
+    "nama_entitas": "Wisata Petualangan",
+    "jenis_klasifikasi": "Minat",
+    "segmen_pasar": "Wisnus",
+    "status_klasifikasi": "Potensial",
+    "alasan_tim": "Wisata Petualangan (11,79%) termasuk Minat Potensial wisnus karena volumenya belum besar dan memiliki daya tarik pada provinsi atau komunitas tertentu (AN-B3-18, AN-B3-40). Daftar ini dicatat sebagai usulan tim peneliti sampai ditetapkan resmi oleh kementerian. Catatan minat terkait: Wisata Kuliner (43,60%) dicatat sebagai minat pendamping lintas minat, bukan Minat Utama, dan Wisata Edukasi (3,89%) dicatat sebagai minat bawaan/melekat pada destinasi budaya, seni, alam, dan petualangan; keduanya tidak dijadikan baris tersendiri agar tidak terjadi baris ganda (AN-B3-17, AN-B3-30, AN-B3-40).",
+    "elemen_pedoman": "B3-39",
+    "sumber_resmi": "Kementerian Pariwisata, Asisten Deputi Strategi dan Komunikasi Pemasaran Pariwisata. Pedoman Strategi Pemasaran Pariwisata. Desember 2025, hlm. 41. Badan Pusat Statistik. Statistik Wisatawan Nusantara 2025, jenis kegiatan wisata wisnus menurut provinsi asal. Teable analisis_tim_peneliti_v1: AN-B3-13, AN-B3-17, AN-B3-18, AN-B3-30, AN-B3-40. Keputusan Galih 26 Desember 2026.",
+    "tautan_sumber": "https://drive.google.com/file/d/12_i0SbLXy8RB0ddTlOnUOKIAAL3b4FNS/view"
+  },
+  {
+    "nama_entitas": "Wisata Bisnis (MICE)",
+    "jenis_klasifikasi": "Minat",
+    "segmen_pasar": "Wisnus",
+    "status_klasifikasi": "Potensial",
+    "alasan_tim": "Wisata Bisnis (MICE) (11,72%) termasuk Minat Potensial wisnus karena volumenya belum besar dan memiliki daya tarik pada provinsi atau komunitas tertentu (AN-B3-18, AN-B3-40). Daftar ini dicatat sebagai usulan tim peneliti sampai ditetapkan resmi oleh kementerian. Catatan minat terkait: Wisata Kuliner (43,60%) dicatat sebagai minat pendamping lintas minat, bukan Minat Utama, dan Wisata Edukasi (3,89%) dicatat sebagai minat bawaan/melekat pada destinasi budaya, seni, alam, dan petualangan; keduanya tidak dijadikan baris tersendiri agar tidak terjadi baris ganda (AN-B3-17, AN-B3-30, AN-B3-40).",
+    "elemen_pedoman": "B3-39",
+    "sumber_resmi": "Kementerian Pariwisata, Asisten Deputi Strategi dan Komunikasi Pemasaran Pariwisata. Pedoman Strategi Pemasaran Pariwisata. Desember 2025, hlm. 41. Badan Pusat Statistik. Statistik Wisatawan Nusantara 2025, jenis kegiatan wisata wisnus menurut provinsi asal. Teable analisis_tim_peneliti_v1: AN-B3-13, AN-B3-17, AN-B3-18, AN-B3-30, AN-B3-40. Keputusan Galih 26 Desember 2026.",
+    "tautan_sumber": "https://drive.google.com/file/d/12_i0SbLXy8RB0ddTlOnUOKIAAL3b4FNS/view"
+  },
+  {
+    "nama_entitas": "Wisata Bahari",
+    "jenis_klasifikasi": "Minat",
+    "segmen_pasar": "Wisnus",
+    "status_klasifikasi": "Potensial",
+    "alasan_tim": "Wisata Bahari (9,31%) termasuk Minat Potensial wisnus karena volumenya belum besar dan memiliki daya tarik pada provinsi atau komunitas tertentu (AN-B3-18, AN-B3-40). Daftar ini dicatat sebagai usulan tim peneliti sampai ditetapkan resmi oleh kementerian. Catatan minat terkait: Wisata Kuliner (43,60%) dicatat sebagai minat pendamping lintas minat, bukan Minat Utama, dan Wisata Edukasi (3,89%) dicatat sebagai minat bawaan/melekat pada destinasi budaya, seni, alam, dan petualangan; keduanya tidak dijadikan baris tersendiri agar tidak terjadi baris ganda (AN-B3-17, AN-B3-30, AN-B3-40).",
+    "elemen_pedoman": "B3-39",
+    "sumber_resmi": "Kementerian Pariwisata, Asisten Deputi Strategi dan Komunikasi Pemasaran Pariwisata. Pedoman Strategi Pemasaran Pariwisata. Desember 2025, hlm. 41. Badan Pusat Statistik. Statistik Wisatawan Nusantara 2025, jenis kegiatan wisata wisnus menurut provinsi asal. Teable analisis_tim_peneliti_v1: AN-B3-13, AN-B3-17, AN-B3-18, AN-B3-30, AN-B3-40. Keputusan Galih 26 Desember 2026.",
+    "tautan_sumber": "https://drive.google.com/file/d/12_i0SbLXy8RB0ddTlOnUOKIAAL3b4FNS/view"
+  },
+  {
+    "nama_entitas": "Ekowisata",
+    "jenis_klasifikasi": "Minat",
+    "segmen_pasar": "Wisnus",
+    "status_klasifikasi": "Potensial",
+    "alasan_tim": "Ekowisata (8,39%) termasuk Minat Potensial wisnus karena volumenya belum besar dan memiliki daya tarik pada provinsi atau komunitas tertentu (AN-B3-18, AN-B3-40). Daftar ini dicatat sebagai usulan tim peneliti sampai ditetapkan resmi oleh kementerian. Catatan minat terkait: Wisata Kuliner (43,60%) dicatat sebagai minat pendamping lintas minat, bukan Minat Utama, dan Wisata Edukasi (3,89%) dicatat sebagai minat bawaan/melekat pada destinasi budaya, seni, alam, dan petualangan; keduanya tidak dijadikan baris tersendiri agar tidak terjadi baris ganda (AN-B3-17, AN-B3-30, AN-B3-40).",
+    "elemen_pedoman": "B3-39",
+    "sumber_resmi": "Kementerian Pariwisata, Asisten Deputi Strategi dan Komunikasi Pemasaran Pariwisata. Pedoman Strategi Pemasaran Pariwisata. Desember 2025, hlm. 41. Badan Pusat Statistik. Statistik Wisatawan Nusantara 2025, jenis kegiatan wisata wisnus menurut provinsi asal. Teable analisis_tim_peneliti_v1: AN-B3-13, AN-B3-17, AN-B3-18, AN-B3-30, AN-B3-40. Keputusan Galih 26 Desember 2026.",
+    "tautan_sumber": "https://drive.google.com/file/d/12_i0SbLXy8RB0ddTlOnUOKIAAL3b4FNS/view"
+  },
+  {
+    "nama_entitas": "Wisata Kesehatan dan Kebugaran (wellness)",
+    "jenis_klasifikasi": "Minat",
+    "segmen_pasar": "Wisnus",
+    "status_klasifikasi": "Potensial",
+    "alasan_tim": "Wisata Kesehatan dan Kebugaran (wellness) (5,37%) termasuk Minat Potensial wisnus karena volumenya belum besar dan memiliki daya tarik pada provinsi atau komunitas tertentu (AN-B3-18, AN-B3-40). Daftar ini dicatat sebagai usulan tim peneliti sampai ditetapkan resmi oleh kementerian. Catatan minat terkait: Wisata Kuliner (43,60%) dicatat sebagai minat pendamping lintas minat, bukan Minat Utama, dan Wisata Edukasi (3,89%) dicatat sebagai minat bawaan/melekat pada destinasi budaya, seni, alam, dan petualangan; keduanya tidak dijadikan baris tersendiri agar tidak terjadi baris ganda (AN-B3-17, AN-B3-30, AN-B3-40).",
+    "elemen_pedoman": "B3-39",
+    "sumber_resmi": "Kementerian Pariwisata, Asisten Deputi Strategi dan Komunikasi Pemasaran Pariwisata. Pedoman Strategi Pemasaran Pariwisata. Desember 2025, hlm. 41. Badan Pusat Statistik. Statistik Wisatawan Nusantara 2025, jenis kegiatan wisata wisnus menurut provinsi asal. Teable analisis_tim_peneliti_v1: AN-B3-13, AN-B3-17, AN-B3-18, AN-B3-30, AN-B3-40. Keputusan Galih 26 Desember 2026.",
+    "tautan_sumber": "https://drive.google.com/file/d/12_i0SbLXy8RB0ddTlOnUOKIAAL3b4FNS/view"
+  }
+]

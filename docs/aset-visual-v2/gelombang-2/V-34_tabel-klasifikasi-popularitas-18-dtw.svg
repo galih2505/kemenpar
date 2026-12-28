@@ -1,0 +1,218 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1134" width="1600" height="1134"><defs></defs><rect width="1600" height="1134" fill="#FFFFFF"/><text x="56.0" y="58.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="30" font-weight="700" fill="#000000" text-anchor="start">Klasifikasi Popularitas 18 Daya Tarik Wisata pada Pasar Mancanegara dan Nusantara</text>
+<line x1="56.00" y1="80.00" x2="1544.00" y2="80.00" stroke="#0F172A" stroke-width="1.2" />
+<rect x="56.00" y="112.00" width="1488.00" height="64.00" fill="#EEF2F6" stroke="none" stroke-width="1" />
+<text x="68.0" y="148.8" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="700" fill="#0F172A" text-anchor="start">Daya Tarik Wisata</text>
+<text x="278.0" y="148.8" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="700" fill="#0F172A" text-anchor="start">Destinasi</text>
+<text x="734.0" y="139.2" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="700" fill="#0F172A" text-anchor="end">Pencarian</text>
+<text x="734.0" y="158.4" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="700" fill="#0F172A" text-anchor="end">Wisman</text>
+<text x="874.0" y="139.2" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="700" fill="#0F172A" text-anchor="end">% Acuan</text>
+<text x="874.0" y="158.4" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="700" fill="#0F172A" text-anchor="end">Wisman</text>
+<text x="961.0" y="148.8" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="700" fill="#0F172A" text-anchor="middle">Kelas Wisman</text>
+<text x="1174.0" y="139.2" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="700" fill="#0F172A" text-anchor="end">Pencarian</text>
+<text x="1174.0" y="158.4" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="700" fill="#0F172A" text-anchor="end">Wisnus</text>
+<text x="1314.0" y="139.2" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="700" fill="#0F172A" text-anchor="end">% Acuan</text>
+<text x="1314.0" y="158.4" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="700" fill="#0F172A" text-anchor="end">Wisnus</text>
+<text x="1435.0" y="148.8" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="700" fill="#0F172A" text-anchor="middle">Kelas Wisnus</text>
+<text x="68.0" y="203.3" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="600" fill="#0F172A" text-anchor="start">Ubud</text>
+<text x="278.0" y="203.3" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#0F172A" text-anchor="start">Bali</text>
+<text x="734.0" y="203.3" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#0F172A" text-anchor="end">124.290</text>
+<text x="874.0" y="203.3" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#0F172A" text-anchor="end">100,00%</text>
+<rect x="887.00" y="177.00" width="148.00" height="43.00" fill="#DCEBFA" stroke="none" stroke-width="1" />
+<text x="961.0" y="203.3" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#0F172A" text-anchor="middle">Populer</text>
+<text x="1174.0" y="203.3" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#0F172A" text-anchor="end">246.000</text>
+<text x="1314.0" y="203.3" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#0F172A" text-anchor="end">81,73%</text>
+<rect x="1327.00" y="177.00" width="216.00" height="43.00" fill="#DCEBFA" stroke="none" stroke-width="1" />
+<text x="1435.0" y="203.3" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#0F172A" text-anchor="middle">Populer</text>
+<line x1="56.00" y1="221.00" x2="1544.00" y2="221.00" stroke="#E2E8F0" stroke-width="1" />
+<text x="68.0" y="248.3" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="600" fill="#0F172A" text-anchor="start">Nusa Penida</text>
+<text x="278.0" y="248.3" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#0F172A" text-anchor="start">Bali</text>
+<text x="734.0" y="248.3" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#0F172A" text-anchor="end">83.280</text>
+<text x="874.0" y="248.3" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#0F172A" text-anchor="end">67,00%</text>
+<rect x="887.00" y="222.00" width="148.00" height="43.00" fill="#DCEBFA" stroke="none" stroke-width="1" />
+<text x="961.0" y="248.3" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#0F172A" text-anchor="middle">Populer</text>
+<text x="1174.0" y="248.3" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#0F172A" text-anchor="end">60.500</text>
+<text x="1314.0" y="248.3" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#0F172A" text-anchor="end">20,10%</text>
+<rect x="1327.00" y="222.00" width="216.00" height="43.00" fill="#DCEBFA" stroke="none" stroke-width="1" />
+<text x="1435.0" y="248.3" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#0F172A" text-anchor="middle">Populer</text>
+<line x1="56.00" y1="266.00" x2="1544.00" y2="266.00" stroke="#E2E8F0" stroke-width="1" />
+<text x="68.0" y="293.3" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="600" fill="#0F172A" text-anchor="start">Uluwatu</text>
+<text x="278.0" y="293.3" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#0F172A" text-anchor="start">Bali</text>
+<text x="734.0" y="293.3" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#0F172A" text-anchor="end">66.790</text>
+<text x="874.0" y="293.3" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#0F172A" text-anchor="end">53,74%</text>
+<rect x="887.00" y="267.00" width="148.00" height="43.00" fill="#DCEBFA" stroke="none" stroke-width="1" />
+<text x="961.0" y="293.3" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#0F172A" text-anchor="middle">Populer</text>
+<text x="1174.0" y="293.3" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#0F172A" text-anchor="end">135.000</text>
+<text x="1314.0" y="293.3" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#0F172A" text-anchor="end">44,85%</text>
+<rect x="1327.00" y="267.00" width="216.00" height="43.00" fill="#DCEBFA" stroke="none" stroke-width="1" />
+<text x="1435.0" y="293.3" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#0F172A" text-anchor="middle">Populer</text>
+<line x1="56.00" y1="311.00" x2="1544.00" y2="311.00" stroke="#E2E8F0" stroke-width="1" />
+<text x="68.0" y="338.3" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="600" fill="#0F172A" text-anchor="start">Seminyak</text>
+<text x="278.0" y="338.3" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#0F172A" text-anchor="start">Bali</text>
+<text x="734.0" y="338.3" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#0F172A" text-anchor="end">48.810</text>
+<text x="874.0" y="338.3" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#0F172A" text-anchor="end">39,27%</text>
+<rect x="887.00" y="312.00" width="148.00" height="43.00" fill="#DCEBFA" stroke="none" stroke-width="1" />
+<text x="961.0" y="338.3" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#0F172A" text-anchor="middle">Populer</text>
+<text x="1174.0" y="338.3" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#0F172A" text-anchor="end">90.500</text>
+<text x="1314.0" y="338.3" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#0F172A" text-anchor="end">30,07%</text>
+<rect x="1327.00" y="312.00" width="216.00" height="43.00" fill="#DCEBFA" stroke="none" stroke-width="1" />
+<text x="1435.0" y="338.3" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#0F172A" text-anchor="middle">Populer</text>
+<line x1="56.00" y1="356.00" x2="1544.00" y2="356.00" stroke="#E2E8F0" stroke-width="1" />
+<text x="68.0" y="383.3" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="600" fill="#0F172A" text-anchor="start">Canggu</text>
+<text x="278.0" y="383.3" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#0F172A" text-anchor="start">Bali</text>
+<text x="734.0" y="383.3" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#0F172A" text-anchor="end">48.760</text>
+<text x="874.0" y="383.3" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#0F172A" text-anchor="end">39,23%</text>
+<rect x="887.00" y="357.00" width="148.00" height="43.00" fill="#DCEBFA" stroke="none" stroke-width="1" />
+<text x="961.0" y="383.3" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#0F172A" text-anchor="middle">Populer</text>
+<text x="1174.0" y="383.3" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#0F172A" text-anchor="end">165.000</text>
+<text x="1314.0" y="383.3" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#0F172A" text-anchor="end">54,82%</text>
+<rect x="1327.00" y="357.00" width="216.00" height="43.00" fill="#DCEBFA" stroke="none" stroke-width="1" />
+<text x="1435.0" y="383.3" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#0F172A" text-anchor="middle">Populer</text>
+<line x1="56.00" y1="401.00" x2="1544.00" y2="401.00" stroke="#E2E8F0" stroke-width="1" />
+<text x="68.0" y="428.3" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="600" fill="#0F172A" text-anchor="start">Pulau Komodo</text>
+<text x="278.0" y="428.3" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#0F172A" text-anchor="start">Labuan Bajo</text>
+<text x="734.0" y="428.3" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#0F172A" text-anchor="end">41.170</text>
+<text x="874.0" y="428.3" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#0F172A" text-anchor="end">33,12%</text>
+<rect x="887.00" y="402.00" width="148.00" height="43.00" fill="#DCEBFA" stroke="none" stroke-width="1" />
+<text x="961.0" y="428.3" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#0F172A" text-anchor="middle">Populer</text>
+<text x="1174.0" y="428.3" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#0F172A" text-anchor="end">27.100</text>
+<text x="1314.0" y="428.3" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#0F172A" text-anchor="end">9,00%</text>
+<rect x="1327.00" y="402.00" width="216.00" height="43.00" fill="#D5F2E8" stroke="none" stroke-width="1" />
+<text x="1435.0" y="428.3" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#0F172A" text-anchor="middle">Dikenal</text>
+<line x1="56.00" y1="446.00" x2="1544.00" y2="446.00" stroke="#E2E8F0" stroke-width="1" />
+<text x="68.0" y="473.3" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="600" fill="#0F172A" text-anchor="start">Borobudur</text>
+<text x="278.0" y="473.3" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#0F172A" text-anchor="start">Borobudur–Yogyakarta–Prambanan</text>
+<text x="734.0" y="473.3" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#0F172A" text-anchor="end">36.320</text>
+<text x="874.0" y="473.3" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#0F172A" text-anchor="end">29,22%</text>
+<rect x="887.00" y="447.00" width="148.00" height="43.00" fill="#DCEBFA" stroke="none" stroke-width="1" />
+<text x="961.0" y="473.3" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#0F172A" text-anchor="middle">Populer</text>
+<text x="1174.0" y="473.3" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#0F172A" text-anchor="end">74.000</text>
+<text x="1314.0" y="473.3" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#0F172A" text-anchor="end">24,58%</text>
+<rect x="1327.00" y="447.00" width="216.00" height="43.00" fill="#DCEBFA" stroke="none" stroke-width="1" />
+<text x="1435.0" y="473.3" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#0F172A" text-anchor="middle">Populer</text>
+<line x1="56.00" y1="491.00" x2="1544.00" y2="491.00" stroke="#E2E8F0" stroke-width="1" />
+<text x="68.0" y="518.3" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="600" fill="#0F172A" text-anchor="start">Kepulauan Gili *</text>
+<text x="278.0" y="518.3" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#0F172A" text-anchor="start">Lombok–Gili Tramena</text>
+<text x="734.0" y="518.3" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#0F172A" text-anchor="end">35.910</text>
+<text x="874.0" y="518.3" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#0F172A" text-anchor="end">28,89%</text>
+<rect x="887.00" y="492.00" width="148.00" height="43.00" fill="#DCEBFA" stroke="none" stroke-width="1" />
+<text x="961.0" y="518.3" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#0F172A" text-anchor="middle">Populer</text>
+<text x="1174.0" y="518.3" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#0F172A" text-anchor="end">590</text>
+<text x="1314.0" y="518.3" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#0F172A" text-anchor="end">0,20%</text>
+<rect x="1327.00" y="492.00" width="216.00" height="43.00" fill="#FDECC8" stroke="none" stroke-width="1" />
+<text x="1435.0" y="518.3" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#0F172A" text-anchor="middle">Tumbuh</text>
+<line x1="56.00" y1="536.00" x2="1544.00" y2="536.00" stroke="#E2E8F0" stroke-width="1" />
+<text x="68.0" y="563.3" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="600" fill="#0F172A" text-anchor="start">Kawah Ijen</text>
+<text x="278.0" y="563.3" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#0F172A" text-anchor="start">Di luar 18 destinasi (Jawa Timur)</text>
+<text x="734.0" y="563.3" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#0F172A" text-anchor="end">9.180</text>
+<text x="874.0" y="563.3" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#0F172A" text-anchor="end">7,39%</text>
+<rect x="887.00" y="537.00" width="148.00" height="43.00" fill="#D5F2E8" stroke="none" stroke-width="1" />
+<text x="961.0" y="563.3" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#0F172A" text-anchor="middle">Dikenal</text>
+<text x="1174.0" y="563.3" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#0F172A" text-anchor="end">74.000</text>
+<text x="1314.0" y="563.3" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#0F172A" text-anchor="end">24,58%</text>
+<rect x="1327.00" y="537.00" width="216.00" height="43.00" fill="#DCEBFA" stroke="none" stroke-width="1" />
+<text x="1435.0" y="563.3" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#0F172A" text-anchor="middle">Populer</text>
+<line x1="56.00" y1="581.00" x2="1544.00" y2="581.00" stroke="#E2E8F0" stroke-width="1" />
+<text x="68.0" y="608.3" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="600" fill="#0F172A" text-anchor="start">Prambanan</text>
+<text x="278.0" y="608.3" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#0F172A" text-anchor="start">Borobudur–Yogyakarta–Prambanan</text>
+<text x="734.0" y="608.3" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#0F172A" text-anchor="end">8.670</text>
+<text x="874.0" y="608.3" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#0F172A" text-anchor="end">6,98%</text>
+<rect x="887.00" y="582.00" width="148.00" height="43.00" fill="#D5F2E8" stroke="none" stroke-width="1" />
+<text x="961.0" y="608.3" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#0F172A" text-anchor="middle">Dikenal</text>
+<text x="1174.0" y="608.3" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#0F172A" text-anchor="end">74.000</text>
+<text x="1314.0" y="608.3" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#0F172A" text-anchor="end">24,58%</text>
+<rect x="1327.00" y="582.00" width="216.00" height="43.00" fill="#DCEBFA" stroke="none" stroke-width="1" />
+<text x="1435.0" y="608.3" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#0F172A" text-anchor="middle">Populer</text>
+<line x1="56.00" y1="626.00" x2="1544.00" y2="626.00" stroke="#E2E8F0" stroke-width="1" />
+<text x="68.0" y="653.3" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="600" fill="#0F172A" text-anchor="start">Belitung</text>
+<text x="278.0" y="653.3" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#0F172A" text-anchor="start">Bangka Belitung</text>
+<text x="734.0" y="653.3" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#0F172A" text-anchor="end">8.310</text>
+<text x="874.0" y="653.3" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#0F172A" text-anchor="end">6,69%</text>
+<rect x="887.00" y="627.00" width="148.00" height="43.00" fill="#D5F2E8" stroke="none" stroke-width="1" />
+<text x="961.0" y="653.3" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#0F172A" text-anchor="middle">Dikenal</text>
+<text x="1174.0" y="653.3" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#0F172A" text-anchor="end">18.100</text>
+<text x="1314.0" y="653.3" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#0F172A" text-anchor="end">6,01%</text>
+<rect x="1327.00" y="627.00" width="216.00" height="43.00" fill="#D5F2E8" stroke="none" stroke-width="1" />
+<text x="1435.0" y="653.3" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#0F172A" text-anchor="middle">Dikenal</text>
+<line x1="56.00" y1="671.00" x2="1544.00" y2="671.00" stroke="#E2E8F0" stroke-width="1" />
+<text x="68.0" y="698.3" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="600" fill="#0F172A" text-anchor="start">Dieng</text>
+<text x="278.0" y="698.3" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#0F172A" text-anchor="start">Di luar 18 destinasi (Jawa Tengah)</text>
+<text x="734.0" y="698.3" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#0F172A" text-anchor="end">7.800</text>
+<text x="874.0" y="698.3" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#0F172A" text-anchor="end">6,28%</text>
+<rect x="887.00" y="672.00" width="148.00" height="43.00" fill="#D5F2E8" stroke="none" stroke-width="1" />
+<text x="961.0" y="698.3" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#0F172A" text-anchor="middle">Dikenal</text>
+<text x="1174.0" y="698.3" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#0F172A" text-anchor="end">301.000</text>
+<text x="1314.0" y="698.3" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#0F172A" text-anchor="end">100,00%</text>
+<rect x="1327.00" y="672.00" width="216.00" height="43.00" fill="#DCEBFA" stroke="none" stroke-width="1" />
+<text x="1435.0" y="698.3" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#0F172A" text-anchor="middle">Populer</text>
+<line x1="56.00" y1="716.00" x2="1544.00" y2="716.00" stroke="#E2E8F0" stroke-width="1" />
+<text x="68.0" y="743.3" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="600" fill="#0F172A" text-anchor="start">Mentawai</text>
+<text x="278.0" y="743.3" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#0F172A" text-anchor="start">Di luar 18 destinasi (Sumatera Barat)</text>
+<text x="734.0" y="743.3" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#0F172A" text-anchor="end">6.480</text>
+<text x="874.0" y="743.3" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#0F172A" text-anchor="end">5,21%</text>
+<rect x="887.00" y="717.00" width="148.00" height="43.00" fill="#D5F2E8" stroke="none" stroke-width="1" />
+<text x="961.0" y="743.3" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#0F172A" text-anchor="middle">Dikenal</text>
+<text x="1174.0" y="743.3" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#0F172A" text-anchor="end">18.100</text>
+<text x="1314.0" y="743.3" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#0F172A" text-anchor="end">6,01%</text>
+<rect x="1327.00" y="717.00" width="216.00" height="43.00" fill="#D5F2E8" stroke="none" stroke-width="1" />
+<text x="1435.0" y="743.3" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#0F172A" text-anchor="middle">Dikenal</text>
+<line x1="56.00" y1="761.00" x2="1544.00" y2="761.00" stroke="#E2E8F0" stroke-width="1" />
+<text x="68.0" y="788.3" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="600" fill="#0F172A" text-anchor="start">Karimunjawa</text>
+<text x="278.0" y="788.3" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#0F172A" text-anchor="start">Di luar 18 destinasi (Jawa Tengah)</text>
+<text x="734.0" y="788.3" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#0F172A" text-anchor="end">6.120</text>
+<text x="874.0" y="788.3" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#0F172A" text-anchor="end">4,92%</text>
+<rect x="887.00" y="762.00" width="148.00" height="43.00" fill="#D5F2E8" stroke="none" stroke-width="1" />
+<text x="961.0" y="788.3" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#0F172A" text-anchor="middle">Dikenal</text>
+<text x="1174.0" y="788.3" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#0F172A" text-anchor="end">110.000</text>
+<text x="1314.0" y="788.3" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#0F172A" text-anchor="end">36,54%</text>
+<rect x="1327.00" y="762.00" width="216.00" height="43.00" fill="#DCEBFA" stroke="none" stroke-width="1" />
+<text x="1435.0" y="788.3" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#0F172A" text-anchor="middle">Populer</text>
+<line x1="56.00" y1="806.00" x2="1544.00" y2="806.00" stroke="#E2E8F0" stroke-width="1" />
+<text x="68.0" y="833.3" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="600" fill="#0F172A" text-anchor="start">Mandalika</text>
+<text x="278.0" y="833.3" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#0F172A" text-anchor="start">Lombok–Gili Tramena</text>
+<text x="734.0" y="833.3" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#0F172A" text-anchor="end">2.930</text>
+<text x="874.0" y="833.3" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#0F172A" text-anchor="end">2,36%</text>
+<rect x="887.00" y="807.00" width="148.00" height="43.00" fill="#D5F2E8" stroke="none" stroke-width="1" />
+<text x="961.0" y="833.3" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#0F172A" text-anchor="middle">Dikenal</text>
+<text x="1174.0" y="833.3" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#0F172A" text-anchor="end">40.500</text>
+<text x="1314.0" y="833.3" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#0F172A" text-anchor="end">13,46%</text>
+<rect x="1327.00" y="807.00" width="216.00" height="43.00" fill="#DCEBFA" stroke="none" stroke-width="1" />
+<text x="1435.0" y="833.3" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#0F172A" text-anchor="middle">Populer</text>
+<line x1="56.00" y1="851.00" x2="1544.00" y2="851.00" stroke="#E2E8F0" stroke-width="1" />
+<text x="68.0" y="878.3" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="600" fill="#0F172A" text-anchor="start">Bunaken</text>
+<text x="278.0" y="878.3" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#0F172A" text-anchor="start">Manado–Likupang</text>
+<text x="734.0" y="878.3" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#0F172A" text-anchor="end">2.540</text>
+<text x="874.0" y="878.3" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#0F172A" text-anchor="end">2,04%</text>
+<rect x="887.00" y="852.00" width="148.00" height="43.00" fill="#D5F2E8" stroke="none" stroke-width="1" />
+<text x="961.0" y="878.3" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#0F172A" text-anchor="middle">Dikenal</text>
+<text x="1174.0" y="878.3" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#0F172A" text-anchor="end">14.800</text>
+<text x="1314.0" y="878.3" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#0F172A" text-anchor="end">4,92%</text>
+<rect x="1327.00" y="852.00" width="216.00" height="43.00" fill="#D5F2E8" stroke="none" stroke-width="1" />
+<text x="1435.0" y="878.3" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#0F172A" text-anchor="middle">Dikenal</text>
+<line x1="56.00" y1="896.00" x2="1544.00" y2="896.00" stroke="#E2E8F0" stroke-width="1" />
+<text x="68.0" y="923.3" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="600" fill="#0F172A" text-anchor="start">Tana Toraja</text>
+<text x="278.0" y="923.3" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#0F172A" text-anchor="start">Tana Toraja (Kete Kesu)</text>
+<text x="734.0" y="923.3" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#0F172A" text-anchor="end">2.200</text>
+<text x="874.0" y="923.3" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#0F172A" text-anchor="end">1,77%</text>
+<rect x="887.00" y="897.00" width="148.00" height="43.00" fill="#D5F2E8" stroke="none" stroke-width="1" />
+<text x="961.0" y="923.3" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#0F172A" text-anchor="middle">Dikenal</text>
+<text x="1174.0" y="923.3" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#0F172A" text-anchor="end">5.400</text>
+<text x="1314.0" y="923.3" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#0F172A" text-anchor="end">1,79%</text>
+<rect x="1327.00" y="897.00" width="216.00" height="43.00" fill="#D5F2E8" stroke="none" stroke-width="1" />
+<text x="1435.0" y="923.3" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#0F172A" text-anchor="middle">Dikenal</text>
+<line x1="56.00" y1="941.00" x2="1544.00" y2="941.00" stroke="#E2E8F0" stroke-width="1" />
+<text x="68.0" y="968.3" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="600" fill="#0F172A" text-anchor="start">Derawan</text>
+<text x="278.0" y="968.3" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#0F172A" text-anchor="start">Derawan</text>
+<text x="734.0" y="968.3" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#0F172A" text-anchor="end">500</text>
+<text x="874.0" y="968.3" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#0F172A" text-anchor="end">0,40%</text>
+<rect x="887.00" y="942.00" width="148.00" height="43.00" fill="#FDECC8" stroke="none" stroke-width="1" />
+<text x="961.0" y="968.3" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#0F172A" text-anchor="middle">Tumbuh</text>
+<text x="1174.0" y="968.3" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#0F172A" text-anchor="end">8.100</text>
+<text x="1314.0" y="968.3" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#0F172A" text-anchor="end">2,69%</text>
+<rect x="1327.00" y="942.00" width="216.00" height="43.00" fill="#D5F2E8" stroke="none" stroke-width="1" />
+<text x="1435.0" y="968.3" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#0F172A" text-anchor="middle">Dikenal</text>
+<line x1="56.00" y1="986.00" x2="1544.00" y2="986.00" stroke="#E2E8F0" stroke-width="1" />
+<line x1="56.00" y1="1016.00" x2="1544.00" y2="1016.00" stroke="#CBD5E1" stroke-width="1" />
+<text x="56.0" y="1041.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="14.5" font-weight="400" fill="#334155" text-anchor="start">Catatan: Populer: sekurang-kurangnya 10% dari volume tertinggi; Dikenal: 1% hingga kurang dari 10%; Tumbuh: kurang dari 1%. Acuan wisman adalah Ubud (124.290), acuan wisnus adalah Dieng (301.000). * Anomali kata kunci</text>
+<text x="56.0" y="1062.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="14.5" font-weight="400" fill="#334155" text-anchor="start">&quot;pulau gili&quot;: pencarian pada pasar wisnus hanya 590 per bulan, jauh di bawah &quot;lombok&quot; (110.000) dan pencarian Gili pada pasar wisman (35.910). Wisnus kemungkinan memakai nama lain, seperti &quot;gili trawangan&quot;; angka tetap</text>
+<text x="56.0" y="1083.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="14.5" font-weight="400" fill="#334155" text-anchor="start">dihitung sesuai data tercatat.</text>
+<text x="56.0" y="1104.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="14.5" font-weight="400" fill="#334155" text-anchor="start">Sumber: Semrush, rata-rata volume pencarian bulanan, Desember 2026; Kementerian Pariwisata, Pedoman Strategi Pemasaran Pariwisata 2025, diolah.</text></svg>

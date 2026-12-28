@@ -17,6 +17,6 @@
 | Data Pendukung | Semrush; DataReportal | Pencarian daring dan penggunaan media digital |
 | Data Pendukung | Badan Informasi Geospasial: batas provinsi 2026 | Pemetaan sebaran pasar dan destinasi |
 
-Catatan: Nilai dasar kunjungan wisatawan mancanegara menggunakan data BPS revisi 2024; data 2025–2026 menjadi penguat analisis.
+Catatan: Nilai dasar kunjungan wisatawan mancanegara menggunakan data BPS revisi 2024; data 2025–2026 menjadi pelengkap dan pengayaan tambahan.
 
 Sumber: Peraturan Presiden Nomor 12 Tahun 2025 tentang RPJMN 2025–2029; Renstra Kementerian Pariwisata 2025–2029; BPS; dokumen dan publikasi yang tercantum pada tabel, diolah.
