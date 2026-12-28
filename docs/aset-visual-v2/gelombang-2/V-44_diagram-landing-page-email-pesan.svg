@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1064" width="1600" height="1064"><defs></defs><rect width="1600" height="1064" fill="#FFFFFF"/><text x="56.0" y="58.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="30" font-weight="700" fill="#000000" text-anchor="start">Contoh Alur TTL dan BTL: Landing Page, Surel, Buletin, dan Pesan</text>
+<line x1="56.00" y1="80.00" x2="1544.00" y2="80.00" stroke="#0F172A" stroke-width="1.2" />
+<rect x="56.00" y="112.00" width="330.00" height="142.00" fill="#EEF2F6" stroke="#CBD5E1" stroke-width="1" />
+<text x="74.0" y="162.6" font-family="IBM Plex Sans, Arial, sans-serif" font-size="19" font-weight="600" fill="#0F172A" text-anchor="start">Kanal promosi</text>
+<text x="74.0" y="193.5" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#334155" text-anchor="start">Kode QR, tautan kreator, media sosial,</text>
+<text x="74.0" y="215.1" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#334155" text-anchor="start">dan situs resmi Kemenpar.</text>
+<line x1="392.00" y1="183.00" x2="436.00" y2="183.00" stroke="#334155" stroke-width="1.4" />
+<path d="M436.00,183.00 L427.90,186.91 L427.90,179.09 Z" fill="#334155" stroke="none" stroke-width="1" />
+<rect x="442.00" y="112.00" width="330.00" height="142.00" fill="#DCEBFA" stroke="#CBD5E1" stroke-width="1" />
+<text x="460.0" y="162.6" font-family="IBM Plex Sans, Arial, sans-serif" font-size="19" font-weight="600" fill="#0F172A" text-anchor="start">Landing page</text>
+<text x="460.0" y="193.5" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#334155" text-anchor="start">Halaman kampanye berisi panduan</text>
+<text x="460.0" y="215.1" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#334155" text-anchor="start">perjalanan dan formulir pendaftaran.</text>
+<line x1="778.00" y1="183.00" x2="822.00" y2="183.00" stroke="#334155" stroke-width="1.4" />
+<path d="M822.00,183.00 L813.90,186.91 L813.90,179.09 Z" fill="#334155" stroke="none" stroke-width="1" />
+<rect x="828.00" y="112.00" width="330.00" height="142.00" fill="#FDECC8" stroke="#CBD5E1" stroke-width="1" />
+<text x="846.0" y="151.8" font-family="IBM Plex Sans, Arial, sans-serif" font-size="19" font-weight="600" fill="#0F172A" text-anchor="start">Persetujuan (opt-in)</text>
+<text x="846.0" y="182.7" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#334155" text-anchor="start">Persetujuan terpisah untuk surel dan</text>
+<text x="846.0" y="204.3" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#334155" text-anchor="start">platform pesan, sesuai ketentuan tiap</text>
+<text x="846.0" y="225.9" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#334155" text-anchor="start">pasar.</text>
+<line x1="1164.00" y1="183.00" x2="1208.00" y2="183.00" stroke="#334155" stroke-width="1.4" />
+<path d="M1208.00,183.00 L1199.90,186.91 L1199.90,179.09 Z" fill="#334155" stroke="none" stroke-width="1" />
+<rect x="1214.00" y="112.00" width="330.00" height="142.00" fill="#D5F2E8" stroke="#CBD5E1" stroke-width="1" />
+<text x="1232.0" y="151.8" font-family="IBM Plex Sans, Arial, sans-serif" font-size="19" font-weight="600" fill="#0F172A" text-anchor="start">Daftar kontak</text>
+<text x="1232.0" y="182.7" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#334155" text-anchor="start">Pengelompokan menurut negara atau</text>
+<text x="1232.0" y="204.3" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#334155" text-anchor="start">provinsi asal, minat, dan jenis</text>
+<text x="1232.0" y="225.9" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#334155" text-anchor="start">perjalanan.</text>
+<line x1="1379.00" y1="254.00" x2="1379.00" y2="282.00" stroke="#334155" stroke-width="1.4" />
+<line x1="266.00" y1="282.00" x2="1379.00" y2="282.00" stroke="#334155" stroke-width="1.4" />
+<line x1="266.00" y1="282.00" x2="266.00" y2="312.00" stroke="#334155" stroke-width="1.4" />
+<path d="M266.00,312.00 L262.09,303.90 L269.91,303.90 Z" fill="#334155" stroke="none" stroke-width="1" />
+<line x1="1025.00" y1="282.00" x2="1025.00" y2="312.00" stroke="#334155" stroke-width="1.4" />
+<path d="M1025.00,312.00 L1021.09,303.90 L1028.91,303.90 Z" fill="#334155" stroke="none" stroke-width="1" />
+<rect x="56.00" y="312.00" width="420.00" height="52.00" fill="#DCEBFA" stroke="#CBD5E1" stroke-width="1" />
+<text x="266.0" y="345.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="20" font-weight="700" fill="#0F172A" text-anchor="middle">Buletin surel berkala</text>
+<rect x="506.00" y="312.00" width="1038.00" height="52.00" fill="#D5F2E8" stroke="#CBD5E1" stroke-width="1" />
+<text x="1025.0" y="345.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="20" font-weight="700" fill="#0F172A" text-anchor="middle">Platform pesan sesuai pasar</text>
+<rect x="56.00" y="364.00" width="420.00" height="432.00" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1" />
+<text x="76.0" y="394.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17" font-weight="600" fill="#0F172A" text-anchor="start">Isi buletin</text>
+<text x="76.0" y="421.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#334155" text-anchor="start">Potensi destinasi dan daya tarik wisata, kalender</text>
+<text x="76.0" y="442.6" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#334155" text-anchor="start">acara, serta penawaran sesuai minat.</text>
+<text x="76.0" y="486.2" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17" font-weight="600" fill="#0F172A" text-anchor="start">Pasar Nusantara</text>
+<text x="76.0" y="513.2" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#334155" text-anchor="start">Pengelompokan menurut provinsi asal, minat, dan</text>
+<text x="76.0" y="534.8" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#334155" text-anchor="start">jenis perjalanan.</text>
+<text x="76.0" y="578.4" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17" font-weight="600" fill="#0F172A" text-anchor="start">Tiongkok</text>
+<text x="76.0" y="605.4" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#334155" text-anchor="start">Buletin surel kurang lazim; akun resmi WeChat dapat</text>
+<text x="76.0" y="627.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#334155" text-anchor="start">dipertimbangkan sebagai kanal utama.</text>
+<text x="76.0" y="670.6" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17" font-weight="600" fill="#0F172A" text-anchor="start">Kunjungan ulang</text>
+<text x="76.0" y="697.6" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#334155" text-anchor="start">Pesan 3–6 bulan sebelum bulan kunjungan tahun</text>
+<text x="76.0" y="719.2" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#334155" text-anchor="start">sebelumnya, dengan tawaran destinasi yang sama</text>
+<text x="76.0" y="740.8" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#334155" text-anchor="start">atau destinasi lain.</text>
+<rect x="506.00" y="380.00" width="335.33" height="196.00" fill="#D5F2E8" stroke="#CBD5E1" stroke-width="1" />
+<text x="524.0" y="436.3" font-family="IBM Plex Sans, Arial, sans-serif" font-size="20" font-weight="600" fill="#0F172A" text-anchor="start">WhatsApp</text>
+<text x="524.0" y="467.5" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#334155" text-anchor="start">Malaysia, Singapura, India, Inggris,</text>
+<text x="524.0" y="489.1" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#334155" text-anchor="start">Jerman, Belanda, Prancis, Arab Saudi,</text>
+<text x="524.0" y="510.7" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#334155" text-anchor="start">Uni Emirat Arab, dan Pasar Nusantara;</text>
+<text x="524.0" y="532.3" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#334155" text-anchor="start">pelengkap di Australia.</text>
+<rect x="857.33" y="380.00" width="335.33" height="196.00" fill="#DCEBFA" stroke="#CBD5E1" stroke-width="1" />
+<text x="875.3" y="447.1" font-family="IBM Plex Sans, Arial, sans-serif" font-size="20" font-weight="600" fill="#0F172A" text-anchor="start">WeChat</text>
+<text x="875.3" y="478.3" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#334155" text-anchor="start">Aplikasi pesan utama di Tiongkok. Siaran</text>
+<text x="875.3" y="499.9" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#334155" text-anchor="start">melalui akun resmi atau akun layanan</text>
+<text x="875.3" y="521.5" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#334155" text-anchor="start">kepada pengikut.</text>
+<rect x="1208.67" y="380.00" width="335.33" height="196.00" fill="#DCEBFA" stroke="#CBD5E1" stroke-width="1" />
+<text x="1226.7" y="447.1" font-family="IBM Plex Sans, Arial, sans-serif" font-size="20" font-weight="600" fill="#0F172A" text-anchor="start">LINE</text>
+<text x="1226.7" y="478.3" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#334155" text-anchor="start">Aplikasi pesan dominan di Jepang. Siaran</text>
+<text x="1226.7" y="499.9" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#334155" text-anchor="start">melalui akun resmi kepada pengguna</text>
+<text x="1226.7" y="521.5" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#334155" text-anchor="start">yang menambahkan akun.</text>
+<rect x="506.00" y="592.00" width="335.33" height="196.00" fill="#DCEBFA" stroke="#CBD5E1" stroke-width="1" />
+<text x="524.0" y="659.1" font-family="IBM Plex Sans, Arial, sans-serif" font-size="20" font-weight="600" fill="#0F172A" text-anchor="start">KakaoTalk</text>
+<text x="524.0" y="690.3" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#334155" text-anchor="start">Aplikasi pesan dominan di Korea Selatan.</text>
+<text x="524.0" y="711.9" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#334155" text-anchor="start">Pesan melalui kanal yang diikuti</text>
+<text x="524.0" y="733.5" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#334155" text-anchor="start">pengguna.</text>
+<rect x="857.33" y="592.00" width="335.33" height="196.00" fill="#FDECC8" stroke="#CBD5E1" stroke-width="1" />
+<text x="875.3" y="669.9" font-family="IBM Plex Sans, Arial, sans-serif" font-size="20" font-weight="600" fill="#0F172A" text-anchor="start">Messenger</text>
+<text x="875.3" y="701.1" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#334155" text-anchor="start">Australia dan Amerika Serikat; pelengkap</text>
+<text x="875.3" y="722.7" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#334155" text-anchor="start">di Inggris, Prancis, dan Uni Emirat Arab.</text>
+<rect x="1208.67" y="592.00" width="335.33" height="196.00" fill="#F9DFE9" stroke="#CBD5E1" stroke-width="1" />
+<text x="1226.7" y="659.1" font-family="IBM Plex Sans, Arial, sans-serif" font-size="20" font-weight="600" fill="#0F172A" text-anchor="start">Telegram</text>
+<text x="1226.7" y="690.3" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#334155" text-anchor="start">Rusia, khusus wisatawan liburan murni;</text>
+<text x="1226.7" y="711.9" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#334155" text-anchor="start">pelengkap di Malaysia, Singapura, India,</text>
+<text x="1226.7" y="733.5" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#334155" text-anchor="start">dan Arab Saudi.</text>
+<rect x="56.00" y="828.00" width="720.00" height="88.00" fill="#EEF2F6" stroke="#CBD5E1" stroke-width="1" />
+<text x="74.0" y="862.4" font-family="IBM Plex Sans, Arial, sans-serif" font-size="18" font-weight="600" fill="#0F172A" text-anchor="start">Tindak lanjut ke pemesanan</text>
+<text x="74.0" y="892.5" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15.5" font-weight="400" fill="#334155" text-anchor="start">Tautan pelacakan menuju agen perjalanan daring, maskapai, atau operator mitra.</text>
+<rect x="800.00" y="828.00" width="744.00" height="88.00" fill="#EEF2F6" stroke="#CBD5E1" stroke-width="1" />
+<text x="818.0" y="851.9" font-family="IBM Plex Sans, Arial, sans-serif" font-size="18" font-weight="600" fill="#0F172A" text-anchor="start">Kendali penerima</text>
+<text x="818.0" y="882.1" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15.5" font-weight="400" fill="#334155" text-anchor="start">Penerima dapat berhenti berlangganan. Wisatawan yang tidak memberi persetujuan tidak</text>
+<text x="818.0" y="903.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15.5" font-weight="400" fill="#334155" text-anchor="start">dimasukkan ke daftar pengiriman.</text>
+<line x1="56.00" y1="946.00" x2="1544.00" y2="946.00" stroke="#CBD5E1" stroke-width="1" />
+<text x="56.0" y="971.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="14.5" font-weight="400" fill="#334155" text-anchor="start">Catatan: Contoh fokus alur TTL dan BTL yang dapat dikembangkan atau disesuaikan dengan kebutuhan tim Kementerian Pariwisata. Landing page = halaman tujuan kampanye; opt-in = persetujuan penerima untuk memperoleh</text>
+<text x="56.0" y="992.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="14.5" font-weight="400" fill="#334155" text-anchor="start">pesan. Di Amerika Serikat, surel dan SMS juga dapat dipertimbangkan. WhatsApp belum sesuai di Tiongkok, Rusia, dan Amerika Serikat.</text>
+<text x="56.0" y="1013.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="14.5" font-weight="400" fill="#334155" text-anchor="start">Sumber: DataReportal Digital 2027; Mediascope 2026; We Are Social dan Meltwater, Digital 2026: Indonesia; UU No. 27 Tahun 2022 tentang Pelindungan Data Pribadi; Kementerian Pariwisata, Pedoman Strategi Pemasaran</text>
+<text x="56.0" y="1034.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="14.5" font-weight="400" fill="#334155" text-anchor="start">Pariwisata 2025, diolah.</text></svg>

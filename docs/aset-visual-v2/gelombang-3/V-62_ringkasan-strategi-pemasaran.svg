@@ -1,0 +1,150 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 1751" width="1400" height="1751"><defs></defs><metadata>{&quot;containers&quot;: [{&quot;box&quot;: [56, 282, 190, 44], &quot;text&quot;: [10, 11]}, {&quot;box&quot;: [246, 282, 549, 44], &quot;text&quot;: [11, 12]}, {&quot;box&quot;: [795, 282, 549, 44], &quot;text&quot;: [12, 13]}, {&quot;box&quot;: [56, 326, 190, 66.08], &quot;text&quot;: [13, 14]}, {&quot;box&quot;: [246, 326, 549, 66.08], &quot;text&quot;: [14, 16]}, {&quot;box&quot;: [795, 326, 549, 66.08], &quot;text&quot;: [16, 18]}, {&quot;box&quot;: [56, 392.08, 190, 64], &quot;text&quot;: [18, 19]}, {&quot;box&quot;: [246, 392.08, 549, 64], &quot;text&quot;: [19, 20]}, {&quot;box&quot;: [795, 392.08, 549, 64], &quot;text&quot;: [20, 21]}, {&quot;box&quot;: [56, 472.08, 190, 44], &quot;text&quot;: [21, 22]}, {&quot;box&quot;: [246, 472.08, 549, 44], &quot;text&quot;: [22, 23]}, {&quot;box&quot;: [795, 472.08, 549, 44], &quot;text&quot;: [23, 24]}, {&quot;box&quot;: [56, 516.0799999999999, 190, 66.08], &quot;text&quot;: [24, 25]}, {&quot;box&quot;: [246, 516.0799999999999, 549, 66.08], &quot;text&quot;: [25, 26]}, {&quot;box&quot;: [795, 516.0799999999999, 549, 66.08], &quot;text&quot;: [26, 28]}, {&quot;box&quot;: [56, 582.16, 190, 66.08], &quot;text&quot;: [28, 29]}, {&quot;box&quot;: [246, 582.16, 549, 66.08], &quot;text&quot;: [29, 30]}, {&quot;box&quot;: [795, 582.16, 549, 66.08], &quot;text&quot;: [30, 32]}, {&quot;box&quot;: [56, 712.24, 340, 58], &quot;text&quot;: [33, 34]}, {&quot;box&quot;: [396, 712.24, 948, 58], &quot;text&quot;: [34, 35]}, {&quot;box&quot;: [56, 774.24, 340, 58], &quot;text&quot;: [35, 36]}, {&quot;box&quot;: [396, 774.24, 948, 58], &quot;text&quot;: [36, 38]}, {&quot;box&quot;: [56, 836.24, 340, 58], &quot;text&quot;: [38, 39]}, {&quot;box&quot;: [396, 836.24, 948, 58], &quot;text&quot;: [39, 40]}, {&quot;box&quot;: [56, 958.24, 220, 44], &quot;text&quot;: [41, 42]}, {&quot;box&quot;: [276, 958.24, 350, 44], &quot;text&quot;: [42, 43]}, {&quot;box&quot;: [626, 958.24, 350, 44], &quot;text&quot;: [43, 44]}, {&quot;box&quot;: [976, 958.24, 368, 44], &quot;text&quot;: [44, 45]}, {&quot;box&quot;: [56, 1002.24, 220, 90], &quot;text&quot;: [45, 46]}, {&quot;box&quot;: [276, 1002.24, 350, 90], &quot;text&quot;: [46, 47]}, {&quot;box&quot;: [626, 1002.24, 350, 90], &quot;text&quot;: [47, 49]}, {&quot;box&quot;: [976, 1002.24, 368, 90], &quot;text&quot;: [49, 52]}, {&quot;box&quot;: [56, 1092.24, 220, 90], &quot;text&quot;: [52, 54]}, {&quot;box&quot;: [276, 1092.24, 350, 90], &quot;text&quot;: [54, 56]}, {&quot;box&quot;: [626, 1092.24, 350, 90], &quot;text&quot;: [56, 59]}, {&quot;box&quot;: [976, 1092.24, 368, 90], &quot;text&quot;: [59, 62]}, {&quot;box&quot;: [56, 1182.24, 220, 109.60000000000001], &quot;text&quot;: [62, 64]}, {&quot;box&quot;: [276, 1182.24, 350, 109.60000000000001], &quot;text&quot;: [64, 67]}, {&quot;box&quot;: [626, 1182.24, 350, 109.60000000000001], &quot;text&quot;: [67, 69]}, {&quot;box&quot;: [976, 1182.24, 368, 109.60000000000001], &quot;text&quot;: [69, 73]}, {&quot;box&quot;: [56, 1307.84, 270, 44], &quot;text&quot;: [73, 74]}, {&quot;box&quot;: [326, 1307.84, 300, 44], &quot;text&quot;: [74, 75]}, {&quot;box&quot;: [626, 1307.84, 350, 44], &quot;text&quot;: [75, 76]}, {&quot;box&quot;: [976, 1307.84, 368, 44], &quot;text&quot;: [76, 77]}, {&quot;box&quot;: [56, 1351.84, 270, 68], &quot;text&quot;: [77, 79]}, {&quot;box&quot;: [326, 1351.84, 300, 68], &quot;text&quot;: [79, 80]}, {&quot;box&quot;: [626, 1351.84, 350, 68], &quot;text&quot;: [80, 82]}, {&quot;box&quot;: [976, 1351.84, 368, 68], &quot;text&quot;: [82, 84]}, {&quot;box&quot;: [56, 1419.84, 270, 68], &quot;text&quot;: [84, 86]}, {&quot;box&quot;: [326, 1419.84, 300, 68], &quot;text&quot;: [86, 87]}, {&quot;box&quot;: [626, 1419.84, 350, 68], &quot;text&quot;: [87, 89]}, {&quot;box&quot;: [976, 1419.84, 368, 68], &quot;text&quot;: [89, 91]}, {&quot;box&quot;: [56, 1487.84, 270, 68], &quot;text&quot;: [91, 92]}, {&quot;box&quot;: [326, 1487.84, 300, 68], &quot;text&quot;: [92, 94]}, {&quot;box&quot;: [626, 1487.84, 350, 68], &quot;text&quot;: [94, 96]}, {&quot;box&quot;: [976, 1487.84, 368, 68], &quot;text&quot;: [96, 98]}, {&quot;box&quot;: [56, 1555.84, 270, 68], &quot;text&quot;: [98, 100]}, {&quot;box&quot;: [326, 1555.84, 300, 68], &quot;text&quot;: [100, 101]}, {&quot;box&quot;: [626, 1555.84, 350, 68], &quot;text&quot;: [101, 103]}, {&quot;box&quot;: [976, 1555.84, 368, 68], &quot;text&quot;: [103, 105]}]}</metadata><rect width="1400" height="1751" fill="#FFFFFF"/><text x="56.0" y="58.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="30" font-weight="700" fill="#000000" text-anchor="start">Ringkasan Strategi Pemasaran Pariwisata</text>
+<line x1="56.00" y1="80.00" x2="1344.00" y2="80.00" stroke="#0F172A" stroke-width="1.2" />
+<rect x="56.00" y="106.00" width="322.00" height="112.00" fill="#EEF2F6" stroke="none" stroke-width="1" />
+<text x="78.0" y="154.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="34" font-weight="700" fill="#0F172A" text-anchor="start">13.886.678</text>
+<text x="78.0" y="192.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#1E293B" text-anchor="start">Kunjungan wisman 2024</text>
+<rect x="380.00" y="106.00" width="320.00" height="112.00" fill="#EEF2F6" stroke="none" stroke-width="1" />
+<text x="400.0" y="154.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="34" font-weight="700" fill="#0F172A" text-anchor="start">15.386.646</text>
+<text x="400.0" y="192.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#1E293B" text-anchor="start">Kunjungan wisman 2025</text>
+<rect x="702.00" y="106.00" width="320.00" height="112.00" fill="#EEF2F6" stroke="none" stroke-width="1" />
+<text x="722.0" y="154.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="34" font-weight="700" fill="#0F172A" text-anchor="start">15 negara</text>
+<text x="722.0" y="192.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#1E293B" text-anchor="start">Pasar mancanegara</text>
+<rect x="1024.00" y="106.00" width="320.00" height="112.00" fill="#EEF2F6" stroke="none" stroke-width="1" />
+<text x="1044.0" y="154.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="34" font-weight="700" fill="#0F172A" text-anchor="start">38 provinsi</text>
+<text x="1044.0" y="192.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#1E293B" text-anchor="start">Pasar Nusantara</text>
+<text x="56.0" y="267.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="24" font-weight="700" fill="#0F172A" text-anchor="start">Fokus Pasar dan Minat</text>
+<rect x="56.00" y="282.00" width="1288.00" height="44.00" fill="#EEF2F6" stroke="none" stroke-width="1" />
+<text x="68.0" y="309.8" font-family="IBM Plex Sans, Arial, sans-serif" font-size="18" font-weight="700" fill="#0F172A" text-anchor="start">Pasar</text>
+<text x="258.0" y="309.8" font-family="IBM Plex Sans, Arial, sans-serif" font-size="18" font-weight="700" fill="#0F172A" text-anchor="start">Pasar Utama</text>
+<text x="807.0" y="309.8" font-family="IBM Plex Sans, Arial, sans-serif" font-size="18" font-weight="700" fill="#0F172A" text-anchor="start">Pasar Potensial</text>
+<text x="68.0" y="364.8" font-family="IBM Plex Sans, Arial, sans-serif" font-size="18" font-weight="600" fill="#0F172A" text-anchor="start">Mancanegara</text>
+<rect x="247.00" y="327.00" width="547.00" height="64.08" fill="#DCEBFA" stroke="none" stroke-width="1" />
+<text x="258.0" y="353.3" font-family="IBM Plex Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#0F172A" text-anchor="start">Malaysia, Singapura, Australia, Tiongkok, India, Korea Selatan,</text>
+<text x="258.0" y="376.3" font-family="IBM Plex Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#0F172A" text-anchor="start">Amerika Serikat</text>
+<rect x="796.00" y="327.00" width="547.00" height="64.08" fill="#FDECC8" stroke="none" stroke-width="1" />
+<text x="807.0" y="353.3" font-family="IBM Plex Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#0F172A" text-anchor="start">Jepang, Inggris, Jerman, Belanda, Prancis, Arab Saudi, Uni</text>
+<text x="807.0" y="376.3" font-family="IBM Plex Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#0F172A" text-anchor="start">Emirat Arab, Rusia (liburan murni)</text>
+<line x1="56.00" y1="392.08" x2="1344.00" y2="392.08" stroke="#E2E8F0" stroke-width="1" />
+<text x="68.0" y="429.8" font-family="IBM Plex Sans, Arial, sans-serif" font-size="18" font-weight="600" fill="#0F172A" text-anchor="start">Nusantara</text>
+<rect x="247.00" y="393.08" width="547.00" height="62.00" fill="#DCEBFA" stroke="none" stroke-width="1" />
+<text x="258.0" y="429.8" font-family="IBM Plex Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#0F172A" text-anchor="start">Jawa Barat, Jawa Timur, Jawa Tengah, DKI Jakarta, Banten</text>
+<rect x="796.00" y="393.08" width="547.00" height="62.00" fill="#FDECC8" stroke="none" stroke-width="1" />
+<text x="807.0" y="429.8" font-family="IBM Plex Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#0F172A" text-anchor="start">10 provinsi penopang dan 23 provinsi berkembang</text>
+<line x1="56.00" y1="456.08" x2="1344.00" y2="456.08" stroke="#E2E8F0" stroke-width="1" />
+<rect x="56.00" y="472.08" width="1288.00" height="44.00" fill="#EEF2F6" stroke="none" stroke-width="1" />
+<text x="68.0" y="499.8" font-family="IBM Plex Sans, Arial, sans-serif" font-size="18" font-weight="700" fill="#0F172A" text-anchor="start">Minat</text>
+<text x="258.0" y="499.8" font-family="IBM Plex Sans, Arial, sans-serif" font-size="18" font-weight="700" fill="#0F172A" text-anchor="start">Minat Utama</text>
+<text x="807.0" y="499.8" font-family="IBM Plex Sans, Arial, sans-serif" font-size="18" font-weight="700" fill="#0F172A" text-anchor="start">Minat Potensial</text>
+<text x="68.0" y="554.9" font-family="IBM Plex Sans, Arial, sans-serif" font-size="18" font-weight="600" fill="#0F172A" text-anchor="start">Minat mancanegara</text>
+<rect x="247.00" y="517.08" width="547.00" height="64.08" fill="#DCEBFA" stroke="none" stroke-width="1" />
+<text x="258.0" y="554.9" font-family="IBM Plex Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#0F172A" text-anchor="start">Kuliner, perkotaan, bahari, petualangan, budaya berwujud</text>
+<rect x="796.00" y="517.08" width="547.00" height="64.08" fill="#FDECC8" stroke="none" stroke-width="1" />
+<text x="807.0" y="543.4" font-family="IBM Plex Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#0F172A" text-anchor="start">Ekowisata, pedesaan, kebugaran, religi, budaya tak benda,</text>
+<text x="807.0" y="566.4" font-family="IBM Plex Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#0F172A" text-anchor="start">geopark, MICE, olahraga, medis</text>
+<line x1="56.00" y1="582.16" x2="1344.00" y2="582.16" stroke="#E2E8F0" stroke-width="1" />
+<text x="68.0" y="621.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="18" font-weight="600" fill="#0F172A" text-anchor="start">Minat Nusantara</text>
+<rect x="247.00" y="583.16" width="547.00" height="64.08" fill="#DCEBFA" stroke="none" stroke-width="1" />
+<text x="258.0" y="621.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#0F172A" text-anchor="start">Perkotaan, pegunungan, olahraga dan kesenian, pedesaan</text>
+<rect x="796.00" y="583.16" width="547.00" height="64.08" fill="#FDECC8" stroke="none" stroke-width="1" />
+<text x="807.0" y="609.4" font-family="IBM Plex Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#0F172A" text-anchor="start">Petualangan, bisnis (MICE), bahari, ekowisata, kesehatan dan</text>
+<text x="807.0" y="632.5" font-family="IBM Plex Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#0F172A" text-anchor="start">kebugaran</text>
+<line x1="56.00" y1="648.24" x2="1344.00" y2="648.24" stroke="#E2E8F0" stroke-width="1" />
+<text x="56.0" y="697.2" font-family="IBM Plex Sans, Arial, sans-serif" font-size="24" font-weight="700" fill="#0F172A" text-anchor="start">Fokus Destinasi</text>
+<rect x="56.00" y="712.24" width="340.00" height="58.00" fill="#D5F2E8" stroke="none" stroke-width="1" />
+<text x="68.0" y="747.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="18" font-weight="700" fill="#0F172A" text-anchor="start">Level 1 – Siap Jual</text>
+<rect x="396.00" y="712.24" width="948.00" height="58.00" fill="#F8FAFC" stroke="none" stroke-width="1" />
+<text x="408.0" y="747.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#0F172A" text-anchor="start">Bali, Borobudur–Yogyakarta–Prambanan, Greater Jakarta</text>
+<rect x="56.00" y="774.24" width="340.00" height="58.00" fill="#DCEBFA" stroke="none" stroke-width="1" />
+<text x="68.0" y="809.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="18" font-weight="700" fill="#0F172A" text-anchor="start">Level 2 – Berkembang</text>
+<rect x="396.00" y="774.24" width="948.00" height="58.00" fill="#F8FAFC" stroke="none" stroke-width="1" />
+<text x="408.0" y="797.5" font-family="IBM Plex Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#0F172A" text-anchor="start">Kepulauan Riau, Bangka Belitung, Lombok–Gili Tramena, Bromo–Tengger–Semeru, Labuan Bajo,</text>
+<text x="408.0" y="820.5" font-family="IBM Plex Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#0F172A" text-anchor="start">Manado–Likupang, Danau Toba</text>
+<rect x="56.00" y="836.24" width="340.00" height="58.00" fill="#FDECC8" stroke="none" stroke-width="1" />
+<text x="68.0" y="871.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="18" font-weight="700" fill="#0F172A" text-anchor="start">Level 3 – Bertumbuh / Rintisan</text>
+<rect x="396.00" y="836.24" width="948.00" height="58.00" fill="#F8FAFC" stroke="none" stroke-width="1" />
+<text x="408.0" y="871.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#0F172A" text-anchor="start">Raja Ampat, Wakatobi, Morotai</text>
+<text x="56.0" y="943.2" font-family="IBM Plex Sans, Arial, sans-serif" font-size="24" font-weight="700" fill="#0F172A" text-anchor="start">Tahap <tspan font-style="italic">Funnel</tspan>, Kanal, dan Waktu Promosi</text>
+<rect x="56.00" y="958.24" width="1288.00" height="44.00" fill="#EEF2F6" stroke="none" stroke-width="1" />
+<text x="68.0" y="985.8" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17.5" font-weight="700" fill="#0F172A" text-anchor="start">Tahap <tspan font-style="italic">Funnel</tspan></text>
+<text x="288.0" y="985.8" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17.5" font-weight="700" fill="#0F172A" text-anchor="start">Pasar</text>
+<text x="638.0" y="985.8" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17.5" font-weight="700" fill="#0F172A" text-anchor="start">Opsi Kanal</text>
+<text x="988.0" y="985.8" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17.5" font-weight="700" fill="#0F172A" text-anchor="start">Opsi Waktu Promosi</text>
+<rect x="57.00" y="1003.24" width="218.00" height="88.00" fill="#D5F2E8" stroke="none" stroke-width="1" />
+<text x="68.0" y="1052.8" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17.5" font-weight="600" fill="#0F172A" text-anchor="start">Konversi &amp; Advokasi</text>
+<text x="288.0" y="1052.8" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17.5" font-weight="400" fill="#0F172A" text-anchor="start">Malaysia, Singapura, Australia, India</text>
+<text x="638.0" y="1041.6" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17.5" font-weight="400" fill="#0F172A" text-anchor="start">Digital terukur, agen perjalanan daring,</text>
+<text x="638.0" y="1064.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17.5" font-weight="400" fill="#0F172A" text-anchor="start">maskapai, kreator, WhatsApp, dan surel</text>
+<text x="988.0" y="1030.4" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17.5" font-weight="400" fill="#0F172A" text-anchor="start">Malaysia dan Singapura: 3–8 minggu</text>
+<text x="988.0" y="1052.8" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17.5" font-weight="400" fill="#0F172A" text-anchor="start">sebelumnya; Australia dan India: 2–4 bulan</text>
+<text x="988.0" y="1075.2" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17.5" font-weight="400" fill="#0F172A" text-anchor="start">sebelumnya</text>
+<line x1="56.00" y1="1092.24" x2="1344.00" y2="1092.24" stroke="#E2E8F0" stroke-width="1" />
+<rect x="57.00" y="1093.24" width="218.00" height="88.00" fill="#DCEBFA" stroke="none" stroke-width="1" />
+<text x="68.0" y="1131.6" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17.5" font-weight="600" fill="#0F172A" text-anchor="start">Pertimbangan &amp;</text>
+<text x="68.0" y="1154.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17.5" font-weight="600" fill="#0F172A" text-anchor="start">Konversi</text>
+<text x="288.0" y="1131.6" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17.5" font-weight="400" fill="#0F172A" text-anchor="start">Jepang, Arab Saudi, Uni Emirat Arab;</text>
+<text x="288.0" y="1154.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17.5" font-weight="400" fill="#0F172A" text-anchor="start">petualang Jerman dan Prancis</text>
+<text x="638.0" y="1120.4" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17.5" font-weight="400" fill="#0F172A" text-anchor="start">Kunjungan pengenalan agen perjalanan,</text>
+<text x="638.0" y="1142.8" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17.5" font-weight="400" fill="#0F172A" text-anchor="start">kemitraan maskapai, platform pesan, dan</text>
+<text x="638.0" y="1165.2" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17.5" font-weight="400" fill="#0F172A" text-anchor="start">surel</text>
+<text x="988.0" y="1120.4" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17.5" font-weight="400" fill="#0F172A" text-anchor="start">Timur Tengah: 2–4 bulan sebelumnya;</text>
+<text x="988.0" y="1142.8" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17.5" font-weight="400" fill="#0F172A" text-anchor="start">Jepang: 3–4 bulan sebelumnya; petualang</text>
+<text x="988.0" y="1165.2" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17.5" font-weight="400" fill="#0F172A" text-anchor="start">Jerman dan Prancis: 4–6 bulan sebelumnya</text>
+<line x1="56.00" y1="1182.24" x2="1344.00" y2="1182.24" stroke="#E2E8F0" stroke-width="1" />
+<rect x="57.00" y="1183.24" width="218.00" height="107.60" fill="#FDECC8" stroke="none" stroke-width="1" />
+<text x="68.0" y="1231.4" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17.5" font-weight="600" fill="#0F172A" text-anchor="start">Inspirasi &amp;</text>
+<text x="68.0" y="1253.8" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17.5" font-weight="600" fill="#0F172A" text-anchor="start">Pertimbangan</text>
+<text x="288.0" y="1220.2" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17.5" font-weight="400" fill="#0F172A" text-anchor="start">Tiongkok, Korea Selatan, Inggris,</text>
+<text x="288.0" y="1242.6" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17.5" font-weight="400" fill="#0F172A" text-anchor="start">Belanda, Amerika Serikat, Rusia;</text>
+<text x="288.0" y="1265.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17.5" font-weight="400" fill="#0F172A" text-anchor="start">non-petualang Jerman dan Prancis</text>
+<text x="638.0" y="1231.4" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17.5" font-weight="400" fill="#0F172A" text-anchor="start">Media sosial lokal, konten pencarian,</text>
+<text x="638.0" y="1253.8" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17.5" font-weight="400" fill="#0F172A" text-anchor="start">kreator, dan media luar ruang selektif</text>
+<text x="988.0" y="1209.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17.5" font-weight="400" fill="#0F172A" text-anchor="start">Tiongkok: 3–6 minggu sebelumnya</text>
+<text x="988.0" y="1231.4" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17.5" font-weight="400" fill="#0F172A" text-anchor="start">(persiapan 2–3 bulan); Korea Selatan: 2–4</text>
+<text x="988.0" y="1253.8" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17.5" font-weight="400" fill="#0F172A" text-anchor="start">bulan sebelumnya; lainnya: 4–6 bulan</text>
+<text x="988.0" y="1276.2" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17.5" font-weight="400" fill="#0F172A" text-anchor="start">sebelumnya</text>
+<line x1="56.00" y1="1291.84" x2="1344.00" y2="1291.84" stroke="#E2E8F0" stroke-width="1" />
+<rect x="56.00" y="1307.84" width="1288.00" height="44.00" fill="#EEF2F6" stroke="none" stroke-width="1" />
+<text x="68.0" y="1335.4" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17.5" font-weight="700" fill="#0F172A" text-anchor="start">Pasar Nusantara</text>
+<text x="338.0" y="1335.4" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17.5" font-weight="700" fill="#0F172A" text-anchor="start">Tahap <tspan font-style="italic">Funnel</tspan></text>
+<text x="638.0" y="1335.4" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17.5" font-weight="700" fill="#0F172A" text-anchor="start">Opsi Kanal</text>
+<text x="988.0" y="1335.4" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17.5" font-weight="700" fill="#0F172A" text-anchor="start">Opsi Waktu Promosi</text>
+<text x="68.0" y="1380.2" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17.5" font-weight="600" fill="#0F172A" text-anchor="start">5 Pasar Utama — Jalur A</text>
+<text x="68.0" y="1402.6" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17.5" font-weight="600" fill="#0F172A" text-anchor="start">(Jawa–Bali)</text>
+<rect x="327.00" y="1352.84" width="298.00" height="66.00" fill="#DCEBFA" stroke="none" stroke-width="1" />
+<text x="338.0" y="1391.4" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17.5" font-weight="400" fill="#0F172A" text-anchor="start">Pertimbangan &amp; Konversi</text>
+<text x="638.0" y="1380.2" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17.5" font-weight="400" fill="#0F172A" text-anchor="start">Agen perjalanan daring, kereta api, media</text>
+<text x="638.0" y="1402.6" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17.5" font-weight="400" fill="#0F172A" text-anchor="start">dan kreator</text>
+<text x="988.0" y="1380.2" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17.5" font-weight="400" fill="#0F172A" text-anchor="start">1–2 minggu sebelum akhir pekan; 4–6</text>
+<text x="988.0" y="1402.6" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17.5" font-weight="400" fill="#0F172A" text-anchor="start">minggu sebelum libur panjang</text>
+<line x1="56.00" y1="1419.84" x2="1344.00" y2="1419.84" stroke="#E2E8F0" stroke-width="1" />
+<text x="68.0" y="1448.2" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17.5" font-weight="600" fill="#0F172A" text-anchor="start">5 Pasar Utama — Jalur B (luar</text>
+<text x="68.0" y="1470.6" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17.5" font-weight="600" fill="#0F172A" text-anchor="start">Jawa)</text>
+<rect x="327.00" y="1420.84" width="298.00" height="66.00" fill="#FDECC8" stroke="none" stroke-width="1" />
+<text x="338.0" y="1459.4" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17.5" font-weight="400" fill="#0F172A" text-anchor="start">Inspirasi &amp; Pertimbangan</text>
+<text x="638.0" y="1448.2" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17.5" font-weight="400" fill="#0F172A" text-anchor="start">Video digital, maskapai, agen perjalanan,</text>
+<text x="638.0" y="1470.6" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17.5" font-weight="400" fill="#0F172A" text-anchor="start">media luar ruang bandara</text>
+<text x="988.0" y="1448.2" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17.5" font-weight="400" fill="#0F172A" text-anchor="start">6–10 minggu sebelum libur panjang; 3–4</text>
+<text x="988.0" y="1470.6" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17.5" font-weight="400" fill="#0F172A" text-anchor="start">minggu di luar musim puncak</text>
+<line x1="56.00" y1="1487.84" x2="1344.00" y2="1487.84" stroke="#E2E8F0" stroke-width="1" />
+<text x="68.0" y="1527.4" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17.5" font-weight="600" fill="#0F172A" text-anchor="start">10 Pasar Potensial penopang</text>
+<rect x="327.00" y="1488.84" width="298.00" height="66.00" fill="#DCEBFA" stroke="none" stroke-width="1" />
+<text x="338.0" y="1516.2" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17.5" font-weight="400" fill="#0F172A" text-anchor="start">Pertimbangan &amp; Konversi;</text>
+<text x="338.0" y="1538.6" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17.5" font-weight="400" fill="#0F172A" text-anchor="start">Advokasi di DI Yogyakarta dan Bali</text>
+<text x="638.0" y="1516.2" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17.5" font-weight="400" fill="#0F172A" text-anchor="start">Maskapai regional, agen perjalanan</text>
+<text x="638.0" y="1538.6" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17.5" font-weight="400" fill="#0F172A" text-anchor="start">daring, acara daerah, kreator lokal</text>
+<text x="988.0" y="1516.2" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17.5" font-weight="400" fill="#0F172A" text-anchor="start">6–7 minggu sebelum Idulfitri; 4–6 minggu</text>
+<text x="988.0" y="1538.6" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17.5" font-weight="400" fill="#0F172A" text-anchor="start">sebelum libur sekolah dan akhir tahun</text>
+<line x1="56.00" y1="1555.84" x2="1344.00" y2="1555.84" stroke="#E2E8F0" stroke-width="1" />
+<text x="68.0" y="1584.2" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17.5" font-weight="600" fill="#0F172A" text-anchor="start">23 Pasar Potensial</text>
+<text x="68.0" y="1606.6" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17.5" font-weight="600" fill="#0F172A" text-anchor="start">berkembang</text>
+<rect x="327.00" y="1556.84" width="298.00" height="66.00" fill="#FDECC8" stroke="none" stroke-width="1" />
+<text x="338.0" y="1595.4" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17.5" font-weight="400" fill="#0F172A" text-anchor="start">Inspirasi &amp; Pertimbangan</text>
+<text x="638.0" y="1584.2" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17.5" font-weight="400" fill="#0F172A" text-anchor="start">Media sosial, kreator lokal, maskapai,</text>
+<text x="638.0" y="1606.6" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17.5" font-weight="400" fill="#0F172A" text-anchor="start">penyeberangan, agen perjalanan lokal</text>
+<text x="988.0" y="1584.2" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17.5" font-weight="400" fill="#0F172A" text-anchor="start">6–10 minggu sebelum libur panjang; 3–4</text>
+<text x="988.0" y="1606.6" font-family="IBM Plex Sans, Arial, sans-serif" font-size="17.5" font-weight="400" fill="#0F172A" text-anchor="start">minggu untuk perjalanan reguler</text>
+<line x1="56.00" y1="1623.84" x2="1344.00" y2="1623.84" stroke="#E2E8F0" stroke-width="1" />
+<line x1="56.00" y1="1654.00" x2="1344.00" y2="1654.00" stroke="#CBD5E1" stroke-width="1" />
+<text x="56.0" y="1679.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="14.5" font-weight="400" fill="#334155" text-anchor="start">Catatan: Waktu promosi dihitung sebelum periode perjalanan. Rusia mencakup wisatawan liburan murni. MICE = pertemuan, perjalanan insentif, konferensi, dan pameran.</text>
+<text x="56.0" y="1700.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="14.5" font-weight="400" fill="#334155" text-anchor="start">Sumber: Peraturan Presiden Nomor 12 Tahun 2025 tentang RPJMN 2025–2029; Renstra Kementerian Pariwisata 2025–2029; Kementerian Pariwisata, Pedoman Strategi Pemasaran Pariwisata</text>
+<text x="56.0" y="1721.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="14.5" font-weight="400" fill="#334155" text-anchor="start">2025; BPS, Statistik Kunjungan Wisatawan Mancanegara 2025; BPS, Statistik Wisatawan Nusantara 2025; Kementerian Pariwisata, Laporan BAI 2025, diolah.</text></svg>

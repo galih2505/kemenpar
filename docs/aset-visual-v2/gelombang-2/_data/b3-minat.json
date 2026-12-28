@@ -1,0 +1,140 @@
+[
+ {
+  "nama_entitas": "Perkotaan",
+  "segmen_pasar": "Wisman",
+  "status_klasifikasi": "Utama",
+  "alasan": "Perkotaan termasuk lima Minat Utama wisman karena proporsinya di atas 30% pada PES 2025 (59,88%), selaras dengan lima Minat Utama pada Draf Bab 3 v3 Tim Prisma (AN-B3-10, AN-B3-11). Pembagian ini dicatat sebagai hasil analisis tim peneliti."
+ },
+ {
+  "nama_entitas": "Gastronomi",
+  "segmen_pasar": "Wisman",
+  "status_klasifikasi": "Utama",
+  "alasan": "Gastronomi termasuk lima Minat Utama wisman karena proporsinya di atas 30% pada PES 2025 (58,34%), selaras dengan lima Minat Utama pada Draf Bab 3 v3 Tim Prisma (AN-B3-10, AN-B3-11). Pembagian ini dicatat sebagai hasil analisis tim peneliti. Minat ini juga termasuk lima ceruk pasar Pariwisata Naik Kelas (gastronomi, bahari, kebugaran/wellness, wastra, serta seni dan desain) yang dicatat sebagai usulan Kementerian Pariwisata dan Fokus Minat; kelima ceruk usulan tersebut tetap dikejar. Karena sudah sejalan kuat dengan minat pasar saat ini, upaya pemasarannya relatif lebih efisien."
+ },
+ {
+  "nama_entitas": "Bahari",
+  "segmen_pasar": "Wisman",
+  "status_klasifikasi": "Utama",
+  "alasan": "Bahari termasuk lima Minat Utama wisman karena proporsinya di atas 30% pada PES 2025 (52,60%), selaras dengan lima Minat Utama pada Draf Bab 3 v3 Tim Prisma (AN-B3-10, AN-B3-11). Pembagian ini dicatat sebagai hasil analisis tim peneliti. Minat ini juga termasuk lima ceruk pasar Pariwisata Naik Kelas (gastronomi, bahari, kebugaran/wellness, wastra, serta seni dan desain) yang dicatat sebagai usulan Kementerian Pariwisata dan Fokus Minat; kelima ceruk usulan tersebut tetap dikejar. Karena sudah sejalan kuat dengan minat pasar saat ini, upaya pemasarannya relatif lebih efisien."
+ },
+ {
+  "nama_entitas": "Budaya berwujud (situs)",
+  "segmen_pasar": "Wisman",
+  "status_klasifikasi": "Utama",
+  "alasan": "Budaya berwujud (situs) termasuk lima Minat Utama wisman karena proporsinya di atas 30% pada PES 2025 (37,39%), selaras dengan lima Minat Utama pada Draf Bab 3 v3 Tim Prisma (AN-B3-10, AN-B3-11). Pembagian ini dicatat sebagai hasil analisis tim peneliti."
+ },
+ {
+  "nama_entitas": "Petualangan",
+  "segmen_pasar": "Wisman",
+  "status_klasifikasi": "Utama",
+  "alasan": "Petualangan termasuk lima Minat Utama wisman karena proporsinya di atas 30% pada PES 2025 (33,85%), selaras dengan lima Minat Utama pada Draf Bab 3 v3 Tim Prisma (AN-B3-10, AN-B3-11). Pembagian ini dicatat sebagai hasil analisis tim peneliti."
+ },
+ {
+  "nama_entitas": "Ekowisata/lingkungan",
+  "segmen_pasar": "Wisman",
+  "status_klasifikasi": "Potensial",
+  "alasan": "Ekowisata/lingkungan termasuk sembilan Minat Potensial wisman karena proporsinya di bawah 30% pada PES 2025 (28,70%) (AN-B3-10, AN-B3-12). Pembagian ini dicatat sebagai hasil analisis tim peneliti."
+ },
+ {
+  "nama_entitas": "Pedesaan",
+  "segmen_pasar": "Wisman",
+  "status_klasifikasi": "Potensial",
+  "alasan": "Pedesaan termasuk sembilan Minat Potensial wisman karena proporsinya di bawah 30% pada PES 2025 (27,02%) (AN-B3-10, AN-B3-12). Pembagian ini dicatat sebagai hasil analisis tim peneliti."
+ },
+ {
+  "nama_entitas": "Kebugaran/wellness",
+  "segmen_pasar": "Wisman",
+  "status_klasifikasi": "Potensial",
+  "alasan": "Kebugaran/wellness termasuk sembilan Minat Potensial wisman karena proporsinya di bawah 30% pada PES 2025 (24,75%) (AN-B3-10, AN-B3-12). Pembagian ini dicatat sebagai hasil analisis tim peneliti. Minat ini juga termasuk lima ceruk pasar Pariwisata Naik Kelas (gastronomi, bahari, kebugaran/wellness, wastra, serta seni dan desain) yang dicatat sebagai usulan Kementerian Pariwisata dan Fokus Minat; kelima ceruk usulan tersebut tetap dikejar. Pengembangannya membutuhkan upaya lebih besar dan penyasaran selektif pada segmen belanja tinggi atau pasar tertentu."
+ },
+ {
+  "nama_entitas": "Religi",
+  "segmen_pasar": "Wisman",
+  "status_klasifikasi": "Potensial",
+  "alasan": "Religi termasuk sembilan Minat Potensial wisman karena proporsinya di bawah 30% pada PES 2025 (13,70%) (AN-B3-10, AN-B3-12). Pembagian ini dicatat sebagai hasil analisis tim peneliti."
+ },
+ {
+  "nama_entitas": "Budaya tak benda",
+  "segmen_pasar": "Wisman",
+  "status_klasifikasi": "Potensial",
+  "alasan": "Budaya tak benda termasuk sembilan Minat Potensial wisman karena proporsinya di bawah 30% pada PES 2025 (11,32%) (AN-B3-10, AN-B3-12). Pembagian ini dicatat sebagai hasil analisis tim peneliti. Budaya tak benda menjadi ukuran terdekat bagi dua ceruk usulan Kementerian Pariwisata, yaitu wastra serta seni dan desain, yang belum menjadi kategori minat tersendiri; keduanya tetap dikejar sesuai usulan kementerian, dengan upaya, waktu, kurasi produk, dan edukasi pasar yang jauh lebih besar."
+ },
+ {
+  "nama_entitas": "Geopark",
+  "segmen_pasar": "Wisman",
+  "status_klasifikasi": "Potensial",
+  "alasan": "Geopark termasuk sembilan Minat Potensial wisman karena proporsinya di bawah 30% pada PES 2025 (10,51%) (AN-B3-10, AN-B3-12). Pembagian ini dicatat sebagai hasil analisis tim peneliti."
+ },
+ {
+  "nama_entitas": "MICE",
+  "segmen_pasar": "Wisman",
+  "status_klasifikasi": "Potensial",
+  "alasan": "MICE termasuk sembilan Minat Potensial wisman karena proporsinya di bawah 30% pada PES 2025 (9,96%) (AN-B3-10, AN-B3-12). Pembagian ini dicatat sebagai hasil analisis tim peneliti."
+ },
+ {
+  "nama_entitas": "Olahraga",
+  "segmen_pasar": "Wisman",
+  "status_klasifikasi": "Potensial",
+  "alasan": "Olahraga termasuk sembilan Minat Potensial wisman karena proporsinya di bawah 30% pada PES 2025 (8,69%) (AN-B3-10, AN-B3-12). Pembagian ini dicatat sebagai hasil analisis tim peneliti."
+ },
+ {
+  "nama_entitas": "Medis",
+  "segmen_pasar": "Wisman",
+  "status_klasifikasi": "Potensial",
+  "alasan": "Medis termasuk sembilan Minat Potensial wisman karena proporsinya di bawah 30% pada PES 2025 (2,28%) (AN-B3-10, AN-B3-12). Pembagian ini dicatat sebagai hasil analisis tim peneliti. Medis memiliki proporsi sangat kecil dan dicatat tanpa arahan pengembangan khusus."
+ },
+ {
+  "nama_entitas": "Wisata Perkotaan",
+  "segmen_pasar": "Wisnus",
+  "status_klasifikasi": "Utama",
+  "alasan": "Wisata Perkotaan (18,33%) termasuk empat Minat Utama wisnus sebagai penggerak kunjungan, yaitu empat kegiatan dengan proporsi terbesar setelah kuliner dikeluarkan sebagai minat pendamping (AN-B3-17, AN-B3-40). Daftar ini dicatat sebagai usulan tim peneliti sampai ditetapkan resmi oleh kementerian. Catatan minat terkait: Wisata Kuliner (43,60%) dicatat sebagai minat pendamping lintas minat, bukan Minat Utama, dan Wisata Edukasi (3,89%) dicatat sebagai minat bawaan/melekat pada destinasi budaya, seni, alam, dan petualangan; keduanya tidak dijadikan baris tersendiri agar tidak terjadi baris ganda (AN-B3-17, AN-B3-30, AN-B3-40)."
+ },
+ {
+  "nama_entitas": "Wisata Pegunungan",
+  "segmen_pasar": "Wisnus",
+  "status_klasifikasi": "Utama",
+  "alasan": "Wisata Pegunungan (16,20%) termasuk empat Minat Utama wisnus sebagai penggerak kunjungan, yaitu empat kegiatan dengan proporsi terbesar setelah kuliner dikeluarkan sebagai minat pendamping (AN-B3-17, AN-B3-40). Daftar ini dicatat sebagai usulan tim peneliti sampai ditetapkan resmi oleh kementerian. Catatan minat terkait: Wisata Kuliner (43,60%) dicatat sebagai minat pendamping lintas minat, bukan Minat Utama, dan Wisata Edukasi (3,89%) dicatat sebagai minat bawaan/melekat pada destinasi budaya, seni, alam, dan petualangan; keduanya tidak dijadikan baris tersendiri agar tidak terjadi baris ganda (AN-B3-17, AN-B3-30, AN-B3-40)."
+ },
+ {
+  "nama_entitas": "Wisata Olahraga dan Kesenian",
+  "segmen_pasar": "Wisnus",
+  "status_klasifikasi": "Utama",
+  "alasan": "Wisata Olahraga dan Kesenian (14,76%) termasuk empat Minat Utama wisnus sebagai penggerak kunjungan, yaitu empat kegiatan dengan proporsi terbesar setelah kuliner dikeluarkan sebagai minat pendamping (AN-B3-17, AN-B3-40). Daftar ini dicatat sebagai usulan tim peneliti sampai ditetapkan resmi oleh kementerian. Catatan minat terkait: Wisata Kuliner (43,60%) dicatat sebagai minat pendamping lintas minat, bukan Minat Utama, dan Wisata Edukasi (3,89%) dicatat sebagai minat bawaan/melekat pada destinasi budaya, seni, alam, dan petualangan; keduanya tidak dijadikan baris tersendiri agar tidak terjadi baris ganda (AN-B3-17, AN-B3-30, AN-B3-40)."
+ },
+ {
+  "nama_entitas": "Wisata Pedesaan",
+  "segmen_pasar": "Wisnus",
+  "status_klasifikasi": "Utama",
+  "alasan": "Wisata Pedesaan (14,36%) termasuk empat Minat Utama wisnus sebagai penggerak kunjungan, yaitu empat kegiatan dengan proporsi terbesar setelah kuliner dikeluarkan sebagai minat pendamping (AN-B3-17, AN-B3-40). Daftar ini dicatat sebagai usulan tim peneliti sampai ditetapkan resmi oleh kementerian. Catatan minat terkait: Wisata Kuliner (43,60%) dicatat sebagai minat pendamping lintas minat, bukan Minat Utama, dan Wisata Edukasi (3,89%) dicatat sebagai minat bawaan/melekat pada destinasi budaya, seni, alam, dan petualangan; keduanya tidak dijadikan baris tersendiri agar tidak terjadi baris ganda (AN-B3-17, AN-B3-30, AN-B3-40)."
+ },
+ {
+  "nama_entitas": "Wisata Petualangan",
+  "segmen_pasar": "Wisnus",
+  "status_klasifikasi": "Potensial",
+  "alasan": "Wisata Petualangan (11,79%) termasuk Minat Potensial wisnus karena volumenya belum besar dan memiliki daya tarik pada provinsi atau komunitas tertentu (AN-B3-18, AN-B3-40). Daftar ini dicatat sebagai usulan tim peneliti sampai ditetapkan resmi oleh kementerian. Catatan minat terkait: Wisata Kuliner (43,60%) dicatat sebagai minat pendamping lintas minat, bukan Minat Utama, dan Wisata Edukasi (3,89%) dicatat sebagai minat bawaan/melekat pada destinasi budaya, seni, alam, dan petualangan; keduanya tidak dijadikan baris tersendiri agar tidak terjadi baris ganda (AN-B3-17, AN-B3-30, AN-B3-40)."
+ },
+ {
+  "nama_entitas": "Wisata Bisnis (MICE)",
+  "segmen_pasar": "Wisnus",
+  "status_klasifikasi": "Potensial",
+  "alasan": "Wisata Bisnis (MICE) (11,72%) termasuk Minat Potensial wisnus karena volumenya belum besar dan memiliki daya tarik pada provinsi atau komunitas tertentu (AN-B3-18, AN-B3-40). Daftar ini dicatat sebagai usulan tim peneliti sampai ditetapkan resmi oleh kementerian. Catatan minat terkait: Wisata Kuliner (43,60%) dicatat sebagai minat pendamping lintas minat, bukan Minat Utama, dan Wisata Edukasi (3,89%) dicatat sebagai minat bawaan/melekat pada destinasi budaya, seni, alam, dan petualangan; keduanya tidak dijadikan baris tersendiri agar tidak terjadi baris ganda (AN-B3-17, AN-B3-30, AN-B3-40)."
+ },
+ {
+  "nama_entitas": "Wisata Bahari",
+  "segmen_pasar": "Wisnus",
+  "status_klasifikasi": "Potensial",
+  "alasan": "Wisata Bahari (9,31%) termasuk Minat Potensial wisnus karena volumenya belum besar dan memiliki daya tarik pada provinsi atau komunitas tertentu (AN-B3-18, AN-B3-40). Daftar ini dicatat sebagai usulan tim peneliti sampai ditetapkan resmi oleh kementerian. Catatan minat terkait: Wisata Kuliner (43,60%) dicatat sebagai minat pendamping lintas minat, bukan Minat Utama, dan Wisata Edukasi (3,89%) dicatat sebagai minat bawaan/melekat pada destinasi budaya, seni, alam, dan petualangan; keduanya tidak dijadikan baris tersendiri agar tidak terjadi baris ganda (AN-B3-17, AN-B3-30, AN-B3-40)."
+ },
+ {
+  "nama_entitas": "Ekowisata",
+  "segmen_pasar": "Wisnus",
+  "status_klasifikasi": "Potensial",
+  "alasan": "Ekowisata (8,39%) termasuk Minat Potensial wisnus karena volumenya belum besar dan memiliki daya tarik pada provinsi atau komunitas tertentu (AN-B3-18, AN-B3-40). Daftar ini dicatat sebagai usulan tim peneliti sampai ditetapkan resmi oleh kementerian. Catatan minat terkait: Wisata Kuliner (43,60%) dicatat sebagai minat pendamping lintas minat, bukan Minat Utama, dan Wisata Edukasi (3,89%) dicatat sebagai minat bawaan/melekat pada destinasi budaya, seni, alam, dan petualangan; keduanya tidak dijadikan baris tersendiri agar tidak terjadi baris ganda (AN-B3-17, AN-B3-30, AN-B3-40)."
+ },
+ {
+  "nama_entitas": "Wisata Kesehatan dan Kebugaran (wellness)",
+  "segmen_pasar": "Wisnus",
+  "status_klasifikasi": "Potensial",
+  "alasan": "Wisata Kesehatan dan Kebugaran (wellness) (5,37%) termasuk Minat Potensial wisnus karena volumenya belum besar dan memiliki daya tarik pada provinsi atau komunitas tertentu (AN-B3-18, AN-B3-40). Daftar ini dicatat sebagai usulan tim peneliti sampai ditetapkan resmi oleh kementerian. Catatan minat terkait: Wisata Kuliner (43,60%) dicatat sebagai minat pendamping lintas minat, bukan Minat Utama, dan Wisata Edukasi (3,89%) dicatat sebagai minat bawaan/melekat pada destinasi budaya, seni, alam, dan petualangan; keduanya tidak dijadikan baris tersendiri agar tidak terjadi baris ganda (AN-B3-17, AN-B3-30, AN-B3-40)."
+ }
+]

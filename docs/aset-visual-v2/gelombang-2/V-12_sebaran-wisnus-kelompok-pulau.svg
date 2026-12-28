@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000"><defs><pattern id="maluku" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="8" height="8" fill="#EEF2F6"/><line x1="0" y1="0" x2="0" y2="8" stroke="#B8C4CE" stroke-width="3"/></pattern></defs><rect width="1600" height="1000" fill="#FFFFFF"/><text x="56.0" y="58.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="30" font-weight="700" fill="#000000" text-anchor="start">Sebaran Perjalanan dan Nilai Belanja Wisatawan Nusantara menurut Kelompok Pulau, 2025</text>
+<line x1="56.00" y1="80.00" x2="1544.00" y2="80.00" stroke="#0F172A" stroke-width="1.2" />
+<rect x="56.00" y="108.00" width="20.00" height="15.00" fill="#D9A94C" stroke="none" stroke-width="1" />
+<text x="85.0" y="120.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#334155" text-anchor="start">Sumatera</text>
+<rect x="184.59" y="108.00" width="20.00" height="15.00" fill="#7DAEDB" stroke="none" stroke-width="1" />
+<text x="213.6" y="120.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#334155" text-anchor="start">Jawa</text>
+<rect x="280.93" y="108.00" width="20.00" height="15.00" fill="#6BB99F" stroke="none" stroke-width="1" />
+<text x="309.9" y="120.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#334155" text-anchor="start">Bali-Nusa Tenggara</text>
+<rect x="479.94" y="108.00" width="20.00" height="15.00" fill="#D38FA9" stroke="none" stroke-width="1" />
+<text x="508.9" y="120.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#334155" text-anchor="start">Kalimantan</text>
+<rect x="620.59" y="108.00" width="20.00" height="15.00" fill="#B8C4CE" stroke="none" stroke-width="1" />
+<text x="649.6" y="120.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#334155" text-anchor="start">Sulawesi</text>
+<rect x="743.62" y="108.00" width="20.00" height="15.00" fill="url(#maluku)" stroke="none" stroke-width="1" />
+<text x="772.6" y="120.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#334155" text-anchor="start">Maluku-Papua</text>
+<text x="56.0" y="210.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="18" font-weight="600" fill="#0F172A" text-anchor="start">Perjalanan menurut</text>
+<text x="56.0" y="234.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="18" font-weight="600" fill="#0F172A" text-anchor="start">daerah asal</text>
+<rect x="290.00" y="175.00" width="214.32" height="82.00" fill="#D9A94C" stroke="#FFFFFF" stroke-width="1.5" />
+<text x="397.2" y="223.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="18" font-weight="600" fill="#0F172A" text-anchor="middle">17,1%</text>
+<rect x="504.32" y="175.00" width="807.02" height="82.00" fill="#7DAEDB" stroke="#FFFFFF" stroke-width="1.5" />
+<text x="907.8" y="223.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="18" font-weight="600" fill="#0F172A" text-anchor="middle">64,4%</text>
+<rect x="1311.34" y="175.00" width="56.50" height="82.00" fill="#6BB99F" stroke="#FFFFFF" stroke-width="1.5" />
+<text x="1339.6" y="223.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="18" font-weight="600" fill="#0F172A" text-anchor="middle">4,5%</text>
+<rect x="1367.85" y="175.00" width="65.26" height="82.00" fill="#D38FA9" stroke="#FFFFFF" stroke-width="1.5" />
+<text x="1400.5" y="223.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="18" font-weight="600" fill="#0F172A" text-anchor="middle">5,2%</text>
+<rect x="1433.11" y="175.00" width="95.31" height="82.00" fill="#B8C4CE" stroke="#FFFFFF" stroke-width="1.5" />
+<text x="1480.8" y="223.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="18" font-weight="600" fill="#0F172A" text-anchor="middle">7,6%</text>
+<rect x="1528.42" y="175.00" width="15.58" height="82.00" fill="url(#maluku)" stroke="#FFFFFF" stroke-width="1.5" />
+<text x="56.0" y="335.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="18" font-weight="600" fill="#0F172A" text-anchor="start">Perjalanan menurut</text>
+<text x="56.0" y="359.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="18" font-weight="600" fill="#0F172A" text-anchor="start">daerah tujuan</text>
+<rect x="290.00" y="300.00" width="212.38" height="82.00" fill="#D9A94C" stroke="#FFFFFF" stroke-width="1.5" />
+<text x="396.2" y="348.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="18" font-weight="600" fill="#0F172A" text-anchor="middle">16,9%</text>
+<rect x="502.38" y="300.00" width="812.53" height="82.00" fill="#7DAEDB" stroke="#FFFFFF" stroke-width="1.5" />
+<text x="908.6" y="348.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="18" font-weight="600" fill="#0F172A" text-anchor="middle">64,8%</text>
+<rect x="1314.91" y="300.00" width="54.18" height="82.00" fill="#6BB99F" stroke="#FFFFFF" stroke-width="1.5" />
+<text x="1342.0" y="348.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="18" font-weight="600" fill="#0F172A" text-anchor="middle">4,3%</text>
+<rect x="1369.10" y="300.00" width="63.61" height="82.00" fill="#D38FA9" stroke="#FFFFFF" stroke-width="1.5" />
+<text x="1400.9" y="348.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="18" font-weight="600" fill="#0F172A" text-anchor="middle">5,1%</text>
+<rect x="1432.71" y="300.00" width="95.93" height="82.00" fill="#B8C4CE" stroke="#FFFFFF" stroke-width="1.5" />
+<text x="1480.7" y="348.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="18" font-weight="600" fill="#0F172A" text-anchor="middle">7,6%</text>
+<rect x="1528.64" y="300.00" width="15.36" height="82.00" fill="url(#maluku)" stroke="#FFFFFF" stroke-width="1.5" />
+<text x="56.0" y="460.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="18" font-weight="600" fill="#0F172A" text-anchor="start">Nilai belanja menurut</text>
+<text x="56.0" y="484.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="18" font-weight="600" fill="#0F172A" text-anchor="start">daerah asal</text>
+<rect x="290.00" y="425.00" width="255.10" height="82.00" fill="#D9A94C" stroke="#FFFFFF" stroke-width="1.5" />
+<text x="417.5" y="473.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="18" font-weight="600" fill="#0F172A" text-anchor="middle">20,3%</text>
+<rect x="545.10" y="425.00" width="717.13" height="82.00" fill="#7DAEDB" stroke="#FFFFFF" stroke-width="1.5" />
+<text x="903.7" y="473.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="18" font-weight="600" fill="#0F172A" text-anchor="middle">57,2%</text>
+<rect x="1262.22" y="425.00" width="64.17" height="82.00" fill="#6BB99F" stroke="#FFFFFF" stroke-width="1.5" />
+<text x="1294.3" y="473.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="18" font-weight="600" fill="#0F172A" text-anchor="middle">5,1%</text>
+<rect x="1326.40" y="425.00" width="84.86" height="82.00" fill="#D38FA9" stroke="#FFFFFF" stroke-width="1.5" />
+<text x="1368.8" y="473.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="18" font-weight="600" fill="#0F172A" text-anchor="middle">6,8%</text>
+<rect x="1411.26" y="425.00" width="95.48" height="82.00" fill="#B8C4CE" stroke="#FFFFFF" stroke-width="1.5" />
+<text x="1459.0" y="473.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="18" font-weight="600" fill="#0F172A" text-anchor="middle">7,6%</text>
+<rect x="1506.74" y="425.00" width="37.26" height="82.00" fill="url(#maluku)" stroke="#FFFFFF" stroke-width="1.5" />
+<line x1="290.00" y1="535.00" x2="290.00" y2="542.00" stroke="#CBD5E1" stroke-width="1" />
+<text x="290.0" y="563.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="14" font-weight="400" fill="#334155" text-anchor="middle">0%</text>
+<line x1="540.80" y1="535.00" x2="540.80" y2="542.00" stroke="#CBD5E1" stroke-width="1" />
+<text x="540.8" y="563.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="14" font-weight="400" fill="#334155" text-anchor="middle">20%</text>
+<line x1="791.60" y1="535.00" x2="791.60" y2="542.00" stroke="#CBD5E1" stroke-width="1" />
+<text x="791.6" y="563.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="14" font-weight="400" fill="#334155" text-anchor="middle">40%</text>
+<line x1="1042.40" y1="535.00" x2="1042.40" y2="542.00" stroke="#CBD5E1" stroke-width="1" />
+<text x="1042.4" y="563.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="14" font-weight="400" fill="#334155" text-anchor="middle">60%</text>
+<line x1="1293.20" y1="535.00" x2="1293.20" y2="542.00" stroke="#CBD5E1" stroke-width="1" />
+<text x="1293.2" y="563.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="14" font-weight="400" fill="#334155" text-anchor="middle">80%</text>
+<line x1="1544.00" y1="535.00" x2="1544.00" y2="542.00" stroke="#CBD5E1" stroke-width="1" />
+<text x="1544.0" y="563.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="14" font-weight="400" fill="#334155" text-anchor="middle">100%</text>
+<line x1="56.00" y1="590.00" x2="1544.00" y2="590.00" stroke="#0F172A" stroke-width="1" />
+<text x="56.0" y="620.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="600" fill="#0F172A" text-anchor="start">Kelompok pulau</text>
+<text x="760.0" y="620.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="600" fill="#0F172A" text-anchor="end">Perjalanan menurut asal</text>
+<text x="1110.0" y="620.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="600" fill="#0F172A" text-anchor="end">Perjalanan menurut tujuan</text>
+<text x="1544.0" y="620.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="600" fill="#0F172A" text-anchor="end">Nilai belanja menurut asal</text>
+<line x1="56.00" y1="633.00" x2="1544.00" y2="633.00" stroke="#CBD5E1" stroke-width="1" />
+<rect x="56.00" y="649.00" width="18.00" height="18.00" fill="#D9A94C" stroke="none" stroke-width="0.5" />
+<text x="84.0" y="663.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="500" fill="#0F172A" text-anchor="start">Sumatera</text>
+<text x="760.0" y="663.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#0F172A" text-anchor="end">205,15 juta (17,1%)</text>
+<text x="1110.0" y="663.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#0F172A" text-anchor="end">203,29 juta (16,9%)</text>
+<text x="1544.0" y="663.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#0F172A" text-anchor="end">Rp594,92 triliun (20,3%)</text>
+<line x1="56.00" y1="674.00" x2="1544.00" y2="674.00" stroke="#E2E8F0" stroke-width="1" />
+<rect x="56.00" y="685.00" width="18.00" height="18.00" fill="#7DAEDB" stroke="none" stroke-width="0.5" />
+<text x="84.0" y="699.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="500" fill="#0F172A" text-anchor="start">Jawa</text>
+<text x="760.0" y="699.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#0F172A" text-anchor="end">772,49 juta (64,4%)</text>
+<text x="1110.0" y="699.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#0F172A" text-anchor="end">777,76 juta (64,8%)</text>
+<text x="1544.0" y="699.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#0F172A" text-anchor="end">Rp1.672,40 triliun (57,2%)</text>
+<line x1="56.00" y1="710.00" x2="1544.00" y2="710.00" stroke="#E2E8F0" stroke-width="1" />
+<rect x="56.00" y="721.00" width="18.00" height="18.00" fill="#6BB99F" stroke="none" stroke-width="0.5" />
+<text x="84.0" y="735.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="500" fill="#0F172A" text-anchor="start">Bali-Nusa Tenggara</text>
+<text x="760.0" y="735.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#0F172A" text-anchor="end">54,09 juta (4,5%)</text>
+<text x="1110.0" y="735.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#0F172A" text-anchor="end">51,87 juta (4,3%)</text>
+<text x="1544.0" y="735.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#0F172A" text-anchor="end">Rp149,66 triliun (5,1%)</text>
+<line x1="56.00" y1="746.00" x2="1544.00" y2="746.00" stroke="#E2E8F0" stroke-width="1" />
+<rect x="56.00" y="757.00" width="18.00" height="18.00" fill="#D38FA9" stroke="none" stroke-width="0.5" />
+<text x="84.0" y="771.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="500" fill="#0F172A" text-anchor="start">Kalimantan</text>
+<text x="760.0" y="771.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#0F172A" text-anchor="end">62,47 juta (5,2%)</text>
+<text x="1110.0" y="771.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#0F172A" text-anchor="end">60,89 juta (5,1%)</text>
+<text x="1544.0" y="771.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#0F172A" text-anchor="end">Rp197,91 triliun (6,8%)</text>
+<line x1="56.00" y1="782.00" x2="1544.00" y2="782.00" stroke="#E2E8F0" stroke-width="1" />
+<rect x="56.00" y="793.00" width="18.00" height="18.00" fill="#B8C4CE" stroke="none" stroke-width="0.5" />
+<text x="84.0" y="807.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="500" fill="#0F172A" text-anchor="start">Sulawesi</text>
+<text x="760.0" y="807.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#0F172A" text-anchor="end">91,23 juta (7,6%)</text>
+<text x="1110.0" y="807.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#0F172A" text-anchor="end">91,82 juta (7,6%)</text>
+<text x="1544.0" y="807.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#0F172A" text-anchor="end">Rp222,67 triliun (7,6%)</text>
+<line x1="56.00" y1="818.00" x2="1544.00" y2="818.00" stroke="#E2E8F0" stroke-width="1" />
+<rect x="56.00" y="829.00" width="18.00" height="18.00" fill="url(#maluku)" stroke="#B8C4CE" stroke-width="0.5" />
+<text x="84.0" y="843.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="500" fill="#0F172A" text-anchor="start">Maluku-Papua</text>
+<text x="760.0" y="843.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#0F172A" text-anchor="end">14,91 juta (1,2%)</text>
+<text x="1110.0" y="843.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#0F172A" text-anchor="end">14,70 juta (1,2%)</text>
+<text x="1544.0" y="843.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#0F172A" text-anchor="end">Rp86,89 triliun (3,0%)</text>
+<line x1="56.00" y1="854.00" x2="1544.00" y2="854.00" stroke="#E2E8F0" stroke-width="1" />
+<line x1="56.00" y1="924.00" x2="1544.00" y2="924.00" stroke="#CBD5E1" stroke-width="1" />
+<text x="56.0" y="949.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="14.5" font-weight="400" fill="#334155" text-anchor="start">Catatan: Nilai belanja dihitung dari jumlah perjalanan dikalikan rata-rata pengeluaran per perjalanan menurut provinsi asal. Jumlah persentase dapat berbeda tipis dari 100% karena pembulatan.</text>
+<text x="56.0" y="970.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="14.5" font-weight="400" fill="#334155" text-anchor="start">Sumber: BPS, Statistik Wisatawan Nusantara 2025, Lampiran 1, 9, dan 23, diolah.</text></svg>

@@ -1,0 +1,16 @@
+﻿destinasi,dari_jakarta,dari_surabaya,dari_yogyakarta_semarang,kode_bandara,kombinasi_promosi
+Bali,Langsung,Langsung,Langsung,DPS,Langsung; Bali sekaligus hub transit menuju Labuan Bajo
+Lombok–Gili Tramena,Langsung,Langsung,Langsung,LOP,Langsung
+Labuan Bajo,Langsung,Langsung,1 transit: Bali,LBJ,Bali + Labuan Bajo (bagi Yogyakarta/Semarang; penguat bagi Surabaya karena volume langsung terbatas)
+Danau Toba,Langsung,Langsung,Langsung,DTB/KNO,Langsung; Medan + Danau Toba bagi Surabaya dan Yogyakarta/Semarang yang mendarat di Kualanamu
+Manado–Likupang,Langsung,Langsung,"1 transit: Makassar, Jakarta",MDC,Makassar + Manado–Likupang (bagi Yogyakarta/Semarang)
+Kepulauan Riau,Langsung,Langsung,Langsung,BTH/TNJ,Langsung
+Bangka Belitung,Langsung,1 transit: Jakarta,Langsung,PGK/TJQ,Jakarta + Bangka Belitung (bagi Surabaya)
+Raja Ampat,Langsung,"1 transit: Makassar, Jakarta","1 transit: Makassar, Jakarta",SOQ,Makassar + Raja Ampat (bagi Surabaya dan Yogyakarta/Semarang)
+Medan,Langsung,Langsung,Langsung,KNO,Langsung; Medan sekaligus hub menuju Danau Toba dan Pulau Weh
+Pulau Weh,Langsung,"1 transit: Medan, Jakarta","1 transit: Medan, Jakarta",BTJ,Medan/Banda Aceh + Pulau Weh (bagi Surabaya dan Yogyakarta/Semarang)
+Derawan,Langsung,Langsung,1 transit: Balikpapan,BEJ,Balikpapan + Derawan (bagi Yogyakarta/Semarang)
+Wakatobi,1 transit: Kendari,1 transit: Kendari,2 kali transit atau lebih,WNI,Kendari + Wakatobi (bagi Jakarta dan Surabaya); tidak dipasarkan langsung kepada Yogyakarta/Semarang
+Morotai,1 transit: Ternate,1 transit: Ternate,2 kali transit atau lebih,OTI,Ternate + Morotai (bagi Jakarta dan Surabaya); tidak dipasarkan langsung kepada Yogyakarta/Semarang
+Toraja,"1 transit: Makassar, Balikpapan","1 transit: Makassar, Balikpapan","1 transit: Makassar, Balikpapan",TRT,Makassar + Toraja
+Taman Nasional Teluk Cenderawasih,1 transit: Makassar,1 transit: Makassar,1 transit: Makassar,MKW/NBX/BIK,Makassar + Manokwari/Nabire (batas atas: 1 transit ditambah sambungan laut)

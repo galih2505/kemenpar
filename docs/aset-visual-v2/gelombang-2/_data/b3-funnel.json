@@ -1,0 +1,137 @@
+[
+ {
+  "nama_negara": "Amerika Serikat",
+  "kelompok_pasar_kemenpar": "Manca III",
+  "kursi_tahun_data": 2025,
+  "jumlah_rute_langsung": 0,
+  "kursi_pp": 0,
+  "konteks_konektivitas": "Terutama via hub (rute langsung tidak ada/sangat sedikit)",
+  "status_visa_ringkas": "Visa on Arrival"
+ },
+ {
+  "nama_negara": "Rusia",
+  "kelompok_pasar_kemenpar": "Manca III",
+  "kursi_tahun_data": 2025,
+  "jumlah_rute_langsung": 1,
+  "kursi_pp": 99224,
+  "konteks_konektivitas": "Terutama via hub (rute langsung tidak ada/sangat sedikit)",
+  "status_visa_ringkas": "Visa on Arrival"
+ },
+ {
+  "nama_negara": "Malaysia",
+  "kelompok_pasar_kemenpar": "Manca I",
+  "kursi_tahun_data": 2025,
+  "jumlah_rute_langsung": 28,
+  "kursi_pp": 12545730,
+  "konteks_konektivitas": "Rute langsung memadai",
+  "status_visa_ringkas": "Bebas visa kunjungan"
+ },
+ {
+  "nama_negara": "Singapura",
+  "kelompok_pasar_kemenpar": "Manca I",
+  "kursi_tahun_data": 2025,
+  "jumlah_rute_langsung": 15,
+  "kursi_pp": 9656294,
+  "konteks_konektivitas": "Rute langsung memadai",
+  "status_visa_ringkas": "Bebas visa kunjungan"
+ },
+ {
+  "nama_negara": "India",
+  "kelompok_pasar_kemenpar": "Manca I",
+  "kursi_tahun_data": 2025,
+  "jumlah_rute_langsung": 4,
+  "kursi_pp": 468292,
+  "konteks_konektivitas": "Terutama via hub (rute langsung tidak ada/sangat sedikit)",
+  "status_visa_ringkas": "Visa on Arrival"
+ },
+ {
+  "nama_negara": "Australia",
+  "kelompok_pasar_kemenpar": "Manca II",
+  "kursi_tahun_data": 2025,
+  "jumlah_rute_langsung": 14,
+  "kursi_pp": 5541951,
+  "konteks_konektivitas": "Rute langsung tipis",
+  "status_visa_ringkas": "Visa on Arrival"
+ },
+ {
+  "nama_negara": "Tiongkok",
+  "kelompok_pasar_kemenpar": "Manca II",
+  "kursi_tahun_data": 2025,
+  "jumlah_rute_langsung": 21,
+  "kursi_pp": 2872663,
+  "konteks_konektivitas": "Rute langsung tipis",
+  "status_visa_ringkas": "Visa on Arrival"
+ },
+ {
+  "nama_negara": "Korea Selatan",
+  "kelompok_pasar_kemenpar": "Manca II",
+  "kursi_tahun_data": 2025,
+  "jumlah_rute_langsung": 5,
+  "kursi_pp": 1484153,
+  "konteks_konektivitas": "Rute langsung tipis",
+  "status_visa_ringkas": "Visa on Arrival"
+ },
+ {
+  "nama_negara": "Jepang",
+  "kelompok_pasar_kemenpar": "Manca II",
+  "kursi_tahun_data": 2025,
+  "jumlah_rute_langsung": 3,
+  "kursi_pp": 1187572,
+  "konteks_konektivitas": "Rute langsung tipis",
+  "status_visa_ringkas": "Visa on Arrival"
+ },
+ {
+  "nama_negara": "Inggris Raya",
+  "kelompok_pasar_kemenpar": "Manca III",
+  "kursi_tahun_data": 2025,
+  "jumlah_rute_langsung": 0,
+  "kursi_pp": 0,
+  "konteks_konektivitas": "Terutama via hub (rute langsung tidak ada/sangat sedikit)",
+  "status_visa_ringkas": "Visa on Arrival"
+ },
+ {
+  "nama_negara": "Belanda",
+  "kelompok_pasar_kemenpar": "Manca III",
+  "kursi_tahun_data": 2025,
+  "jumlah_rute_langsung": 1,
+  "kursi_pp": 88379,
+  "konteks_konektivitas": "Terutama via hub (rute langsung tidak ada/sangat sedikit)",
+  "status_visa_ringkas": "Visa on Arrival"
+ },
+ {
+  "nama_negara": "Arab Saudi",
+  "kelompok_pasar_kemenpar": "Manca III",
+  "kursi_tahun_data": 2025,
+  "jumlah_rute_langsung": 11,
+  "kursi_pp": 2089134,
+  "konteks_konektivitas": "Rute langsung memadai",
+  "status_visa_ringkas": "Visa on Arrival"
+ },
+ {
+  "nama_negara": "Uni Emirat Arab",
+  "kelompok_pasar_kemenpar": "Manca III",
+  "kursi_tahun_data": 2025,
+  "jumlah_rute_langsung": 6,
+  "kursi_pp": 1905427,
+  "konteks_konektivitas": "Rute langsung memadai",
+  "status_visa_ringkas": "Visa on Arrival"
+ },
+ {
+  "nama_negara": "Prancis",
+  "kelompok_pasar_kemenpar": "Manca III",
+  "kursi_tahun_data": 2025,
+  "jumlah_rute_langsung": 0,
+  "kursi_pp": 0,
+  "konteks_konektivitas": "Terutama via hub (rute langsung tidak ada/sangat sedikit)",
+  "status_visa_ringkas": "Visa on Arrival"
+ },
+ {
+  "nama_negara": "Jerman",
+  "kelompok_pasar_kemenpar": "Manca III",
+  "kursi_tahun_data": 2025,
+  "jumlah_rute_langsung": 0,
+  "kursi_pp": 0,
+  "konteks_konektivitas": "Terutama via hub (rute langsung tidak ada/sangat sedikit)",
+  "status_visa_ringkas": "Visa on Arrival"
+ }
+]

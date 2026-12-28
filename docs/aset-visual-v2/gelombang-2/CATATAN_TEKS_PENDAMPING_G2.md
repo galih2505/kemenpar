@@ -145,6 +145,22 @@ Padanan Tabel 3.3 Pedoman (Langkah 2 Penentuan Aktivitas Pemasaran, hlm. 58) tel
 6. **Pasar provinsi yang belum terpetakan.** Lampung dan Sumatera Selatan terutama melakukan perjalanan di dalam provinsi asal atau ke provinsi tetangga, sehingga belum ditandai dengan pasangan destinasi tertentu pada matriks ini. Tim peneliti dapat menelaah arus perjalanan dari kedua provinsi tersebut serta dari 23 Pasar Potensial berkembang.
 7. **Daya dukung dan akses penerbangan.** Sebelum peningkatan promosi, dapat dipertimbangkan pemeriksaan kapasitas daya dukung destinasi, terutama Raja Ampat, Wakatobi, Morotai, dan Bali, serta jadwal penerbangan langsung terbaru. Untuk Rusia, pemeriksaan juga mencakup keterisian rute Moskwa–Denpasar dan pemisahan wisatawan liburan murni dari wisatawan tinggal lama.
 
+## V-21a — Rekonsiliasi Fokus Pasar 15 → 7 → 15
+
+V-21a ditempatkan pada Bab III subbab 3.1.2. Grafik menunjukkan tiga fase fokus pasar 2025–2027. Pada 2025, 15 pasar sasaran Renstra terdiri atas 7 Pasar Utama (Malaysia, Singapura, Australia, Tiongkok, India, Korea Selatan, dan Amerika Serikat) serta 8 Pasar Potensial (Jepang, Inggris, Jerman, Belanda, Prancis, Arab Saudi, Uni Emirat Arab, dan Rusia), sesuai V-19 dan V-21. Promosi di Rusia ditujukan bagi wisatawan liburan murni.
+
+Pada 2026, Strategi Pivot Juli 2026 mempersempit promosi sementara ke tujuh pasar Asia Pasifik dengan rute langsung atau hub Asia yang stabil akibat gangguan rute Timur Tengah. Delapan pasar jarak jauh tetap dipantau secara aktif. Pada 2027, pembukaan kembali ke 15 pasar dapat dipertimbangkan secara bertahap berdasarkan pemicu konektivitas dan evaluasi triwulanan, melalui hub Asia dan paket multidestinasi 10–14 malam. Pasar alternatif berada pada daftar pantauan terpisah, tanpa anggaran promosi aktif. Grafik ini menggambarkan perkembangan kebijakan 2025–2027 sebagai pelengkap analisis kinerja 2024 dan sebelumnya.
+
+## V-47a — Model Kampanye Nasional
+
+V-47a ditempatkan pada Bab III subbab 3.3.3.3. Model kampanye memakai satu merek induk untuk setiap kelompok wisatawan: Wonderful Indonesia bagi wisatawan mancanegara dan Di Indonesia Aja bagi wisatawan nusantara, tanpa slogan atau tagar kampanye terpisah. Pesan disesuaikan dengan minat dan pasar. Lima Minat Khusus membentuk jalur terpisah bagi sekitar 2–5% audiens berpenghasilan tertinggi; angka tersebut merupakan perkiraan analitis. Wisata Gastronomi merupakan minat khusus yang berbeda dari kuliner sebagai minat pendamping.
+
+Promosi luas dan promosi terarah terhubung melalui tautan pelacakan ke agen perjalanan daring (OTA), maskapai, dan agen mitra. Kesadaran merek diukur dengan Brand Awareness Index (BAI), dilanjutkan dengan indikator keterlibatan dan pencarian serta konversi mitra. Acara lintas perbatasan (cross-border event) memiliki indikator kinerja utama (KPI) tersendiri.
+
+## V-38h — Wisata Makanan sebagai Wisata Minat Khusus
+
+V-38h ditempatkan pada Bab III subbab 3.1.3.3 Minat Khusus dan dirujuk dari 3.1.3.1. Gambar ini diadaptasi dari Hall & Sharples (2003, Figur 1.1, hlm. 11), yang mengutip Hall & Mitchell (2001a). Wisata gourmet, wisata gastronomi, dan wisata masakan khas menunjukkan minat tinggi, dengan makanan sebagai motivasi utama perjalanan. Wisata kuliner menunjukkan minat sedang dan dilakukan setelah wisatawan tiba di destinasi. Pada wisata pedesaan/perkotaan, makanan menjadi pendamping minat lainnya. Kelompok terakhir memiliki minat rendah atau tidak berminat dan makan karena kebutuhan selama perjalanan. Sumbu vertikal menunjukkan jumlah wisatawan. Sesuai figur asli, sumbu horizontal tersusun dari kiri ke kanan: motivasi utama, motivasi sekunder, dan pendamping minat lainnya.
+
 ## 2. Aturan Global 26–27 Desember 2026
 
 1. **Nada konsultan (26 Desember 2026):** seluruh analisis, rekomendasi, visual, tabel, dan naskah memakai rumusan yang memberi saran dan opsi ("sebaiknya", "dapat dipertimbangkan", "direkomendasikan"), agar keputusan akhir tetap berada di tangan tim Kementerian Pariwisata. Kata imperatif, kata yang menyatakan kewajiban atau paksaan, serta kata kerja yang menutup opsi lain tidak digunakan, termasuk bentuk turunannya. Istilah, platform asing, dan akronim dijelaskan singkat pada kemunculan pertama.

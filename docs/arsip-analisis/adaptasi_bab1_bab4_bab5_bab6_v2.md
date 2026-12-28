@@ -94,7 +94,7 @@ Apabila diperlukan tambahan analisis, laporan, wawasan, atau data pembanding dap
 Penyusunan dokumen ini mengacu pada Pedoman Strategi Pemasaran Pariwisata yang diterbitkan Asisten Deputi Strategi dan Komunikasi Pemasaran Pariwisata, Deputi Bidang Pemasaran, pada Desember 2025. Pedoman tersebut menetapkan empat tahap penyusunan strategi pemasaran pariwisata, yaitu analisis situasi, formulasi strategi, penetapan strategi, dan evaluasi strategi. Ruang lingkupnya adalah pengembangan strategi di tingkat kebijakan dan perencanaan, tidak mencakup pelaksanaan teknis kegiatan promosi. Keterkaitan tahapan Pedoman dengan struktur dokumen ditunjukkan pada V-02 dan Tabel 1.3.
 
 **V-02 — Kerangka Penyusunan Laporan**
-Penyusunan laporan dimulai dengan pendahuluan (Bab I), dilanjutkan dengan analisis situasi (Bab II), formulasi strategi (Bab III), serta monitoring dan evaluasi (Bab IV). Bab V memuat ringkasan eksekutif, sedangkan Bab VI memuat penutup dan ajudikasi materi strategi. Penetapan strategi melalui Keputusan Deputi Bidang Pemasaran dilakukan setelah laporan disusun.
+Penyusunan laporan dimulai dengan pendahuluan (Bab I), dilanjutkan dengan analisis situasi (Bab II), formulasi strategi (Bab III), serta monitoring dan evaluasi (Bab IV). Bab V memuat ringkasan eksekutif serta ajudikasi rekomendasi strategi dan justifikasinya, sedangkan Bab VI memuat penutup. Penetapan strategi melalui Keputusan Deputi Bidang Pemasaran dilakukan setelah laporan disusun.
 
 Analisis situasi pada Bab II disusun atas empat komponen sesuai Pedoman, yaitu analisis dokumen strategis, analisis hasil evaluasi kinerja pemasaran, analisis pasar wisatawan, dan analisis produk pariwisata. Formulasi strategi pada Bab III mengikuti urutan penentuan fokus pasar (Subbab 3.1), penentuan fokus produk (Subbab 3.2), dan penyusunan strategi pemasaran (Subbab 3.3). Subbab 3.3 terdiri atas empat langkah, yaitu pencocokan produk dengan minat pasar (product–market matching), penentuan aktivitas pemasaran berdasarkan funnel, penentuan kanal promosi, dan penentuan kanal distribusi. Funnel adalah rangkaian tahap perjalanan wisatawan, mulai dari mengenal destinasi hingga berkunjung dan merekomendasikannya.
 
@@ -136,8 +136,8 @@ Dokumen ini terdiri atas enam bab berikut.
 - Bab II Analisis Situasi Pemasaran Pariwisata, memuat analisis dokumen strategis, evaluasi kinerja pemasaran, analisis pasar wisatawan mancanegara dan nusantara, serta analisis produk pariwisata, yang dirangkum ke dalam kekuatan, kelemahan, peluang, ancaman, dan posisi daya saing.
 - Bab III Formulasi Strategi Pemasaran Pariwisata, memuat fokus pasar, fokus produk, dan strategi pemasaran yang terdiri atas pencocokan produk dan pasar, aktivitas pemasaran menurut tahap funnel, kanal promosi, dan kanal distribusi, serta waktu promosi, rangkuman strategi, dan koordinasi lintas kementerian dan lembaga.
 - Bab IV Monitoring dan Evaluasi Strategi Pemasaran Pariwisata, memuat kerangka monitoring dan evaluasi, evaluasi triwulanan dan tahunan, indikator, nilai dasar, dan target, pelaksana dan kalender 2027, serta penilaian kecukupan Pedoman dan opsi pengayaannya.
-- Bab V Ringkasan Eksekutif, memuat rangkuman latar belakang, kondisi pemasaran, strategi pemasaran tahun 2027, monitoring dan evaluasi, ajudikasi materi strategi, serta opsi tindak lanjut.
-- Bab VI Penutup dan Ajudikasi Strategi, memuat penilaian atas materi strategi pemasaran 2025–2026, yaitu materi yang dipakai dan dilebur, dipakai dengan penyesuaian, dan tidak dipakai lagi, beserta alasannya, serta penilaian terhadap pernyataan strategis (strategic statement) 2025–2027.
+- Bab V Ringkasan Eksekutif, memuat rangkuman latar belakang, kondisi pemasaran, strategi pemasaran tahun 2027, monitoring dan evaluasi, ajudikasi 63 rekomendasi strategi beserta justifikasinya, serta opsi tindak lanjut.
+- Bab VI Penutup, memuat penilaian terhadap pernyataan strategis (strategic statement) 2025–2027 dan penutup.
 
 # Bab IV — Monitoring dan Evaluasi Strategi Pemasaran Pariwisata
 
@@ -390,7 +390,7 @@ Pedoman sudah cukup sebagai kerangka, tetapi belum cukup sebagai alat kendali st
 
 # Bab V — Ringkasan Eksekutif
 
-Bab ini merangkum isi dokumen Penyelarasan Strategi Pemasaran Pariwisata Tahun 2025–2027, mulai dari latar belakang (Bab I), kondisi pemasaran pariwisata (Bab II), strategi pemasaran tahun 2027 (Bab III), monitoring dan evaluasi (Bab IV), hingga ajudikasi materi strategi 2025–2026 dan penilaian pernyataan strategis (Bab VI). Seluruh strategi dalam bab ini merupakan opsi dari Tim Penyusun bagi Kementerian Pariwisata.
+Bab ini merangkum isi dokumen Penyelarasan Strategi Pemasaran Pariwisata Tahun 2025–2027, mulai dari latar belakang (Bab I), kondisi pemasaran pariwisata (Bab II), strategi pemasaran tahun 2027 (Bab III), monitoring dan evaluasi (Bab IV), hingga ajudikasi rekomendasi strategi 2025–2026 pada subbab 5.5 dan penilaian pernyataan strategis (Bab VI). Seluruh strategi dalam bab ini merupakan opsi dari Tim Penyusun bagi Kementerian Pariwisata.
 
 ## 5.1 Latar Belakang dan Tujuan
 Sepanjang 2025–2026, strategi pemasaran pariwisata dirumuskan dalam empat dokumen terpisah, yaitu dokumen awal Deputi Bidang Pemasaran (April 2025), kajian MarkPlus (September 2025), strategi komunikasi 2026 oleh Dentsu, dan paparan perubahan arah strategi (Juli 2026). Dokumen terakhir mempersempit fokus dari 15 menjadi tujuh pasar akibat krisis geopolitik di Timur Tengah. Akibatnya, fokus pasar, rekomendasi, dan target kinerja tidak seragam antardokumen.
@@ -482,9 +482,9 @@ Target 2027 yang menjadi acuan antara lain kunjungan wisman 17,6–19,1 juta, pe
 Bab IV menilai bahwa Bab V Pedoman sudah cukup sebagai kerangka, tetapi belum cukup sebagai alat kendali strategi. Oleh karena itu, tersedia delapan opsi pengayaan untuk pelaksanaan 2027 (A1–A8) dalam satu petunjuk teknis, serta sepuluh opsi pemutakhiran Pedoman untuk siklus 2027–2029 (B1–B10).
 
 ## 5.5 Ajudikasi Materi dan Strategic Statement
-Sebanyak 28 materi strategi 2025–2026 dari Strategi Menteri Pariwisata, kajian MarkPlus, Dentsu, paparan perubahan arah strategi, dan dokumen pendukung dinilai ke dalam tiga kelompok (V-64). Sepuluh materi dipakai dan dilebur, sembilan materi dipakai dengan penyesuaian, dan sembilan materi tidak dipakai lagi.
+Sebanyak 63 rekomendasi strategi 2025–2026 dari Strategi Menteri Pariwisata, kajian MarkPlus, Dentsu, paparan perubahan arah strategi, dan tabel ajudikasi materi strategi sebelumnya dinilai ke dalam empat status (V-64). Hasilnya terdiri atas 6 rekomendasi Diterima, 39 Diterima bersyarat, 1 Ditunda, dan 17 Ditolak.
 
-Materi yang dipakai dan dilebur antara lain 15 fokus pasar, data minat wisatawan, merek payung Wonderful Indonesia, program unggulan dan program reguler, serta 13 kawasan prioritas. Materi yang dipakai dengan penyesuaian antara lain kerangka strategi pemasaran 2025, persona wisatawan, penggunaan BAI, dan tema unggulan kawasan. Materi yang tidak dipakai lagi antara lain penyempitan permanen menjadi tujuh fokus pasar, penambahan submerek baru, dominasi media konvensional, dan kegiatan promosi tanpa ukuran hasil.
+Setiap rekomendasi dinilai berdasarkan kesesuaian dengan dokumen perencanaan dan Pedoman, dukungan data, relevansi terhadap kondisi pasar, serta keterukurannya. Daftar lengkap, justifikasi, dan rujukan bab setiap rekomendasi tersedia pada [V-64 — Matriks Ajudikasi Rekomendasi Gabungan (63 Butir)](../aset-visual-v2/gelombang-3/V-64_matriks-ajudikasi-rekomendasi-63-butir.md). Dibandingkan dengan 26 butir sintesis Kementerian Pariwisata tanggal 22 Oktober 2026, sebanyak 21 butir selaras dan 5 butir berbeda, yaitu R02, R10, R36, R52, dan R54.
 
 Ketiga pilar pernyataan strategis 2025–2027, yaitu eksplorasi segmen, produk wisata berkualitas, dan kolaborasi optimal, masih dapat dipakai dengan penajaman rumusan. Penambahan pilar keempat, yaitu kinerja berbasis data dan adaptif, dapat dipertimbangkan, dengan satu arah utama (North Star) sebagai payung keempat pilar tersebut.
 
@@ -498,94 +498,15 @@ Kementerian Pariwisata dapat mempertimbangkan opsi tindak lanjut berikut untuk t
 6. Menyediakan dasbor kinerja bulanan dan mempertimbangkan kenaikan bertahap anggaran monitoring dan evaluasi menjadi 2–3% (A7–A8).
 7. Mengoordinasikan pembenahan daya dukung destinasi, konektivitas, pengawasan keimigrasian dan investasi di Bali, serta kendala pembayaran wisatawan Rusia dengan kementerian, lembaga, dan pemerintah daerah terkait.
 
-# Bab VI — Penutup dan Ajudikasi Strategi
+# Bab VI — Penutup
+Bab ini memuat penilaian terhadap pernyataan strategis (strategic statement) 2025–2027 dan penutup. Ajudikasi 63 rekomendasi strategi beserta justifikasinya disajikan pada Bab V, subbab 5.5 (V-64).
 
-Bab ini memuat ajudikasi atas materi strategi pemasaran pariwisata yang disusun sepanjang 2025 dan 2026, serta penilaian terhadap pernyataan strategis (strategic statement) 2025–2027. Ajudikasi memilah materi yang tetap dipakai dan dilebur ke dalam strategi 2027, materi yang dipakai dengan penyesuaian, dan materi yang tidak dipakai lagi, beserta alasannya. Hasil ajudikasi merupakan bahan pertimbangan bagi Kementerian Pariwisata dan berlaku setelah ditetapkan melalui Keputusan Deputi Bidang Pemasaran bersama dokumen ini.
-
-## 6.1 Dasar Ajudikasi
-Materi yang dinilai berasal dari empat dokumen strategi dan satu dokumen anggaran yang disusun sepanjang 2025–2026. Pedoman Strategi Pemasaran Pariwisata (Desember 2025) menjadi acuan penilaian karena menetapkan tahapan, kategori, dan kerangka penyusunan strategi. Kontribusi setiap dokumen ditampilkan pada Tabel 6.1.
-
-**Tabel 6.1 Kontribusi Dokumen Strategi 2025–2026**
-
-| Dokumen | Muatan Utama | Kontribusi |
-| --- | --- | --- |
-| Strategi Pemasaran versi Menteri Pariwisata (April 2025) | Target kunjungan per negara, persona wisatawan per pasar, arahan minat | Acuan target per negara untuk 14 fokus pasar; persona sebagai masukan minat per negara |
-| Kajian Strategi Pemasaran Pariwisata, MarkPlus (September 2025) | Tiga pilar strategi, Grand Tourism Marketing Strategy 2025, 14 fokus pasar dan pengelompokan tingkat pasar, pasar potensial baru, program unggulan, reguler, dan taktis, rekomendasi arah utama | Pernyataan strategis, pengelompokan pasar, data minat dan profil wisman, optimalisasi program |
-| Strategi Komunikasi Pemasaran 2026, Dentsu | Elemen merek Wonderful Indonesia, 13 destinasi prioritas, preferensi minat dan struktur kampanye per pasar, Tourism 5.0 pada laman Indonesia.travel | Preferensi minat per negara; acuan merek dan pesan kunci |
-| Paparan Strategi Pivot, Deputi Bidang Pemasaran (31 Juli 2026) | Perubahan fokus ke tujuh pasar Asia Pasifik, penyesuaian taktis tiga pilar, struktur kampanye payung, target 2026–2029 | Bagian dari 15 fokus pasar; inisiatif taktis dan pelajaran prosedur krisis |
-| Rencana anggaran kegiatan Deputi Bidang Pemasaran 2025 | Alokasi anggaran per jenis kegiatan | Dasar peninjauan bauran anggaran dan porsi monitoring dan evaluasi |
-
-Sumber: Dokumen strategi pemasaran 2025–2026; diolah.
-
-Setiap materi dinilai dengan empat kriteria, yaitu (1) kesesuaian dengan RPJMN, Renstra Kementerian Pariwisata, Renstra Deputi Bidang Pemasaran, dan Pedoman; (2) dukungan data, terutama data BPS 2024–2025 dan survei BAI 2025; (3) relevansi terhadap kondisi pasar 2026; dan (4) keterukuran dalam kerangka monitoring dan evaluasi pada Bab IV. Hasil penilaian atas 28 materi ditampilkan pada V-64.
-
-**V-64 — Ajudikasi Materi Strategi Pemasaran 2025–2026**
-Ajudikasi adalah penilaian untuk menentukan materi strategi sebelumnya yang tetap digunakan. Sebanyak 28 materi dinilai berdasarkan kesesuaian dengan dokumen perencanaan dan Pedoman, dukungan data, relevansi terhadap kondisi pasar, serta keterukurannya: 10 materi dipakai dan dilebur, 9 materi dipakai dengan penyesuaian, dan 9 materi tidak dipakai lagi. Penerapannya diselaraskan dengan pengelompokan Pasar Utama dan Pasar Potensial serta tahap funnel yang berlaku. Hasil ajudikasi berlaku setelah ditetapkan melalui Keputusan Deputi Bidang Pemasaran.
-
-## 6.2 Materi Dipakai dan Dilebur
-Sepuluh materi berikut tetap relevan dan dapat dilebur ke dalam strategi 2027 sebagaimana dirumuskan pada Bab III dan Bab IV (Tabel 6.2).
-
-**Tabel 6.2 Materi Dipakai dan Dilebur**
-
-| No. | Materi | Sumber | Penerapan | Keterangan |
-| --- | --- | --- | --- | --- |
-| 1 | 15 Fokus Pasar | Renstra Deputi; Dentsu 2026 | 15 negara dalam kelompok tujuh Pasar Utama dan delapan Pasar Potensial | Sesuai Renstra dan Pedoman, yang menempatkan fokus pasar sebagai turunan Renstra atau arahan Menteri |
-| 2 | Tujuh pasar Asia Pasifik | Pivot 2026 hlm. 16 | Tetap menjadi bagian dari 15 fokus pasar, bukan penggantinya | Menyumbang 45,1% nilai pengeluaran wisman; perjalanan jarak pendek dan menengah tumbuh saat krisis |
-| 3 | Pengelompokan tingkat pasar | MarkPlus 2025 hlm. 66–67 | Digunakan sebagai bahan pengelompokan Pasar Utama dan Pasar Potensial serta penentuan tahap funnel | Tujuan setiap kelompok, yaitu mempertahankan pasar, mempercepat pertumbuhan, dan meningkatkan nilai, sejalan dengan tahap funnel pada Bab III |
-| 4 | Target kunjungan per negara | Strategi Menpar hlm. 20; MarkPlus 2025 Tabel 3 | Acuan target 2027 per negara; target Rusia dapat dibahas bersama Deputi | Satu-satunya rincian target per negara, tersedia untuk 14 negara |
-| 5 | Data minat dan profil wisman | MarkPlus 2025 Gambar 22 dan Tabel 4; Dentsu 2026 | Dasar fokus minat dan pencocokan produk–pasar, diperbarui dengan data BPS 2025 (V-38a–V-38e) | Bersumber dari BPS 2024 dan survei konsumen 2025; konsisten antardokumen |
-| 6 | Merek payung dan struktur kampanye | Dentsu 2026; Pivot 2026 hlm. 18 | Wonderful Indonesia sebagai merek payung dengan kampanye Go Beyond the Ordinary, Di Indonesia Aja, Keep the Wonders, Event by Indonesia, dan Desa Wisata | Menjaga konsistensi merek; pergantian merek di tengah periode dapat menurunkan ingatan merek yang masih rendah |
-| 7 | Program unggulan Menteri | MarkPlus 2025 Subbab 3.4; Pivot 2026 hlm. 8 | Gerakan Wisata Bersih, Tourism 5.0, Pariwisata Naik Kelas, Event dengan IP Indonesia, dan Desa Wisata sebagai muatan produk dan pesan | Pariwisata Naik Kelas (kuliner, bahari, kebugaran) sejalan dengan minat wisatawan; Gerakan Wisata Bersih menjawab kelemahan kebersihan |
-| 8 | Program reguler | MarkPlus 2025 Tabel 8; Pivot 2026 hlm. 19 | Pameran, misi penjualan, kerja sama terpadu, promosi merek bersama, famtrip, dan publikasi sebagai kanal promosi dan distribusi | Kegiatan berulang dengan jaringan mitra yang telah tersedia |
-| 9 | Inisiatif taktis Pivot | Pivot 2026 hlm. 15–16 | Opsi respons saat krisis: penetrasi pasar tetangga termasuk ekspatriat dan residen, promosi penjualan bersama agen perjalanan daring dan maskapai, serta penguatan promosi wisnus melalui #DiIndonesiaAja | Relevan saat krisis dan dapat diaktifkan kembali dengan pemicu yang jelas |
-| 10 | 13 kawasan prioritas | RPJMN; Dentsu 2026 hlm. 4 | Fokus destinasi dengan promosi sesuai kesiapan: tiga Siap Jual, tujuh Berkembang, dan tiga Bertumbuh atau Rintisan | Sejalan dengan RPJMN; menyelaraskan promosi dengan kesiapan destinasi |
-
-Sumber: Dokumen strategi pemasaran 2025–2026; diolah.
-
-## 6.3 Materi Dipakai dengan Penyesuaian
-Sembilan materi berikut tetap dapat dipakai, dengan penyesuaian isi atau cara penggunaan agar konsisten dengan data dan Pedoman (Tabel 6.3).
-
-**Tabel 6.3 Materi Dipakai dengan Penyesuaian**
-
-| No. | Materi | Sumber | Penyesuaian | Keterangan |
-| --- | --- | --- | --- | --- |
-| 1 | Grand Tourism Marketing Strategy 2025 | MarkPlus 2025 hlm. 56 | Kerangka funnel tetap dipakai, dengan tahap yang dibedakan per negara dan segmen serta penguatan konversi dan advokasi melalui kanal distribusi terukur | MarkPlus mencatat aktivitas masih dominan pada tahap inspirasi dan pertimbangan |
-| 2 | Optimalisasi program reguler dan taktis | MarkPlus 2025 Tabel 9 dan 11 | Pencatatan kontak calon pembeli di pameran, insentif berbasis konversi bagi agen perjalanan daring, panduan konten famtrip, dan iklan ulang dimasukkan ke formulir hasil kegiatan dan kesepakatan berbagi data (A4–A5) | Sejalan dengan kebutuhan mengukur promosi sampai transaksi |
-| 3 | Persona wisatawan per pasar | Strategi Menpar hlm. 33–49 | Digabungkan ke dalam minat per negara; persona yang tidak didukung data aktivitas tidak dipakai | Persona sebaiknya konsisten dengan profil aktivitas wisman BPS |
-| 4 | Brand Awareness Index | Renstra Deputi; Survei BAI 2025 | Dipakai sebagai salah satu bahan penentuan aktivitas funnel, bukan untuk memilih fokus pasar; segmen acuan target diperjelas | Hubungan BAI dengan kunjungan lemah (korelasi sekitar 0,21) |
-| 5 | Tema unggulan 13 kawasan | MarkPlus 2025 Tabel 6; Pivot 2026 hlm. 7 | Penambahan tema kuliner dan kebugaran, serta penyesuaian dengan minat setiap pasar | Kedua tema sesuai dengan minat sejumlah pasar, tetapi sebelumnya belum masuk tema kawasan |
-| 6 | Kampanye tematik minat khusus | MarkPlus 2025 hlm. 45 | Kampanye tematik kuliner, bahari, dan kebugaran di bawah merek Wonderful Indonesia, termasuk kerja sama dengan aplikasi minat khusus | Memperkuat fokus minat dan menjaga konsistensi merek |
-| 7 | Pasar potensial baru (Italia, Kanada, Swiss, Spanyol, Turki, kawasan Nordik, Vatikan) | MarkPlus 2025 hlm. 68–69 | Dicatat sebagai kandidat pasar alternatif, bersama Taiwan, Filipina, dan Hong Kong, untuk peninjauan fokus pasar berikutnya | Pedoman meninjau fokus pasar sekurang-kurangnya dua tahun sekali; anggaran 2027 belum memadai untuk menambah fokus pasar |
-| 8 | Perubahan fokus saat krisis | Pivot 2026 hlm. 15–16 | Opsi prosedur evaluasi khusus dengan pemicu dan syarat kembali ke 15 fokus pasar | Perubahan fokus pada 2026 dilakukan tanpa kriteria tertulis |
-| 9 | Indikator kinerja pemasaran | Matriks indikator Renstra | Penetapan nilai dasar dan target pada triwulan I 2027, termasuk indikator pasar nusantara | 30 dari 41 indikator belum memiliki nilai dasar |
-
-Sumber: Dokumen strategi pemasaran 2025–2026; matriks indikator Renstra; diolah.
-
-## 6.4 Materi Tidak Dipakai Lagi
-Sembilan materi berikut dapat dipertimbangkan untuk tidak dipakai lagi dalam strategi 2027 karena berbeda dari acuan yang lebih tinggi, tidak didukung data, atau kurang efektif (Tabel 6.4).
-
-**Tabel 6.4 Materi Tidak Dipakai Lagi**
-
-| No. | Materi | Sumber | Keterangan | Pengganti |
-| --- | --- | --- | --- | --- |
-| 1 | Penyempitan permanen menjadi 7 fokus pasar | Pivot 2026 hlm. 16 | Berbeda dari 15 fokus pasar Renstra dan mengeluarkan pasar dengan belanja tinggi; penyempitan merupakan respons krisis | 15 fokus pasar dalam kelompok Pasar Utama dan Pasar Potensial |
-| 2 | Target devisa 2029 sebesar US$30,0–34,0 miliar | Pivot 2026 hlm. 10; MarkPlus 2025 hlm. 11 | Lebih rendah dari target Renstra; MarkPlus memuat dua angka berbeda (hlm. 11 dan 57) | Target Renstra US$32,0–39,4 miliar |
-| 3 | Penilaian bahwa Tiongkok bukan fokus utama | MarkPlus 2025 hlm. 32 | Tiongkok termasuk fokus pasar Renstra dan tujuh pasar Pivot; kunjungan tumbuh 52,12% pada 2024 dengan lama tinggal 18,2 hari | Tiongkok sebagai Pasar Utama pada tahap Inspirasi & Pertimbangan, melalui platform lokal seperti Xiaohongshu, Douyin, dan WeChat |
-| 4 | Kerangka rencana pemasaran berbasis 5A | MarkPlus 2025 hlm. 85–90 | Pedoman menetapkan empat tahap funnel dan empat langkah penyusunan strategi; dua kerangka sekaligus menyulitkan evaluasi | Empat tahap funnel sesuai Pedoman |
-| 5 | Submerek baru “Indonesia IP Series” | MarkPlus 2025 hlm. 48 | Menambah merek ketika ingatan merek masih rendah | Kampanye Event by Indonesia di bawah Wonderful Indonesia |
-| 6 | Persona wisatawan nyaman kelas mewah untuk Jerman | Strategi Menpar hlm. 49 | Profil aktivitas wisman Jerman menunjukkan minat petualangan dan ekowisata | Segmen petualang dan non-petualang Jerman, dengan minat alam, petualangan, dan ekowisata |
-| 7 | Dominasi media konvensional dalam bauran publikasi (37,8% berbanding 28,8% digital) | Rencana anggaran kegiatan 2025 | Wisman memperoleh informasi terutama dari media sosial (77%) dan aplikasi (63%) | Kanal digital sebagai dasar promosi; media luar ruang sangat selektif berdasarkan empat kriteria |
-| 8 | Kegiatan promosi tanpa ukuran hasil | Rencana anggaran kegiatan 2025 | Efektivitas tidak dapat dinilai; porsi monitoring dan evaluasi kurang dari 1% | Formulir hasil kegiatan dan pertimbangan penguatan anggaran monitoring dan evaluasi |
-| 9 | Pengelolaan dua merek secara terpisah (Wonderful Indonesia dan Pesona Indonesia) | Dentsu 2026 hlm. 19 | Ingatan merek mancanegara rendah (1,54); dua akun dan identitas dapat memecah pesan | Satu arsitektur merek: Wonderful Indonesia sebagai payung, dengan kanal nusantara di bawahnya tanpa kehilangan basis pengikut |
-
-Sumber: Dokumen strategi pemasaran 2025–2026; dokumen anggaran kegiatan 2025; diolah.
-
-## 6.5 Penilaian Strategic Statement 2025–2027
+## 6.1 Penilaian Strategic Statement 2025–2027
 Pernyataan strategis 2025–2027 pertama kali dirumuskan dalam kajian MarkPlus (2025, hlm. 11 dan 55) dan ditegaskan kembali dalam paparan Strategi Pivot (2026, hlm. 15–16). Isinya tiga pilar, yaitu eksplorasi segmen, produk wisata berkualitas, dan kolaborasi optimal. Eksplorasi segmen berarti penetrasi segmen pada pasar potensial yang sudah matang melalui inovasi dan diversifikasi produk. Produk wisata berkualitas berarti produk yang relevan dan sesuai dengan karakteristik setiap fokus pasar. Kolaborasi optimal berarti kemitraan strategis dengan pemangku kepentingan. Paparan Pivot menyimpulkan bahwa strategi tersebut masih relevan, tetapi memerlukan penyesuaian taktis.
 
-Tim Penyusun menilai bahwa ketiga pilar masih dapat dipakai karena sejalan dengan visi pariwisata berkualitas dan berkelanjutan serta temuan Bab II sampai Bab IV. Terdapat tiga catatan. Pertama, nama pilar pertama belum seragam: MarkPlus dan Pivot hlm. 16 menyebut eksplorasi segmen, sedangkan Pivot hlm. 15 menyebut ekspansi segmen. Kedua, ketiga pilar dapat dipertajam agar lebih mudah diterjemahkan menjadi keputusan dan diukur. Ketiga, hasil promosi yang belum terukur dan perubahan fokus pasar tanpa kriteria tertulis belum tercakup dalam ketiga pilar, sehingga penambahan satu pilar dapat dipertimbangkan (Tabel 6.5).
+Tim Penyusun menilai bahwa ketiga pilar masih dapat dipakai karena sejalan dengan visi pariwisata berkualitas dan berkelanjutan serta temuan Bab II sampai Bab IV. Terdapat tiga catatan. Pertama, nama pilar pertama belum seragam: MarkPlus dan Pivot hlm. 16 menyebut eksplorasi segmen, sedangkan Pivot hlm. 15 menyebut ekspansi segmen. Kedua, ketiga pilar dapat dipertajam agar lebih mudah diterjemahkan menjadi keputusan dan diukur. Ketiga, hasil promosi yang belum terukur dan perubahan fokus pasar tanpa kriteria tertulis belum tercakup dalam ketiga pilar, sehingga penambahan satu pilar dapat dipertimbangkan (Tabel 6.1).
 
-**Tabel 6.5 Penilaian Strategic Statement 2025–2027**
+**Tabel 6.1 Penilaian Strategic Statement 2025–2027**
 
 | Pilar | Penilaian | Status | Opsi Rumusan |
 | --- | --- | --- | --- |
@@ -602,7 +523,7 @@ Kajian MarkPlus juga merekomendasikan satu arah utama (North Star) sebagai payun
 
 Rumusan pilar dan arah utama tersebut merupakan opsi bagi Deputi Bidang Pemasaran. Apabila disepakati, rumusan ini dapat ditetapkan sebagai bagian dari dokumen ini dan menjadi acuan perencanaan, penganggaran, dan evaluasi kegiatan pemasaran tahun 2027.
 
-## 6.6 Penutup
-Dokumen ini menyatukan materi strategi pemasaran pariwisata 2025–2026 yang sebelumnya tersebar dalam beberapa dokumen menjadi satu acuan yang selaras dengan Pedoman. Ajudikasi pada bab ini memilah materi yang dilanjutkan, disesuaikan, dan dihentikan, sehingga pelaksanaan tahun 2027 dapat merujuk pada satu dokumen yang konsisten.
+## 6.2 Penutup
+Dokumen ini menyatukan materi strategi pemasaran pariwisata 2025–2026 yang sebelumnya tersebar dalam beberapa dokumen menjadi satu acuan yang selaras dengan Pedoman. Ajudikasi pada Bab V memilah materi yang dilanjutkan, disesuaikan, dan dihentikan, sehingga pelaksanaan tahun 2027 dapat merujuk pada satu dokumen yang konsisten.
 
 Keberhasilan strategi 2027 bergantung pada konsistensi pelaksanaan terhadap fokus pasar dan fokus produk, kemampuan mengukur hasil promosi sampai transaksi, dan kecepatan menyesuaikan diri terhadap perubahan pasar melalui evaluasi triwulanan. Laporan Evaluasi Strategi Pemasaran Tahunan 2027 akan menjadi titik pijak bagi penyusunan strategi pemasaran pariwisata pada siklus berikutnya.

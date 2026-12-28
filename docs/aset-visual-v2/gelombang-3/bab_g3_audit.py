@@ -234,8 +234,8 @@ try:
     adj = csvdata(64)
     counts = {}
     for r in adj:
-        counts[r["Status"]] = counts.get(r["Status"], 0) + 1
-    if counts != {"Dipakai dan Dilebur": 10, "Dipakai dengan Penyesuaian": 9, "Tidak Dipakai Lagi": 9}:
+        counts[r["Opsi Status"]] = counts.get(r["Opsi Status"], 0) + 1
+    if len(adj) != 63 or counts != {"Diterima": 6, "Diterima bersyarat": 39, "Ditunda": 1, "Ditolak": 17}:
         add(D, "data", counts)
     fin = csvdata(65)
     for cur in ["IDR", "USD"]:

@@ -1,0 +1,155 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1122" width="1600" height="1122"><defs></defs><rect width="1600" height="1122" fill="#FFFFFF"/><text x="56.0" y="58.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="30" font-weight="700" fill="#000000" text-anchor="start">Profil dan Klasifikasi 15 Negara Wisatawan Mancanegara</text>
+<line x1="56.00" y1="80.00" x2="1544.00" y2="80.00" stroke="#0F172A" stroke-width="1.2" />
+<rect x="56.00" y="112.00" width="1488.00" height="64.00" fill="#EEF2F6" stroke="none" stroke-width="1" />
+<text x="68.0" y="149.1" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="700" fill="#0F172A" text-anchor="start">Negara</text>
+<text x="406.0" y="149.1" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="700" fill="#0F172A" text-anchor="middle">Status Pasar</text>
+<text x="664.0" y="149.1" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="700" fill="#0F172A" text-anchor="end">Kunjungan 2025</text>
+<text x="894.0" y="149.1" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="700" fill="#0F172A" text-anchor="end">Pangsa Nilai Belanja 2025</text>
+<text x="971.0" y="149.1" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="700" fill="#0F172A" text-anchor="middle">BAI 2025</text>
+<text x="1126.0" y="149.1" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="700" fill="#0F172A" text-anchor="middle">Rute Langsung 2025</text>
+<text x="1228.0" y="149.1" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="700" fill="#0F172A" text-anchor="start">Kondisi Rute Langsung</text>
+<rect x="56.00" y="176.00" width="1488.00" height="38.00" fill="#EEF2F6" stroke="none" stroke-width="1" />
+<text x="68.0" y="200.1" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="700" fill="#0F172A" text-anchor="start">Manca I — ASEAN, Asia Tengah, dan Asia Selatan</text>
+<text x="68.0" y="242.6" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="600" fill="#0F172A" text-anchor="start">Malaysia</text>
+<rect x="317.00" y="215.00" width="178.00" height="45.00" fill="#DCEBFA" stroke="none" stroke-width="1" />
+<text x="406.0" y="242.6" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#0F172A" text-anchor="middle">Pasar Utama</text>
+<text x="664.0" y="242.6" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#0F172A" text-anchor="end">2.639.749</text>
+<text x="894.0" y="242.6" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#0F172A" text-anchor="end">9,87%</text>
+<text x="971.0" y="242.6" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#0F172A" text-anchor="middle">3,02</text>
+<text x="1126.0" y="242.6" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#0F172A" text-anchor="middle">28</text>
+<text x="1228.0" y="242.6" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#0F172A" text-anchor="start">Memadai</text>
+<line x1="56.00" y1="261.00" x2="1544.00" y2="261.00" stroke="#E2E8F0" stroke-width="1" />
+<text x="68.0" y="289.6" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="600" fill="#0F172A" text-anchor="start">Singapura</text>
+<rect x="317.00" y="262.00" width="178.00" height="45.00" fill="#DCEBFA" stroke="none" stroke-width="1" />
+<text x="406.0" y="289.6" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#0F172A" text-anchor="middle">Pasar Utama</text>
+<text x="664.0" y="289.6" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#0F172A" text-anchor="end">1.526.438</text>
+<text x="894.0" y="289.6" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#0F172A" text-anchor="end">5,99%</text>
+<text x="971.0" y="289.6" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#0F172A" text-anchor="middle">2,43</text>
+<text x="1126.0" y="289.6" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#0F172A" text-anchor="middle">15</text>
+<text x="1228.0" y="289.6" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#0F172A" text-anchor="start">Memadai</text>
+<line x1="56.00" y1="308.00" x2="1544.00" y2="308.00" stroke="#E2E8F0" stroke-width="1" />
+<text x="68.0" y="336.6" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="600" fill="#0F172A" text-anchor="start">India</text>
+<rect x="317.00" y="309.00" width="178.00" height="45.00" fill="#DCEBFA" stroke="none" stroke-width="1" />
+<text x="406.0" y="336.6" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#0F172A" text-anchor="middle">Pasar Utama</text>
+<text x="664.0" y="336.6" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#0F172A" text-anchor="end">734.490</text>
+<text x="894.0" y="336.6" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#0F172A" text-anchor="end">5,10%</text>
+<text x="971.0" y="336.6" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#0F172A" text-anchor="middle">3,08</text>
+<text x="1126.0" y="336.6" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#0F172A" text-anchor="middle">4</text>
+<text x="1228.0" y="336.6" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#0F172A" text-anchor="start">Terutama melalui hub</text>
+<line x1="56.00" y1="355.00" x2="1544.00" y2="355.00" stroke="#E2E8F0" stroke-width="1" />
+<rect x="56.00" y="355.00" width="1488.00" height="38.00" fill="#EEF2F6" stroke="none" stroke-width="1" />
+<text x="68.0" y="379.1" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="700" fill="#0F172A" text-anchor="start">Manca II — Asia Timur, Australia, dan Oseania</text>
+<text x="68.0" y="421.6" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="600" fill="#0F172A" text-anchor="start">Australia</text>
+<rect x="317.00" y="394.00" width="178.00" height="45.00" fill="#DCEBFA" stroke="none" stroke-width="1" />
+<text x="406.0" y="421.6" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#0F172A" text-anchor="middle">Pasar Utama</text>
+<text x="664.0" y="421.6" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#0F172A" text-anchor="end">1.754.791</text>
+<text x="894.0" y="421.6" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#0F172A" text-anchor="end">15,87%</text>
+<text x="971.0" y="421.6" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#0F172A" text-anchor="middle">2,03</text>
+<text x="1126.0" y="421.6" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#0F172A" text-anchor="middle">14</text>
+<text x="1228.0" y="421.6" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#0F172A" text-anchor="start">Terbatas</text>
+<line x1="56.00" y1="440.00" x2="1544.00" y2="440.00" stroke="#E2E8F0" stroke-width="1" />
+<text x="68.0" y="468.6" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="600" fill="#0F172A" text-anchor="start">Tiongkok</text>
+<rect x="317.00" y="441.00" width="178.00" height="45.00" fill="#DCEBFA" stroke="none" stroke-width="1" />
+<text x="406.0" y="468.6" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#0F172A" text-anchor="middle">Pasar Utama</text>
+<text x="664.0" y="468.6" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#0F172A" text-anchor="end">1.344.074</text>
+<text x="894.0" y="468.6" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#0F172A" text-anchor="end">10,26%</text>
+<text x="971.0" y="468.6" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#0F172A" text-anchor="middle">2,67</text>
+<text x="1126.0" y="468.6" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#0F172A" text-anchor="middle">21</text>
+<text x="1228.0" y="468.6" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#0F172A" text-anchor="start">Terbatas</text>
+<line x1="56.00" y1="487.00" x2="1544.00" y2="487.00" stroke="#E2E8F0" stroke-width="1" />
+<text x="68.0" y="515.6" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="600" fill="#0F172A" text-anchor="start">Jepang</text>
+<rect x="317.00" y="488.00" width="178.00" height="45.00" fill="#FDECC8" stroke="none" stroke-width="1" />
+<text x="406.0" y="515.6" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#0F172A" text-anchor="middle">Pasar Potensial</text>
+<text x="664.0" y="515.6" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#0F172A" text-anchor="end">380.079</text>
+<text x="894.0" y="515.6" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#0F172A" text-anchor="end">3,06%</text>
+<text x="971.0" y="515.6" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#0F172A" text-anchor="middle">1,86</text>
+<text x="1126.0" y="515.6" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#0F172A" text-anchor="middle">3</text>
+<text x="1228.0" y="515.6" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#0F172A" text-anchor="start">Terbatas</text>
+<line x1="56.00" y1="534.00" x2="1544.00" y2="534.00" stroke="#E2E8F0" stroke-width="1" />
+<text x="68.0" y="562.6" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="600" fill="#0F172A" text-anchor="start">Korea Selatan</text>
+<rect x="317.00" y="535.00" width="178.00" height="45.00" fill="#DCEBFA" stroke="none" stroke-width="1" />
+<text x="406.0" y="562.6" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#0F172A" text-anchor="middle">Pasar Utama</text>
+<text x="664.0" y="562.6" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#0F172A" text-anchor="end">496.862</text>
+<text x="894.0" y="562.6" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#0F172A" text-anchor="end">5,03%</text>
+<text x="971.0" y="562.6" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#0F172A" text-anchor="middle">2,12</text>
+<text x="1126.0" y="562.6" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#0F172A" text-anchor="middle">5</text>
+<text x="1228.0" y="562.6" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#0F172A" text-anchor="start">Terbatas</text>
+<line x1="56.00" y1="581.00" x2="1544.00" y2="581.00" stroke="#E2E8F0" stroke-width="1" />
+<rect x="56.00" y="581.00" width="1488.00" height="38.00" fill="#EEF2F6" stroke="none" stroke-width="1" />
+<text x="68.0" y="605.1" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="700" fill="#0F172A" text-anchor="start">Manca III — Eropa, Timur Tengah, Amerika, dan Afrika</text>
+<text x="68.0" y="647.6" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="600" fill="#0F172A" text-anchor="start">Inggris</text>
+<rect x="317.00" y="620.00" width="178.00" height="45.00" fill="#FDECC8" stroke="none" stroke-width="1" />
+<text x="406.0" y="647.6" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#0F172A" text-anchor="middle">Pasar Potensial</text>
+<text x="664.0" y="647.6" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#0F172A" text-anchor="end">412.902</text>
+<text x="894.0" y="647.6" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#0F172A" text-anchor="end">4,74%</text>
+<text x="971.0" y="647.6" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#0F172A" text-anchor="middle">2,17</text>
+<text x="1126.0" y="647.6" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#0F172A" text-anchor="middle">0</text>
+<text x="1228.0" y="647.6" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#0F172A" text-anchor="start">Tidak tercatat; melalui hub</text>
+<line x1="56.00" y1="666.00" x2="1544.00" y2="666.00" stroke="#E2E8F0" stroke-width="1" />
+<text x="68.0" y="694.6" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="600" fill="#0F172A" text-anchor="start">Jerman</text>
+<rect x="317.00" y="667.00" width="178.00" height="45.00" fill="#FDECC8" stroke="none" stroke-width="1" />
+<text x="406.0" y="694.6" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#0F172A" text-anchor="middle">Pasar Potensial</text>
+<text x="664.0" y="694.6" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#0F172A" text-anchor="end">287.596</text>
+<text x="894.0" y="694.6" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#0F172A" text-anchor="end">3,43%</text>
+<text x="971.0" y="694.6" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#0F172A" text-anchor="middle">2,36</text>
+<text x="1126.0" y="694.6" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#0F172A" text-anchor="middle">0</text>
+<text x="1228.0" y="694.6" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#0F172A" text-anchor="start">Tidak tercatat; melalui hub</text>
+<line x1="56.00" y1="713.00" x2="1544.00" y2="713.00" stroke="#E2E8F0" stroke-width="1" />
+<text x="68.0" y="741.6" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="600" fill="#0F172A" text-anchor="start">Belanda</text>
+<rect x="317.00" y="714.00" width="178.00" height="45.00" fill="#FDECC8" stroke="none" stroke-width="1" />
+<text x="406.0" y="741.6" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#0F172A" text-anchor="middle">Pasar Potensial</text>
+<text x="664.0" y="741.6" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#0F172A" text-anchor="end">251.941</text>
+<text x="894.0" y="741.6" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#0F172A" text-anchor="end">3,05%</text>
+<text x="971.0" y="741.6" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#0F172A" text-anchor="middle">2,03</text>
+<text x="1126.0" y="741.6" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#0F172A" text-anchor="middle">1</text>
+<text x="1228.0" y="741.6" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#0F172A" text-anchor="start">Terutama melalui hub</text>
+<line x1="56.00" y1="760.00" x2="1544.00" y2="760.00" stroke="#E2E8F0" stroke-width="1" />
+<text x="68.0" y="788.6" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="600" fill="#0F172A" text-anchor="start">Prancis</text>
+<rect x="317.00" y="761.00" width="178.00" height="45.00" fill="#FDECC8" stroke="none" stroke-width="1" />
+<text x="406.0" y="788.6" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#0F172A" text-anchor="middle">Pasar Potensial</text>
+<text x="664.0" y="788.6" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#0F172A" text-anchor="end">367.904</text>
+<text x="894.0" y="788.6" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#0F172A" text-anchor="end">4,46%</text>
+<text x="971.0" y="788.6" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#0F172A" text-anchor="middle">2,47</text>
+<text x="1126.0" y="788.6" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#0F172A" text-anchor="middle">0</text>
+<text x="1228.0" y="788.6" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#0F172A" text-anchor="start">Tidak tercatat; melalui hub</text>
+<line x1="56.00" y1="807.00" x2="1544.00" y2="807.00" stroke="#E2E8F0" stroke-width="1" />
+<text x="68.0" y="835.6" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="600" fill="#0F172A" text-anchor="start">Amerika Serikat</text>
+<rect x="317.00" y="808.00" width="178.00" height="45.00" fill="#DCEBFA" stroke="none" stroke-width="1" />
+<text x="406.0" y="835.6" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#0F172A" text-anchor="middle">Pasar Utama</text>
+<text x="664.0" y="835.6" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#0F172A" text-anchor="end">412.115</text>
+<text x="894.0" y="835.6" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#0F172A" text-anchor="end">5,01%</text>
+<text x="971.0" y="835.6" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#0F172A" text-anchor="middle">2,76</text>
+<text x="1126.0" y="835.6" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#0F172A" text-anchor="middle">0</text>
+<text x="1228.0" y="835.6" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#0F172A" text-anchor="start">Tidak tercatat; melalui hub</text>
+<line x1="56.00" y1="854.00" x2="1544.00" y2="854.00" stroke="#E2E8F0" stroke-width="1" />
+<text x="68.0" y="882.6" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="600" fill="#0F172A" text-anchor="start">Arab Saudi</text>
+<rect x="317.00" y="855.00" width="178.00" height="45.00" fill="#FDECC8" stroke="none" stroke-width="1" />
+<text x="406.0" y="882.6" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#0F172A" text-anchor="middle">Pasar Potensial</text>
+<text x="664.0" y="882.6" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#0F172A" text-anchor="end">156.318</text>
+<text x="894.0" y="882.6" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#0F172A" text-anchor="end">1,75%</text>
+<text x="971.0" y="882.6" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#0F172A" text-anchor="middle">2,89</text>
+<text x="1126.0" y="882.6" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#0F172A" text-anchor="middle">11</text>
+<text x="1228.0" y="882.6" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#0F172A" text-anchor="start">Memadai</text>
+<line x1="56.00" y1="901.00" x2="1544.00" y2="901.00" stroke="#E2E8F0" stroke-width="1" />
+<text x="68.0" y="929.6" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="600" fill="#0F172A" text-anchor="start">Uni Emirat Arab</text>
+<rect x="317.00" y="902.00" width="178.00" height="45.00" fill="#FDECC8" stroke="none" stroke-width="1" />
+<text x="406.0" y="929.6" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#0F172A" text-anchor="middle">Pasar Potensial</text>
+<text x="664.0" y="929.6" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#0F172A" text-anchor="end">11.293</text>
+<text x="894.0" y="929.6" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#0F172A" text-anchor="end">0,13%</text>
+<text x="971.0" y="929.6" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#0F172A" text-anchor="middle">2,91</text>
+<text x="1126.0" y="929.6" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#0F172A" text-anchor="middle">6</text>
+<text x="1228.0" y="929.6" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#0F172A" text-anchor="start">Memadai</text>
+<line x1="56.00" y1="948.00" x2="1544.00" y2="948.00" stroke="#E2E8F0" stroke-width="1" />
+<text x="68.0" y="976.6" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="600" fill="#0F172A" text-anchor="start">Rusia (liburan murni)</text>
+<rect x="317.00" y="949.00" width="178.00" height="45.00" fill="#FDECC8" stroke="none" stroke-width="1" />
+<text x="406.0" y="976.6" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#0F172A" text-anchor="middle">Pasar Potensial</text>
+<text x="664.0" y="976.6" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#0F172A" text-anchor="end">219.162</text>
+<text x="894.0" y="976.6" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#0F172A" text-anchor="end">2,55%</text>
+<text x="971.0" y="976.6" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#0F172A" text-anchor="middle">—</text>
+<text x="1126.0" y="976.6" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#0F172A" text-anchor="middle">1</text>
+<text x="1228.0" y="976.6" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#0F172A" text-anchor="start">Terutama melalui hub</text>
+<line x1="56.00" y1="995.00" x2="1544.00" y2="995.00" stroke="#E2E8F0" stroke-width="1" />
+<line x1="56.00" y1="1025.00" x2="1544.00" y2="1025.00" stroke="#CBD5E1" stroke-width="1" />
+<text x="56.0" y="1050.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="14.5" font-weight="400" fill="#334155" text-anchor="start">Catatan: BAI = Indeks Kesadaran Merek; rata-rata wisatawan mancanegara 2,49. Tanda — berarti BAI 2025 Rusia tidak tersedia; BAI Uni Emirat Arab berasal dari 121 responden. Angka rute langsung merupakan jumlah rute</text>
+<text x="56.0" y="1071.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="14.5" font-weight="400" fill="#334155" text-anchor="start">tercatat pada data 2025. Konektivitas merupakan bahan pertimbangan dan tidak mengubah status pasar.</text>
+<text x="56.0" y="1092.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="14.5" font-weight="400" fill="#334155" text-anchor="start">Sumber: BPS, 2025; Kementerian Pariwisata, Laporan BAI 2025; Kementerian Perhubungan, Statistik Angkutan Udara 2025; Renstra Kementerian Pariwisata 2025–2029, diolah.</text></svg>

@@ -20,7 +20,7 @@ Laporan Versi 1 berjumlah 132 halaman A4, memakai huruf Arial, dan memuat 66 tab
 | Bab III Formulasi Strategi Pemasaran Pariwisata | 3.1 Penentuan Fokus Pasar (3.1.1–3.1.3); 3.2 Penentuan Fokus Produk (3.2.1–3.2.4); 3.3 Strategi Pemasaran (3.3.1–3.3.4); 3.4 Rangkuman Strategi Pemasaran per Negara | Tabel 3.1–3.25; Gambar 3.1–3.17 | Bagian dengan perubahan terbesar: keputusan versi 2 (pasar, minat, destinasi, DTW, funnel, kanal, distribusi, waktu promosi) dan penambahan Pasar Nusantara yang di Versi 1 belum terisi. |
 | Bab IV Monitoring dan Evaluasi Strategi Pemasaran Pariwisata | 4.1–4.7 | Tabel 4.1–4.10; Gambar 4.1–4.3 | Dipertahankan sebagai bagian struktur Laporan Versi 1; visual didesain ulang. Bab IV dokumen Pedoman tidak dikerjakan. |
 | Bab V Ringkasan Eksekutif | 5.1–5.6 | Tabel 5.1 | Ditambah satu *figure* ringkasan satu halaman dan tabel eksekutif. |
-| Bab VI Penutup | 6.1–6.6 | Tabel 6.1–6.5 | Tabel ajudikasi dirapikan. |
+| Bab VI Penutup | 6.1–6.6 | Tabel 6.1–6.5 | Ajudikasi dan justifikasinya dipindahkan ke Bab V 5.5 (28 Desember 2026); Bab VI memuat penilaian pernyataan strategis dan penutup. |
 | Bab VII Laporan Keuangan | — | Tabel biaya | Disimpan dalam arsip bersama V-65; tidak masuk Laporan Versi 2 saat ini. |
 
 **Catatan pemetaan subbab Bab III.** Penomoran analisis tim di Teable memakai 3.1.A (Fokus Pasar Wisman) dan 3.1.B (Fokus Pasar Wisnus). Pada Laporan Versi 1, 3.1.1 adalah Pasar Utama dan Pasar Potensial, 3.1.2 Penetapan Fokus Pasar, dan 3.1.3 Fokus Minat. Katalog di bawah memakai nomor subbab Laporan Versi 1 dan menyebut 3.1.A/3.1.B bila perlu. Penempatan Pasar Nusantara di dalam 3.1–3.4 mengikuti struktur Versi 1; bila tim Kementerian Pariwisata lebih memilih subbagian tersendiri untuk wisnus, kode visual tetap dapat dipakai tanpa perubahan isi.
@@ -262,7 +262,7 @@ Keterangan kolom: **Pembuat** adalah usulan pelaksana (`@Grafis` untuk grafik, k
 | V-61 | Bab IV 4.5 | Ilustrasi / *Figure* | Kalender monitoring dan evaluasi 2027. | Laporan Versi 1 Tabel 4.7 | @Desainer | PNG, SVG, JPG, CSV | 16:9 |
 | V-62 | Bab V | Ilustrasi / *Figure* | Ringkasan strategi satu halaman: pasar, minat, destinasi, funnel, kanal, dan waktu promosi versi 2. | `AN-B3-38` s.d. `AN-B3-41`; 3 tabel klasifikasi | @Desainer | PNG, SVG, JPG | Potret |
 | V-63 | Bab V 5.3 | Tabel Terdesain | Ringkasan strategi per wilayah kerja dan kelompok pasar. | Laporan Versi 1 Tabel 5.1; `AN-B3-38`, `AN-B3-40` | Tabel Teable + @Grafis | CSV, Markdown, PNG | Lanskap |
-| V-64 | Bab VI | Tabel Terdesain | Ajudikasi materi strategi 2025–2026: dipakai dan dilebur, dipakai dengan penyesuaian, tidak dipakai lagi. | Laporan Versi 1 Tabel 6.2–6.4 | @Grafis | CSV, Markdown, PNG | Lanskap |
+| V-64 | Bab V 5.5 | Tabel Terdesain | Matriks ajudikasi 63 rekomendasi strategi beserta justifikasi dan rujukan bab: Diterima, Diterima bersyarat, Ditunda, Ditolak (diperbarui 28 Desember 2026). | Laporan Versi 1 Tabel 6.2–6.4 | @Grafis | CSV, Markdown, DOCX, PNG | Lanskap |
 | V-65 | Bab VII | Tabel Terdesain | Laporan keuangan kegiatan, bila Bab VII tetap dipertahankan. | Laporan Versi 1 Bab VII | @Grafis | CSV, Markdown, PNG | Potret |
 
 ---

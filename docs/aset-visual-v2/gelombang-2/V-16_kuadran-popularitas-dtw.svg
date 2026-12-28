@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1200" width="1600" height="1200"><defs></defs><rect width="1600" height="1200" fill="#FFFFFF"/><text x="56.0" y="58.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="30" font-weight="700" fill="#000000" text-anchor="start">Kuadran Popularitas Daya Tarik Wisata bagi Wisatawan Mancanegara dan Nusantara</text>
+<line x1="56.00" y1="80.00" x2="1544.00" y2="80.00" stroke="#0F172A" stroke-width="1.2" />
+<circle cx="66.00" cy="111.00" r="7.00" fill="#7DAEDB" stroke="#2B5F8A" stroke-width="1.2" />
+<text x="85.0" y="116.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#334155" text-anchor="start">Populer bagi kedua pasar</text>
+<circle cx="306.21" cy="111.00" r="7.00" fill="#6BB99F" stroke="#2B5F8A" stroke-width="1.2" />
+<text x="325.2" y="116.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#334155" text-anchor="start">Populer hanya bagi wisman</text>
+<circle cx="561.11" cy="111.00" r="7.00" fill="#D9A94C" stroke="#2B5F8A" stroke-width="1.2" />
+<text x="580.1" y="116.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#334155" text-anchor="start">Populer hanya bagi wisnus</text>
+<circle cx="810.39" cy="111.00" r="7.00" fill="#B8C4CE" stroke="#2B5F8A" stroke-width="1.2" />
+<text x="829.4" y="116.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#334155" text-anchor="start">Belum populer bagi kedua pasar</text>
+<rect x="1012.63" y="175.00" width="522.37" height="319.43" fill="#F5F9FD" stroke="none" stroke-width="1" />
+<rect x="145.00" y="175.00" width="867.63" height="319.43" fill="#F5FBF8" stroke="none" stroke-width="1" />
+<rect x="1012.63" y="494.43" width="522.37" height="530.57" fill="#FFFBF2" stroke="none" stroke-width="1" />
+<line x1="145.00" y1="175.00" x2="145.00" y2="1025.00" stroke="#E2E8F0" stroke-width="1" />
+<text x="145.0" y="1054.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#334155" text-anchor="middle">0,1</text>
+<line x1="145.00" y1="1025.00" x2="1535.00" y2="1025.00" stroke="#E2E8F0" stroke-width="1" />
+<text x="131.0" y="1030.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#334155" text-anchor="end">0,1</text>
+<line x1="578.82" y1="175.00" x2="578.82" y2="1025.00" stroke="#E2E8F0" stroke-width="1" />
+<text x="578.8" y="1054.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#334155" text-anchor="middle">1</text>
+<line x1="145.00" y1="759.72" x2="1535.00" y2="759.72" stroke="#E2E8F0" stroke-width="1" />
+<text x="131.0" y="764.7" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#334155" text-anchor="end">1</text>
+<line x1="1012.63" y1="175.00" x2="1012.63" y2="1025.00" stroke="#E2E8F0" stroke-width="1" />
+<text x="1012.6" y="1054.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#334155" text-anchor="middle">10</text>
+<line x1="145.00" y1="494.43" x2="1535.00" y2="494.43" stroke="#E2E8F0" stroke-width="1" />
+<text x="131.0" y="499.4" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#334155" text-anchor="end">10</text>
+<line x1="1446.45" y1="175.00" x2="1446.45" y2="1025.00" stroke="#E2E8F0" stroke-width="1" />
+<text x="1446.4" y="1054.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#334155" text-anchor="middle">100</text>
+<line x1="145.00" y1="229.15" x2="1535.00" y2="229.15" stroke="#E2E8F0" stroke-width="1" />
+<text x="131.0" y="234.1" font-family="IBM Plex Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#334155" text-anchor="end">100</text>
+<line x1="145.00" y1="1025.00" x2="1535.00" y2="1025.00" stroke="#64748B" stroke-width="1" />
+<line x1="145.00" y1="175.00" x2="145.00" y2="1025.00" stroke="#64748B" stroke-width="1" />
+<line x1="1012.63" y1="175.00" x2="1012.63" y2="1025.00" stroke="#475569" stroke-width="1.5" stroke-dasharray="7 5" />
+<line x1="145.00" y1="494.43" x2="1535.00" y2="494.43" stroke="#475569" stroke-width="1.5" stroke-dasharray="7 5" />
+<text x="840.0" y="1084.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="600" fill="#0F172A" text-anchor="middle">Indeks popularitas pencarian wisatawan nusantara (skala logaritmik)</text>
+<text transform="translate(65 600.0) rotate(-90)" text-anchor="middle" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="600" fill="#0F172A">Indeks popularitas pencarian wisatawan mancanegara (skala logaritmik)</text>
+<text stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="1520.0" y="204.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="600" fill="#334155" text-anchor="end">Populer bagi kedua pasar (6)</text>
+<text stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="160.0" y="204.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="600" fill="#334155" text-anchor="start">Populer hanya bagi wisman (2)</text>
+<text stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="1520.0" y="1009.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="600" fill="#334155" text-anchor="end">Populer hanya bagi wisnus (5)</text>
+<text stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="160.0" y="1009.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="600" fill="#334155" text-anchor="start">Belum populer bagi kedua pasar (5)</text>
+<circle cx="1408.43" cy="229.15" r="9.00" fill="#7DAEDB" stroke="#475569" stroke-width="1.1" />
+<circle cx="1144.16" cy="275.28" r="9.00" fill="#7DAEDB" stroke="#475569" stroke-width="1.1" />
+<circle cx="1295.38" cy="300.70" r="9.00" fill="#7DAEDB" stroke="#475569" stroke-width="1.1" />
+<circle cx="1220.03" cy="336.84" r="9.00" fill="#7DAEDB" stroke="#475569" stroke-width="1.1" />
+<circle cx="1333.19" cy="336.95" r="9.00" fill="#7DAEDB" stroke="#475569" stroke-width="1.1" />
+<circle cx="992.85" cy="356.45" r="9.00" fill="#6BB99F" stroke="#475569" stroke-width="1.1" />
+<circle cx="1182.11" cy="370.89" r="9.00" fill="#7DAEDB" stroke="#475569" stroke-width="1.1" />
+<circle cx="271.80" cy="372.20" r="9.00" fill="#6BB99F" stroke="#475569" stroke-width="1.1" />
+<circle cx="1182.11" cy="529.34" r="9.00" fill="#D9A94C" stroke="#475569" stroke-width="1.1" />
+<circle cx="1182.11" cy="535.93" r="9.00" fill="#D9A94C" stroke="#475569" stroke-width="1.1" />
+<circle cx="916.81" cy="540.81" r="9.00" fill="#B8C4CE" stroke="#475569" stroke-width="1.1" />
+<circle cx="1446.45" cy="548.11" r="9.00" fill="#D9A94C" stroke="#475569" stroke-width="1.1" />
+<circle cx="916.81" cy="569.47" r="9.00" fill="#B8C4CE" stroke="#475569" stroke-width="1.1" />
+<circle cx="1256.80" cy="576.06" r="9.00" fill="#D9A94C" stroke="#475569" stroke-width="1.1" />
+<circle cx="1068.55" cy="660.92" r="9.00" fill="#D9A94C" stroke="#475569" stroke-width="1.1" />
+<circle cx="878.89" cy="677.37" r="9.00" fill="#B8C4CE" stroke="#475569" stroke-width="1.1" />
+<circle cx="688.93" cy="693.93" r="9.00" fill="#B8C4CE" stroke="#475569" stroke-width="1.1" />
+<circle cx="765.32" cy="864.63" r="9.00" fill="#B8C4CE" stroke="#475569" stroke-width="1.1" />
+<text stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="1426.4" y="234.6" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="500" fill="#0F172A" text-anchor="start">Ubud</text>
+<text stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="1162.2" y="280.7" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="500" fill="#0F172A" text-anchor="start">Nusa Penida</text>
+<text stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="1313.4" y="306.1" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="500" fill="#0F172A" text-anchor="start">Uluwatu</text>
+<text stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="1238.0" y="342.3" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="500" fill="#0F172A" text-anchor="start">Seminyak</text>
+<text stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="1351.2" y="342.4" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="500" fill="#0F172A" text-anchor="start">Canggu</text>
+<text stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="1010.9" y="361.9" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="500" fill="#0F172A" text-anchor="start">Pulau Komodo</text>
+<text stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="1200.1" y="376.3" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="500" fill="#0F172A" text-anchor="start">Borobudur</text>
+<text stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="289.8" y="377.6" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="500" fill="#0F172A" text-anchor="start">Kepulauan Gili</text>
+<text stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="1199.1" y="546.3" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="500" fill="#0F172A" text-anchor="start">Kawah Ijen</text>
+<text stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="1166.1" y="518.9" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="500" fill="#0F172A" text-anchor="end">Prambanan</text>
+<text stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="934.8" y="546.3" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="500" fill="#0F172A" text-anchor="start">Belitung</text>
+<text stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="1464.4" y="553.6" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="500" fill="#0F172A" text-anchor="start">Dieng</text>
+<text stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="934.8" y="574.9" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="500" fill="#0F172A" text-anchor="start">Mentawai</text>
+<text stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="1274.8" y="581.5" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="500" fill="#0F172A" text-anchor="start">Karimunjawa</text>
+<text stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="1086.5" y="666.4" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="500" fill="#0F172A" text-anchor="start">Mandalika</text>
+<text stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="896.9" y="682.8" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="500" fill="#0F172A" text-anchor="start">Bunaken</text>
+<text stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="706.9" y="699.4" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="500" fill="#0F172A" text-anchor="start">Tana Toraja</text>
+<text stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round" paint-order="stroke" x="783.3" y="870.1" font-family="IBM Plex Sans, Arial, sans-serif" font-size="16" font-weight="500" fill="#0F172A" text-anchor="start">Derawan</text>
+<line x1="56.00" y1="1103.00" x2="1544.00" y2="1103.00" stroke="#CBD5E1" stroke-width="1" />
+<text x="56.0" y="1128.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="14.5" font-weight="400" fill="#334155" text-anchor="start">Catatan: Indeks = volume pencarian bulanan dibagi volume tertinggi pada pasar yang sama × 100 (wisman: Ubud; wisnus: Dieng). Garis putus-putus pada indeks 10 merupakan ambang kategori Populer. Data wisman mencakup</text>
+<text x="56.0" y="1149.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="14.5" font-weight="400" fill="#334155" text-anchor="start">14 pasar; data wisnus mencakup Indonesia.</text>
+<text x="56.0" y="1170.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="14.5" font-weight="400" fill="#334155" text-anchor="start">Sumber: Semrush, rata-rata volume pencarian bulanan, diolah.</text></svg>

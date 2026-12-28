@@ -1,0 +1,1260 @@
+[
+ {
+  "negara_id": "AE",
+  "kategori_baku": "Bahari",
+  "persen": 53.38,
+  "persen_nasional": 52.6
+ },
+ {
+  "negara_id": "AE",
+  "kategori_baku": "Budaya tak benda",
+  "persen": 20.59,
+  "persen_nasional": 11.32
+ },
+ {
+  "negara_id": "AE",
+  "kategori_baku": "Budaya berwujud (situs)",
+  "persen": 45.93,
+  "persen_nasional": 37.39
+ },
+ {
+  "negara_id": "AE",
+  "kategori_baku": "Gastronomi (kategori PES)",
+  "persen": 59.96,
+  "persen_nasional": 58.34
+ },
+ {
+  "negara_id": "AE",
+  "kategori_baku": "Kebugaran/wellness",
+  "persen": 28.26,
+  "persen_nasional": 24.75
+ },
+ {
+  "negara_id": "AE",
+  "kategori_baku": "Ekowisata/lingkungan",
+  "persen": 34.9,
+  "persen_nasional": 28.7
+ },
+ {
+  "negara_id": "AE",
+  "kategori_baku": "Medis",
+  "persen_nasional": 2.28
+ },
+ {
+  "negara_id": "AE",
+  "kategori_baku": "Olahraga",
+  "persen": 6.43,
+  "persen_nasional": 8.69
+ },
+ {
+  "negara_id": "AE",
+  "kategori_baku": "Pedesaan",
+  "persen": 24.33,
+  "persen_nasional": 27.02
+ },
+ {
+  "negara_id": "AE",
+  "kategori_baku": "Perkotaan",
+  "persen": 57.66,
+  "persen_nasional": 59.88
+ },
+ {
+  "negara_id": "AE",
+  "kategori_baku": "MICE",
+  "persen": 17.78,
+  "persen_nasional": 9.96
+ },
+ {
+  "negara_id": "AE",
+  "kategori_baku": "Petualangan",
+  "persen": 34.19,
+  "persen_nasional": 33.85
+ },
+ {
+  "negara_id": "AE",
+  "kategori_baku": "Religi",
+  "persen": 16.41,
+  "persen_nasional": 13.7
+ },
+ {
+  "negara_id": "AE",
+  "kategori_baku": "Geopark",
+  "persen": 11.7,
+  "persen_nasional": 10.51
+ },
+ {
+  "negara_id": "AU",
+  "kategori_baku": "Bahari",
+  "persen": 69.48,
+  "persen_nasional": 52.6
+ },
+ {
+  "negara_id": "AU",
+  "kategori_baku": "Budaya tak benda",
+  "persen": 12.09,
+  "persen_nasional": 11.32
+ },
+ {
+  "negara_id": "AU",
+  "kategori_baku": "Budaya berwujud (situs)",
+  "persen": 39.27,
+  "persen_nasional": 37.39
+ },
+ {
+  "negara_id": "AU",
+  "kategori_baku": "Gastronomi (kategori PES)",
+  "persen": 53.64,
+  "persen_nasional": 58.34
+ },
+ {
+  "negara_id": "AU",
+  "kategori_baku": "Kebugaran/wellness",
+  "persen": 33.38,
+  "persen_nasional": 24.75
+ },
+ {
+  "negara_id": "AU",
+  "kategori_baku": "Ekowisata/lingkungan",
+  "persen": 34.69,
+  "persen_nasional": 28.7
+ },
+ {
+  "negara_id": "AU",
+  "kategori_baku": "Medis",
+  "persen": 3.2,
+  "persen_nasional": 2.28
+ },
+ {
+  "negara_id": "AU",
+  "kategori_baku": "Olahraga",
+  "persen": 13.2,
+  "persen_nasional": 8.69
+ },
+ {
+  "negara_id": "AU",
+  "kategori_baku": "Pedesaan",
+  "persen": 27.03,
+  "persen_nasional": 27.02
+ },
+ {
+  "negara_id": "AU",
+  "kategori_baku": "Perkotaan",
+  "persen": 56.64,
+  "persen_nasional": 59.88
+ },
+ {
+  "negara_id": "AU",
+  "kategori_baku": "MICE",
+  "persen": 6.64,
+  "persen_nasional": 9.96
+ },
+ {
+  "negara_id": "AU",
+  "kategori_baku": "Petualangan",
+  "persen": 38.57,
+  "persen_nasional": 33.85
+ },
+ {
+  "negara_id": "AU",
+  "kategori_baku": "Religi",
+  "persen": 11.04,
+  "persen_nasional": 13.7
+ },
+ {
+  "negara_id": "AU",
+  "kategori_baku": "Geopark",
+  "persen": 9.54,
+  "persen_nasional": 10.51
+ },
+ {
+  "negara_id": "CN",
+  "kategori_baku": "Bahari",
+  "persen": 55.08,
+  "persen_nasional": 52.6
+ },
+ {
+  "negara_id": "CN",
+  "kategori_baku": "Budaya tak benda",
+  "persen": 13.58,
+  "persen_nasional": 11.32
+ },
+ {
+  "negara_id": "CN",
+  "kategori_baku": "Budaya berwujud (situs)",
+  "persen": 40.19,
+  "persen_nasional": 37.39
+ },
+ {
+  "negara_id": "CN",
+  "kategori_baku": "Gastronomi (kategori PES)",
+  "persen": 60.7,
+  "persen_nasional": 58.34
+ },
+ {
+  "negara_id": "CN",
+  "kategori_baku": "Kebugaran/wellness",
+  "persen": 23.38,
+  "persen_nasional": 24.75
+ },
+ {
+  "negara_id": "CN",
+  "kategori_baku": "Ekowisata/lingkungan",
+  "persen": 28.08,
+  "persen_nasional": 28.7
+ },
+ {
+  "negara_id": "CN",
+  "kategori_baku": "Medis",
+  "persen": 2.14,
+  "persen_nasional": 2.28
+ },
+ {
+  "negara_id": "CN",
+  "kategori_baku": "Olahraga",
+  "persen": 5.72,
+  "persen_nasional": 8.69
+ },
+ {
+  "negara_id": "CN",
+  "kategori_baku": "Pedesaan",
+  "persen": 29.72,
+  "persen_nasional": 27.02
+ },
+ {
+  "negara_id": "CN",
+  "kategori_baku": "Perkotaan",
+  "persen": 63.23,
+  "persen_nasional": 59.88
+ },
+ {
+  "negara_id": "CN",
+  "kategori_baku": "MICE",
+  "persen": 14.82,
+  "persen_nasional": 9.96
+ },
+ {
+  "negara_id": "CN",
+  "kategori_baku": "Petualangan",
+  "persen": 39.12,
+  "persen_nasional": 33.85
+ },
+ {
+  "negara_id": "CN",
+  "kategori_baku": "Religi",
+  "persen": 11,
+  "persen_nasional": 13.7
+ },
+ {
+  "negara_id": "CN",
+  "kategori_baku": "Geopark",
+  "persen": 12.61,
+  "persen_nasional": 10.51
+ },
+ {
+  "negara_id": "DE",
+  "kategori_baku": "Bahari",
+  "persen": 65.72,
+  "persen_nasional": 52.6
+ },
+ {
+  "negara_id": "DE",
+  "kategori_baku": "Budaya tak benda",
+  "persen": 12.92,
+  "persen_nasional": 11.32
+ },
+ {
+  "negara_id": "DE",
+  "kategori_baku": "Budaya berwujud (situs)",
+  "persen": 42.6,
+  "persen_nasional": 37.39
+ },
+ {
+  "negara_id": "DE",
+  "kategori_baku": "Gastronomi (kategori PES)",
+  "persen": 54.39,
+  "persen_nasional": 58.34
+ },
+ {
+  "negara_id": "DE",
+  "kategori_baku": "Kebugaran/wellness",
+  "persen": 24.43,
+  "persen_nasional": 24.75
+ },
+ {
+  "negara_id": "DE",
+  "kategori_baku": "Ekowisata/lingkungan",
+  "persen": 40.46,
+  "persen_nasional": 28.7
+ },
+ {
+  "negara_id": "DE",
+  "kategori_baku": "Medis",
+  "persen": 2.15,
+  "persen_nasional": 2.28
+ },
+ {
+  "negara_id": "DE",
+  "kategori_baku": "Olahraga",
+  "persen": 13.03,
+  "persen_nasional": 8.69
+ },
+ {
+  "negara_id": "DE",
+  "kategori_baku": "Pedesaan",
+  "persen": 33.07,
+  "persen_nasional": 27.02
+ },
+ {
+  "negara_id": "DE",
+  "kategori_baku": "Perkotaan",
+  "persen": 51.89,
+  "persen_nasional": 59.88
+ },
+ {
+  "negara_id": "DE",
+  "kategori_baku": "MICE",
+  "persen": 9.51,
+  "persen_nasional": 9.96
+ },
+ {
+  "negara_id": "DE",
+  "kategori_baku": "Petualangan",
+  "persen": 51.11,
+  "persen_nasional": 33.85
+ },
+ {
+  "negara_id": "DE",
+  "kategori_baku": "Religi",
+  "persen": 8.97,
+  "persen_nasional": 13.7
+ },
+ {
+  "negara_id": "DE",
+  "kategori_baku": "Geopark",
+  "persen": 18.99,
+  "persen_nasional": 10.51
+ },
+ {
+  "negara_id": "FR",
+  "kategori_baku": "Bahari",
+  "persen": 70.14,
+  "persen_nasional": 52.6
+ },
+ {
+  "negara_id": "FR",
+  "kategori_baku": "Budaya tak benda",
+  "persen": 15.75,
+  "persen_nasional": 11.32
+ },
+ {
+  "negara_id": "FR",
+  "kategori_baku": "Budaya berwujud (situs)",
+  "persen": 49.55,
+  "persen_nasional": 37.39
+ },
+ {
+  "negara_id": "FR",
+  "kategori_baku": "Gastronomi (kategori PES)",
+  "persen": 59.06,
+  "persen_nasional": 58.34
+ },
+ {
+  "negara_id": "FR",
+  "kategori_baku": "Kebugaran/wellness",
+  "persen": 26.88,
+  "persen_nasional": 24.75
+ },
+ {
+  "negara_id": "FR",
+  "kategori_baku": "Ekowisata/lingkungan",
+  "persen": 40.56,
+  "persen_nasional": 28.7
+ },
+ {
+  "negara_id": "FR",
+  "kategori_baku": "Medis",
+  "persen": 2.83,
+  "persen_nasional": 2.28
+ },
+ {
+  "negara_id": "FR",
+  "kategori_baku": "Olahraga",
+  "persen": 16.01,
+  "persen_nasional": 8.69
+ },
+ {
+  "negara_id": "FR",
+  "kategori_baku": "Pedesaan",
+  "persen": 35.98,
+  "persen_nasional": 27.02
+ },
+ {
+  "negara_id": "FR",
+  "kategori_baku": "Perkotaan",
+  "persen": 56.66,
+  "persen_nasional": 59.88
+ },
+ {
+  "negara_id": "FR",
+  "kategori_baku": "MICE",
+  "persen": 7.66,
+  "persen_nasional": 9.96
+ },
+ {
+  "negara_id": "FR",
+  "kategori_baku": "Petualangan",
+  "persen": 54.99,
+  "persen_nasional": 33.85
+ },
+ {
+  "negara_id": "FR",
+  "kategori_baku": "Religi",
+  "persen": 11.98,
+  "persen_nasional": 13.7
+ },
+ {
+  "negara_id": "FR",
+  "kategori_baku": "Geopark",
+  "persen": 20.12,
+  "persen_nasional": 10.51
+ },
+ {
+  "negara_id": "GB",
+  "kategori_baku": "Bahari",
+  "persen": 63.57,
+  "persen_nasional": 52.6
+ },
+ {
+  "negara_id": "GB",
+  "kategori_baku": "Budaya tak benda",
+  "persen": 14.74,
+  "persen_nasional": 11.32
+ },
+ {
+  "negara_id": "GB",
+  "kategori_baku": "Budaya berwujud (situs)",
+  "persen": 43.98,
+  "persen_nasional": 37.39
+ },
+ {
+  "negara_id": "GB",
+  "kategori_baku": "Gastronomi (kategori PES)",
+  "persen": 54.35,
+  "persen_nasional": 58.34
+ },
+ {
+  "negara_id": "GB",
+  "kategori_baku": "Kebugaran/wellness",
+  "persen": 28.21,
+  "persen_nasional": 24.75
+ },
+ {
+  "negara_id": "GB",
+  "kategori_baku": "Ekowisata/lingkungan",
+  "persen": 38.38,
+  "persen_nasional": 28.7
+ },
+ {
+  "negara_id": "GB",
+  "kategori_baku": "Medis",
+  "persen": 2.89,
+  "persen_nasional": 2.28
+ },
+ {
+  "negara_id": "GB",
+  "kategori_baku": "Olahraga",
+  "persen": 14.19,
+  "persen_nasional": 8.69
+ },
+ {
+  "negara_id": "GB",
+  "kategori_baku": "Pedesaan",
+  "persen": 31.33,
+  "persen_nasional": 27.02
+ },
+ {
+  "negara_id": "GB",
+  "kategori_baku": "Perkotaan",
+  "persen": 55.87,
+  "persen_nasional": 59.88
+ },
+ {
+  "negara_id": "GB",
+  "kategori_baku": "MICE",
+  "persen": 8.52,
+  "persen_nasional": 9.96
+ },
+ {
+  "negara_id": "GB",
+  "kategori_baku": "Petualangan",
+  "persen": 48.23,
+  "persen_nasional": 33.85
+ },
+ {
+  "negara_id": "GB",
+  "kategori_baku": "Religi",
+  "persen": 10.26,
+  "persen_nasional": 13.7
+ },
+ {
+  "negara_id": "GB",
+  "kategori_baku": "Geopark",
+  "persen": 16.41,
+  "persen_nasional": 10.51
+ },
+ {
+  "negara_id": "IN",
+  "kategori_baku": "Budaya tak benda",
+  "persen": 12.78,
+  "persen_nasional": 11.32
+ },
+ {
+  "negara_id": "IN",
+  "kategori_baku": "Bahari",
+  "persen": 49.39,
+  "persen_nasional": 52.6
+ },
+ {
+  "negara_id": "IN",
+  "kategori_baku": "Budaya berwujud (situs)",
+  "persen": 43.18,
+  "persen_nasional": 37.39
+ },
+ {
+  "negara_id": "IN",
+  "kategori_baku": "Gastronomi (kategori PES)",
+  "persen": 56.24,
+  "persen_nasional": 58.34
+ },
+ {
+  "negara_id": "IN",
+  "kategori_baku": "Kebugaran/wellness",
+  "persen": 23.89,
+  "persen_nasional": 24.75
+ },
+ {
+  "negara_id": "IN",
+  "kategori_baku": "Ekowisata/lingkungan",
+  "persen": 28.37,
+  "persen_nasional": 28.7
+ },
+ {
+  "negara_id": "IN",
+  "kategori_baku": "Medis",
+  "persen": 1.94,
+  "persen_nasional": 2.28
+ },
+ {
+  "negara_id": "IN",
+  "kategori_baku": "Olahraga",
+  "persen": 7.03,
+  "persen_nasional": 8.69
+ },
+ {
+  "negara_id": "IN",
+  "kategori_baku": "Pedesaan",
+  "persen": 23.87,
+  "persen_nasional": 27.02
+ },
+ {
+  "negara_id": "IN",
+  "kategori_baku": "Perkotaan",
+  "persen": 58.17,
+  "persen_nasional": 59.88
+ },
+ {
+  "negara_id": "IN",
+  "kategori_baku": "MICE",
+  "persen": 14.36,
+  "persen_nasional": 9.96
+ },
+ {
+  "negara_id": "IN",
+  "kategori_baku": "Petualangan",
+  "persen": 32.8,
+  "persen_nasional": 33.85
+ },
+ {
+  "negara_id": "IN",
+  "kategori_baku": "Religi",
+  "persen": 18.81,
+  "persen_nasional": 13.7
+ },
+ {
+  "negara_id": "IN",
+  "kategori_baku": "Geopark",
+  "persen": 7.86,
+  "persen_nasional": 10.51
+ },
+ {
+  "negara_id": "JP",
+  "kategori_baku": "Bahari",
+  "persen": 47.8,
+  "persen_nasional": 52.6
+ },
+ {
+  "negara_id": "JP",
+  "kategori_baku": "Budaya tak benda",
+  "persen": 13.51,
+  "persen_nasional": 11.32
+ },
+ {
+  "negara_id": "JP",
+  "kategori_baku": "Budaya berwujud (situs)",
+  "persen": 40.95,
+  "persen_nasional": 37.39
+ },
+ {
+  "negara_id": "JP",
+  "kategori_baku": "Gastronomi (kategori PES)",
+  "persen": 58.58,
+  "persen_nasional": 58.34
+ },
+ {
+  "negara_id": "JP",
+  "kategori_baku": "Kebugaran/wellness",
+  "persen": 20.71,
+  "persen_nasional": 24.75
+ },
+ {
+  "negara_id": "JP",
+  "kategori_baku": "Ekowisata/lingkungan",
+  "persen": 27.77,
+  "persen_nasional": 28.7
+ },
+ {
+  "negara_id": "JP",
+  "kategori_baku": "Medis",
+  "persen_nasional": 2.28
+ },
+ {
+  "negara_id": "JP",
+  "kategori_baku": "Olahraga",
+  "persen": 8.82,
+  "persen_nasional": 8.69
+ },
+ {
+  "negara_id": "JP",
+  "kategori_baku": "Pedesaan",
+  "persen": 24.33,
+  "persen_nasional": 27.02
+ },
+ {
+  "negara_id": "JP",
+  "kategori_baku": "Perkotaan",
+  "persen": 58.52,
+  "persen_nasional": 59.88
+ },
+ {
+  "negara_id": "JP",
+  "kategori_baku": "MICE",
+  "persen": 25.14,
+  "persen_nasional": 9.96
+ },
+ {
+  "negara_id": "JP",
+  "kategori_baku": "Petualangan",
+  "persen": 31.23,
+  "persen_nasional": 33.85
+ },
+ {
+  "negara_id": "JP",
+  "kategori_baku": "Religi",
+  "persen": 10.31,
+  "persen_nasional": 13.7
+ },
+ {
+  "negara_id": "JP",
+  "kategori_baku": "Geopark",
+  "persen": 10.97,
+  "persen_nasional": 10.51
+ },
+ {
+  "negara_id": "KR",
+  "kategori_baku": "Bahari",
+  "persen": 55.21,
+  "persen_nasional": 52.6
+ },
+ {
+  "negara_id": "KR",
+  "kategori_baku": "Budaya tak benda",
+  "persen": 14.32,
+  "persen_nasional": 11.32
+ },
+ {
+  "negara_id": "KR",
+  "kategori_baku": "Budaya berwujud (situs)",
+  "persen": 42.6,
+  "persen_nasional": 37.39
+ },
+ {
+  "negara_id": "KR",
+  "kategori_baku": "Gastronomi (kategori PES)",
+  "persen": 60.35,
+  "persen_nasional": 58.34
+ },
+ {
+  "negara_id": "KR",
+  "kategori_baku": "Kebugaran/wellness",
+  "persen": 29.55,
+  "persen_nasional": 24.75
+ },
+ {
+  "negara_id": "KR",
+  "kategori_baku": "Ekowisata/lingkungan",
+  "persen": 31.53,
+  "persen_nasional": 28.7
+ },
+ {
+  "negara_id": "KR",
+  "kategori_baku": "Medis",
+  "persen": 3.06,
+  "persen_nasional": 2.28
+ },
+ {
+  "negara_id": "KR",
+  "kategori_baku": "Olahraga",
+  "persen": 7.76,
+  "persen_nasional": 8.69
+ },
+ {
+  "negara_id": "KR",
+  "kategori_baku": "Pedesaan",
+  "persen": 25.52,
+  "persen_nasional": 27.02
+ },
+ {
+  "negara_id": "KR",
+  "kategori_baku": "Perkotaan",
+  "persen": 61.33,
+  "persen_nasional": 59.88
+ },
+ {
+  "negara_id": "KR",
+  "kategori_baku": "MICE",
+  "persen": 17.45,
+  "persen_nasional": 9.96
+ },
+ {
+  "negara_id": "KR",
+  "kategori_baku": "Petualangan",
+  "persen": 34.15,
+  "persen_nasional": 33.85
+ },
+ {
+  "negara_id": "KR",
+  "kategori_baku": "Religi",
+  "persen": 11.95,
+  "persen_nasional": 13.7
+ },
+ {
+  "negara_id": "KR",
+  "kategori_baku": "Geopark",
+  "persen": 10.36,
+  "persen_nasional": 10.51
+ },
+ {
+  "negara_id": "MY",
+  "kategori_baku": "Bahari",
+  "persen": 38.48,
+  "persen_nasional": 52.6
+ },
+ {
+  "negara_id": "MY",
+  "kategori_baku": "Budaya tak benda",
+  "persen": 4.77,
+  "persen_nasional": 11.32
+ },
+ {
+  "negara_id": "MY",
+  "kategori_baku": "Budaya berwujud (situs)",
+  "persen": 37.52,
+  "persen_nasional": 37.39
+ },
+ {
+  "negara_id": "MY",
+  "kategori_baku": "Gastronomi (kategori PES)",
+  "persen": 67.74,
+  "persen_nasional": 58.34
+ },
+ {
+  "negara_id": "MY",
+  "kategori_baku": "Kebugaran/wellness",
+  "persen": 9.16,
+  "persen_nasional": 24.75
+ },
+ {
+  "negara_id": "MY",
+  "kategori_baku": "Ekowisata/lingkungan",
+  "persen": 19.69,
+  "persen_nasional": 28.7
+ },
+ {
+  "negara_id": "MY",
+  "kategori_baku": "Medis",
+  "persen": 0.89,
+  "persen_nasional": 2.28
+ },
+ {
+  "negara_id": "MY",
+  "kategori_baku": "Olahraga",
+  "persen": 2.06,
+  "persen_nasional": 8.69
+ },
+ {
+  "negara_id": "MY",
+  "kategori_baku": "Pedesaan",
+  "persen": 26.36,
+  "persen_nasional": 27.02
+ },
+ {
+  "negara_id": "MY",
+  "kategori_baku": "Perkotaan",
+  "persen": 58.48,
+  "persen_nasional": 59.88
+ },
+ {
+  "negara_id": "MY",
+  "kategori_baku": "MICE",
+  "persen": 5.23,
+  "persen_nasional": 9.96
+ },
+ {
+  "negara_id": "MY",
+  "kategori_baku": "Petualangan",
+  "persen": 15.99,
+  "persen_nasional": 33.85
+ },
+ {
+  "negara_id": "MY",
+  "kategori_baku": "Religi",
+  "persen": 29.02,
+  "persen_nasional": 13.7
+ },
+ {
+  "negara_id": "MY",
+  "kategori_baku": "Geopark",
+  "persen": 6.66,
+  "persen_nasional": 10.51
+ },
+ {
+  "negara_id": "NL",
+  "kategori_baku": "Bahari",
+  "persen": 61.44,
+  "persen_nasional": 52.6
+ },
+ {
+  "negara_id": "NL",
+  "kategori_baku": "Budaya tak benda",
+  "persen": 16.22,
+  "persen_nasional": 11.32
+ },
+ {
+  "negara_id": "NL",
+  "kategori_baku": "Budaya berwujud (situs)",
+  "persen": 50.02,
+  "persen_nasional": 37.39
+ },
+ {
+  "negara_id": "NL",
+  "kategori_baku": "Gastronomi (kategori PES)",
+  "persen": 63.02,
+  "persen_nasional": 58.34
+ },
+ {
+  "negara_id": "NL",
+  "kategori_baku": "Kebugaran/wellness",
+  "persen": 23.03,
+  "persen_nasional": 24.75
+ },
+ {
+  "negara_id": "NL",
+  "kategori_baku": "Ekowisata/lingkungan",
+  "persen": 42.31,
+  "persen_nasional": 28.7
+ },
+ {
+  "negara_id": "NL",
+  "kategori_baku": "Medis",
+  "persen": 3.61,
+  "persen_nasional": 2.28
+ },
+ {
+  "negara_id": "NL",
+  "kategori_baku": "Olahraga",
+  "persen": 12,
+  "persen_nasional": 8.69
+ },
+ {
+  "negara_id": "NL",
+  "kategori_baku": "Pedesaan",
+  "persen": 35.73,
+  "persen_nasional": 27.02
+ },
+ {
+  "negara_id": "NL",
+  "kategori_baku": "Perkotaan",
+  "persen": 55.55,
+  "persen_nasional": 59.88
+ },
+ {
+  "negara_id": "NL",
+  "kategori_baku": "MICE",
+  "persen": 8.85,
+  "persen_nasional": 9.96
+ },
+ {
+  "negara_id": "NL",
+  "kategori_baku": "Petualangan",
+  "persen": 52,
+  "persen_nasional": 33.85
+ },
+ {
+  "negara_id": "NL",
+  "kategori_baku": "Religi",
+  "persen": 11.55,
+  "persen_nasional": 13.7
+ },
+ {
+  "negara_id": "NL",
+  "kategori_baku": "Geopark",
+  "persen": 21,
+  "persen_nasional": 10.51
+ },
+ {
+  "negara_id": "RU",
+  "kategori_baku": "Bahari",
+  "persen": 72.67,
+  "persen_nasional": 52.6
+ },
+ {
+  "negara_id": "RU",
+  "kategori_baku": "Budaya tak benda",
+  "persen": 19.7,
+  "persen_nasional": 11.32
+ },
+ {
+  "negara_id": "RU",
+  "kategori_baku": "Budaya berwujud (situs)",
+  "persen": 50.8,
+  "persen_nasional": 37.39
+ },
+ {
+  "negara_id": "RU",
+  "kategori_baku": "Gastronomi (kategori PES)",
+  "persen": 61.93,
+  "persen_nasional": 58.34
+ },
+ {
+  "negara_id": "RU",
+  "kategori_baku": "Kebugaran/wellness",
+  "persen": 37.69,
+  "persen_nasional": 24.75
+ },
+ {
+  "negara_id": "RU",
+  "kategori_baku": "Ekowisata/lingkungan",
+  "persen": 42.6,
+  "persen_nasional": 28.7
+ },
+ {
+  "negara_id": "RU",
+  "kategori_baku": "Medis",
+  "persen": 2.93,
+  "persen_nasional": 2.28
+ },
+ {
+  "negara_id": "RU",
+  "kategori_baku": "Olahraga",
+  "persen": 16.13,
+  "persen_nasional": 8.69
+ },
+ {
+  "negara_id": "RU",
+  "kategori_baku": "Pedesaan",
+  "persen": 32.89,
+  "persen_nasional": 27.02
+ },
+ {
+  "negara_id": "RU",
+  "kategori_baku": "Perkotaan",
+  "persen": 66.65,
+  "persen_nasional": 59.88
+ },
+ {
+  "negara_id": "RU",
+  "kategori_baku": "MICE",
+  "persen": 7.03,
+  "persen_nasional": 9.96
+ },
+ {
+  "negara_id": "RU",
+  "kategori_baku": "Petualangan",
+  "persen": 53.95,
+  "persen_nasional": 33.85
+ },
+ {
+  "negara_id": "RU",
+  "kategori_baku": "Religi",
+  "persen": 15.97,
+  "persen_nasional": 13.7
+ },
+ {
+  "negara_id": "RU",
+  "kategori_baku": "Geopark",
+  "persen": 11.98,
+  "persen_nasional": 10.51
+ },
+ {
+  "negara_id": "SA",
+  "kategori_baku": "Bahari",
+  "persen": 48.98,
+  "persen_nasional": 52.6
+ },
+ {
+  "negara_id": "SA",
+  "kategori_baku": "Budaya tak benda",
+  "persen": 20.14,
+  "persen_nasional": 11.32
+ },
+ {
+  "negara_id": "SA",
+  "kategori_baku": "Budaya berwujud (situs)",
+  "persen": 41.51,
+  "persen_nasional": 37.39
+ },
+ {
+  "negara_id": "SA",
+  "kategori_baku": "Gastronomi (kategori PES)",
+  "persen": 61.92,
+  "persen_nasional": 58.34
+ },
+ {
+  "negara_id": "SA",
+  "kategori_baku": "Kebugaran/wellness",
+  "persen": 25.35,
+  "persen_nasional": 24.75
+ },
+ {
+  "negara_id": "SA",
+  "kategori_baku": "Ekowisata/lingkungan",
+  "persen": 36.35,
+  "persen_nasional": 28.7
+ },
+ {
+  "negara_id": "SA",
+  "kategori_baku": "Medis",
+  "persen": 4.05,
+  "persen_nasional": 2.28
+ },
+ {
+  "negara_id": "SA",
+  "kategori_baku": "Olahraga",
+  "persen": 7.27,
+  "persen_nasional": 8.69
+ },
+ {
+  "negara_id": "SA",
+  "kategori_baku": "Pedesaan",
+  "persen": 25.17,
+  "persen_nasional": 27.02
+ },
+ {
+  "negara_id": "SA",
+  "kategori_baku": "Perkotaan",
+  "persen": 57.01,
+  "persen_nasional": 59.88
+ },
+ {
+  "negara_id": "SA",
+  "kategori_baku": "MICE",
+  "persen": 10.83,
+  "persen_nasional": 9.96
+ },
+ {
+  "negara_id": "SA",
+  "kategori_baku": "Petualangan",
+  "persen": 35.89,
+  "persen_nasional": 33.85
+ },
+ {
+  "negara_id": "SA",
+  "kategori_baku": "Religi",
+  "persen": 12.28,
+  "persen_nasional": 13.7
+ },
+ {
+  "negara_id": "SA",
+  "kategori_baku": "Geopark",
+  "persen": 9.34,
+  "persen_nasional": 10.51
+ },
+ {
+  "negara_id": "SG",
+  "kategori_baku": "Bahari",
+  "persen": 25.71,
+  "persen_nasional": 52.6
+ },
+ {
+  "negara_id": "SG",
+  "kategori_baku": "Budaya tak benda",
+  "persen": 3.1,
+  "persen_nasional": 11.32
+ },
+ {
+  "negara_id": "SG",
+  "kategori_baku": "Budaya berwujud (situs)",
+  "persen": 14.17,
+  "persen_nasional": 37.39
+ },
+ {
+  "negara_id": "SG",
+  "kategori_baku": "Gastronomi (kategori PES)",
+  "persen": 50.71,
+  "persen_nasional": 58.34
+ },
+ {
+  "negara_id": "SG",
+  "kategori_baku": "Kebugaran/wellness",
+  "persen": 30.48,
+  "persen_nasional": 24.75
+ },
+ {
+  "negara_id": "SG",
+  "kategori_baku": "Ekowisata/lingkungan",
+  "persen": 11.1,
+  "persen_nasional": 28.7
+ },
+ {
+  "negara_id": "SG",
+  "kategori_baku": "Medis",
+  "persen": 0.85,
+  "persen_nasional": 2.28
+ },
+ {
+  "negara_id": "SG",
+  "kategori_baku": "Olahraga",
+  "persen": 4.93,
+  "persen_nasional": 8.69
+ },
+ {
+  "negara_id": "SG",
+  "kategori_baku": "Pedesaan",
+  "persen": 20.99,
+  "persen_nasional": 27.02
+ },
+ {
+  "negara_id": "SG",
+  "kategori_baku": "Perkotaan",
+  "persen": 62.48,
+  "persen_nasional": 59.88
+ },
+ {
+  "negara_id": "SG",
+  "kategori_baku": "MICE",
+  "persen": 6.52,
+  "persen_nasional": 9.96
+ },
+ {
+  "negara_id": "SG",
+  "kategori_baku": "Petualangan",
+  "persen": 17.06,
+  "persen_nasional": 33.85
+ },
+ {
+  "negara_id": "SG",
+  "kategori_baku": "Religi",
+  "persen": 7.06,
+  "persen_nasional": 13.7
+ },
+ {
+  "negara_id": "SG",
+  "kategori_baku": "Geopark",
+  "persen": 4.21,
+  "persen_nasional": 10.51
+ },
+ {
+  "negara_id": "US",
+  "kategori_baku": "Bahari",
+  "persen": 62.21,
+  "persen_nasional": 52.6
+ },
+ {
+  "negara_id": "US",
+  "kategori_baku": "Budaya tak benda",
+  "persen": 15.55,
+  "persen_nasional": 11.32
+ },
+ {
+  "negara_id": "US",
+  "kategori_baku": "Budaya berwujud (situs)",
+  "persen": 42.79,
+  "persen_nasional": 37.39
+ },
+ {
+  "negara_id": "US",
+  "kategori_baku": "Gastronomi (kategori PES)",
+  "persen": 57.57,
+  "persen_nasional": 58.34
+ },
+ {
+  "negara_id": "US",
+  "kategori_baku": "Kebugaran/wellness",
+  "persen": 25.81,
+  "persen_nasional": 24.75
+ },
+ {
+  "negara_id": "US",
+  "kategori_baku": "Ekowisata/lingkungan",
+  "persen": 37.81,
+  "persen_nasional": 28.7
+ },
+ {
+  "negara_id": "US",
+  "kategori_baku": "Medis",
+  "persen": 2.16,
+  "persen_nasional": 2.28
+ },
+ {
+  "negara_id": "US",
+  "kategori_baku": "Olahraga",
+  "persen": 14.01,
+  "persen_nasional": 8.69
+ },
+ {
+  "negara_id": "US",
+  "kategori_baku": "Pedesaan",
+  "persen": 31.53,
+  "persen_nasional": 27.02
+ },
+ {
+  "negara_id": "US",
+  "kategori_baku": "Perkotaan",
+  "persen": 56.43,
+  "persen_nasional": 59.88
+ },
+ {
+  "negara_id": "US",
+  "kategori_baku": "MICE",
+  "persen": 10.35,
+  "persen_nasional": 9.96
+ },
+ {
+  "negara_id": "US",
+  "kategori_baku": "Petualangan",
+  "persen": 43.72,
+  "persen_nasional": 33.85
+ },
+ {
+  "negara_id": "US",
+  "kategori_baku": "Religi",
+  "persen": 11.32,
+  "persen_nasional": 13.7
+ },
+ {
+  "negara_id": "US",
+  "kategori_baku": "Geopark",
+  "persen": 15.03,
+  "persen_nasional": 10.51
+ }
+]

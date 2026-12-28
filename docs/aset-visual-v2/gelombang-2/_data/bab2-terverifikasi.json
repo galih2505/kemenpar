@@ -1,0 +1,919 @@
+{
+ "portfolio": [
+  {
+   "negara": "Australia",
+   "kunjungan_2025": 1754791,
+   "belanja_per_kunjungan_2025_usd": 1436.81,
+   "belanja_per_kunjungan_2024_usd": 1712.81,
+   "lama_tinggal_l12_2025_malam": 9.33,
+   "lama_tinggal_l27_2025_malam": 9.33
+  },
+  {
+   "negara": "Tiongkok",
+   "kunjungan_2025": 1344074,
+   "belanja_per_kunjungan_2025_usd": 1212.86,
+   "belanja_per_kunjungan_2024_usd": 1188.02,
+   "lama_tinggal_l12_2025_malam": 22.82,
+   "lama_tinggal_l27_2025_malam": 22.82
+  },
+  {
+   "negara": "Malaysia",
+   "kunjungan_2025": 2639749,
+   "belanja_per_kunjungan_2025_usd": 594.34,
+   "belanja_per_kunjungan_2024_usd": 693.07,
+   "lama_tinggal_l12_2025_malam": 4.31,
+   "lama_tinggal_l27_2025_malam": 7.05
+  },
+  {
+   "negara": "Singapura",
+   "kunjungan_2025": 1526438,
+   "belanja_per_kunjungan_2025_usd": 623.75,
+   "belanja_per_kunjungan_2024_usd": 707.69,
+   "lama_tinggal_l12_2025_malam": 3.29,
+   "lama_tinggal_l27_2025_malam": 6.86
+  },
+  {
+   "negara": "India",
+   "kunjungan_2025": 734490,
+   "belanja_per_kunjungan_2025_usd": 1103.74,
+   "belanja_per_kunjungan_2024_usd": 1147.99,
+   "lama_tinggal_l12_2025_malam": 7.04,
+   "lama_tinggal_l27_2025_malam": 7.04
+  },
+  {
+   "negara": "Korea Selatan",
+   "kunjungan_2025": 496862,
+   "belanja_per_kunjungan_2025_usd": 1608.96,
+   "belanja_per_kunjungan_2024_usd": 1383.63,
+   "lama_tinggal_l12_2025_malam": 7.79,
+   "lama_tinggal_l27_2025_malam": 7.79
+  },
+  {
+   "negara": "Amerika Serikat",
+   "kunjungan_2025": 412115,
+   "belanja_per_kunjungan_2025_usd": 1933.06,
+   "belanja_per_kunjungan_2024_usd": 2183.58,
+   "lama_tinggal_l12_2025_malam": 11.56,
+   "lama_tinggal_l27_2025_malam": 11.56
+  },
+  {
+   "negara": "Inggris",
+   "kunjungan_2025": 412902,
+   "belanja_per_kunjungan_2025_usd": 1824.91,
+   "belanja_per_kunjungan_2024_usd": 1953.68,
+   "lama_tinggal_l12_2025_malam": 12.98,
+   "lama_tinggal_l27_2025_malam": 12.98
+  },
+  {
+   "negara": "Prancis",
+   "kunjungan_2025": 367904,
+   "belanja_per_kunjungan_2025_usd": 1927.71,
+   "belanja_per_kunjungan_2024_usd": 1905.02,
+   "lama_tinggal_l12_2025_malam": 16.76,
+   "lama_tinggal_l27_2025_malam": 16.76
+  },
+  {
+   "negara": "Jerman",
+   "kunjungan_2025": 287596,
+   "belanja_per_kunjungan_2025_usd": 1894.59,
+   "belanja_per_kunjungan_2024_usd": 2038.74,
+   "lama_tinggal_l12_2025_malam": 17.47,
+   "lama_tinggal_l27_2025_malam": 17.47
+  },
+  {
+   "negara": "Jepang",
+   "kunjungan_2025": 380079,
+   "belanja_per_kunjungan_2025_usd": 1280.33,
+   "belanja_per_kunjungan_2024_usd": 1352.08,
+   "lama_tinggal_l12_2025_malam": 6.49,
+   "lama_tinggal_l27_2025_malam": 6.49
+  },
+  {
+   "negara": "Belanda",
+   "kunjungan_2025": 251941,
+   "belanja_per_kunjungan_2025_usd": 1925.12,
+   "belanja_per_kunjungan_2024_usd": 1929.5,
+   "lama_tinggal_l12_2025_malam": 20.33,
+   "lama_tinggal_l27_2025_malam": 20.33
+  },
+  {
+   "negara": "Rusia",
+   "kunjungan_2025": 219162,
+   "belanja_per_kunjungan_2025_usd": 1846.05,
+   "belanja_per_kunjungan_2024_usd": 2113.85,
+   "lama_tinggal_l12_2025_malam": 24.43,
+   "lama_tinggal_l27_2025_malam": 24.43
+  },
+  {
+   "negara": "Arab Saudi",
+   "kunjungan_2025": 156318,
+   "belanja_per_kunjungan_2025_usd": 1774.41,
+   "belanja_per_kunjungan_2024_usd": 1944.93,
+   "lama_tinggal_l12_2025_malam": 12.99,
+   "lama_tinggal_l27_2025_malam": 12.99
+  },
+  {
+   "negara": "Uni Emirat Arab",
+   "kunjungan_2025": 11293,
+   "belanja_per_kunjungan_2025_usd": 1781.7,
+   "belanja_per_kunjungan_2024_usd": 1854.04,
+   "lama_tinggal_l12_2025_malam": null,
+   "lama_tinggal_l27_2025_malam": 9.69
+  }
+ ],
+ "prov": {
+  "DKI Jakarta": {
+   "Lampiran 23": 2528.61,
+   "Lampiran 1": 101652702,
+   "Lampiran 9": 99396992
+  },
+  "Kalimantan Timur": {
+   "Lampiran 23": 4083.01,
+   "Lampiran 1": 16058010,
+   "Lampiran 9": 15683381
+  },
+  "Kepulauan Riau": {
+   "Lampiran 1": 3910698,
+   "Lampiran 9": 4294670,
+   "Lampiran 23": 4791.78
+  },
+  "Kalimantan Selatan": {
+   "Lampiran 23": 2289.56,
+   "Lampiran 1": 20534606,
+   "Lampiran 9": 19017247
+  },
+  "Aceh": {
+   "Lampiran 1": 20451409,
+   "Lampiran 23": 3119.13,
+   "Lampiran 9": 20096350
+  },
+  "Sumatera Barat": {
+   "Lampiran 1": 20779780,
+   "Lampiran 9": 22302808,
+   "Lampiran 23": 2244.65
+  },
+  "Kepulauan Bangka Belitung": {
+   "Lampiran 1": 4849323,
+   "Lampiran 9": 4511219,
+   "Lampiran 23": 2741.32
+  },
+  "Jawa Barat": {
+   "Lampiran 1": 218795015,
+   "Lampiran 9": 211762921,
+   "Lampiran 23": 2250.62
+  },
+  "DI Yogyakarta": {
+   "Lampiran 1": 30715085,
+   "Lampiran 9": 40592837,
+   "Lampiran 23": 1762.12
+  },
+  "Nusa Tenggara Barat": {
+   "Lampiran 1": 16205015,
+   "Lampiran 9": 14848407,
+   "Lampiran 23": 2915.22
+  },
+  "Nusa Tenggara Timur": {
+   "Lampiran 1": 10603210,
+   "Lampiran 9": 10401869,
+   "Lampiran 23": 3121.57
+  },
+  "Sulawesi Utara": {
+   "Lampiran 1": 14354402,
+   "Lampiran 23": 2117.48,
+   "Lampiran 9": 14537959
+  },
+  "Sulawesi Tengah": {
+   "Lampiran 1": 11484798,
+   "Lampiran 9": 11572179,
+   "Lampiran 23": 2899.15
+  },
+  "Gorontalo": {
+   "Lampiran 1": 5438193,
+   "Lampiran 9": 5280383,
+   "Lampiran 23": 2180.13
+  },
+  "Maluku Utara": {
+   "Lampiran 1": 3660014,
+   "Lampiran 9": 3531781,
+   "Lampiran 23": 3632.98
+  },
+  "Maluku": {
+   "Lampiran 1": 3548806,
+   "Lampiran 9": 3604744,
+   "Lampiran 23": 4225.35
+  },
+  "Papua Barat": {
+   "Lampiran 1": 857613,
+   "Lampiran 9": 900522,
+   "Lampiran 23": 6866.92
+  },
+  "Papua Barat Daya": {
+   "Lampiran 1": 1675714,
+   "Lampiran 9": 1689495,
+   "Lampiran 23": 6174.54
+  },
+  "Papua Pegunungan": {
+   "Lampiran 1": 1044774,
+   "Lampiran 23": 12306.96,
+   "Lampiran 9": 837913
+  },
+  "Papua Selatan": {
+   "Lampiran 1": 338440,
+   "Lampiran 9": 379854,
+   "Lampiran 23": 10097.61
+  },
+  "Sulawesi Barat": {
+   "Lampiran 9": 4630996,
+   "Lampiran 1": 4681009,
+   "Lampiran 23": 2738.86
+  },
+  "Jambi": {
+   "Lampiran 9": 10877483,
+   "Lampiran 1": 11324036,
+   "Lampiran 23": 3115.91
+  },
+  "Bali": {
+   "Lampiran 9": 26615306,
+   "Lampiran 23": 2541.22,
+   "Lampiran 1": 27278451
+  },
+  "Sulawesi Tenggara": {
+   "Lampiran 9": 13272738,
+   "Lampiran 1": 13003774,
+   "Lampiran 23": 2545.96
+  },
+  "Sumatera Utara": {
+   "Lampiran 1": 56384607,
+   "Lampiran 9": 56910262,
+   "Lampiran 23": 2851.11
+  },
+  "Papua Tengah": {
+   "Lampiran 23": 9553.21,
+   "Lampiran 1": 1165865,
+   "Lampiran 9": 905084
+  },
+  "Kalimantan Utara": {
+   "Lampiran 23": 4991.8,
+   "Lampiran 9": 1698620,
+   "Lampiran 1": 1786484
+  },
+  "Jawa Tengah": {
+   "Lampiran 9": 146253837,
+   "Lampiran 1": 141237727,
+   "Lampiran 23": 1821.8
+  },
+  "Bengkulu": {
+   "Lampiran 1": 7050918,
+   "Lampiran 23": 2430.43,
+   "Lampiran 9": 7211781
+  },
+  "Riau": {
+   "Lampiran 9": 23926171,
+   "Lampiran 23": 3287.05,
+   "Lampiran 1": 25047898
+  },
+  "Kalimantan Barat": {
+   "Lampiran 1": 13352619,
+   "Lampiran 23": 2783.15,
+   "Lampiran 9": 13192118
+  },
+  "Papua": {
+   "Lampiran 1": 2622956,
+   "Lampiran 23": 5698.01,
+   "Lampiran 9": 2855407
+  },
+  "Kalimantan Tengah": {
+   "Lampiran 9": 11298337,
+   "Lampiran 1": 10734970,
+   "Lampiran 23": 3656.04
+  },
+  "Lampung": {
+   "Lampiran 1": 28600277,
+   "Lampiran 23": 2502.21,
+   "Lampiran 9": 27090780
+  },
+  "Jawa Timur": {
+   "Lampiran 1": 203899566,
+   "Lampiran 23": 2106.58,
+   "Lampiran 9": 217197652
+  },
+  "Sulawesi Selatan": {
+   "Lampiran 1": 42271282,
+   "Lampiran 23": 2393.98,
+   "Lampiran 9": 42530358
+  },
+  "Banten": {
+   "Lampiran 1": 76184966,
+   "Lampiran 23": 2388.63,
+   "Lampiran 9": 62556582
+  },
+  "Sumatera Selatan": {
+   "Lampiran 23": 3191.73,
+   "Lampiran 1": 26747547,
+   "Lampiran 9": 26065516
+  }
+ },
+ "groups": {
+  "Sumatera": [
+   "Aceh",
+   "Sumatera Utara",
+   "Sumatera Barat",
+   "Riau",
+   "Jambi",
+   "Sumatera Selatan",
+   "Bengkulu",
+   "Lampung",
+   "Kepulauan Bangka Belitung",
+   "Kepulauan Riau"
+  ],
+  "Jawa": [
+   "DKI Jakarta",
+   "Jawa Barat",
+   "Jawa Tengah",
+   "DI Yogyakarta",
+   "Jawa Timur",
+   "Banten"
+  ],
+  "Bali-Nusa Tenggara": [
+   "Bali",
+   "Nusa Tenggara Barat",
+   "Nusa Tenggara Timur"
+  ],
+  "Kalimantan": [
+   "Kalimantan Barat",
+   "Kalimantan Tengah",
+   "Kalimantan Selatan",
+   "Kalimantan Timur",
+   "Kalimantan Utara"
+  ],
+  "Sulawesi": [
+   "Sulawesi Utara",
+   "Sulawesi Tengah",
+   "Sulawesi Selatan",
+   "Sulawesi Tenggara",
+   "Gorontalo",
+   "Sulawesi Barat"
+  ],
+  "Maluku-Papua": [
+   "Maluku",
+   "Maluku Utara",
+   "Papua Barat",
+   "Papua Barat Daya",
+   "Papua",
+   "Papua Selatan",
+   "Papua Tengah",
+   "Papua Pegunungan"
+  ]
+ },
+ "flows": [
+  {
+   "asal": "DKI Jakarta",
+   "tujuan": "Jawa Barat",
+   "perjalanan": 35332676
+  },
+  {
+   "asal": "Jawa Barat",
+   "tujuan": "DKI Jakarta",
+   "perjalanan": 34524450
+  },
+  {
+   "asal": "Banten",
+   "tujuan": "Jawa Barat",
+   "perjalanan": 18477108
+  },
+  {
+   "asal": "Banten",
+   "tujuan": "DKI Jakarta",
+   "perjalanan": 18048547
+  },
+  {
+   "asal": "DKI Jakarta",
+   "tujuan": "Banten",
+   "perjalanan": 14236682
+  },
+  {
+   "asal": "Jawa Barat",
+   "tujuan": "Jawa Tengah",
+   "perjalanan": 13845266
+  },
+  {
+   "asal": "Jawa Tengah",
+   "tujuan": "DI Yogyakarta",
+   "perjalanan": 13673261
+  },
+  {
+   "asal": "Jawa Barat",
+   "tujuan": "Banten",
+   "perjalanan": 13473760
+  },
+  {
+   "asal": "Jawa Tengah",
+   "tujuan": "Jawa Timur",
+   "perjalanan": 12862711
+  },
+  {
+   "asal": "DI Yogyakarta",
+   "tujuan": "Jawa Tengah",
+   "perjalanan": 9887961
+  },
+  {
+   "asal": "Jawa Timur",
+   "tujuan": "Jawa Tengah",
+   "perjalanan": 8125819
+  },
+  {
+   "asal": "DKI Jakarta",
+   "tujuan": "Jawa Tengah",
+   "perjalanan": 7345406
+  },
+  {
+   "asal": "Jawa Tengah",
+   "tujuan": "Jawa Barat",
+   "perjalanan": 6933214
+  },
+  {
+   "asal": "Jawa Barat",
+   "tujuan": "Jawa Timur",
+   "perjalanan": 4621482
+  },
+  {
+   "asal": "Bali",
+   "tujuan": "Jawa Timur",
+   "perjalanan": 4223806
+  },
+  {
+   "asal": "Banten",
+   "tujuan": "Jawa Tengah",
+   "perjalanan": 4168302
+  },
+  {
+   "asal": "Jawa Tengah",
+   "tujuan": "DKI Jakarta",
+   "perjalanan": 3750380
+  },
+  {
+   "asal": "Jawa Barat",
+   "tujuan": "DI Yogyakarta",
+   "perjalanan": 3299856
+  },
+  {
+   "asal": "Jawa Timur",
+   "tujuan": "DI Yogyakarta",
+   "perjalanan": 3272478
+  },
+  {
+   "asal": "DKI Jakarta",
+   "tujuan": "Jawa Timur",
+   "perjalanan": 3076945
+  },
+  {
+   "asal": "Riau",
+   "tujuan": "Sumatera Barat",
+   "perjalanan": 2371142
+  },
+  {
+   "asal": "Jawa Timur",
+   "tujuan": "Bali",
+   "perjalanan": 2331600
+  },
+  {
+   "asal": "Kalimantan Selatan",
+   "tujuan": "Kalimantan Tengah",
+   "perjalanan": 2291148
+  },
+  {
+   "asal": "Aceh",
+   "tujuan": "Sumatera Utara",
+   "perjalanan": 2263305
+  },
+  {
+   "asal": "Riau",
+   "tujuan": "Sumatera Utara",
+   "perjalanan": 2200160
+  },
+  {
+   "asal": "DI Yogyakarta",
+   "tujuan": "Jawa Timur",
+   "perjalanan": 2149522
+  },
+  {
+   "asal": "Sumatera Utara",
+   "tujuan": "Riau",
+   "perjalanan": 2135697
+  },
+  {
+   "asal": "Lampung",
+   "tujuan": "Sumatera Selatan",
+   "perjalanan": 2088689
+  },
+  {
+   "asal": "Sulawesi Barat",
+   "tujuan": "Sulawesi Selatan",
+   "perjalanan": 1256573
+  },
+  {
+   "asal": "Maluku Utara",
+   "tujuan": "Sulawesi Utara",
+   "perjalanan": 143651
+  }
+ ],
+ "dest": [
+  {
+   "nama": "Bali",
+   "level": "Siap Jual",
+   "skor": [
+    79.2,
+    72.6,
+    63.2,
+    73.6
+   ],
+   "total": 72.2
+  },
+  {
+   "nama": "Borobudur-Yogyakarta-Prambanan",
+   "level": "Siap Jual",
+   "skor": [
+    53.6,
+    53.9,
+    63.3,
+    73.1
+   ],
+   "total": 61
+  },
+  {
+   "nama": "Greater Jakarta",
+   "level": "Siap Jual",
+   "skor": [
+    48.7,
+    47.4,
+    88.8,
+    50.3
+   ],
+   "total": 58.8
+  },
+  {
+   "nama": "Kepulauan Riau",
+   "level": "Berkembang",
+   "skor": [
+    23.1,
+    65.1,
+    75.5,
+    53.9
+   ],
+   "total": 54.4
+  },
+  {
+   "nama": "Bangka Belitung",
+   "level": "Berkembang",
+   "skor": [
+    35.7,
+    44.7,
+    57.9,
+    61.6
+   ],
+   "total": 50
+  },
+  {
+   "nama": "Lombok-Gili Tramena",
+   "level": "Berkembang",
+   "skor": [
+    33.8,
+    48.3,
+    52,
+    55
+   ],
+   "total": 47.3
+  },
+  {
+   "nama": "Bromo-Tengger-Semeru",
+   "level": "Berkembang",
+   "skor": [
+    37.4,
+    52.2,
+    35.6,
+    44
+   ],
+   "total": 42.3
+  },
+  {
+   "nama": "Labuan Bajo",
+   "level": "Berkembang",
+   "skor": [
+    18.7,
+    24.4,
+    66.2,
+    44.2
+   ],
+   "total": 38.4
+  },
+  {
+   "nama": "Manado-Likupang",
+   "level": "Berkembang",
+   "skor": [
+    34.3,
+    27.6,
+    40.6,
+    49.6
+   ],
+   "total": 38
+  },
+  {
+   "nama": "Danau Toba",
+   "level": "Berkembang",
+   "skor": [
+    34.1,
+    21.7,
+    38.8,
+    52
+   ],
+   "total": 36.7
+  },
+  {
+   "nama": "Raja Ampat",
+   "level": "Bertumbuh",
+   "skor": [
+    40.4,
+    38.5,
+    33.3,
+    37.4
+   ],
+   "total": 37.4
+  },
+  {
+   "nama": "Wakatobi",
+   "level": "Bertumbuh",
+   "skor": [
+    21.8,
+    32.1,
+    30.3,
+    53.5
+   ],
+   "total": 34.4
+  },
+  {
+   "nama": "Morotai",
+   "level": "Bertumbuh",
+   "skor": [
+    12.2,
+    23.7,
+    45,
+    36.3
+   ],
+   "total": 29.3
+  }
+ ],
+ "pop": [
+  {
+   "nama": "Ubud",
+   "destinasi": "Bali",
+   "segmen": "Wisman",
+   "kelas": "Populer",
+   "vol": 124290
+  },
+  {
+   "nama": "Nusa Penida",
+   "destinasi": "Bali",
+   "segmen": "Wisman",
+   "kelas": "Populer",
+   "vol": 83280
+  },
+  {
+   "nama": "Uluwatu",
+   "destinasi": "Bali",
+   "segmen": "Wisman",
+   "kelas": "Populer",
+   "vol": 66790
+  },
+  {
+   "nama": "Seminyak",
+   "destinasi": "Bali",
+   "segmen": "Wisman",
+   "kelas": "Populer",
+   "vol": 48810
+  },
+  {
+   "nama": "Canggu",
+   "destinasi": "Bali",
+   "segmen": "Wisman",
+   "kelas": "Populer",
+   "vol": 48760
+  },
+  {
+   "nama": "Komodo Island / Pulau Komodo",
+   "destinasi": "Labuan Bajo",
+   "segmen": "Wisman",
+   "kelas": "Populer",
+   "vol": 41170
+  },
+  {
+   "nama": "Borobudur",
+   "destinasi": "Borobudur-Yogyakarta-Prambanan",
+   "segmen": "Wisman",
+   "kelas": "Populer",
+   "vol": 36320
+  },
+  {
+   "nama": "Gili Islands / Pulau Gili",
+   "destinasi": "Lombok-Gili Tramena",
+   "segmen": "Wisman",
+   "kelas": "Populer",
+   "vol": 35910
+  },
+  {
+   "nama": "Kawah Ijen",
+   "destinasi": "Di luar 18 destinasi (Jawa Timur)",
+   "segmen": "Wisman",
+   "kelas": "Dikenal",
+   "vol": 9180
+  },
+  {
+   "nama": "Prambanan",
+   "destinasi": "Borobudur-Yogyakarta-Prambanan",
+   "segmen": "Wisman",
+   "kelas": "Dikenal",
+   "vol": 8670
+  },
+  {
+   "nama": "Belitung",
+   "destinasi": "Bangka Belitung",
+   "segmen": "Wisman",
+   "kelas": "Dikenal",
+   "vol": 8310
+  },
+  {
+   "nama": "Dieng",
+   "destinasi": "Di luar 18 destinasi (Jawa Tengah)",
+   "segmen": "Wisman",
+   "kelas": "Dikenal",
+   "vol": 7800
+  },
+  {
+   "nama": "Mentawai",
+   "destinasi": "Di luar 18 destinasi (Sumatera Barat)",
+   "segmen": "Wisman",
+   "kelas": "Dikenal",
+   "vol": 6480
+  },
+  {
+   "nama": "Karimunjawa",
+   "destinasi": "Di luar 18 destinasi (Jawa Tengah)",
+   "segmen": "Wisman",
+   "kelas": "Dikenal",
+   "vol": 6120
+  },
+  {
+   "nama": "Mandalika",
+   "destinasi": "Lombok-Gili Tramena",
+   "segmen": "Wisman",
+   "kelas": "Dikenal",
+   "vol": 2930
+  },
+  {
+   "nama": "Bunaken",
+   "destinasi": "Manado-Likupang",
+   "segmen": "Wisman",
+   "kelas": "Dikenal",
+   "vol": 2540
+  },
+  {
+   "nama": "Tana Toraja",
+   "destinasi": "Toraja (Kete Kesu), di luar 13 destinasi prioritas",
+   "segmen": "Wisman",
+   "kelas": "Dikenal",
+   "vol": 2200
+  },
+  {
+   "nama": "Derawan",
+   "destinasi": "Derawan, di luar 13 destinasi prioritas",
+   "segmen": "Wisman",
+   "kelas": "Tumbuh",
+   "vol": 500
+  },
+  {
+   "nama": "Ubud",
+   "destinasi": "Bali",
+   "segmen": "Wisnus",
+   "kelas": "Populer",
+   "vol": 246000
+  },
+  {
+   "nama": "Nusa Penida",
+   "destinasi": "Bali",
+   "segmen": "Wisnus",
+   "kelas": "Populer",
+   "vol": 60500
+  },
+  {
+   "nama": "Uluwatu",
+   "destinasi": "Bali",
+   "segmen": "Wisnus",
+   "kelas": "Populer",
+   "vol": 135000
+  },
+  {
+   "nama": "Seminyak",
+   "destinasi": "Bali",
+   "segmen": "Wisnus",
+   "kelas": "Populer",
+   "vol": 90500
+  },
+  {
+   "nama": "Canggu",
+   "destinasi": "Bali",
+   "segmen": "Wisnus",
+   "kelas": "Populer",
+   "vol": 165000
+  },
+  {
+   "nama": "Komodo Island / Pulau Komodo",
+   "destinasi": "Labuan Bajo",
+   "segmen": "Wisnus",
+   "kelas": "Dikenal",
+   "vol": 27100
+  },
+  {
+   "nama": "Borobudur",
+   "destinasi": "Borobudur-Yogyakarta-Prambanan",
+   "segmen": "Wisnus",
+   "kelas": "Populer",
+   "vol": 74000
+  },
+  {
+   "nama": "Gili Islands / Pulau Gili",
+   "destinasi": "Lombok-Gili Tramena",
+   "segmen": "Wisnus",
+   "kelas": "Tumbuh",
+   "vol": 590
+  },
+  {
+   "nama": "Kawah Ijen",
+   "destinasi": "Di luar 18 destinasi (Jawa Timur)",
+   "segmen": "Wisnus",
+   "kelas": "Populer",
+   "vol": 74000
+  },
+  {
+   "nama": "Prambanan",
+   "destinasi": "Borobudur-Yogyakarta-Prambanan",
+   "segmen": "Wisnus",
+   "kelas": "Populer",
+   "vol": 74000
+  },
+  {
+   "nama": "Belitung",
+   "destinasi": "Bangka Belitung",
+   "segmen": "Wisnus",
+   "kelas": "Dikenal",
+   "vol": 18100
+  },
+  {
+   "nama": "Dieng",
+   "destinasi": "Di luar 18 destinasi (Jawa Tengah)",
+   "segmen": "Wisnus",
+   "kelas": "Populer",
+   "vol": 301000
+  },
+  {
+   "nama": "Mentawai",
+   "destinasi": "Di luar 18 destinasi (Sumatera Barat)",
+   "segmen": "Wisnus",
+   "kelas": "Dikenal",
+   "vol": 18100
+  },
+  {
+   "nama": "Karimunjawa",
+   "destinasi": "Di luar 18 destinasi (Jawa Tengah)",
+   "segmen": "Wisnus",
+   "kelas": "Populer",
+   "vol": 110000
+  },
+  {
+   "nama": "Mandalika",
+   "destinasi": "Lombok-Gili Tramena",
+   "segmen": "Wisnus",
+   "kelas": "Populer",
+   "vol": 40500
+  },
+  {
+   "nama": "Bunaken",
+   "destinasi": "Manado-Likupang",
+   "segmen": "Wisnus",
+   "kelas": "Dikenal",
+   "vol": 14800
+  },
+  {
+   "nama": "Tana Toraja",
+   "destinasi": "Toraja (Kete Kesu), di luar 13 destinasi prioritas",
+   "segmen": "Wisnus",
+   "kelas": "Dikenal",
+   "vol": 5400
+  },
+  {
+   "nama": "Derawan",
+   "destinasi": "Derawan, di luar 13 destinasi prioritas",
+   "segmen": "Wisnus",
+   "kelas": "Dikenal",
+   "vol": 8100
+  }
+ ]
+}

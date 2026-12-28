@@ -1,0 +1,1832 @@
+[
+ {
+  "nama_destinasi_resmi": "Bali",
+  "urutan_baris": 1,
+  "minat_label_gambar": "Bahari",
+  "urutan_kolom": 1,
+  "kekuatan": "Utama",
+  "skor_kekuatan": 1,
+  "status_verifikasi": "terkunci_galih"
+ },
+ {
+  "nama_destinasi_resmi": "Bali",
+  "urutan_baris": 1,
+  "minat_label_gambar": "Petualangan",
+  "urutan_kolom": 2,
+  "kekuatan": "Pendukung",
+  "skor_kekuatan": 0.5,
+  "status_verifikasi": "terkunci_galih"
+ },
+ {
+  "nama_destinasi_resmi": "Bali",
+  "urutan_baris": 1,
+  "minat_label_gambar": "Ekowisata",
+  "urutan_kolom": 3,
+  "kekuatan": "Pendukung",
+  "skor_kekuatan": 0.5,
+  "status_verifikasi": "terkunci_galih"
+ },
+ {
+  "nama_destinasi_resmi": "Bali",
+  "urutan_baris": 1,
+  "minat_label_gambar": "Budaya (situs)",
+  "urutan_kolom": 4,
+  "kekuatan": "Utama",
+  "skor_kekuatan": 1,
+  "status_verifikasi": "terkunci_galih"
+ },
+ {
+  "nama_destinasi_resmi": "Bali",
+  "urutan_baris": 1,
+  "minat_label_gambar": "Budaya tak benda",
+  "urutan_kolom": 5,
+  "kekuatan": "Utama",
+  "skor_kekuatan": 1,
+  "status_verifikasi": "terkunci_galih"
+ },
+ {
+  "nama_destinasi_resmi": "Bali",
+  "urutan_baris": 1,
+  "minat_label_gambar": "Pedesaan",
+  "urutan_kolom": 6,
+  "kekuatan": "Utama",
+  "skor_kekuatan": 1,
+  "status_verifikasi": "terkunci_galih"
+ },
+ {
+  "nama_destinasi_resmi": "Bali",
+  "urutan_baris": 1,
+  "minat_label_gambar": "Geopark",
+  "urutan_kolom": 7,
+  "kekuatan": "Tidak ada",
+  "skor_kekuatan": 0,
+  "status_verifikasi": "terkunci_galih"
+ },
+ {
+  "nama_destinasi_resmi": "Bali",
+  "urutan_baris": 1,
+  "minat_label_gambar": "Kuliner (PES: Wisata Gastronomi)",
+  "urutan_kolom": 8,
+  "kekuatan": "Utama",
+  "skor_kekuatan": 1,
+  "status_verifikasi": "terkunci_galih"
+ },
+ {
+  "nama_destinasi_resmi": "Bali",
+  "urutan_baris": 1,
+  "minat_label_gambar": "Wisata Perkotaan",
+  "urutan_kolom": 9,
+  "kekuatan": "Utama",
+  "skor_kekuatan": 1,
+  "status_verifikasi": "terkunci_galih"
+ },
+ {
+  "nama_destinasi_resmi": "Bali",
+  "urutan_baris": 1,
+  "minat_label_gambar": "Kebugaran",
+  "urutan_kolom": 10,
+  "kekuatan": "Utama",
+  "skor_kekuatan": 1,
+  "status_verifikasi": "terkunci_galih"
+ },
+ {
+  "nama_destinasi_resmi": "Bali",
+  "urutan_baris": 1,
+  "minat_label_gambar": "MICE",
+  "urutan_kolom": 11,
+  "kekuatan": "Utama",
+  "skor_kekuatan": 1,
+  "status_verifikasi": "terkunci_galih"
+ },
+ {
+  "nama_destinasi_resmi": "Bali",
+  "urutan_baris": 1,
+  "minat_label_gambar": "Wisata Religi",
+  "urutan_kolom": 12,
+  "kekuatan": "Pendukung",
+  "skor_kekuatan": 0.5,
+  "status_verifikasi": "terkunci_galih"
+ },
+ {
+  "nama_destinasi_resmi": "Bali",
+  "urutan_baris": 1,
+  "minat_label_gambar": "Gastronomi",
+  "urutan_kolom": 13,
+  "status_verifikasi": "slot_siap_isi"
+ },
+ {
+  "nama_destinasi_resmi": "Bali",
+  "urutan_baris": 1,
+  "minat_label_gambar": "Pariwisata Ramah Muslim (PRM)",
+  "urutan_kolom": 14,
+  "status_verifikasi": "slot_siap_isi"
+ },
+ {
+  "nama_destinasi_resmi": "Greater Jakarta",
+  "urutan_baris": 2,
+  "minat_label_gambar": "Bahari",
+  "urutan_kolom": 1,
+  "kekuatan": "Pendukung",
+  "skor_kekuatan": 0.5,
+  "status_verifikasi": "terkunci_galih"
+ },
+ {
+  "nama_destinasi_resmi": "Greater Jakarta",
+  "urutan_baris": 2,
+  "minat_label_gambar": "Petualangan",
+  "urutan_kolom": 2,
+  "kekuatan": "Tidak ada",
+  "skor_kekuatan": 0,
+  "status_verifikasi": "terkunci_galih"
+ },
+ {
+  "nama_destinasi_resmi": "Greater Jakarta",
+  "urutan_baris": 2,
+  "minat_label_gambar": "Ekowisata",
+  "urutan_kolom": 3,
+  "kekuatan": "Tidak ada",
+  "skor_kekuatan": 0,
+  "status_verifikasi": "terkunci_galih"
+ },
+ {
+  "nama_destinasi_resmi": "Greater Jakarta",
+  "urutan_baris": 2,
+  "minat_label_gambar": "Budaya (situs)",
+  "urutan_kolom": 4,
+  "kekuatan": "Utama",
+  "skor_kekuatan": 1,
+  "status_verifikasi": "terkunci_galih"
+ },
+ {
+  "nama_destinasi_resmi": "Greater Jakarta",
+  "urutan_baris": 2,
+  "minat_label_gambar": "Budaya tak benda",
+  "urutan_kolom": 5,
+  "kekuatan": "Pendukung",
+  "skor_kekuatan": 0.5,
+  "status_verifikasi": "terkunci_galih"
+ },
+ {
+  "nama_destinasi_resmi": "Greater Jakarta",
+  "urutan_baris": 2,
+  "minat_label_gambar": "Pedesaan",
+  "urutan_kolom": 6,
+  "kekuatan": "Tidak ada",
+  "skor_kekuatan": 0,
+  "status_verifikasi": "terkunci_galih"
+ },
+ {
+  "nama_destinasi_resmi": "Greater Jakarta",
+  "urutan_baris": 2,
+  "minat_label_gambar": "Geopark",
+  "urutan_kolom": 7,
+  "kekuatan": "Tidak ada",
+  "skor_kekuatan": 0,
+  "status_verifikasi": "terkunci_galih"
+ },
+ {
+  "nama_destinasi_resmi": "Greater Jakarta",
+  "urutan_baris": 2,
+  "minat_label_gambar": "Kuliner (PES: Wisata Gastronomi)",
+  "urutan_kolom": 8,
+  "kekuatan": "Utama",
+  "skor_kekuatan": 1,
+  "status_verifikasi": "terkunci_galih"
+ },
+ {
+  "nama_destinasi_resmi": "Greater Jakarta",
+  "urutan_baris": 2,
+  "minat_label_gambar": "Wisata Perkotaan",
+  "urutan_kolom": 9,
+  "kekuatan": "Utama",
+  "skor_kekuatan": 1,
+  "status_verifikasi": "terkunci_galih"
+ },
+ {
+  "nama_destinasi_resmi": "Greater Jakarta",
+  "urutan_baris": 2,
+  "minat_label_gambar": "Kebugaran",
+  "urutan_kolom": 10,
+  "kekuatan": "Pendukung",
+  "skor_kekuatan": 0.5,
+  "status_verifikasi": "terkunci_galih"
+ },
+ {
+  "nama_destinasi_resmi": "Greater Jakarta",
+  "urutan_baris": 2,
+  "minat_label_gambar": "MICE",
+  "urutan_kolom": 11,
+  "kekuatan": "Utama",
+  "skor_kekuatan": 1,
+  "status_verifikasi": "terkunci_galih"
+ },
+ {
+  "nama_destinasi_resmi": "Greater Jakarta",
+  "urutan_baris": 2,
+  "minat_label_gambar": "Wisata Religi",
+  "urutan_kolom": 12,
+  "kekuatan": "Utama",
+  "skor_kekuatan": 1,
+  "status_verifikasi": "terkunci_galih"
+ },
+ {
+  "nama_destinasi_resmi": "Greater Jakarta",
+  "urutan_baris": 2,
+  "minat_label_gambar": "Gastronomi",
+  "urutan_kolom": 13,
+  "status_verifikasi": "slot_siap_isi"
+ },
+ {
+  "nama_destinasi_resmi": "Greater Jakarta",
+  "urutan_baris": 2,
+  "minat_label_gambar": "Pariwisata Ramah Muslim (PRM)",
+  "urutan_kolom": 14,
+  "status_verifikasi": "slot_siap_isi"
+ },
+ {
+  "nama_destinasi_resmi": "Kepulauan Riau",
+  "urutan_baris": 3,
+  "minat_label_gambar": "Bahari",
+  "urutan_kolom": 1,
+  "kekuatan": "Pendukung",
+  "skor_kekuatan": 0.5,
+  "status_verifikasi": "terkunci_galih"
+ },
+ {
+  "nama_destinasi_resmi": "Kepulauan Riau",
+  "urutan_baris": 3,
+  "minat_label_gambar": "Petualangan",
+  "urutan_kolom": 2,
+  "kekuatan": "Tidak ada",
+  "skor_kekuatan": 0,
+  "status_verifikasi": "terkunci_galih"
+ },
+ {
+  "nama_destinasi_resmi": "Kepulauan Riau",
+  "urutan_baris": 3,
+  "minat_label_gambar": "Ekowisata",
+  "urutan_kolom": 3,
+  "kekuatan": "Tidak ada",
+  "skor_kekuatan": 0,
+  "status_verifikasi": "terkunci_galih"
+ },
+ {
+  "nama_destinasi_resmi": "Kepulauan Riau",
+  "urutan_baris": 3,
+  "minat_label_gambar": "Budaya (situs)",
+  "urutan_kolom": 4,
+  "kekuatan": "Pendukung",
+  "skor_kekuatan": 0.5,
+  "status_verifikasi": "terkunci_galih"
+ },
+ {
+  "nama_destinasi_resmi": "Kepulauan Riau",
+  "urutan_baris": 3,
+  "minat_label_gambar": "Budaya tak benda",
+  "urutan_kolom": 5,
+  "kekuatan": "Tidak ada",
+  "skor_kekuatan": 0,
+  "status_verifikasi": "terkunci_galih"
+ },
+ {
+  "nama_destinasi_resmi": "Kepulauan Riau",
+  "urutan_baris": 3,
+  "minat_label_gambar": "Pedesaan",
+  "urutan_kolom": 6,
+  "kekuatan": "Tidak ada",
+  "skor_kekuatan": 0,
+  "status_verifikasi": "terkunci_galih"
+ },
+ {
+  "nama_destinasi_resmi": "Kepulauan Riau",
+  "urutan_baris": 3,
+  "minat_label_gambar": "Geopark",
+  "urutan_kolom": 7,
+  "kekuatan": "Tidak ada",
+  "skor_kekuatan": 0,
+  "status_verifikasi": "terkunci_galih"
+ },
+ {
+  "nama_destinasi_resmi": "Kepulauan Riau",
+  "urutan_baris": 3,
+  "minat_label_gambar": "Kuliner (PES: Wisata Gastronomi)",
+  "urutan_kolom": 8,
+  "kekuatan": "Utama",
+  "skor_kekuatan": 1,
+  "status_verifikasi": "terkunci_galih"
+ },
+ {
+  "nama_destinasi_resmi": "Kepulauan Riau",
+  "urutan_baris": 3,
+  "minat_label_gambar": "Wisata Perkotaan",
+  "urutan_kolom": 9,
+  "kekuatan": "Utama",
+  "skor_kekuatan": 1,
+  "status_verifikasi": "terkunci_galih"
+ },
+ {
+  "nama_destinasi_resmi": "Kepulauan Riau",
+  "urutan_baris": 3,
+  "minat_label_gambar": "Kebugaran",
+  "urutan_kolom": 10,
+  "kekuatan": "Utama",
+  "skor_kekuatan": 1,
+  "status_verifikasi": "terkunci_galih"
+ },
+ {
+  "nama_destinasi_resmi": "Kepulauan Riau",
+  "urutan_baris": 3,
+  "minat_label_gambar": "MICE",
+  "urutan_kolom": 11,
+  "kekuatan": "Pendukung",
+  "skor_kekuatan": 0.5,
+  "status_verifikasi": "terkunci_galih"
+ },
+ {
+  "nama_destinasi_resmi": "Kepulauan Riau",
+  "urutan_baris": 3,
+  "minat_label_gambar": "Wisata Religi",
+  "urutan_kolom": 12,
+  "kekuatan": "Pendukung",
+  "skor_kekuatan": 0.5,
+  "status_verifikasi": "terkunci_galih"
+ },
+ {
+  "nama_destinasi_resmi": "Kepulauan Riau",
+  "urutan_baris": 3,
+  "minat_label_gambar": "Gastronomi",
+  "urutan_kolom": 13,
+  "status_verifikasi": "slot_siap_isi"
+ },
+ {
+  "nama_destinasi_resmi": "Kepulauan Riau",
+  "urutan_baris": 3,
+  "minat_label_gambar": "Pariwisata Ramah Muslim (PRM)",
+  "urutan_kolom": 14,
+  "status_verifikasi": "slot_siap_isi"
+ },
+ {
+  "nama_destinasi_resmi": "Borobudur-Yogyakarta-Prambanan",
+  "urutan_baris": 4,
+  "minat_label_gambar": "Bahari",
+  "urutan_kolom": 1,
+  "kekuatan": "Tidak ada",
+  "skor_kekuatan": 0,
+  "status_verifikasi": "terkunci_galih"
+ },
+ {
+  "nama_destinasi_resmi": "Borobudur-Yogyakarta-Prambanan",
+  "urutan_baris": 4,
+  "minat_label_gambar": "Petualangan",
+  "urutan_kolom": 2,
+  "kekuatan": "Pendukung",
+  "skor_kekuatan": 0.5,
+  "status_verifikasi": "terkunci_galih"
+ },
+ {
+  "nama_destinasi_resmi": "Borobudur-Yogyakarta-Prambanan",
+  "urutan_baris": 4,
+  "minat_label_gambar": "Ekowisata",
+  "urutan_kolom": 3,
+  "kekuatan": "Pendukung",
+  "skor_kekuatan": 0.5,
+  "status_verifikasi": "terkunci_galih"
+ },
+ {
+  "nama_destinasi_resmi": "Borobudur-Yogyakarta-Prambanan",
+  "urutan_baris": 4,
+  "minat_label_gambar": "Budaya (situs)",
+  "urutan_kolom": 4,
+  "kekuatan": "Utama",
+  "skor_kekuatan": 1,
+  "status_verifikasi": "terkunci_galih"
+ },
+ {
+  "nama_destinasi_resmi": "Borobudur-Yogyakarta-Prambanan",
+  "urutan_baris": 4,
+  "minat_label_gambar": "Budaya tak benda",
+  "urutan_kolom": 5,
+  "kekuatan": "Utama",
+  "skor_kekuatan": 1,
+  "status_verifikasi": "terkunci_galih"
+ },
+ {
+  "nama_destinasi_resmi": "Borobudur-Yogyakarta-Prambanan",
+  "urutan_baris": 4,
+  "minat_label_gambar": "Pedesaan",
+  "urutan_kolom": 6,
+  "kekuatan": "Utama",
+  "skor_kekuatan": 1,
+  "status_verifikasi": "terkunci_galih"
+ },
+ {
+  "nama_destinasi_resmi": "Borobudur-Yogyakarta-Prambanan",
+  "urutan_baris": 4,
+  "minat_label_gambar": "Geopark",
+  "urutan_kolom": 7,
+  "kekuatan": "Pendukung",
+  "skor_kekuatan": 0.5,
+  "status_verifikasi": "terkunci_galih"
+ },
+ {
+  "nama_destinasi_resmi": "Borobudur-Yogyakarta-Prambanan",
+  "urutan_baris": 4,
+  "minat_label_gambar": "Kuliner (PES: Wisata Gastronomi)",
+  "urutan_kolom": 8,
+  "kekuatan": "Utama",
+  "skor_kekuatan": 1,
+  "status_verifikasi": "terkunci_galih"
+ },
+ {
+  "nama_destinasi_resmi": "Borobudur-Yogyakarta-Prambanan",
+  "urutan_baris": 4,
+  "minat_label_gambar": "Wisata Perkotaan",
+  "urutan_kolom": 9,
+  "kekuatan": "Pendukung",
+  "skor_kekuatan": 0.5,
+  "status_verifikasi": "terkunci_galih"
+ },
+ {
+  "nama_destinasi_resmi": "Borobudur-Yogyakarta-Prambanan",
+  "urutan_baris": 4,
+  "minat_label_gambar": "Kebugaran",
+  "urutan_kolom": 10,
+  "kekuatan": "Pendukung",
+  "skor_kekuatan": 0.5,
+  "status_verifikasi": "terkunci_galih"
+ },
+ {
+  "nama_destinasi_resmi": "Borobudur-Yogyakarta-Prambanan",
+  "urutan_baris": 4,
+  "minat_label_gambar": "MICE",
+  "urutan_kolom": 11,
+  "kekuatan": "Pendukung",
+  "skor_kekuatan": 0.5,
+  "status_verifikasi": "terkunci_galih"
+ },
+ {
+  "nama_destinasi_resmi": "Borobudur-Yogyakarta-Prambanan",
+  "urutan_baris": 4,
+  "minat_label_gambar": "Wisata Religi",
+  "urutan_kolom": 12,
+  "kekuatan": "Pendukung",
+  "skor_kekuatan": 0.5,
+  "status_verifikasi": "terkunci_galih"
+ },
+ {
+  "nama_destinasi_resmi": "Borobudur-Yogyakarta-Prambanan",
+  "urutan_baris": 4,
+  "minat_label_gambar": "Gastronomi",
+  "urutan_kolom": 13,
+  "status_verifikasi": "slot_siap_isi"
+ },
+ {
+  "nama_destinasi_resmi": "Borobudur-Yogyakarta-Prambanan",
+  "urutan_baris": 4,
+  "minat_label_gambar": "Pariwisata Ramah Muslim (PRM)",
+  "urutan_kolom": 14,
+  "status_verifikasi": "slot_siap_isi"
+ },
+ {
+  "nama_destinasi_resmi": "Lombok-Gili Tramena",
+  "urutan_baris": 5,
+  "minat_label_gambar": "Bahari",
+  "urutan_kolom": 1,
+  "kekuatan": "Utama",
+  "skor_kekuatan": 1,
+  "status_verifikasi": "terkunci_galih"
+ },
+ {
+  "nama_destinasi_resmi": "Lombok-Gili Tramena",
+  "urutan_baris": 5,
+  "minat_label_gambar": "Petualangan",
+  "urutan_kolom": 2,
+  "kekuatan": "Utama",
+  "skor_kekuatan": 1,
+  "status_verifikasi": "terkunci_galih"
+ },
+ {
+  "nama_destinasi_resmi": "Lombok-Gili Tramena",
+  "urutan_baris": 5,
+  "minat_label_gambar": "Ekowisata",
+  "urutan_kolom": 3,
+  "kekuatan": "Pendukung",
+  "skor_kekuatan": 0.5,
+  "status_verifikasi": "terkunci_galih"
+ },
+ {
+  "nama_destinasi_resmi": "Lombok-Gili Tramena",
+  "urutan_baris": 5,
+  "minat_label_gambar": "Budaya (situs)",
+  "urutan_kolom": 4,
+  "kekuatan": "Pendukung",
+  "skor_kekuatan": 0.5,
+  "status_verifikasi": "terkunci_galih"
+ },
+ {
+  "nama_destinasi_resmi": "Lombok-Gili Tramena",
+  "urutan_baris": 5,
+  "minat_label_gambar": "Budaya tak benda",
+  "urutan_kolom": 5,
+  "kekuatan": "Pendukung",
+  "skor_kekuatan": 0.5,
+  "status_verifikasi": "terkunci_galih"
+ },
+ {
+  "nama_destinasi_resmi": "Lombok-Gili Tramena",
+  "urutan_baris": 5,
+  "minat_label_gambar": "Pedesaan",
+  "urutan_kolom": 6,
+  "kekuatan": "Pendukung",
+  "skor_kekuatan": 0.5,
+  "status_verifikasi": "terkunci_galih"
+ },
+ {
+  "nama_destinasi_resmi": "Lombok-Gili Tramena",
+  "urutan_baris": 5,
+  "minat_label_gambar": "Geopark",
+  "urutan_kolom": 7,
+  "kekuatan": "Utama",
+  "skor_kekuatan": 1,
+  "status_verifikasi": "terkunci_galih"
+ },
+ {
+  "nama_destinasi_resmi": "Lombok-Gili Tramena",
+  "urutan_baris": 5,
+  "minat_label_gambar": "Kuliner (PES: Wisata Gastronomi)",
+  "urutan_kolom": 8,
+  "kekuatan": "Pendukung",
+  "skor_kekuatan": 0.5,
+  "status_verifikasi": "terkunci_galih"
+ },
+ {
+  "nama_destinasi_resmi": "Lombok-Gili Tramena",
+  "urutan_baris": 5,
+  "minat_label_gambar": "Wisata Perkotaan",
+  "urutan_kolom": 9,
+  "kekuatan": "Tidak ada",
+  "skor_kekuatan": 0,
+  "status_verifikasi": "terkunci_galih"
+ },
+ {
+  "nama_destinasi_resmi": "Lombok-Gili Tramena",
+  "urutan_baris": 5,
+  "minat_label_gambar": "Kebugaran",
+  "urutan_kolom": 10,
+  "kekuatan": "Pendukung",
+  "skor_kekuatan": 0.5,
+  "status_verifikasi": "terkunci_galih"
+ },
+ {
+  "nama_destinasi_resmi": "Lombok-Gili Tramena",
+  "urutan_baris": 5,
+  "minat_label_gambar": "MICE",
+  "urutan_kolom": 11,
+  "kekuatan": "Pendukung",
+  "skor_kekuatan": 0.5,
+  "status_verifikasi": "terkunci_galih"
+ },
+ {
+  "nama_destinasi_resmi": "Lombok-Gili Tramena",
+  "urutan_baris": 5,
+  "minat_label_gambar": "Wisata Religi",
+  "urutan_kolom": 12,
+  "kekuatan": "Utama",
+  "skor_kekuatan": 1,
+  "status_verifikasi": "terkunci_galih"
+ },
+ {
+  "nama_destinasi_resmi": "Lombok-Gili Tramena",
+  "urutan_baris": 5,
+  "minat_label_gambar": "Gastronomi",
+  "urutan_kolom": 13,
+  "status_verifikasi": "slot_siap_isi"
+ },
+ {
+  "nama_destinasi_resmi": "Lombok-Gili Tramena",
+  "urutan_baris": 5,
+  "minat_label_gambar": "Pariwisata Ramah Muslim (PRM)",
+  "urutan_kolom": 14,
+  "status_verifikasi": "slot_siap_isi"
+ },
+ {
+  "nama_destinasi_resmi": "Labuan Bajo",
+  "urutan_baris": 6,
+  "minat_label_gambar": "Bahari",
+  "urutan_kolom": 1,
+  "kekuatan": "Utama",
+  "skor_kekuatan": 1,
+  "status_verifikasi": "terkunci_galih"
+ },
+ {
+  "nama_destinasi_resmi": "Labuan Bajo",
+  "urutan_baris": 6,
+  "minat_label_gambar": "Petualangan",
+  "urutan_kolom": 2,
+  "kekuatan": "Utama",
+  "skor_kekuatan": 1,
+  "status_verifikasi": "terkunci_galih"
+ },
+ {
+  "nama_destinasi_resmi": "Labuan Bajo",
+  "urutan_baris": 6,
+  "minat_label_gambar": "Ekowisata",
+  "urutan_kolom": 3,
+  "kekuatan": "Utama",
+  "skor_kekuatan": 1,
+  "status_verifikasi": "terkunci_galih"
+ },
+ {
+  "nama_destinasi_resmi": "Labuan Bajo",
+  "urutan_baris": 6,
+  "minat_label_gambar": "Budaya (situs)",
+  "urutan_kolom": 4,
+  "kekuatan": "Pendukung",
+  "skor_kekuatan": 0.5,
+  "status_verifikasi": "terkunci_galih"
+ },
+ {
+  "nama_destinasi_resmi": "Labuan Bajo",
+  "urutan_baris": 6,
+  "minat_label_gambar": "Budaya tak benda",
+  "urutan_kolom": 5,
+  "kekuatan": "Pendukung",
+  "skor_kekuatan": 0.5,
+  "status_verifikasi": "terkunci_galih"
+ },
+ {
+  "nama_destinasi_resmi": "Labuan Bajo",
+  "urutan_baris": 6,
+  "minat_label_gambar": "Pedesaan",
+  "urutan_kolom": 6,
+  "kekuatan": "Pendukung",
+  "skor_kekuatan": 0.5,
+  "status_verifikasi": "terkunci_galih"
+ },
+ {
+  "nama_destinasi_resmi": "Labuan Bajo",
+  "urutan_baris": 6,
+  "minat_label_gambar": "Geopark",
+  "urutan_kolom": 7,
+  "kekuatan": "Tidak ada",
+  "skor_kekuatan": 0,
+  "status_verifikasi": "terkunci_galih"
+ },
+ {
+  "nama_destinasi_resmi": "Labuan Bajo",
+  "urutan_baris": 6,
+  "minat_label_gambar": "Kuliner (PES: Wisata Gastronomi)",
+  "urutan_kolom": 8,
+  "kekuatan": "Pendukung",
+  "skor_kekuatan": 0.5,
+  "status_verifikasi": "terkunci_galih"
+ },
+ {
+  "nama_destinasi_resmi": "Labuan Bajo",
+  "urutan_baris": 6,
+  "minat_label_gambar": "Wisata Perkotaan",
+  "urutan_kolom": 9,
+  "kekuatan": "Tidak ada",
+  "skor_kekuatan": 0,
+  "status_verifikasi": "terkunci_galih"
+ },
+ {
+  "nama_destinasi_resmi": "Labuan Bajo",
+  "urutan_baris": 6,
+  "minat_label_gambar": "Kebugaran",
+  "urutan_kolom": 10,
+  "kekuatan": "Tidak ada",
+  "skor_kekuatan": 0,
+  "status_verifikasi": "terkunci_galih"
+ },
+ {
+  "nama_destinasi_resmi": "Labuan Bajo",
+  "urutan_baris": 6,
+  "minat_label_gambar": "MICE",
+  "urutan_kolom": 11,
+  "kekuatan": "Pendukung",
+  "skor_kekuatan": 0.5,
+  "status_verifikasi": "terkunci_galih"
+ },
+ {
+  "nama_destinasi_resmi": "Labuan Bajo",
+  "urutan_baris": 6,
+  "minat_label_gambar": "Wisata Religi",
+  "urutan_kolom": 12,
+  "kekuatan": "Tidak ada",
+  "skor_kekuatan": 0,
+  "status_verifikasi": "terkunci_galih"
+ },
+ {
+  "nama_destinasi_resmi": "Labuan Bajo",
+  "urutan_baris": 6,
+  "minat_label_gambar": "Gastronomi",
+  "urutan_kolom": 13,
+  "status_verifikasi": "slot_siap_isi"
+ },
+ {
+  "nama_destinasi_resmi": "Labuan Bajo",
+  "urutan_baris": 6,
+  "minat_label_gambar": "Pariwisata Ramah Muslim (PRM)",
+  "urutan_kolom": 14,
+  "status_verifikasi": "slot_siap_isi"
+ },
+ {
+  "nama_destinasi_resmi": "Danau Toba",
+  "urutan_baris": 7,
+  "minat_label_gambar": "Bahari",
+  "urutan_kolom": 1,
+  "kekuatan": "Pendukung",
+  "skor_kekuatan": 0.5,
+  "status_verifikasi": "terkunci_galih"
+ },
+ {
+  "nama_destinasi_resmi": "Danau Toba",
+  "urutan_baris": 7,
+  "minat_label_gambar": "Petualangan",
+  "urutan_kolom": 2,
+  "kekuatan": "Pendukung",
+  "skor_kekuatan": 0.5,
+  "status_verifikasi": "terkunci_galih"
+ },
+ {
+  "nama_destinasi_resmi": "Danau Toba",
+  "urutan_baris": 7,
+  "minat_label_gambar": "Ekowisata",
+  "urutan_kolom": 3,
+  "kekuatan": "Utama",
+  "skor_kekuatan": 1,
+  "status_verifikasi": "terkunci_galih"
+ },
+ {
+  "nama_destinasi_resmi": "Danau Toba",
+  "urutan_baris": 7,
+  "minat_label_gambar": "Budaya (situs)",
+  "urutan_kolom": 4,
+  "kekuatan": "Utama",
+  "skor_kekuatan": 1,
+  "status_verifikasi": "terkunci_galih"
+ },
+ {
+  "nama_destinasi_resmi": "Danau Toba",
+  "urutan_baris": 7,
+  "minat_label_gambar": "Budaya tak benda",
+  "urutan_kolom": 5,
+  "kekuatan": "Utama",
+  "skor_kekuatan": 1,
+  "status_verifikasi": "terkunci_galih"
+ },
+ {
+  "nama_destinasi_resmi": "Danau Toba",
+  "urutan_baris": 7,
+  "minat_label_gambar": "Pedesaan",
+  "urutan_kolom": 6,
+  "kekuatan": "Pendukung",
+  "skor_kekuatan": 0.5,
+  "status_verifikasi": "terkunci_galih"
+ },
+ {
+  "nama_destinasi_resmi": "Danau Toba",
+  "urutan_baris": 7,
+  "minat_label_gambar": "Geopark",
+  "urutan_kolom": 7,
+  "kekuatan": "Pendukung",
+  "skor_kekuatan": 0.5,
+  "status_verifikasi": "terkunci_galih"
+ },
+ {
+  "nama_destinasi_resmi": "Danau Toba",
+  "urutan_baris": 7,
+  "minat_label_gambar": "Kuliner (PES: Wisata Gastronomi)",
+  "urutan_kolom": 8,
+  "kekuatan": "Pendukung",
+  "skor_kekuatan": 0.5,
+  "status_verifikasi": "terkunci_galih"
+ },
+ {
+  "nama_destinasi_resmi": "Danau Toba",
+  "urutan_baris": 7,
+  "minat_label_gambar": "Wisata Perkotaan",
+  "urutan_kolom": 9,
+  "kekuatan": "Tidak ada",
+  "skor_kekuatan": 0,
+  "status_verifikasi": "terkunci_galih"
+ },
+ {
+  "nama_destinasi_resmi": "Danau Toba",
+  "urutan_baris": 7,
+  "minat_label_gambar": "Kebugaran",
+  "urutan_kolom": 10,
+  "kekuatan": "Tidak ada",
+  "skor_kekuatan": 0,
+  "status_verifikasi": "terkunci_galih"
+ },
+ {
+  "nama_destinasi_resmi": "Danau Toba",
+  "urutan_baris": 7,
+  "minat_label_gambar": "MICE",
+  "urutan_kolom": 11,
+  "kekuatan": "Pendukung",
+  "skor_kekuatan": 0.5,
+  "status_verifikasi": "terkunci_galih"
+ },
+ {
+  "nama_destinasi_resmi": "Danau Toba",
+  "urutan_baris": 7,
+  "minat_label_gambar": "Wisata Religi",
+  "urutan_kolom": 12,
+  "kekuatan": "Tidak ada",
+  "skor_kekuatan": 0,
+  "status_verifikasi": "terkunci_galih"
+ },
+ {
+  "nama_destinasi_resmi": "Danau Toba",
+  "urutan_baris": 7,
+  "minat_label_gambar": "Gastronomi",
+  "urutan_kolom": 13,
+  "status_verifikasi": "slot_siap_isi"
+ },
+ {
+  "nama_destinasi_resmi": "Danau Toba",
+  "urutan_baris": 7,
+  "minat_label_gambar": "Pariwisata Ramah Muslim (PRM)",
+  "urutan_kolom": 14,
+  "status_verifikasi": "slot_siap_isi"
+ },
+ {
+  "nama_destinasi_resmi": "Bangka Belitung",
+  "urutan_baris": 8,
+  "minat_label_gambar": "Bahari",
+  "urutan_kolom": 1,
+  "kekuatan": "Utama",
+  "skor_kekuatan": 1,
+  "status_verifikasi": "terkunci_galih"
+ },
+ {
+  "nama_destinasi_resmi": "Bangka Belitung",
+  "urutan_baris": 8,
+  "minat_label_gambar": "Petualangan",
+  "urutan_kolom": 2,
+  "kekuatan": "Pendukung",
+  "skor_kekuatan": 0.5,
+  "status_verifikasi": "terkunci_galih"
+ },
+ {
+  "nama_destinasi_resmi": "Bangka Belitung",
+  "urutan_baris": 8,
+  "minat_label_gambar": "Ekowisata",
+  "urutan_kolom": 3,
+  "kekuatan": "Pendukung",
+  "skor_kekuatan": 0.5,
+  "status_verifikasi": "terkunci_galih"
+ },
+ {
+  "nama_destinasi_resmi": "Bangka Belitung",
+  "urutan_baris": 8,
+  "minat_label_gambar": "Budaya (situs)",
+  "urutan_kolom": 4,
+  "kekuatan": "Tidak ada",
+  "skor_kekuatan": 0,
+  "status_verifikasi": "terkunci_galih"
+ },
+ {
+  "nama_destinasi_resmi": "Bangka Belitung",
+  "urutan_baris": 8,
+  "minat_label_gambar": "Budaya tak benda",
+  "urutan_kolom": 5,
+  "kekuatan": "Tidak ada",
+  "skor_kekuatan": 0,
+  "status_verifikasi": "terkunci_galih"
+ },
+ {
+  "nama_destinasi_resmi": "Bangka Belitung",
+  "urutan_baris": 8,
+  "minat_label_gambar": "Pedesaan",
+  "urutan_kolom": 6,
+  "kekuatan": "Tidak ada",
+  "skor_kekuatan": 0,
+  "status_verifikasi": "terkunci_galih"
+ },
+ {
+  "nama_destinasi_resmi": "Bangka Belitung",
+  "urutan_baris": 8,
+  "minat_label_gambar": "Geopark",
+  "urutan_kolom": 7,
+  "kekuatan": "Utama",
+  "skor_kekuatan": 1,
+  "status_verifikasi": "terkunci_galih"
+ },
+ {
+  "nama_destinasi_resmi": "Bangka Belitung",
+  "urutan_baris": 8,
+  "minat_label_gambar": "Kuliner (PES: Wisata Gastronomi)",
+  "urutan_kolom": 8,
+  "kekuatan": "Pendukung",
+  "skor_kekuatan": 0.5,
+  "status_verifikasi": "terkunci_galih"
+ },
+ {
+  "nama_destinasi_resmi": "Bangka Belitung",
+  "urutan_baris": 8,
+  "minat_label_gambar": "Wisata Perkotaan",
+  "urutan_kolom": 9,
+  "kekuatan": "Tidak ada",
+  "skor_kekuatan": 0,
+  "status_verifikasi": "terkunci_galih"
+ },
+ {
+  "nama_destinasi_resmi": "Bangka Belitung",
+  "urutan_baris": 8,
+  "minat_label_gambar": "Kebugaran",
+  "urutan_kolom": 10,
+  "kekuatan": "Tidak ada",
+  "skor_kekuatan": 0,
+  "status_verifikasi": "terkunci_galih"
+ },
+ {
+  "nama_destinasi_resmi": "Bangka Belitung",
+  "urutan_baris": 8,
+  "minat_label_gambar": "MICE",
+  "urutan_kolom": 11,
+  "kekuatan": "Tidak ada",
+  "skor_kekuatan": 0,
+  "status_verifikasi": "terkunci_galih"
+ },
+ {
+  "nama_destinasi_resmi": "Bangka Belitung",
+  "urutan_baris": 8,
+  "minat_label_gambar": "Wisata Religi",
+  "urutan_kolom": 12,
+  "kekuatan": "Tidak ada",
+  "skor_kekuatan": 0,
+  "status_verifikasi": "terkunci_galih"
+ },
+ {
+  "nama_destinasi_resmi": "Bangka Belitung",
+  "urutan_baris": 8,
+  "minat_label_gambar": "Gastronomi",
+  "urutan_kolom": 13,
+  "status_verifikasi": "slot_siap_isi"
+ },
+ {
+  "nama_destinasi_resmi": "Bangka Belitung",
+  "urutan_baris": 8,
+  "minat_label_gambar": "Pariwisata Ramah Muslim (PRM)",
+  "urutan_kolom": 14,
+  "status_verifikasi": "slot_siap_isi"
+ },
+ {
+  "nama_destinasi_resmi": "Bromo-Tengger-Semeru",
+  "urutan_baris": 9,
+  "minat_label_gambar": "Bahari",
+  "urutan_kolom": 1,
+  "kekuatan": "Tidak ada",
+  "skor_kekuatan": 0,
+  "status_verifikasi": "terkunci_galih"
+ },
+ {
+  "nama_destinasi_resmi": "Bromo-Tengger-Semeru",
+  "urutan_baris": 9,
+  "minat_label_gambar": "Petualangan",
+  "urutan_kolom": 2,
+  "kekuatan": "Utama",
+  "skor_kekuatan": 1,
+  "status_verifikasi": "terkunci_galih"
+ },
+ {
+  "nama_destinasi_resmi": "Bromo-Tengger-Semeru",
+  "urutan_baris": 9,
+  "minat_label_gambar": "Ekowisata",
+  "urutan_kolom": 3,
+  "kekuatan": "Utama",
+  "skor_kekuatan": 1,
+  "status_verifikasi": "terkunci_galih"
+ },
+ {
+  "nama_destinasi_resmi": "Bromo-Tengger-Semeru",
+  "urutan_baris": 9,
+  "minat_label_gambar": "Budaya (situs)",
+  "urutan_kolom": 4,
+  "kekuatan": "Tidak ada",
+  "skor_kekuatan": 0,
+  "status_verifikasi": "terkunci_galih"
+ },
+ {
+  "nama_destinasi_resmi": "Bromo-Tengger-Semeru",
+  "urutan_baris": 9,
+  "minat_label_gambar": "Budaya tak benda",
+  "urutan_kolom": 5,
+  "kekuatan": "Pendukung",
+  "skor_kekuatan": 0.5,
+  "status_verifikasi": "terkunci_galih"
+ },
+ {
+  "nama_destinasi_resmi": "Bromo-Tengger-Semeru",
+  "urutan_baris": 9,
+  "minat_label_gambar": "Pedesaan",
+  "urutan_kolom": 6,
+  "kekuatan": "Pendukung",
+  "skor_kekuatan": 0.5,
+  "status_verifikasi": "terkunci_galih"
+ },
+ {
+  "nama_destinasi_resmi": "Bromo-Tengger-Semeru",
+  "urutan_baris": 9,
+  "minat_label_gambar": "Geopark",
+  "urutan_kolom": 7,
+  "kekuatan": "Tidak ada",
+  "skor_kekuatan": 0,
+  "status_verifikasi": "terkunci_galih"
+ },
+ {
+  "nama_destinasi_resmi": "Bromo-Tengger-Semeru",
+  "urutan_baris": 9,
+  "minat_label_gambar": "Kuliner (PES: Wisata Gastronomi)",
+  "urutan_kolom": 8,
+  "kekuatan": "Tidak ada",
+  "skor_kekuatan": 0,
+  "status_verifikasi": "terkunci_galih"
+ },
+ {
+  "nama_destinasi_resmi": "Bromo-Tengger-Semeru",
+  "urutan_baris": 9,
+  "minat_label_gambar": "Wisata Perkotaan",
+  "urutan_kolom": 9,
+  "kekuatan": "Tidak ada",
+  "skor_kekuatan": 0,
+  "status_verifikasi": "terkunci_galih"
+ },
+ {
+  "nama_destinasi_resmi": "Bromo-Tengger-Semeru",
+  "urutan_baris": 9,
+  "minat_label_gambar": "Kebugaran",
+  "urutan_kolom": 10,
+  "kekuatan": "Tidak ada",
+  "skor_kekuatan": 0,
+  "status_verifikasi": "terkunci_galih"
+ },
+ {
+  "nama_destinasi_resmi": "Bromo-Tengger-Semeru",
+  "urutan_baris": 9,
+  "minat_label_gambar": "MICE",
+  "urutan_kolom": 11,
+  "kekuatan": "Tidak ada",
+  "skor_kekuatan": 0,
+  "status_verifikasi": "terkunci_galih"
+ },
+ {
+  "nama_destinasi_resmi": "Bromo-Tengger-Semeru",
+  "urutan_baris": 9,
+  "minat_label_gambar": "Wisata Religi",
+  "urutan_kolom": 12,
+  "kekuatan": "Tidak ada",
+  "skor_kekuatan": 0,
+  "status_verifikasi": "terkunci_galih"
+ },
+ {
+  "nama_destinasi_resmi": "Bromo-Tengger-Semeru",
+  "urutan_baris": 9,
+  "minat_label_gambar": "Gastronomi",
+  "urutan_kolom": 13,
+  "status_verifikasi": "slot_siap_isi"
+ },
+ {
+  "nama_destinasi_resmi": "Bromo-Tengger-Semeru",
+  "urutan_baris": 9,
+  "minat_label_gambar": "Pariwisata Ramah Muslim (PRM)",
+  "urutan_kolom": 14,
+  "status_verifikasi": "slot_siap_isi"
+ },
+ {
+  "nama_destinasi_resmi": "Manado–Likupang",
+  "urutan_baris": 10,
+  "minat_label_gambar": "Bahari",
+  "urutan_kolom": 1,
+  "kekuatan": "Utama",
+  "skor_kekuatan": 1,
+  "status_verifikasi": "terkunci_galih"
+ },
+ {
+  "nama_destinasi_resmi": "Manado–Likupang",
+  "urutan_baris": 10,
+  "minat_label_gambar": "Petualangan",
+  "urutan_kolom": 2,
+  "kekuatan": "Pendukung",
+  "skor_kekuatan": 0.5,
+  "status_verifikasi": "terkunci_galih"
+ },
+ {
+  "nama_destinasi_resmi": "Manado–Likupang",
+  "urutan_baris": 10,
+  "minat_label_gambar": "Ekowisata",
+  "urutan_kolom": 3,
+  "kekuatan": "Pendukung",
+  "skor_kekuatan": 0.5,
+  "status_verifikasi": "terkunci_galih"
+ },
+ {
+  "nama_destinasi_resmi": "Manado–Likupang",
+  "urutan_baris": 10,
+  "minat_label_gambar": "Budaya (situs)",
+  "urutan_kolom": 4,
+  "kekuatan": "Tidak ada",
+  "skor_kekuatan": 0,
+  "status_verifikasi": "terkunci_galih"
+ },
+ {
+  "nama_destinasi_resmi": "Manado–Likupang",
+  "urutan_baris": 10,
+  "minat_label_gambar": "Budaya tak benda",
+  "urutan_kolom": 5,
+  "kekuatan": "Tidak ada",
+  "skor_kekuatan": 0,
+  "status_verifikasi": "terkunci_galih"
+ },
+ {
+  "nama_destinasi_resmi": "Manado–Likupang",
+  "urutan_baris": 10,
+  "minat_label_gambar": "Pedesaan",
+  "urutan_kolom": 6,
+  "kekuatan": "Tidak ada",
+  "skor_kekuatan": 0,
+  "status_verifikasi": "terkunci_galih"
+ },
+ {
+  "nama_destinasi_resmi": "Manado–Likupang",
+  "urutan_baris": 10,
+  "minat_label_gambar": "Geopark",
+  "urutan_kolom": 7,
+  "kekuatan": "Tidak ada",
+  "skor_kekuatan": 0,
+  "status_verifikasi": "terkunci_galih"
+ },
+ {
+  "nama_destinasi_resmi": "Manado–Likupang",
+  "urutan_baris": 10,
+  "minat_label_gambar": "Kuliner (PES: Wisata Gastronomi)",
+  "urutan_kolom": 8,
+  "kekuatan": "Pendukung",
+  "skor_kekuatan": 0.5,
+  "status_verifikasi": "terkunci_galih"
+ },
+ {
+  "nama_destinasi_resmi": "Manado–Likupang",
+  "urutan_baris": 10,
+  "minat_label_gambar": "Wisata Perkotaan",
+  "urutan_kolom": 9,
+  "kekuatan": "Pendukung",
+  "skor_kekuatan": 0.5,
+  "status_verifikasi": "terkunci_galih"
+ },
+ {
+  "nama_destinasi_resmi": "Manado–Likupang",
+  "urutan_baris": 10,
+  "minat_label_gambar": "Kebugaran",
+  "urutan_kolom": 10,
+  "kekuatan": "Tidak ada",
+  "skor_kekuatan": 0,
+  "status_verifikasi": "terkunci_galih"
+ },
+ {
+  "nama_destinasi_resmi": "Manado–Likupang",
+  "urutan_baris": 10,
+  "minat_label_gambar": "MICE",
+  "urutan_kolom": 11,
+  "kekuatan": "Pendukung",
+  "skor_kekuatan": 0.5,
+  "status_verifikasi": "terkunci_galih"
+ },
+ {
+  "nama_destinasi_resmi": "Manado–Likupang",
+  "urutan_baris": 10,
+  "minat_label_gambar": "Wisata Religi",
+  "urutan_kolom": 12,
+  "kekuatan": "Tidak ada",
+  "skor_kekuatan": 0,
+  "status_verifikasi": "terkunci_galih"
+ },
+ {
+  "nama_destinasi_resmi": "Manado–Likupang",
+  "urutan_baris": 10,
+  "minat_label_gambar": "Gastronomi",
+  "urutan_kolom": 13,
+  "status_verifikasi": "slot_siap_isi"
+ },
+ {
+  "nama_destinasi_resmi": "Manado–Likupang",
+  "urutan_baris": 10,
+  "minat_label_gambar": "Pariwisata Ramah Muslim (PRM)",
+  "urutan_kolom": 14,
+  "status_verifikasi": "slot_siap_isi"
+ },
+ {
+  "nama_destinasi_resmi": "Raja Ampat",
+  "urutan_baris": 11,
+  "minat_label_gambar": "Bahari",
+  "urutan_kolom": 1,
+  "kekuatan": "Utama",
+  "skor_kekuatan": 1,
+  "status_verifikasi": "terkunci_galih"
+ },
+ {
+  "nama_destinasi_resmi": "Raja Ampat",
+  "urutan_baris": 11,
+  "minat_label_gambar": "Petualangan",
+  "urutan_kolom": 2,
+  "kekuatan": "Pendukung",
+  "skor_kekuatan": 0.5,
+  "status_verifikasi": "terkunci_galih"
+ },
+ {
+  "nama_destinasi_resmi": "Raja Ampat",
+  "urutan_baris": 11,
+  "minat_label_gambar": "Ekowisata",
+  "urutan_kolom": 3,
+  "kekuatan": "Utama",
+  "skor_kekuatan": 1,
+  "status_verifikasi": "terkunci_galih"
+ },
+ {
+  "nama_destinasi_resmi": "Raja Ampat",
+  "urutan_baris": 11,
+  "minat_label_gambar": "Budaya (situs)",
+  "urutan_kolom": 4,
+  "kekuatan": "Tidak ada",
+  "skor_kekuatan": 0,
+  "status_verifikasi": "terkunci_galih"
+ },
+ {
+  "nama_destinasi_resmi": "Raja Ampat",
+  "urutan_baris": 11,
+  "minat_label_gambar": "Budaya tak benda",
+  "urutan_kolom": 5,
+  "kekuatan": "Pendukung",
+  "skor_kekuatan": 0.5,
+  "status_verifikasi": "terkunci_galih"
+ },
+ {
+  "nama_destinasi_resmi": "Raja Ampat",
+  "urutan_baris": 11,
+  "minat_label_gambar": "Pedesaan",
+  "urutan_kolom": 6,
+  "kekuatan": "Pendukung",
+  "skor_kekuatan": 0.5,
+  "status_verifikasi": "terkunci_galih"
+ },
+ {
+  "nama_destinasi_resmi": "Raja Ampat",
+  "urutan_baris": 11,
+  "minat_label_gambar": "Geopark",
+  "urutan_kolom": 7,
+  "kekuatan": "Utama",
+  "skor_kekuatan": 1,
+  "status_verifikasi": "terkunci_galih"
+ },
+ {
+  "nama_destinasi_resmi": "Raja Ampat",
+  "urutan_baris": 11,
+  "minat_label_gambar": "Kuliner (PES: Wisata Gastronomi)",
+  "urutan_kolom": 8,
+  "kekuatan": "Tidak ada",
+  "skor_kekuatan": 0,
+  "status_verifikasi": "terkunci_galih"
+ },
+ {
+  "nama_destinasi_resmi": "Raja Ampat",
+  "urutan_baris": 11,
+  "minat_label_gambar": "Wisata Perkotaan",
+  "urutan_kolom": 9,
+  "kekuatan": "Tidak ada",
+  "skor_kekuatan": 0,
+  "status_verifikasi": "terkunci_galih"
+ },
+ {
+  "nama_destinasi_resmi": "Raja Ampat",
+  "urutan_baris": 11,
+  "minat_label_gambar": "Kebugaran",
+  "urutan_kolom": 10,
+  "kekuatan": "Tidak ada",
+  "skor_kekuatan": 0,
+  "status_verifikasi": "terkunci_galih"
+ },
+ {
+  "nama_destinasi_resmi": "Raja Ampat",
+  "urutan_baris": 11,
+  "minat_label_gambar": "MICE",
+  "urutan_kolom": 11,
+  "kekuatan": "Tidak ada",
+  "skor_kekuatan": 0,
+  "status_verifikasi": "terkunci_galih"
+ },
+ {
+  "nama_destinasi_resmi": "Raja Ampat",
+  "urutan_baris": 11,
+  "minat_label_gambar": "Wisata Religi",
+  "urutan_kolom": 12,
+  "kekuatan": "Tidak ada",
+  "skor_kekuatan": 0,
+  "status_verifikasi": "terkunci_galih"
+ },
+ {
+  "nama_destinasi_resmi": "Raja Ampat",
+  "urutan_baris": 11,
+  "minat_label_gambar": "Gastronomi",
+  "urutan_kolom": 13,
+  "status_verifikasi": "slot_siap_isi"
+ },
+ {
+  "nama_destinasi_resmi": "Raja Ampat",
+  "urutan_baris": 11,
+  "minat_label_gambar": "Pariwisata Ramah Muslim (PRM)",
+  "urutan_kolom": 14,
+  "status_verifikasi": "slot_siap_isi"
+ },
+ {
+  "nama_destinasi_resmi": "Wakatobi",
+  "urutan_baris": 12,
+  "minat_label_gambar": "Bahari",
+  "urutan_kolom": 1,
+  "kekuatan": "Utama",
+  "skor_kekuatan": 1,
+  "status_verifikasi": "terkunci_galih"
+ },
+ {
+  "nama_destinasi_resmi": "Wakatobi",
+  "urutan_baris": 12,
+  "minat_label_gambar": "Petualangan",
+  "urutan_kolom": 2,
+  "kekuatan": "Pendukung",
+  "skor_kekuatan": 0.5,
+  "status_verifikasi": "terkunci_galih"
+ },
+ {
+  "nama_destinasi_resmi": "Wakatobi",
+  "urutan_baris": 12,
+  "minat_label_gambar": "Ekowisata",
+  "urutan_kolom": 3,
+  "kekuatan": "Utama",
+  "skor_kekuatan": 1,
+  "status_verifikasi": "terkunci_galih"
+ },
+ {
+  "nama_destinasi_resmi": "Wakatobi",
+  "urutan_baris": 12,
+  "minat_label_gambar": "Budaya (situs)",
+  "urutan_kolom": 4,
+  "kekuatan": "Pendukung",
+  "skor_kekuatan": 0.5,
+  "status_verifikasi": "terkunci_galih"
+ },
+ {
+  "nama_destinasi_resmi": "Wakatobi",
+  "urutan_baris": 12,
+  "minat_label_gambar": "Budaya tak benda",
+  "urutan_kolom": 5,
+  "kekuatan": "Pendukung",
+  "skor_kekuatan": 0.5,
+  "status_verifikasi": "terkunci_galih"
+ },
+ {
+  "nama_destinasi_resmi": "Wakatobi",
+  "urutan_baris": 12,
+  "minat_label_gambar": "Pedesaan",
+  "urutan_kolom": 6,
+  "kekuatan": "Pendukung",
+  "skor_kekuatan": 0.5,
+  "status_verifikasi": "terkunci_galih"
+ },
+ {
+  "nama_destinasi_resmi": "Wakatobi",
+  "urutan_baris": 12,
+  "minat_label_gambar": "Geopark",
+  "urutan_kolom": 7,
+  "kekuatan": "Tidak ada",
+  "skor_kekuatan": 0,
+  "status_verifikasi": "terkunci_galih"
+ },
+ {
+  "nama_destinasi_resmi": "Wakatobi",
+  "urutan_baris": 12,
+  "minat_label_gambar": "Kuliner (PES: Wisata Gastronomi)",
+  "urutan_kolom": 8,
+  "kekuatan": "Tidak ada",
+  "skor_kekuatan": 0,
+  "status_verifikasi": "terkunci_galih"
+ },
+ {
+  "nama_destinasi_resmi": "Wakatobi",
+  "urutan_baris": 12,
+  "minat_label_gambar": "Wisata Perkotaan",
+  "urutan_kolom": 9,
+  "kekuatan": "Tidak ada",
+  "skor_kekuatan": 0,
+  "status_verifikasi": "terkunci_galih"
+ },
+ {
+  "nama_destinasi_resmi": "Wakatobi",
+  "urutan_baris": 12,
+  "minat_label_gambar": "Kebugaran",
+  "urutan_kolom": 10,
+  "kekuatan": "Tidak ada",
+  "skor_kekuatan": 0,
+  "status_verifikasi": "terkunci_galih"
+ },
+ {
+  "nama_destinasi_resmi": "Wakatobi",
+  "urutan_baris": 12,
+  "minat_label_gambar": "MICE",
+  "urutan_kolom": 11,
+  "kekuatan": "Tidak ada",
+  "skor_kekuatan": 0,
+  "status_verifikasi": "terkunci_galih"
+ },
+ {
+  "nama_destinasi_resmi": "Wakatobi",
+  "urutan_baris": 12,
+  "minat_label_gambar": "Wisata Religi",
+  "urutan_kolom": 12,
+  "kekuatan": "Tidak ada",
+  "skor_kekuatan": 0,
+  "status_verifikasi": "terkunci_galih"
+ },
+ {
+  "nama_destinasi_resmi": "Wakatobi",
+  "urutan_baris": 12,
+  "minat_label_gambar": "Gastronomi",
+  "urutan_kolom": 13,
+  "status_verifikasi": "slot_siap_isi"
+ },
+ {
+  "nama_destinasi_resmi": "Wakatobi",
+  "urutan_baris": 12,
+  "minat_label_gambar": "Pariwisata Ramah Muslim (PRM)",
+  "urutan_kolom": 14,
+  "status_verifikasi": "slot_siap_isi"
+ },
+ {
+  "nama_destinasi_resmi": "Morotai",
+  "urutan_baris": 13,
+  "minat_label_gambar": "Bahari",
+  "urutan_kolom": 1,
+  "kekuatan": "Utama",
+  "skor_kekuatan": 1,
+  "status_verifikasi": "terkunci_galih"
+ },
+ {
+  "nama_destinasi_resmi": "Morotai",
+  "urutan_baris": 13,
+  "minat_label_gambar": "Petualangan",
+  "urutan_kolom": 2,
+  "kekuatan": "Pendukung",
+  "skor_kekuatan": 0.5,
+  "status_verifikasi": "terkunci_galih"
+ },
+ {
+  "nama_destinasi_resmi": "Morotai",
+  "urutan_baris": 13,
+  "minat_label_gambar": "Ekowisata",
+  "urutan_kolom": 3,
+  "kekuatan": "Pendukung",
+  "skor_kekuatan": 0.5,
+  "status_verifikasi": "terkunci_galih"
+ },
+ {
+  "nama_destinasi_resmi": "Morotai",
+  "urutan_baris": 13,
+  "minat_label_gambar": "Budaya (situs)",
+  "urutan_kolom": 4,
+  "kekuatan": "Pendukung",
+  "skor_kekuatan": 0.5,
+  "status_verifikasi": "terkunci_galih"
+ },
+ {
+  "nama_destinasi_resmi": "Morotai",
+  "urutan_baris": 13,
+  "minat_label_gambar": "Budaya tak benda",
+  "urutan_kolom": 5,
+  "kekuatan": "Tidak ada",
+  "skor_kekuatan": 0,
+  "status_verifikasi": "terkunci_galih"
+ },
+ {
+  "nama_destinasi_resmi": "Morotai",
+  "urutan_baris": 13,
+  "minat_label_gambar": "Pedesaan",
+  "urutan_kolom": 6,
+  "kekuatan": "Tidak ada",
+  "skor_kekuatan": 0,
+  "status_verifikasi": "terkunci_galih"
+ },
+ {
+  "nama_destinasi_resmi": "Morotai",
+  "urutan_baris": 13,
+  "minat_label_gambar": "Geopark",
+  "urutan_kolom": 7,
+  "kekuatan": "Tidak ada",
+  "skor_kekuatan": 0,
+  "status_verifikasi": "terkunci_galih"
+ },
+ {
+  "nama_destinasi_resmi": "Morotai",
+  "urutan_baris": 13,
+  "minat_label_gambar": "Kuliner (PES: Wisata Gastronomi)",
+  "urutan_kolom": 8,
+  "kekuatan": "Tidak ada",
+  "skor_kekuatan": 0,
+  "status_verifikasi": "terkunci_galih"
+ },
+ {
+  "nama_destinasi_resmi": "Morotai",
+  "urutan_baris": 13,
+  "minat_label_gambar": "Wisata Perkotaan",
+  "urutan_kolom": 9,
+  "kekuatan": "Tidak ada",
+  "skor_kekuatan": 0,
+  "status_verifikasi": "terkunci_galih"
+ },
+ {
+  "nama_destinasi_resmi": "Morotai",
+  "urutan_baris": 13,
+  "minat_label_gambar": "Kebugaran",
+  "urutan_kolom": 10,
+  "kekuatan": "Tidak ada",
+  "skor_kekuatan": 0,
+  "status_verifikasi": "terkunci_galih"
+ },
+ {
+  "nama_destinasi_resmi": "Morotai",
+  "urutan_baris": 13,
+  "minat_label_gambar": "MICE",
+  "urutan_kolom": 11,
+  "kekuatan": "Tidak ada",
+  "skor_kekuatan": 0,
+  "status_verifikasi": "terkunci_galih"
+ },
+ {
+  "nama_destinasi_resmi": "Morotai",
+  "urutan_baris": 13,
+  "minat_label_gambar": "Wisata Religi",
+  "urutan_kolom": 12,
+  "kekuatan": "Tidak ada",
+  "skor_kekuatan": 0,
+  "status_verifikasi": "terkunci_galih"
+ },
+ {
+  "nama_destinasi_resmi": "Morotai",
+  "urutan_baris": 13,
+  "minat_label_gambar": "Gastronomi",
+  "urutan_kolom": 13,
+  "status_verifikasi": "slot_siap_isi"
+ },
+ {
+  "nama_destinasi_resmi": "Morotai",
+  "urutan_baris": 13,
+  "minat_label_gambar": "Pariwisata Ramah Muslim (PRM)",
+  "urutan_kolom": 14,
+  "status_verifikasi": "slot_siap_isi"
+ },
+ {
+  "nama_destinasi_resmi": "Puncak–Bogor–Bandung",
+  "urutan_baris": 14,
+  "minat_label_gambar": "Bahari",
+  "urutan_kolom": 1,
+  "kekuatan": "Tidak ada",
+  "skor_kekuatan": 0,
+  "status_verifikasi": "terkunci_galih"
+ },
+ {
+  "nama_destinasi_resmi": "Puncak–Bogor–Bandung",
+  "urutan_baris": 14,
+  "minat_label_gambar": "Petualangan",
+  "urutan_kolom": 2,
+  "kekuatan": "Pendukung",
+  "skor_kekuatan": 0.5,
+  "status_verifikasi": "terkunci_galih"
+ },
+ {
+  "nama_destinasi_resmi": "Puncak–Bogor–Bandung",
+  "urutan_baris": 14,
+  "minat_label_gambar": "Ekowisata",
+  "urutan_kolom": 3,
+  "kekuatan": "Utama",
+  "skor_kekuatan": 1,
+  "status_verifikasi": "terkunci_galih"
+ },
+ {
+  "nama_destinasi_resmi": "Puncak–Bogor–Bandung",
+  "urutan_baris": 14,
+  "minat_label_gambar": "Budaya (situs)",
+  "urutan_kolom": 4,
+  "kekuatan": "Pendukung",
+  "skor_kekuatan": 0.5,
+  "status_verifikasi": "terkunci_galih"
+ },
+ {
+  "nama_destinasi_resmi": "Puncak–Bogor–Bandung",
+  "urutan_baris": 14,
+  "minat_label_gambar": "Budaya tak benda",
+  "urutan_kolom": 5,
+  "kekuatan": "Pendukung",
+  "skor_kekuatan": 0.5,
+  "status_verifikasi": "terkunci_galih"
+ },
+ {
+  "nama_destinasi_resmi": "Puncak–Bogor–Bandung",
+  "urutan_baris": 14,
+  "minat_label_gambar": "Pedesaan",
+  "urutan_kolom": 6,
+  "kekuatan": "Pendukung",
+  "skor_kekuatan": 0.5,
+  "status_verifikasi": "terkunci_galih"
+ },
+ {
+  "nama_destinasi_resmi": "Puncak–Bogor–Bandung",
+  "urutan_baris": 14,
+  "minat_label_gambar": "Geopark",
+  "urutan_kolom": 7,
+  "kekuatan": "Tidak ada",
+  "skor_kekuatan": 0,
+  "status_verifikasi": "terkunci_galih"
+ },
+ {
+  "nama_destinasi_resmi": "Puncak–Bogor–Bandung",
+  "urutan_baris": 14,
+  "minat_label_gambar": "Kuliner (PES: Wisata Gastronomi)",
+  "urutan_kolom": 8,
+  "kekuatan": "Utama",
+  "skor_kekuatan": 1,
+  "status_verifikasi": "terkunci_galih"
+ },
+ {
+  "nama_destinasi_resmi": "Puncak–Bogor–Bandung",
+  "urutan_baris": 14,
+  "minat_label_gambar": "Wisata Perkotaan",
+  "urutan_kolom": 9,
+  "kekuatan": "Utama",
+  "skor_kekuatan": 1,
+  "status_verifikasi": "terkunci_galih"
+ },
+ {
+  "nama_destinasi_resmi": "Puncak–Bogor–Bandung",
+  "urutan_baris": 14,
+  "minat_label_gambar": "Kebugaran",
+  "urutan_kolom": 10,
+  "kekuatan": "Pendukung",
+  "skor_kekuatan": 0.5,
+  "status_verifikasi": "terkunci_galih"
+ },
+ {
+  "nama_destinasi_resmi": "Puncak–Bogor–Bandung",
+  "urutan_baris": 14,
+  "minat_label_gambar": "MICE",
+  "urutan_kolom": 11,
+  "kekuatan": "Pendukung",
+  "skor_kekuatan": 0.5,
+  "status_verifikasi": "terkunci_galih"
+ },
+ {
+  "nama_destinasi_resmi": "Puncak–Bogor–Bandung",
+  "urutan_baris": 14,
+  "minat_label_gambar": "Wisata Religi",
+  "urutan_kolom": 12,
+  "kekuatan": "Pendukung",
+  "skor_kekuatan": 0.5,
+  "status_verifikasi": "terkunci_galih"
+ },
+ {
+  "nama_destinasi_resmi": "Puncak–Bogor–Bandung",
+  "urutan_baris": 14,
+  "minat_label_gambar": "Gastronomi",
+  "urutan_kolom": 13,
+  "status_verifikasi": "slot_siap_isi"
+ },
+ {
+  "nama_destinasi_resmi": "Puncak–Bogor–Bandung",
+  "urutan_baris": 14,
+  "minat_label_gambar": "Pariwisata Ramah Muslim (PRM)",
+  "urutan_kolom": 14,
+  "status_verifikasi": "slot_siap_isi"
+ },
+ {
+  "nama_destinasi_resmi": "Sumatera Barat",
+  "urutan_baris": 15,
+  "minat_label_gambar": "Bahari",
+  "urutan_kolom": 1,
+  "kekuatan": "Pendukung",
+  "skor_kekuatan": 0.5,
+  "status_verifikasi": "terkunci_galih"
+ },
+ {
+  "nama_destinasi_resmi": "Sumatera Barat",
+  "urutan_baris": 15,
+  "minat_label_gambar": "Petualangan",
+  "urutan_kolom": 2,
+  "kekuatan": "Pendukung",
+  "skor_kekuatan": 0.5,
+  "status_verifikasi": "terkunci_galih"
+ },
+ {
+  "nama_destinasi_resmi": "Sumatera Barat",
+  "urutan_baris": 15,
+  "minat_label_gambar": "Ekowisata",
+  "urutan_kolom": 3,
+  "kekuatan": "Utama",
+  "skor_kekuatan": 1,
+  "status_verifikasi": "terkunci_galih"
+ },
+ {
+  "nama_destinasi_resmi": "Sumatera Barat",
+  "urutan_baris": 15,
+  "minat_label_gambar": "Budaya (situs)",
+  "urutan_kolom": 4,
+  "kekuatan": "Utama",
+  "skor_kekuatan": 1,
+  "status_verifikasi": "terkunci_galih"
+ },
+ {
+  "nama_destinasi_resmi": "Sumatera Barat",
+  "urutan_baris": 15,
+  "minat_label_gambar": "Budaya tak benda",
+  "urutan_kolom": 5,
+  "kekuatan": "Utama",
+  "skor_kekuatan": 1,
+  "status_verifikasi": "terkunci_galih"
+ },
+ {
+  "nama_destinasi_resmi": "Sumatera Barat",
+  "urutan_baris": 15,
+  "minat_label_gambar": "Pedesaan",
+  "urutan_kolom": 6,
+  "kekuatan": "Utama",
+  "skor_kekuatan": 1,
+  "status_verifikasi": "terkunci_galih"
+ },
+ {
+  "nama_destinasi_resmi": "Sumatera Barat",
+  "urutan_baris": 15,
+  "minat_label_gambar": "Geopark",
+  "urutan_kolom": 7,
+  "kekuatan": "Tidak ada",
+  "skor_kekuatan": 0,
+  "status_verifikasi": "terkunci_galih"
+ },
+ {
+  "nama_destinasi_resmi": "Sumatera Barat",
+  "urutan_baris": 15,
+  "minat_label_gambar": "Kuliner (PES: Wisata Gastronomi)",
+  "urutan_kolom": 8,
+  "kekuatan": "Utama",
+  "skor_kekuatan": 1,
+  "status_verifikasi": "terkunci_galih"
+ },
+ {
+  "nama_destinasi_resmi": "Sumatera Barat",
+  "urutan_baris": 15,
+  "minat_label_gambar": "Wisata Perkotaan",
+  "urutan_kolom": 9,
+  "kekuatan": "Pendukung",
+  "skor_kekuatan": 0.5,
+  "status_verifikasi": "terkunci_galih"
+ },
+ {
+  "nama_destinasi_resmi": "Sumatera Barat",
+  "urutan_baris": 15,
+  "minat_label_gambar": "Kebugaran",
+  "urutan_kolom": 10,
+  "kekuatan": "Tidak ada",
+  "skor_kekuatan": 0,
+  "status_verifikasi": "terkunci_galih"
+ },
+ {
+  "nama_destinasi_resmi": "Sumatera Barat",
+  "urutan_baris": 15,
+  "minat_label_gambar": "MICE",
+  "urutan_kolom": 11,
+  "kekuatan": "Tidak ada",
+  "skor_kekuatan": 0,
+  "status_verifikasi": "terkunci_galih"
+ },
+ {
+  "nama_destinasi_resmi": "Sumatera Barat",
+  "urutan_baris": 15,
+  "minat_label_gambar": "Wisata Religi",
+  "urutan_kolom": 12,
+  "kekuatan": "Utama",
+  "skor_kekuatan": 1,
+  "status_verifikasi": "terkunci_galih"
+ },
+ {
+  "nama_destinasi_resmi": "Sumatera Barat",
+  "urutan_baris": 15,
+  "minat_label_gambar": "Gastronomi",
+  "urutan_kolom": 13,
+  "status_verifikasi": "slot_siap_isi"
+ },
+ {
+  "nama_destinasi_resmi": "Sumatera Barat",
+  "urutan_baris": 15,
+  "minat_label_gambar": "Pariwisata Ramah Muslim (PRM)",
+  "urutan_kolom": 14,
+  "status_verifikasi": "slot_siap_isi"
+ }
+]
